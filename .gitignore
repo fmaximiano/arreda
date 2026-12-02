@@ -221,3 +221,30 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dados privados e credenciais
+.env
+.env.*
+!.env.example
+/secrets/
+/private/
+/user_data/
+/outbox/
+/inbox/
+/logs/
+*.sqlite
+*.sqlite3
+*.db
+
+# Frontend
+node_modules/
+dist/
+.next/
+
+# IDEs
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
