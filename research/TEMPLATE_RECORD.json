@@ -1,0 +1,43 @@
+{
+  "id": "empresa-exemplo",
+  "name": "Empresa Exemplo",
+  "legal_name": "Empresa Exemplo Ltda.",
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": [],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://example.com",
+  "operational_status": "active",
+  "description": "Descrição objetiva e neutra: qual produto entrega o quê, sobre quem e a quem.",
+  "products": [
+    {"name": "Produto X", "description": "Consulta via API que retorna telefones e endereços de pessoas físicas a partir do CPF, vendida a empresas.", "evidence_ids": ["ev1"]}
+  ],
+  "categories": ["data_enrichment"],
+  "personal_data_types": ["name", "cpf", "phone", "address"],
+  "primary_identifiers": ["cpf"],
+  "data_sources": ["public_records", "commercial_partners"],
+  "delivery_modes": ["api"],
+  "classification": "confirmed",
+  "rationale": "Por que a classificação: identidade (ev1), Brasil (ev1), pessoas físicas e atividade (ev1, ev2).",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://example.com/privacidade",
+    "policy_evidence_id": "ev2",
+    "contact_status": "official",
+    "channels": [
+      {"type": "email", "value": "privacidade@example.com", "evidence_id": "ev2", "purposes": ["data_subject_rights", "dpo_contact"], "scope": "Titulares de dados tratados pela Empresa Exemplo Ltda.", "requires_identity_verification": null, "requires_login": false, "preferred": false, "notes": null}
+    ],
+    "identity_verification_requirements": null,
+    "notes": null
+  },
+  "evidence": [
+    {"id": "ev1", "url": "https://example.com/produtos", "title": "Produtos", "source_type": "official_website", "excerpt": "Trecho literal copiado do texto da página que sustenta o que o registro afirma.", "locator": null, "note": null, "supports": ["identity", "brazil_operations", "natural_persons", "external_sources", "third_party_delivery", "products", "categories"], "accessed_at": "2026-12-02"},
+    {"id": "ev2", "url": "https://example.com/privacidade", "title": "Política de Privacidade", "source_type": "privacy_policy", "excerpt": "Para exercer seus direitos, envie e-mail para privacidade@example.com.", "locator": "Seção 8", "note": null, "supports": ["privacy_policy", "privacy_channel"], "accessed_at": "2026-12-02"}
+  ],
+  "discovery_sources": ["initial_list"],
+  "first_verified_at": "2026-12-02",
+  "last_verified_at": "2026-12-02",
+  "notes": null
+}
