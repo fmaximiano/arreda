@@ -1,0 +1,258 @@
+{
+  "id": "claro",
+  "name": "Claro",
+  "legal_name": "Claro S.A.",
+  "cnpj": "40432544000147",
+  "parent_company": null,
+  "aliases": [
+    "Claro Brasil",
+    "Claro empresas",
+    "Claro Score",
+    "Claro Geodata",
+    "Claro ads"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.claro.com.br/",
+  "operational_status": "active",
+  "description": "Operadora de telecomunicações que, pela linha Claro empresas Data & Analytics, oferece a empresas produtos derivados dos dados de sua base de assinantes. O Claro Score devolve, por API, uma pontuação de risco de crédito consultada pelo CPF, voltada a bancos, fintechs e outras empresas; o Claro valida telefone e CPF confirma a relação entre um número de celular e o CPF registrado na operadora (e, em uma das opções, em outras operadoras). A empresa também vende, pela Claro Geodata, indicadores agregados de mobilidade e oferece mídia segmentada (Claro ads) em seus próprios canais.",
+  "products": [
+    {
+      "name": "Claro Score",
+      "description": "Consulta por CPF, via API, que retorna pontuação de 1 a 1.000 sobre risco de inadimplência, calculada a partir da base de dados do grupo Claro, para análise de crédito e KYC de empresas clientes.",
+      "evidence_ids": [
+        "ev3"
+      ]
+    },
+    {
+      "name": "Claro valida telefone e CPF (API titularidade linha)",
+      "description": "API que confirma se um número de celular está associado ao CPF informado, na base da Claro ou de outras operadoras nacionais, para prevenção a fraude cadastral.",
+      "evidence_ids": [
+        "ev4"
+      ]
+    },
+    {
+      "name": "Claro Geodata",
+      "description": "Plataforma web com dados agregados de mobilidade (fluxo de pessoas, origem e destino) derivados da rede móvel, para varejo, turismo, OOH e planejamento urbano; desenvolvida com a Kido Dynamics, segundo a imprensa.",
+      "evidence_ids": [
+        "ev5"
+      ]
+    }
+  ],
+  "categories": [
+    "credit_intelligence",
+    "fraud_prevention",
+    "market_intelligence"
+  ],
+  "personal_data_types": [
+    "cpf",
+    "phone",
+    "credit_score",
+    "payment_history",
+    "consumption",
+    "geolocation"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "phone"
+  ],
+  "data_sources": [
+    "own_platform_users"
+  ],
+  "delivery_modes": [
+    "api",
+    "web_platform"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade: Claro S.A. e CNPJ nas condições gerais da própria operadora (ev1), conferidos na Receita (ev7). Atuação no Brasil e pessoas físicas: produtos consultados pelo CPF de pessoas (ev3, ev4). Entrega a terceiros: o Claro Score permite a empresas consultar pontuação de clientes pelo CPF (ev3) e o Claro valida telefone e CPF devolve a empresas a correspondência entre linha e CPF (ev4). Fontes externas: a Claro trata dados dos próprios assinantes, o que sozinho não basta; aqui, porém, ela os transforma em scores e validações individuais oferecidos a outras organizações (bancos, fintechs, varejo), para as quais esses dados são externos à sua relação com o titular, e o contrato prevê o uso de perfil de consumo, relacionamento e geolocalização para produtos de proteção ao crédito e antifraude, 'por si ou por parceiros' (ev2). Uma das opções do produto de validação consulta também linhas de outras operadoras (ev4). A apuração da ANPD sobre o fornecimento de dados de clientes à Serasa (ev6) consta em notes. A Claro Geodata, isoladamente, seria estatística agregada.",
+  "pending_checks": [
+    "Ler a Política de Privacidade da Claro (https://www.claro.com.br/privacidade/politica-de-privacidade), que só renderiza com JavaScript, para confirmar o escopo dos canais e o tratamento de não clientes consultados nos produtos B2B.",
+    "Confirmar qual pessoa jurídica do grupo (Claro S.A., Embratel, Claro NXT) é a responsável contratual pelos produtos Claro empresas Data & Analytics."
+  ],
+  "next_action": null,
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "dpo@claroatendimento.com.br",
+        "evidence_id": "ev8",
+        "purposes": [
+          "dpo_contact",
+          "general_privacy"
+        ],
+        "scope": "Usuários dos serviços de telecomunicações da Claro S.A., Embratel TVSAT e Claro NXT (condições gerais para pessoa física); dúvidas sobre proteção de dados.",
+        "requires_identity_verification": null,
+        "requires_login": null,
+        "preferred": false,
+        "notes": "As condições gerais indicam o e-mail para 'dúvidas e esclarecimentos adicionais'; os pedidos de direitos são direcionados ao Portal de Privacidade. O código do Portal de Privacidade também indica esse e-mail a quem não reconhece os dados de contato cadastrados (texto não legível sem JavaScript)."
+      },
+      {
+        "type": "portal",
+        "value": "https://www.claro.com.br/privacidade/direitos-de-privacidade",
+        "evidence_id": "ev9",
+        "purposes": [
+          "data_subject_rights",
+          "access",
+          "correction",
+          "deletion",
+          "opt_out"
+        ],
+        "scope": "Usuários dos serviços de telecomunicações da Claro (condições gerais para pessoa física); abrangência para não clientes consultados no Claro Score não declarada.",
+        "requires_identity_verification": null,
+        "requires_login": null,
+        "preferred": false,
+        "notes": "Portal renderizado por JavaScript; não foi possível verificar se exige login."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": "A política de privacidade (https://www.claro.com.br/privacidade/politica-de-privacidade) é uma aplicação JavaScript sem texto extraível; por isso policy_url ficou nulo e os canais foram tirados das condições gerais em PDF, que remetem à política. A ANPD apontou, entre as possíveis infrações no caso Serasa, 'dificuldade de acesso ao encarregado' (ev6)."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.claro.com.br/files/104379/x/90d8516c97/cg_clientepf_siteabril2026.pdf",
+      "title": "Condições Gerais da Prestação dos Serviços de Telecomunicações (Claro, cliente pessoa física, abril/2026)",
+      "source_type": "terms_of_use",
+      "excerpt": "CLARO S.A., sociedade com sede na Rua Henri Dunant, nº 780, Torres A e B, Santo Amaro, São Paulo/SP, CEP 04.709-110, inscrita no CNPJ/MF sob o nº 40.432.544/0001-47",
+      "locator": "p. 1, preâmbulo",
+      "note": "PDF lido com pdftotext.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.claro.com.br/files/104379/x/90d8516c97/cg_clientepf_siteabril2026.pdf",
+      "title": "Condições Gerais da Prestação dos Serviços de Telecomunicações (Claro, cliente pessoa física, abril/2026)",
+      "source_type": "terms_of_use",
+      "excerpt": "a CLARO poderá utilizar dados: sobre o perfil de consumo; do relacionamento com a CLARO; de geolocalização do USUÁRIO, para o desenvolvimento, por si ou por parceiros, de produtos e serviços, que podem ser voltados, entre outros, a prevenção a fraudes e/ou proteção ao crédito.",
+      "locator": "p. 10, cláusula 10.2.3, VI",
+      "note": "PDF lido com pdftotext.",
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.claro.com.br/empresas/data-analytics/claro-score",
+      "title": "Claro score: Inteligência de Dados para Mitigação de Riscos e Inadimplência",
+      "source_type": "official_website",
+      "excerpt": "Com o serviço, sua empresa realiza consultas em uma ampla base de dados usando somente o CPF para verificar a pontuação de clientes.",
+      "locator": null,
+      "note": "Paráfrase das abas da página, presentes nos dados embutidos do HTML mas não no texto visível extraído: o Claro Score 'permite a realização de consultas na base de dados do grupo Claro através de Score'; o CPF é validado via REST API; os hábitos financeiros são avaliados em base com mais de 4 mil indicadores; o resultado é uma pontuação de 1 a 1.000; a pontuação é calculada 'mediante cruzamento de diversas fontes de dados'; indicado para bancos, corretoras e fintechs.",
+      "supports": [
+        "natural_persons",
+        "third_party_delivery",
+        "products",
+        "categories",
+        "primary_identifiers",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.claro.com.br/empresas/data-analytics/claro-verificacao-de-cpf",
+      "title": "Claro valida telefone e Claro verificação de CPF: Cruzamento de Dados para Cadastros Seguros",
+      "source_type": "official_website",
+      "excerpt": "A solução Claro valida telefone e CPF permite que empresas confirmem a relação entre um número de celular e o CPF registrado na operadora",
+      "locator": null,
+      "note": "A mesma página oferece a opção que 'Verifica telefones de diferentes operadoras nacionais associados ao CPF fornecido.'",
+      "supports": [
+        "third_party_delivery",
+        "external_sources",
+        "natural_persons",
+        "products",
+        "primary_identifiers"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.claro.com.br/empresas/data-analytics/claro-geodata",
+      "title": "Claro geodata: Inteligência Geolocalizada para Decisões Estratégicas",
+      "source_type": "official_website",
+      "excerpt": "O Claro Geodata reúne um grande volume de informações de telefonia móvel e oferece dados geolocalizados B2B, como o movimento de pessoas, em locais e horários específicos",
+      "locator": null,
+      "note": "A imprensa (Mobile Time, 22/11/2024) descreve a entrega como contagens e recortes agregados e anonimizados.",
+      "supports": [
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-inicia-processo-para-sancionar-claro-por-irregularidades-no-compartilhamento-de-dados-pessoais-de-clientes-com-a-serasa",
+      "title": "ANPD inicia processo para sancionar Claro por irregularidades no compartilhamento de dados pessoais de clientes com a Serasa",
+      "source_type": "government",
+      "excerpt": "O acordo entre elas previa o fornecimento de dados dos clientes da Claro à Serasa para o desenvolvimento de metodologias de análise de crédito e avaliação de outras condições de mercado.",
+      "locator": null,
+      "note": "Notícia oficial da ANPD (2026). Processos: fiscalização 00261.000227/2022-06; sancionador 00261.003285/2026-15.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/40432544000147",
+      "title": "BrasilAPI: consulta CNPJ 40.432.544/0001-47",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"CLARO S.A.\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA, São Paulo/SP, nome fantasia CLARO.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev8",
+      "url": "https://www.claro.com.br/files/104379/x/90d8516c97/cg_clientepf_siteabril2026.pdf",
+      "title": "Condições Gerais da Prestação dos Serviços de Telecomunicações (Claro, cliente pessoa física, abril/2026)",
+      "source_type": "terms_of_use",
+      "excerpt": "a CLARO disponibiliza ao USUÁRIO o seu Portal de Privacidade https://www.claro.com.br/privacidade, seus canais de atendimento telefônico e o e-mail dpo@claroatendimento.com.br para dúvidas e esclarecimentos adicionais.",
+      "locator": "p. 12, cláusula 10.13",
+      "note": "PDF lido com pdftotext.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev9",
+      "url": "https://www.claro.com.br/files/104379/x/90d8516c97/cg_clientepf_siteabril2026.pdf",
+      "title": "Condições Gerais da Prestação dos Serviços de Telecomunicações (Claro, cliente pessoa física, abril/2026)",
+      "source_type": "terms_of_use",
+      "excerpt": "O USUÁRIO poderá exercer seus direitos previstos na LGPD, por meio de acesso ao Portal de Privacidade da CLARO, no site https://www.claro.com.br/privacidade/direitos-de-privacidade",
+      "locator": "p. 12, cláusula 10.11",
+      "note": "PDF lido com pdftotext.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market",
+    "research_press",
+    "official_registry"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Apuração (fato com fonte): a ANPD instaurou em 2026 processo administrativo sancionador contra a Claro (00261.003285/2026-15), decorrente de fiscalização (00261.000227/2022-06) sobre parceria em que dados de clientes da Claro eram fornecidos à Serasa para metodologias de análise de crédito; entre as possíveis infrações indicadas pela ANPD estão compartilhamento excessivo, falta de transparência e dificuldade de acesso ao encarregado; segundo a ANPD, as empresas encerraram o contrato (ev6). Não há decisão de mérito localizada. Claro ads: a página (dados embutidos, não extraíveis como texto) descreve mídia digital com 'diferentes tipos de segmentação', SMS/RCS e casos como 'Oferta de crédito direcionada por localização e perfil'; não se verificou entrega de dados ao anunciante. Controladora não registrada: a vinculação ao grupo América Móvil só aparece na imprensa (Mobile Time). Os produtos B2B localizam titulares por CPF e número de celular."
+}

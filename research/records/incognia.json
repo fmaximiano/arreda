@@ -1,0 +1,234 @@
+{
+  "id": "incognia",
+  "name": "Incognia",
+  "legal_name": "Incognia Tecnologia da Informação Ltda.",
+  "cnpj": "17399938000129",
+  "parent_company": null,
+  "aliases": [
+    "In Loco",
+    "Inloco",
+    "In Loco Media",
+    "In Loco Tecnologia da Informação"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.incognia.com/",
+  "operational_status": "active",
+  "description": "Empresa de Recife que fornece a aplicativos e sites (delivery, mobilidade, marketplaces, serviços financeiros) uma solução antifraude baseada em SDK. O SDK coleta no dispositivo do usuário dados de localização (GPS, Wi-Fi, Bluetooth), identificadores do aparelho e dados de rede e integridade; a Incognia cria um Device ID persistente e devolve ao cliente, por API, uma avaliação de risco do evento (cadastro, login, transação) com as razões. Segundo a política, os dados coletados também alimentam um efeito de rede para aprimorar as análises de risco entre as plataformas clientes, de modo que um dispositivo novo para um cliente pode já ter histórico na rede da Incognia. A empresa declara não coletar nome, CPF ou e-mail no padrão da solução e atuar como operadora dos clientes. Antes chamada In Loco (In Loco Media), atuou com publicidade por geolocalização até vender esse braço ao Magazine Luiza em 2020.",
+  "products": [
+    {
+      "name": "Solução Incognia (Device Intelligence, Location Intelligence, Device ID, Incognia ID)",
+      "description": "SDK em aplicativos e sites de clientes que coleta localização, identificadores e dados do dispositivo; API que devolve ao cliente avaliação de risco (baixo, alto, desconhecido) por evento, com razões, usando também o histórico do dispositivo na rede formada pelos demais clientes.",
+      "evidence_ids": [
+        "ev2",
+        "ev3",
+        "ev4",
+        "ev5",
+        "ev6"
+      ]
+    }
+  ],
+  "categories": [
+    "fraud_prevention"
+  ],
+  "personal_data_types": [
+    "geolocation",
+    "device_id",
+    "ip_address",
+    "address",
+    "other"
+  ],
+  "primary_identifiers": [
+    "device_id",
+    "other"
+  ],
+  "data_sources": [
+    "client_contributed",
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "sdk",
+    "api"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade e CNPJ na política brasileira (ev1) conferidos na Receita via BrasilAPI (ev7). A política se aplica ao tratamento no território brasileiro (ev2). Os titulares são usuários dos apps clientes, identificáveis indiretamente por localização e Device ID persistente (ev5). Quanto a fontes externas, do ponto de vista do cliente comprador a avaliação de risco não usa só os dados da relação dele com o titular: a política diz que os dados coletados geram inteligência e dados derivados 'entre as Plataformas' (efeito de rede, ev3), e o site afirma que um dispositivo novo para o cliente pode já ter histórico na rede da Incognia (ev6). A entrega a terceiros é a avaliação de risco individual por evento devolvida aos clientes (ev4). Mesmo teste aplicado a outros fornecedores antifraude com rede de dados compartilhada. Verificou-se a mudança de modelo pedida no lote: a antiga In Loco vendeu o braço de publicidade por geolocalização em 2020 e passou a se dedicar à prevenção a fraudes (ev8); não foi encontrada oferta atual de dados de localização para publicidade.",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://www.incognia.com/pt/politicas/solucao-incognia",
+    "policy_evidence_id": "ev1",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "dpo@incognia.com",
+        "evidence_id": "ev9",
+        "purposes": [
+          "dpo_contact",
+          "data_subject_rights",
+          "general_privacy"
+        ],
+        "scope": "Titulares cujos dados são tratados pela Incognia Tecnologia da Informação Ltda. no Brasil por meio da Solução Incognia (usuários de apps e sites clientes); não exige conta na Incognia.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "A política orienta que os direitos do art. 18 sejam exercidos, em regra, perante o aplicativo ou site cliente (controlador), mas diz que o titular 'sempre pode contatar' a encarregada para esse e outros temas. Serviços para bancos e fintechs têm política própria (link na página de políticas)."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": "A Incognia se declara operadora dos clientes; a política informa que não pode revelar quais apps usam o SDK por confidencialidade contratual. Há política separada para o setor financeiro (https://www.incognia.com/pt/politicas/solucao-incognia-setor-financeiro), não lida nesta rodada."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.incognia.com/pt/politicas/solucao-incognia",
+      "title": "Política de Privacidade: Solução Padrão Incognia (Web e Mobile)",
+      "source_type": "privacy_policy",
+      "excerpt": "INCOGNIA TECNOLOGIA DA INFORMAÇÃO LTDA. CNPJ/MF sob o nº 17.399.938/0001-29",
+      "locator": "Rodapé da política",
+      "note": "Política atualizada em 06/10/2025. O rodapé também traz endereço em Recife/PE e nomes das encarregadas, não reproduzidos aqui.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.incognia.com/pt/politicas/solucao-incognia",
+      "title": "Política de Privacidade: Solução Padrão Incognia (Web e Mobile)",
+      "source_type": "privacy_policy",
+      "excerpt": "Esta Política se aplica a todos Tratamentos de Dados realizados em território brasileiro, com exceção daqueles relativos aos serviços Incognia disponibilizados a aplicativos e websites de bancos e fintechs",
+      "locator": "Introdução",
+      "note": null,
+      "supports": [
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.incognia.com/pt/politicas/solucao-incognia",
+      "title": "Política de Privacidade: Solução Padrão Incognia (Web e Mobile)",
+      "source_type": "privacy_policy",
+      "excerpt": "Os Dados coletados também são utilizados para fins de efeito de rede e para gerar inteligência e Dados derivados visando o aprimoramento e maior precisão das análises de risco entre as Plataformas.",
+      "locator": "Seção 8 (finalidades)",
+      "note": "Os dados de um aplicativo cliente alimentam análises de risco feitas para outros clientes (efeito de rede).",
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.incognia.com/pt/politicas/solucao-incognia",
+      "title": "Política de Privacidade: Solução Padrão Incognia (Web e Mobile)",
+      "source_type": "privacy_policy",
+      "excerpt": "Apenas os resultados das análises de risco realizadas com base nos Dados Pessoais coletados e orientações dos Clientes, bem como as respectivas evidências e razões dos resultados serão compartilhadas com os Clientes",
+      "locator": "Seção 10",
+      "note": null,
+      "supports": [
+        "third_party_delivery",
+        "delivery_modes",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.incognia.com/pt/politicas/solucao-incognia",
+      "title": "Política de Privacidade: Solução Padrão Incognia (Web e Mobile)",
+      "source_type": "privacy_policy",
+      "excerpt": "Informações de localização como GPS, ou outros sinais que possibilitam inferir a localização do Dispositivo, como Wi-Fi e Bluetooth, sempre mediante permissão de localização do Usuário.",
+      "locator": "Seção 3 (Solução Mobile)",
+      "note": "A mesma seção lista identificadores do aparelho (vendor ID, android ID, ID de conta), IP, VPN, aplicações suspeitas instaladas e, na Solução Web, hash de cookies; a seção 3 diz ainda que clientes podem enviar dados de endereço para validação e Account ID (hasheado). O glossário define o Device ID como identificador criado pela Incognia para reconhecer o mesmo dispositivo ao longo do tempo.",
+      "supports": [
+        "natural_persons",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.incognia.com/pt/",
+      "title": "Incognia (página inicial em português)",
+      "source_type": "official_website",
+      "excerpt": "Um dispositivo novo para sua empresa pode já ter um histórico na rede da Incognia, ajudando você a avaliar o risco antes de formar seu próprio histórico.",
+      "locator": null,
+      "note": "A página informa mais de 1,4 bilhão de dispositivos na rede (número global).",
+      "supports": [
+        "external_sources",
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/17399938000129",
+      "title": "BrasilAPI: consulta CNPJ 17.399.938/0001-29",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"INCOGNIA TECNOLOGIA DA INFORMACAO LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA, Recife/PE, início de atividade em 2013-01-14, nome fantasia INCOGNIA.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev8",
+      "url": "https://exame.com/pme/com-entrada-nos-eua-e-foco-em-seguranca-inloco-muda-a-marca-para-incognia/",
+      "title": "Com entrada nos EUA e foco em segurança, Inloco muda a marca para Incognia (Exame)",
+      "source_type": "press",
+      "excerpt": "Menos de um ano depois de vender seu braço de publicidade para o Magazine Luiza, a empresa de tecnologia Inloco, de Recife, anuncia a mudança de sua marca para Incognia.",
+      "locator": null,
+      "note": "Reportagem de janeiro de 2021; sustenta os aliases e a mudança de modelo (saída da publicidade). Informa ainda mais de 70 milhões de dispositivos monitorados no Brasil à época.",
+      "supports": [
+        "identity",
+        "operational_status",
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev9",
+      "url": "https://www.incognia.com/pt/politicas/solucao-incognia",
+      "title": "Política de Privacidade: Solução Padrão Incognia (Web e Mobile)",
+      "source_type": "privacy_policy",
+      "excerpt": "Dúvidas, solicitações, comentários ou sugestões podem ser diretamente endereçados a nossa Encarregada pelo Tratamento de Dados Pessoais/DPO, enviando um e-mail para dpo@incognia.com.",
+      "locator": "Seção 18",
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev10",
+      "url": "https://www.mpdft.mp.br/portal/pdf/noticias/Setembro_2018/ICP_in_loco.pdf",
+      "title": "Portaria n. 16/2018 - Inquérito Civil Público - In Loco (MPDFT, Comissão de Proteção dos Dados Pessoais)",
+      "source_type": "government",
+      "excerpt": "Considerando a necessidade de investigar a legalidade dos serviços oferecidos pela In Loco Media;",
+      "locator": "p. 3",
+      "note": "PDF lido com pdftotext. Portaria de instauração de inquérito civil público (2018), referente ao modelo publicitário anterior da In Loco Media.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "research_press",
+    "search_engine"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Apuração (fato com fonte): em 2018 o MPDFT, por sua Comissão de Proteção dos Dados Pessoais, instaurou inquérito civil público (Portaria n. 16/2018) para investigar a legalidade dos serviços da In Loco Media, então voltada a publicidade por geolocalização de celulares via SDK em aplicativos parceiros (ev10). O desfecho do inquérito não foi localizado. O modelo publicitário foi vendido ao Magazine Luiza em 2020 (ev8); essa operação é pista para investigar a unidade de publicidade do Magazine Luiza. 'other' em personal_data_types: dados de integridade do dispositivo e de aplicativos instalados; 'other' em primary_identifiers: Account ID do cliente, recebido em forma hasheada (ev5). A localização de titulares pela Incognia depende do Device ID ou do Account ID do app cliente; a empresa declara não usar CPF, nome ou e-mail no padrão."
+}

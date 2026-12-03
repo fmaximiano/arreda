@@ -1,0 +1,53 @@
+{
+  "id": "opl-digital",
+  "name": "OPL Digital",
+  "legal_name": null,
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": ["OPL"],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://opldigital.com",
+  "operational_status": "active",
+  "description": "AdTech brasileira de mídia programática mobile e omnichannel, fundada em 2015 em São Paulo, com DSP e DMP próprias. Planeja e veicula campanhas para marcas e agências usando uma DMP que, segundo a empresa, reúne 191 milhões de usuários únicos no Brasil, com segmentação por dados demográficos (classe social, renda, idade, gênero), comportamento, interesses de busca, compra e deslocamento, dispositivo e geolocalização por GPS do celular com histórico de até um ano. Também faz disparos de e-mail, WhatsApp e SMS a partir de base própria (Mailing B2C segmentado por classe social, renda presumida, faixa etária, sexo e profissão) e oferece deals programáticos com dados da DMP acessados via DV360. A empresa declara que os dados da DMP não são compartilhados nem vendidos a terceiros: o anunciante compra a veiculação, não os dados. As pessoas são alcançadas por identificadores de dispositivo móvel e, no mailing, por e-mail e telefone; a fonte não indica identificação por CPF.",
+  "products": [
+    {"name": "DMP e DSP próprias (mídia programática segmentada)", "description": "Veiculação de anúncios para anunciantes com segmentação por demografia, comportamento, interesses, compra, deslocamento, dispositivo e listas de apps e sites, a partir da DMP própria.", "evidence_ids": ["ev1", "ev2", "ev3"]},
+    {"name": "Geolocalização e Store Visit", "description": "Segmentação de usuários de celular por presença em áreas e estabelecimentos e por padrões de deslocamento, com mensuração de visitas a lojas.", "evidence_ids": ["ev4"]},
+    {"name": "Mailing List B2C e B2B", "description": "Disparo de e-mail, WhatsApp e SMS em nome do anunciante a partir de base própria, com segmentação B2C por classe social, renda presumida, faixa etária, sexo, profissão e CBO.", "evidence_ids": ["ev5", "ev6"]},
+    {"name": "OPL Deals", "description": "Compra programática via deal (programmatic direct) com inventário premium e dados da DMP da OPL, acessada via DV360.", "evidence_ids": ["ev7"]}
+  ],
+  "categories": ["advertising", "consumer_profiling"],
+  "personal_data_types": ["advertising_id", "device_id", "geolocation", "online_behavior", "interests", "demographics", "income", "age", "gender", "occupation", "email", "phone"],
+  "primary_identifiers": ["advertising_id", "device_id", "email", "phone"],
+  "data_sources": ["not_disclosed"],
+  "delivery_modes": ["other"],
+  "classification": "probable",
+  "rationale": "Identidade e Brasil: AdTech fundada em 2015 em São Paulo (ev1). Pessoas físicas: DMP com 191 milhões de usuários únicos e segmentação por renda, idade, gênero, deslocamento e geolocalização por GPS (ev2, ev3, ev4); mailing B2C por renda presumida, sexo e profissão (ev6). Fica como provável porque o fornecimento de dados a terceiros não está demonstrado: a empresa declara que a base da DMP 'não é compartilhada nem vendida a terceiros' (ev2) e os serviços descritos são de veiculação em nome do anunciante, inclusive o mailing (ev5); a origem dos dados também não é declarada. Os deals via DV360 com dados da DMP (ev7) são o ponto mais próximo de ativação em plataforma de terceiros, mas a fonte não diz que segmentos ou IDs são entregues ao comprador.",
+  "pending_checks": [
+    "Fornecimento a terceiros: verificar se os OPL Deals via DV360 (ou outra integração) entregam segmentos ou IDs da DMP ao comprador ou à plataforma, ou se só aplicam a segmentação na própria veiculação. A empresa declara que a base não é compartilhada nem vendida.",
+    "Origem dos dados da DMP e da base de mailing B2C (a empresa diz 'dados exclusivos' e 'base própria de dados duplo opt-in', sem indicar a fonte: SDKs em apps, parceiros, cadastros).",
+    "Política de privacidade e canal do titular: não localizados no site (home, página 'sobre', sitemap de páginas). Razão social e CNPJ não aparecem no site."
+  ],
+  "next_action": "Procurar política de privacidade, termos ou documentação técnica da DMP (inclusive em app ou SDK de parceiros) e o CNPJ; se não houver fornecimento a terceiros, a consolidação decide entre manter como provável ou excluir por se tratar de veiculação publicitária sem entrega de dados.",
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "not_found",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Busca em 2026-12-03: a home e a página 'sobre' não linkam política de privacidade; o sitemap de páginas (https://opldigital.com/page-sitemap.xml) lista só home, clientes, formatos, mídias, cases, blog, OPL na mídia, denúncias e sobre; /politica-de-privacidade/ e /lgpd/ retornam 404, e /privacidade/ redireciona para um post de blog sobre segmentação ética, sem canal do titular. Não foi localizado opt-out publicitário."
+  },
+  "evidence": [
+    {"id": "ev1", "url": "https://opldigital.com/sobre/", "title": "Sobre | OPL Digital", "source_type": "official_website", "excerpt": "A OPL Digital é uma AdTech brasileira de mídia programática mobile e omnichannel, fundada em 2015 em São Paulo, com DSP e DMP próprias.", "locator": null, "note": null, "supports": ["identity", "brazil_operations", "products"], "accessed_at": "2026-12-03"},
+    {"id": "ev2", "url": "https://opldigital.com/sobre/", "title": "Sobre | OPL Digital", "source_type": "official_website", "excerpt": "DMP própria: dados exclusivos, não provenientes de outras DMPs do mercado e que não são compartilhados nem vendidos a terceiros.", "locator": null, "note": "A mesma página informa '191 milhões de usuários únicos no Brasil na DMP própria'. A home repete: 'base de dados única, que não é compartilhada nem vendida a terceiros'.", "supports": ["natural_persons", "notes"], "accessed_at": "2026-12-03"},
+    {"id": "ev3", "url": "https://opldigital.com/sobre/", "title": "Sobre | OPL Digital", "source_type": "official_website", "excerpt": "As campanhas podem ser segmentadas por dados demográficos (classe social, renda, idade e gênero), comportamento, interesses de busca, compra e deslocamento, dispositivo (marca do celular, sistema operacional, operadora e tipo de plano)", "locator": null, "note": null, "supports": ["natural_persons", "personal_data_types", "categories"], "accessed_at": "2026-12-03"},
+    {"id": "ev4", "url": "https://opldigital.com/sobre/", "title": "Sobre | OPL Digital", "source_type": "official_website", "excerpt": "Geolocalização: impacta o público onde ele realmente está, com precisão de até 15 metros via GPS do celular e dados de deslocamento com histórico de até um ano.", "locator": null, "note": null, "supports": ["personal_data_types", "products", "primary_identifiers"], "accessed_at": "2026-12-03"},
+    {"id": "ev5", "url": "https://opldigital.com/sobre/", "title": "Sobre | OPL Digital", "source_type": "official_website", "excerpt": "Mailing List B2B e B2C: disparos de e-mail, WhatsApp ou SMS com base própria de dados duplo opt-in e segmentação por perfil de pessoa ou de empresa.", "locator": null, "note": null, "supports": ["products", "primary_identifiers", "delivery_modes"], "accessed_at": "2026-12-03"},
+    {"id": "ev6", "url": "https://materiais.opldigital.com/solucoes-mailing-list", "title": "Mailing List | OPL Digital", "source_type": "official_website", "excerpt": "Classe social, renda presumida, faixa etária, sexo, profissão e CBO (Classificação Brasileira de Ocupações).", "locator": "Mailing B2C, Possibilidades de segmentações", "note": "A página abre com 'Veiculamos campanhas e anúncios para o target no E-mail, WhatsApp e SMS com base em diversas segmentações'.", "supports": ["personal_data_types", "products"], "accessed_at": "2026-12-03"},
+    {"id": "ev7", "url": "https://opldigital.com/sobre/", "title": "Sobre | OPL Digital", "source_type": "official_website", "excerpt": "OPL Deals: compra programática via deal (programmatic direct), com inventário premium e dados da DMP da OPL, acessada via DV360.", "locator": null, "note": "A página do produto (https://materiais.opldigital.com/8dh-lp-solucoes-opl-deals) descreve curadoria de inventário e formatos, sem dizer se segmentos ou IDs são entregues ao comprador.", "supports": ["products", "delivery_modes"], "accessed_at": "2026-12-03"}
+  ],
+  "discovery_sources": ["market", "search_engine"],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "delivery_modes 'other': veiculação de anúncios e disparos de mensagens em nome do anunciante, sem entrega declarada dos dados ao cliente. O domínio opl.digital está à venda e não pertence à empresa. A página https://opldigital.com/privacidade-segmentacao-etica-publicidade/ (post de blog) diz que a coleta é '100% consentida e auditável' e menciona solução que 'escuta apenas palavras-chave faladas em contexto público, com opt-in do usuário'; afirmação da empresa, não verificada."
+}

@@ -1,0 +1,264 @@
+{
+  "id": "unico",
+  "name": "Unico",
+  "legal_name": "Acesso Digital Tecnologia da Informação Ltda.",
+  "cnpj": "05563165000195",
+  "parent_company": null,
+  "aliases": [
+    "Acesso Digital",
+    "Unico IDCloud",
+    "unico idtech"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://unico.io",
+  "operational_status": "active",
+  "description": "Empresa brasileira de identidade digital e biometria facial. Empresas clientes (bancos, varejo, seguradoras, telecom, BETs, RH) usam suas soluções para autenticar pessoas físicas; a Unico mantém base própria de dados biométricos e de documentos formada a partir de transações dos titulares com seus diversos clientes, responde ao cliente se os dados coletados correspondem ao real titular e oferece o reaproveitamento de documentos guardados em transações anteriores com outras empresas. Em crédito consignado, valida biometria e CPF na base oficial da Senatran.",
+  "products": [
+    {
+      "name": "Solução de biometria facial (Unico IDCloud)",
+      "description": "Autenticação biométrica em que o resultado da validação é entregue ao cliente com base em dados armazenados na base da Unico; inclui reaproveitamento de documentos de identidade guardados em transações anteriores com outras empresas clientes.",
+      "evidence_ids": [
+        "ev1",
+        "ev2",
+        "ev3",
+        "ev4"
+      ]
+    },
+    {
+      "name": "Validação em crédito consignado",
+      "description": "Validação de biometria facial e CPF diretamente na base oficial do governo (Senatran) em operações de crédito consignado.",
+      "evidence_ids": [
+        "ev5"
+      ]
+    }
+  ],
+  "categories": [
+    "fraud_prevention"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "email",
+    "phone",
+    "biometrics",
+    "document_images",
+    "geolocation",
+    "ip_address",
+    "device_id"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "biometrics"
+  ],
+  "data_sources": [
+    "client_contributed",
+    "public_records"
+  ],
+  "delivery_modes": [
+    "api",
+    "sdk",
+    "web_platform"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade e Brasil pelos avisos de privacidade e termos da própria empresa (ev1, ev6) e pelo registro público (ev7). Pessoas físicas e fonte externa à relação com o titular: a Unico guarda em base própria documentos e biometria de transações feitas com outras empresas clientes (ev2) e valida na base oficial da Senatran (ev5). Entrega a terceiros: o resultado da validação é dado ao cliente a partir da base (ev3), e o documento guardado é compartilhado com a nova empresa (ev4). A base compartilhada entre clientes atende ao teste de escopo do lote; ver notes.",
+  "pending_checks": [
+    "Documentação técnica do IDCloud (capacidades, como sinalização de face já vista com outro CPF na base) redireciona para GitBook privado; não lida.",
+    "Site institucional unico.io bloqueou o acesso automatizado (HTTP 403, Cloudflare); página 'privacidade-e-gestao-de-dados' não lida."
+  ],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://devcenter.unico.io/privacy/avisos-de-privacidade-dos-produtos-unico/aviso-de-privacidade-solucao-de-biometria-facial-e-assinatura-unico",
+    "policy_evidence_id": "ev1",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "portal",
+        "value": "https://privacidade.unico.io/dados-e-privacidade/",
+        "evidence_id": "ev8",
+        "purposes": [
+          "data_subject_rights",
+          "access",
+          "correction",
+          "deletion",
+          "opt_out"
+        ],
+        "scope": "Titulares de dados tratados pela Unico (Acesso Digital Tecnologia da Informação Ltda.) nas soluções de biometria facial e assinatura; o portal oferece cópia, correção, portabilidade, oposição e exclusão.",
+        "requires_identity_verification": true,
+        "requires_login": null,
+        "preferred": false,
+        "notes": "Linkado pelo aviso de privacidade da solução de biometria (ev8). Segundo o aviso para atendimento de direitos, a Unico pode pedir CPF e selfie para validar a identidade (ev10)."
+      },
+      {
+        "type": "email",
+        "value": "dpo@unico.io",
+        "evidence_id": "ev9",
+        "purposes": [
+          "dpo_contact",
+          "general_privacy"
+        ],
+        "scope": "Dúvidas sobre privacidade, publicado no rodapé do portal de privacidade da Unico.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Os avisos de privacidade publicados no devcenter indicam outro endereço do encarregado; mantido aqui apenas o endereço do portal, cujo trecho não contém nome de pessoa."
+      }
+    ],
+    "identity_verification_requirements": "Para atender a pedidos de direitos, a Unico pode solicitar nome, contato, CPF e selfie para validação de biometria facial (ev10).",
+    "notes": null
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://devcenter.unico.io/privacy/avisos-de-privacidade-dos-produtos-unico/aviso-de-privacidade-solucao-de-biometria-facial-e-assinatura-unico",
+      "title": "Aviso de privacidade - Solução de biometria facial e assinatura Unico",
+      "source_type": "privacy_policy",
+      "excerpt": "Somos a Unico, uma empresa brasileira com soluções para simplificar a vida das pessoas por meio da biometria facial.",
+      "locator": "Introdução (última atualização em 12 de maio de 2026)",
+      "note": "O aviso lista usos em abertura de contas, empréstimos, PIX, veículos, compras on-line, seguros, telefonia, processos seletivos e BETs.",
+      "supports": [
+        "identity",
+        "brazil_operations",
+        "natural_persons",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://devcenter.unico.io/privacy/avisos-de-privacidade-dos-produtos-unico/aviso-de-privacidade-solucao-de-biometria-facial-e-assinatura-unico",
+      "title": "Aviso de privacidade - Solução de biometria facial e assinatura Unico",
+      "source_type": "privacy_policy",
+      "excerpt": "Seu documento de identidade pode estar armazenado em nossa base por ter sido usado em uma transação que você realizou com uma de nossas empresas clientes, como a abertura de uma conta bancária.",
+      "locator": "Finalidades específicas, Reaproveitamento de documentos",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://devcenter.unico.io/privacy/avisos-de-privacidade-dos-produtos-unico/aviso-de-privacidade-solucao-de-biometria-facial-e-assinatura-unico",
+      "title": "Aviso de privacidade - Solução de biometria facial e assinatura Unico",
+      "source_type": "privacy_policy",
+      "excerpt": "nosso sistema é capaz de indicar com uma resposta imediata se os dados coletados correspondem ao real titular dos dados",
+      "locator": "Segurança e armazenamento dos dados",
+      "note": "Frase precedida de: 'Seus dados são armazenados de forma segura e confidencial em nossa base de dados.' A seção de compartilhamento diz ainda: 'O resultado da validação biométrica e os documentos de identificação capturados durante o fluxo são compartilhados com a empresa que você contratou'.",
+      "supports": [
+        "third_party_delivery",
+        "external_sources",
+        "primary_identifiers"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://devcenter.unico.io/privacy/avisos-de-privacidade-dos-produtos-unico/aviso-de-privacidade-solucao-de-biometria-facial-e-assinatura-unico",
+      "title": "Aviso de privacidade - Solução de biometria facial e assinatura Unico",
+      "source_type": "privacy_policy",
+      "excerpt": "Após sua ação, o documento também será compartilhado com a nova empresa com a qual você está realizando a transação.",
+      "locator": "Finalidades específicas, Reaproveitamento de documentos",
+      "note": "O reaproveitamento depende de ação do titular no fluxo.",
+      "supports": [
+        "third_party_delivery",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://devcenter.unico.io/privacy/avisos-de-privacidade-dos-produtos-unico/aviso-de-privacidade-solucao-de-biometria-facial-e-assinatura-unico",
+      "title": "Aviso de privacidade - Solução de biometria facial e assinatura Unico",
+      "source_type": "privacy_policy",
+      "excerpt": "podemos seus dados (biometria facial e CPF) diretamente na base oficial do governo (a SENATRAN)",
+      "locator": "Finalidades específicas, Crédito Consignado",
+      "note": "Trecho literal, com a omissão de verbo presente no original ('podemos seus dados').",
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://devcenter.unico.io/privacy/termos-de-uso/termos-de-uso-do-portal-unico-idcloud-unico-idcloud-one",
+      "title": "Termos de Uso do Portal Unico IDCloud (Unico IDCloud One)",
+      "source_type": "terms_of_use",
+      "excerpt": "plataforma de propriedade da Acesso Digital Tecnologia da Informação Ltda. (\"Unico\")",
+      "locator": "Introdução",
+      "note": "Portal de gestão das soluções de validação de identidade usado pelos clientes.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/05563165000195",
+      "title": "BrasilAPI - CNPJ 05.563.165/0001-95",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"ACESSO DIGITAL TECNOLOGIA DA INFORMACAO LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA; município São Paulo/SP. CNPJ localizado por busca e conferido no registro.",
+      "supports": [
+        "cnpj",
+        "legal_name",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev8",
+      "url": "https://devcenter.unico.io/privacy/avisos-de-privacidade-dos-produtos-unico/aviso-de-privacidade-solucao-de-biometria-facial-e-assinatura-unico",
+      "title": "Aviso de privacidade - Solução de biometria facial e assinatura Unico",
+      "source_type": "privacy_policy",
+      "excerpt": "Para obter mais informações sobre como exercer os seus direitos, acesse nosso Portal de Privacidade: https://privacidade.unico.io/",
+      "locator": "Seus direitos como titular de dados",
+      "note": "O mesmo aviso menciona opt-out: 'Na Unico, você poderá solicitar o opt-out, ou seja, a exclusão de suas informações de nossas bases de dados'.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev9",
+      "url": "https://privacidade.unico.io/dados-e-privacidade/",
+      "title": "Unico - Dados e privacidade",
+      "source_type": "official_website",
+      "excerpt": "Dúvidas sobre privacidade: dpo@unico.io",
+      "locator": "Rodapé",
+      "note": "A página oferece: baixar cópia dos dados, corrigir, analisar dados excessivos e decisões automatizadas, portabilidade, discordar do uso e excluir dados.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev10",
+      "url": "https://devcenter.unico.io/privacy/transparencia/aviso-de-privacidade-para-atendimento-de-direitos",
+      "title": "Aviso de privacidade para atendimento de direitos",
+      "source_type": "privacy_policy",
+      "excerpt": "bem como, CPF e sua foto (selfie) para que possamos validar a sua biometria facial e saber que você é de fato quem diz ser",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "identity_verification"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market",
+    "reference_project",
+    "search_engine"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Enquadramento limítrofe, para revisão na consolidação: a Unico não declara, nas fontes lidas, uso de birôs ou bases cadastrais de terceiros; o critério de fonte externa se apoia na base própria formada por transações com vários clientes (documentos e biometria reutilizados entre empresas, ev2 a ev4) e na validação na base da Senatran (ev5). Os avisos citam o 'Grupo Unico', com empresas fora do Brasil (no México, a Trully aparece na central de privacidade). A antiga marca Acesso Digital corresponde à razão social. O aviso de privacidade aponta a página unico.io/privacidade-e-gestao-de-dados/, inacessível por bloqueio (403)."
+}

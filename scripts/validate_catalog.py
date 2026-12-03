@@ -15,6 +15,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import re
 import sys
 import time
 import urllib.parse
@@ -83,6 +84,20 @@ def url_ok(url: str) -> bool:
     except ValueError:
         return False
     return parts.scheme in {"http", "https"} and "." in parts.netloc and " " not in url
+
+
+OBFUSCATIONS = [
+    (re.compile(r"\s*[\(\[\{]\s*(arroba|at)\s*[\)\]\}]\s*", re.I), "@"),
+    (re.compile(r"\s*[\(\[\{]\s*(ponto|dot)\s*[\)\]\}]\s*", re.I), "."),
+]
+
+
+def deobfuscate(text: str) -> str:
+    """Desfaz ofuscações óbvias de e-mail publicadas pela própria empresa, como
+    "dpo(arroba)empresa.com.br" ou "dpo [at] empresa [dot] com". Não deduz endereços."""
+    for rx, rep in OBFUSCATIONS:
+        text = rx.sub(rep, text)
+    return text
 
 
 def domain(url: str | None) -> str | None:
@@ -204,7 +219,7 @@ def check_record(rec: dict, where: str, rep: Report, validator: Draft202012Valid
             rep.error(where, f"canal {ch['value']} sustentado por fonte não oficial ({ev['source_type']})")
         if "privacy_channel" not in ev["supports"]:
             rep.error(where, f"evidência {ev['id']} do canal {ch['value']} não declara supports=privacy_channel")
-        if ch["type"] == "email" and ch["value"].lower() not in ev["excerpt"].lower():
+        if ch["type"] == "email" and ch["value"].lower() not in deobfuscate(ev["excerpt"]).lower():
             rep.error(where, f"e-mail {ch['value']} não aparece literalmente no excerpt de {ev['id']}")
         if ch["preferred"]:
             preferred += 1

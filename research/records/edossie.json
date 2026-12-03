@@ -1,0 +1,279 @@
+{
+  "id": "edossie",
+  "name": "eDossiê",
+  "legal_name": "Edossie Tecnologia Ltda.",
+  "cnpj": "59470215000119",
+  "parent_company": null,
+  "aliases": [
+    "EDOSSIÊ",
+    "eDossiê Jurídico"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://edossie.com.br/",
+  "operational_status": "active",
+  "description": "Startup de Florianópolis (SC) que vende, por plataforma online paga por consulta, dossiês sobre pessoas físicas e empresas informados por CPF, CNPJ ou placa de veículo: dados cadastrais, endereços, telefones, e-mails, vínculos empresariais e possíveis relações familiares, processos judiciais, bens móveis e imóveis, atos notariais (escrituras, procurações, inventários, divórcios) e condição de pessoa politicamente exposta. Os dossiês são usados por clientes, como escritórios de advocacia e empresas, para localizar patrimônio de devedores e apoiar cobranças.",
+  "products": [
+    {
+      "name": "Dossiê Investigativo PRO e Dossiê Personalizado",
+      "description": "Relatório sobre pessoa ou empresa com dados cadastrais, vínculos, bens (veículos, imóveis) e processos, montado a partir do CPF ou CNPJ.",
+      "evidence_ids": [
+        "ev1",
+        "ev2",
+        "ev5"
+      ]
+    },
+    {
+      "name": "Dossiê Cadastral",
+      "description": "Consulta de dados cadastrais, endereços, possíveis contatos e vínculos de uma pessoa ou empresa a partir do CPF ou CNPJ.",
+      "evidence_ids": [
+        "ev8"
+      ]
+    },
+    {
+      "name": "Pesquisa Notarial, Consulta de Proprietário por Placa e Pesquisa de Transferência Veicular",
+      "description": "Pesquisas avulsas de atos em cartórios de notas, do proprietário atual de um veículo pela placa e de transferências veiculares do investigado.",
+      "evidence_ids": [
+        "ev9"
+      ]
+    },
+    {
+      "name": "Integração via MCP e API",
+      "description": "Conexão da conta a assistentes de IA via MCP para pedir consultas de CPF ou CNPJ; oferta de API de dados em validação comercial.",
+      "evidence_ids": [
+        "ev12"
+      ]
+    }
+  ],
+  "categories": [
+    "debt_collection",
+    "background_check",
+    "people_search",
+    "data_aggregation"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "phone",
+    "email",
+    "address",
+    "family_relations",
+    "corporate_roles",
+    "lawsuits",
+    "vehicles",
+    "real_estate",
+    "assets",
+    "pep_status",
+    "other"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "vehicle_plate"
+  ],
+  "data_sources": [
+    "public_records",
+    "public_web",
+    "commercial_partners",
+    "client_contributed"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "reports",
+    "integrations"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade: razão social e CNPJ no aviso de privacidade (ev3) e no registro público (ev10). Brasil: sede em Florianópolis (ev3). Pessoas físicas: dados tratados da 'pessoa consultada' (ev5) e dossiês sobre pessoas (ev1, ev2). Fontes externas: bases públicas da internet e bases adquiridas por contrato (ev6). Entrega a terceiros: dossiês vendidos a clientes contratantes sobre terceiros consultados (ev4, ev7, ev1).",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://edossie.com.br/aviso-de-privacidade/",
+    "policy_evidence_id": "ev3",
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": "O aviso diz que a empresa poderá realizar 'prévia avaliação da sua identidade' antes de atender requisições de titulares (seções 12 e 13).",
+    "notes": "O aviso de privacidade (seções 10, 12 e 13) diz que os direitos do titular podem ser exercidos por contato com o encarregado por e-mail, e abrange expressamente as pessoas consultadas pelos clientes. O endereço, porém, é ocultado pela proteção de e-mail do Cloudflare e aparece como '[email protected]' no texto extraído; decodificado do HTML da própria página, corresponde a suporte@edossie.com.br. Como o e-mail não aparece literalmente no trecho, o canal não foi registrado; confirmar em revisão renderizada."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://edossie.com.br/",
+      "title": "eDossiê, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Investigue pessoas e empresas com informações reunidas em um dossiê. Escolha o que seu caso precisa e confira o valor antes de contratar.",
+      "locator": null,
+      "note": "A página lista preços por dossiê (ex.: Dossiê Cadastral, Dossiê Processual, Dossiê Investigativo PRO).",
+      "supports": [
+        "natural_persons",
+        "third_party_delivery",
+        "products",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://edossie.com.br/",
+      "title": "eDossiê, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Bens e patrimônioImóveis, veículos e outros bens Vínculos e contatosPessoas e participações societárias",
+      "locator": "Seção 'Dossiê investigativo'",
+      "note": null,
+      "supports": [
+        "personal_data_types",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://edossie.com.br/aviso-de-privacidade/",
+      "title": "Aviso de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "somos a EDOSSIE TECNOLOGIA LTDA, pessoa jurídica de direito privado, inscrita no CPNJ sob o nº 59.470.215/0001-19, com sede na Av. Pref. Osmar Cunha, 416, Sala 1108, Ed. Koerich Empresarial Rio Branco, Florianópolis/SC",
+      "locator": "Introdução",
+      "note": null,
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "brazil_operations",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://edossie.com.br/aviso-de-privacidade/",
+      "title": "Aviso de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "A EDOSSIÊ é uma Startup que oferece serviços, via plataforma online, de localização de patrimônio de devedores para auxiliar processos de cobrança em geral.",
+      "locator": "Introdução",
+      "note": null,
+      "supports": [
+        "third_party_delivery",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://edossie.com.br/aviso-de-privacidade/",
+      "title": "Aviso de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "II. Da pessoa consultada a. CPF, telefones, endereços, e-mails, vínculos empresariais e possíveis relações familiares, processos judiciais, propriedade de bens móveis, propriedades rurais, propriedade de imóveis urbanos",
+      "locator": "Seção 3, Quais são os dados tratados",
+      "note": "A lista continua com propriedade intelectual, domínios, documentos notariais sobre separações, divórcios, inventários e declarações antecipadas de vontade, e 'informação se a pessoa é politicamente exposta' (propriedade intelectual e domínios registrados como 'other').",
+      "supports": [
+        "natural_persons",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://edossie.com.br/aviso-de-privacidade/",
+      "title": "Aviso de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "Os dados podem ser informados pelos próprios clientes consultantes ou coletados legalmente de bases públicas disponíveis na internet ou adquiridas por meio de contratos de prestação de serviços.",
+      "locator": "Seção 6, Como os seus dados são coletados",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://edossie.com.br/aviso-de-privacidade/",
+      "title": "Aviso de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "Prestar serviço de elaboração do Dossie contratado Terceiros (pessoas consultadas pelos clientes contratantes)",
+      "locator": "Seção 4, tabela de finalidades",
+      "note": null,
+      "supports": [
+        "third_party_delivery",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev8",
+      "url": "https://edossie.com.br/dossie-cadastral/",
+      "title": "Dossiê Cadastral",
+      "source_type": "official_website",
+      "excerpt": "Escolha o serviço, informe o CPF ou CNPJ e confira o total em reais.",
+      "locator": "Seção 'Como funciona'",
+      "note": "A página descreve o Dossiê Cadastral: 'Consulte dados cadastrais, endereços e possíveis contatos de uma pessoa ou empresa.'",
+      "supports": [
+        "primary_identifiers",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev9",
+      "url": "https://edossie.com.br/",
+      "title": "eDossiê, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Identifique o proprietário atual de um veículo conforme os dados disponíveis na fonte consultada. Informe a placa, sem precisar conhecer o CPF do proprietário",
+      "locator": "Card 'Consulta de Proprietário por Placa'",
+      "note": "A mesma página informa que serviços de rastro e monitoramento veicular foram encerrados pelo fornecedor em 23/09/2026.",
+      "supports": [
+        "primary_identifiers",
+        "products",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev10",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/59470215000119",
+      "title": "BrasilAPI, consulta CNPJ 59.470.215/0001-19",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"EDOSSIE TECNOLOGIA LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA; nome fantasia EDOSSIE; Florianópolis/SC; início de atividade em 14/02/2025.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev11",
+      "url": "https://edossie.com.br/aviso-de-privacidade/",
+      "title": "Aviso de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "O exercício de seus direitos é gratuito e pode ser feito por meio de contato direto com o encarregado de dados.",
+      "locator": "Seção 10, Seus direitos como titular",
+      "note": "O e-mail do encarregado está ofuscado no texto extraído (ver privacy.notes).",
+      "supports": [
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev12",
+      "url": "https://edossie.com.br/",
+      "title": "eDossiê, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Conecte o eDossiê ao ChatGPT ou Claude via MCP. Peça consultas, acompanhe dossiês e acesse os resultados na conversa.",
+      "locator": "Seção 'eDossiê + seu assistente de IA'",
+      "note": "A página /api-de-dados/ diz que uma oferta simplificada de API de dados está 'em validação comercial'.",
+      "supports": [
+        "products",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "personal_data_types 'other': propriedade intelectual (marcas, patentes), domínios e atos notariais sobre separações, divórcios, inventários e declarações antecipadas de vontade (ev5). A URL da pista (artigo da central de ajuda no Intercom) retornou 404; a central de ajuda está agora em https://edossie.com.br/central-de-ajuda/."
+}

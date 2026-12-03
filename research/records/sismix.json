@@ -1,0 +1,53 @@
+{
+  "id": "sismix",
+  "name": "SisMix",
+  "legal_name": "Sismix Tecnologia de Dados Ltda.",
+  "cnpj": "26392857000198",
+  "parent_company": null,
+  "aliases": ["SisMix Consultas"],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://sistema.sismix.com.br/",
+  "operational_status": "active",
+  "description": "Plataforma online paulista de consultas pagas por créditos, aberta a cadastro de pessoas e empresas, que permite buscar por CPF ou CNPJ de terceiros os imóveis registrados em cartórios de registro de imóveis, a matrícula do imóvel e a relação de veículos em nome da pessoa, além de consulta de situação cadastral de CPF. A empresa diz montar relatórios a partir de base de dados com informações públicas e privadas; o uso indicado inclui busca de devedores, penhora e pensão.",
+  "products": [
+    {"name": "Busca de Bens (Imóveis por CPF/CNPJ) e Matrícula Online", "description": "Pesquisa de imóveis registrados em nome de um CPF ou CNPJ nos cartórios de registro de imóveis integrados e visualização da matrícula do imóvel.", "evidence_ids": ["ev2", "ev3"]},
+    {"name": "Veículos por CPF/CNPJ", "description": "Relação nacional de veículos atualmente em propriedade do CPF ou CNPJ consultado.", "evidence_ids": ["ev4"]},
+    {"name": "Consulta de CPF", "description": "Verificação de situação cadastral de CPF.", "evidence_ids": ["ev1"]}
+  ],
+  "categories": ["debt_collection", "background_check", "people_search"],
+  "personal_data_types": ["cpf", "real_estate", "vehicles", "assets"],
+  "primary_identifiers": ["cpf"],
+  "data_sources": ["public_records", "commercial_partners", "not_disclosed"],
+  "delivery_modes": ["web_platform", "reports"],
+  "classification": "confirmed",
+  "rationale": "Identidade: razão social/nome e CNPJ na política (ev6) e no registro público (ev10). Brasil: sede em São Paulo/SP e integração com cartórios brasileiros (ev6, ev3). Pessoas físicas: consultas de bens e veículos por CPF (ev3, ev4, ev5). Fontes externas: cartórios de registro de imóveis e base com informações públicas e privadas (ev3, ev1), coleta de fontes externas (ev7). Entrega a terceiros: relatórios sobre terceiros vendidos por créditos a usuários cadastrados (ev1, ev5).",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://sistema.sismix.com.br/politica-de-privacidade",
+    "policy_evidence_id": "ev6",
+    "contact_status": "official",
+    "channels": [
+      {"type": "email", "value": "contato@sismix.com.br", "evidence_id": "ev8", "purposes": ["data_subject_rights", "access", "correction", "deletion", "general_privacy"], "scope": "Titulares de dados da SisMix Tecnologia de Dados Ltda.; a página LGPD trata do pedido de exclusão de dados 'de nossa base de dados'.", "requires_identity_verification": true, "requires_login": false, "preferred": false, "notes": "E-mail de contato geral indicado na página LGPD em resposta a 'Onde tenho a possibilidade de fazer valer os meus direitos?'. A política de privacidade diz aplicar-se às informações fornecidas pelo usuário; a abrangência para pessoas apenas consultadas na plataforma não está expressa."}
+    ],
+    "identity_verification_requirements": "A página LGPD diz que acesso, edição e exclusão ocorrem 'após a validação de sua identidade' (ev9).",
+    "notes": null
+  },
+  "evidence": [
+    {"id": "ev1", "url": "https://sistema.sismix.com.br/busca-de-bens", "title": "SisMix, Busca de Bens, Imóveis e Veicular online", "source_type": "official_website", "excerpt": "Por meio exclusivo do número de CPF ou CNPJ, adapte seus relatórios utilizando uma extensa base de dados, incluindo informações públicas e privadas, tanto nacionais quanto internacionais.", "locator": "Seção 'Acesso descomplicado a ativos patrimoniais'", "note": "A seção 'Consulta de CPF' fala em verificar 'a situação cadastral de CPFs'.", "supports": ["external_sources", "data_sources", "primary_identifiers", "delivery_modes"], "accessed_at": "2026-12-03"},
+    {"id": "ev2", "url": "https://sistema.sismix.com.br/busca-de-bens", "title": "SisMix, Busca de Bens, Imóveis e Veicular online", "source_type": "official_website", "excerpt": "Acesse detalhes precisos sobre terceiros e fortaleça suas defesas contra fraudes de identidade e atividades relacionadas à lavagem de dinheiro.", "locator": "Seção 'Acesso descomplicado a ativos patrimoniais'", "note": "Logo abaixo, a página lista usos: 'Busca pelo devedor', 'Investigação de registros', 'Registro de veículos', 'Penhora', 'Pensão'.", "supports": ["third_party_delivery", "natural_persons", "categories"], "accessed_at": "2026-12-03"},
+    {"id": "ev3", "url": "https://sistema.sismix.com.br/busca-de-bens", "title": "SisMix, Busca de Bens, Imóveis e Veicular online", "source_type": "official_website", "excerpt": "A busca de bens baseia-se em uma pesquisa de bens imóveis registrados nos livros do Cartório de Registro de Imóveis que a pessoa deseja e pode ser feita por CPF ou CNPJ.", "locator": "Card 'Imóveis por CPF / CNPJ'", "note": null, "supports": ["products", "external_sources", "natural_persons", "personal_data_types", "brazil_operations"], "accessed_at": "2026-12-03"},
+    {"id": "ev4", "url": "https://sistema.sismix.com.br/busca-de-bens", "title": "SisMix, Busca de Bens, Imóveis e Veicular online", "source_type": "official_website", "excerpt": "Relação de veículos atuais em propriedade do CPF ou CNPJ consultado, esta consulta tem abrangência nacional, buscando online em todos os estados da federação.", "locator": "Card 'Veículos por CPF / CNPJ'", "note": null, "supports": ["products", "personal_data_types", "natural_persons"], "accessed_at": "2026-12-03"},
+    {"id": "ev5", "url": "https://sistema.sismix.com.br/busca-de-bens", "title": "SisMix, Busca de Bens, Imóveis e Veicular online", "source_type": "official_website", "excerpt": "Clique no tipo de consulta, digite o CPF ou CNPJ que deseja consultar e pronto!", "locator": "Seção 'Como Funciona?', passo 3", "note": "Os passos anteriores: cadastro gratuito e inserção de créditos na conta.", "supports": ["third_party_delivery", "primary_identifiers", "delivery_modes"], "accessed_at": "2026-12-03"},
+    {"id": "ev6", "url": "https://sistema.sismix.com.br/politica-de-privacidade", "title": "SisMix, Política de privacidade", "source_type": "privacy_policy", "excerpt": "É a SisMix Consultas, pessoa jurídica de direito privado, inscrita no CNPJ/MF nº 26392857000198, com sede na R. José da Costa Conceição, nº 86, Vila Costa, São Paulo/SP.", "locator": "Quem é a responsável pelo tratamento dos dados pessoais (Controlador)?", "note": null, "supports": ["identity", "cnpj", "brazil_operations", "privacy_policy"], "accessed_at": "2026-12-03"},
+    {"id": "ev7", "url": "https://sistema.sismix.com.br/politica-de-privacidade", "title": "SisMix, Política de privacidade", "source_type": "privacy_policy", "excerpt": "A SisMix Consultas coleta dados pessoais diretamente dos usuários ou de fontes externas legítimas.", "locator": "Coleta e uso de dados pessoais", "note": "A seção seguinte diz que os dados 'podem ser compartilhados com parceiros'.", "supports": ["external_sources", "data_sources"], "accessed_at": "2026-12-03"},
+    {"id": "ev8", "url": "https://sistema.sismix.com.br/lgpd", "title": "SisMix, LGPD", "source_type": "official_website", "excerpt": "disponibilizamos um canal de atendimento pronto para esclarecer todas as suas dúvidas. Precisa de assistência ou tem outras dúvidas? Contate-nos pelo e-mail: contato@sismix.com.br", "locator": "Dúvidas frequentes, 'Onde tenho a possibilidade de fazer valer os meus direitos?'", "note": null, "supports": ["privacy_channel"], "accessed_at": "2026-12-03"},
+    {"id": "ev9", "url": "https://sistema.sismix.com.br/lgpd", "title": "SisMix, LGPD", "source_type": "official_website", "excerpt": "A qualquer momento e após a validação de sua identidade, o titular dos dados tem o direito de acessar, editar e solicitar a exclusão de suas informações de nossa base de dados, conforme estabelecido pela lei.", "locator": "Dúvidas frequentes, 'Posso solicitar a remoção dos meus dados do banco de dados?'", "note": null, "supports": ["privacy_channel", "identity_verification"], "accessed_at": "2026-12-03"},
+    {"id": "ev10", "url": "https://brasilapi.com.br/api/cnpj/v1/26392857000198", "title": "BrasilAPI, consulta CNPJ 26.392.857/0001-98", "source_type": "registry", "excerpt": "\"razao_social\":\"SISMIX TECNOLOGIA DE DADOS LTDA\"", "locator": null, "note": "Situação cadastral ATIVA; nome fantasia SISMIX; município de cadastro Suzano/SP (o site indica endereço em São Paulo/SP); início de atividade em 20/10/2016.", "supports": ["identity", "legal_name", "cnpj", "operational_status"], "accessed_at": "2026-12-03"}
+  ],
+  "discovery_sources": ["market"],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "O site não informa quais dados pessoais além de bens e veículos retornam na consulta, nem nomeia as fontes privadas. O endereço no site (São Paulo/SP) difere do município no cadastro da Receita (Suzano/SP). O cadastro na plataforma é aberto e o site menciona 'pessoas e empresas em todo o Brasil' como público."
+}

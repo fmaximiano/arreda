@@ -1,0 +1,267 @@
+{
+  "id": "certta",
+  "name": "Certta",
+  "legal_name": "Combateafraude Tecnologia da Informação Ltda.",
+  "cnpj": "34102645000157",
+  "parent_company": null,
+  "aliases": [
+    "CAF",
+    "Caf",
+    "Combate à Fraude",
+    "CombateAFraude",
+    "Certta Pro",
+    "Profile Check"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.certta.ai/pt",
+  "operational_status": "active",
+  "description": "Empresa brasileira de verificação de identidade e prevenção a fraudes (antiga CAF – Combate à Fraude). Pela plataforma e pela API, empresas clientes consultam pessoas físicas por CPF e recebem dados de fontes públicas e privadas, como informações cadastrais, judiciais, trabalhistas, financeiras (dívidas com a PGFN, estimativa de renda e patrimônio), formas de contato, antecedentes criminais, listas restritivas, mídia e dados de condutor, além de validação documental e biométrica e reaproveitamento de documentos guardados em transações anteriores.",
+  "products": [
+    {
+      "name": "Profile Check (background check / KYC)",
+      "description": "Consulta e cruzamento de fontes públicas e privadas sobre pessoa física ou jurídica: dados básicos, judiciais, trabalhistas, financeiros, contatos, antecedentes criminais, listas restritivas, mídia e condutor; via plataforma e Core API.",
+      "evidence_ids": [
+        "ev1",
+        "ev4"
+      ]
+    },
+    {
+      "name": "FaceID, DocID e reaproveitamento de documentos",
+      "description": "Validação de documentos e biometria facial; quando já houver documento guardado de transações anteriores com outros clientes, ele é compartilhado com a empresa da nova transação.",
+      "evidence_ids": [
+        "ev3"
+      ]
+    }
+  ],
+  "categories": [
+    "background_check",
+    "fraud_prevention"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "birth_date",
+    "address",
+    "phone",
+    "email",
+    "occupation",
+    "employment",
+    "income",
+    "assets",
+    "debts",
+    "corporate_roles",
+    "lawsuits",
+    "sanctions_lists",
+    "pep_status",
+    "biometrics",
+    "document_images",
+    "ip_address",
+    "geolocation"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "biometrics"
+  ],
+  "data_sources": [
+    "public_records",
+    "open_government_data",
+    "commercial_partners",
+    "client_contributed"
+  ],
+  "delivery_modes": [
+    "api",
+    "web_platform",
+    "sdk"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade pelo site e pelo aviso de privacidade (ev2, ev6), conferida no registro público com nome fantasia CERTTA (ev7). Brasil, pessoas físicas e fontes externas: o Profile Check integra fontes públicas e privadas para consulta de pessoa física (ev1); o aviso de privacidade declara consulta a bancos de dados públicos ou privados (ev2) e lista dados processuais e patrimoniais (ev5); a documentação da API retorna dívidas na PGFN e estimativa de renda e patrimônio por CPF (ev4). Entrega a terceiros: resultados das análises compartilhados com clientes (ev2, ev3).",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://www.certta.ai/pt/legal-compliance/privacy-policy",
+    "policy_evidence_id": "ev6",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "dpo@certta.ai",
+        "evidence_id": "ev8",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact",
+          "deletion",
+          "opt_out",
+          "access",
+          "correction"
+        ],
+        "scope": "Titulares cujos dados são tratados pela Certta (Combateafraude Tecnologia da Informação Ltda.) nos sites e produtos, inclusive pessoas consultadas pelos clientes; a política o apresenta como canal exclusivo para solicitações de titulares.",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Encarregado terceirizado (escritório de advocacia), segundo a política. A Certta pode pedir informações ou documentos adicionais para verificar a identidade."
+      }
+    ],
+    "identity_verification_requirements": "A Certta pode solicitar informações e/ou documentos adicionais para verificar a identidade do requerente (ev9).",
+    "notes": null
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.certta.ai/pt/profile-check",
+      "title": "Certta - Profile Check",
+      "source_type": "official_website",
+      "excerpt": "Solução que integra fontes públicas e privadas para validação de identidade e de empresa. Permite consultar, cruzar e analisar informações cadastrais, apoiando decisões mais completas e seguras.",
+      "locator": null,
+      "note": "Para Pessoa Física a página lista: Informações Básicas, Judiciais, Trabalhistas, Formas de Contato, Antecedente Criminal, Presença na Mídia e Websites, Listas Restritivas, Informações Financeiras e Informações do Condutor.",
+      "supports": [
+        "natural_persons",
+        "external_sources",
+        "products",
+        "categories",
+        "personal_data_types",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.certta.ai/pt/legal-compliance/privacy-policy",
+      "title": "Portal de Privacidade da Certta - Aviso de Privacidade Certta Produtos",
+      "source_type": "privacy_policy",
+      "excerpt": "Também podemos consultar informações em bancos de dados públicos ou privados para ajudar nossos clientes a tomar decisões estratégicas mais seguras e adequadas em relação ao registro.",
+      "locator": "1.2.1. Como realizamos a validação de identidade",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "third_party_delivery",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.certta.ai/pt/legal-compliance/privacy-policy",
+      "title": "Portal de Privacidade da Certta - Aviso de Privacidade Certta Produtos",
+      "source_type": "privacy_policy",
+      "excerpt": "Clients: with the purpose of providing the services established in the contract with the Client, Certta may share with its Clients the results of the analyses carried out on the contracted Products;",
+      "locator": "2. Compartilhamento de dados e informações pessoais",
+      "note": "Trecho em inglês na versão PT da página. Na seção 1.2.2 (reutilização de documentos): 'Nesse caso, seu documento será compartilhado com a empresa com a qual você está fazendo a transação', referindo-se a documentos guardados de transações anteriores com clientes.",
+      "supports": [
+        "third_party_delivery",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://docs.caf.io/caf-api/core-api/transaction-details/background-check/kyc/financial",
+      "title": "CAF/Certta Docs - Core API, Background check, KYC, Financial",
+      "source_type": "api_docs",
+      "excerpt": "Returns an estimate of the person's income and wealth calculated by different variables from available public queries.",
+      "locator": "Equity and Income Estimate (PF24)",
+      "note": "A mesma página documenta 'List of PGFN Debtors (PF94)': 'Returns whether the consulted CPF is enrolled in active debts with the PGFN.', com parâmetro obrigatório cpf. O índice da documentação lista também Driver, Labor, Register data, Relationships, Adverse Media, PEPs e Sanctions.",
+      "supports": [
+        "external_sources",
+        "third_party_delivery",
+        "primary_identifiers",
+        "personal_data_types",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.certta.ai/pt/legal-compliance/privacy-policy",
+      "title": "Portal de Privacidade da Certta - Aviso de Privacidade Certta Produtos",
+      "source_type": "privacy_policy",
+      "excerpt": "Information contained in public records, such as judicial and administrative proceedings.",
+      "locator": "1.2.4. Tipos de dados pessoais processados por Certta (Processual Data)",
+      "note": "A tabela inclui também dados cadastrais, profissionais, patrimoniais ('assets, income, and financial situation'), societários e biométricos.",
+      "supports": [
+        "personal_data_types",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.certta.ai/pt/legal-compliance/privacy-policy",
+      "title": "Portal de Privacidade da Certta",
+      "source_type": "privacy_policy",
+      "excerpt": "Combate à Fraude Tecnologia da Informação LTDA (“CERTTA”)",
+      "locator": "Anexo de autenticação multifator e biometria",
+      "note": null,
+      "supports": [
+        "identity",
+        "legal_name",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/34102645000157",
+      "title": "BrasilAPI - CNPJ 34.102.645/0001-57",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"COMBATEAFRAUDE TECNOLOGIA DA INFORMACAO LTDA\"",
+      "locator": null,
+      "note": "Nome fantasia CERTTA; situação cadastral ATIVA; Venâncio Aires/RS. CNPJ localizado por busca e conferido no registro.",
+      "supports": [
+        "cnpj",
+        "legal_name",
+        "identity",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev8",
+      "url": "https://www.certta.ai/pt/legal-compliance/privacy-policy",
+      "title": "Portal de Privacidade da Certta",
+      "source_type": "privacy_policy",
+      "excerpt": "dpo@certta.ai",
+      "locator": "7. Contato do Diretor de Proteção de Dados (DPO)",
+      "note": "O endereço aparece sob o texto: 'sinta-se à vontade para entrar em contato conosco através do canal exclusivo para receber solicitações de proprietários de dados pessoais'. O trecho foi reduzido ao endereço para não reproduzir o nome do encarregado.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev9",
+      "url": "https://www.certta.ai/pt/legal-compliance/privacy-policy",
+      "title": "Portal de Privacidade da Certta",
+      "source_type": "privacy_policy",
+      "excerpt": "Para sua segurança, quando você envia uma solicitação para exercer seus direitos, Certta pode solicitar algumas informações e/ou documentos adicionais para verificar sua identidade.",
+      "locator": "7. Contato do Diretor de Proteção de Dados (DPO)",
+      "note": null,
+      "supports": [
+        "identity_verification"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev10",
+      "url": "https://www.certta.ai/pt",
+      "title": "Certta - página inicial",
+      "source_type": "official_website",
+      "excerpt": "Caf agora é Certta",
+      "locator": null,
+      "note": "caf.io redireciona para certta.ai.",
+      "supports": [
+        "identity",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market",
+    "privacy_policy_trail",
+    "search_engine"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Mudança de marca de CAF para Certta declarada no próprio site (ev10); caf.io redireciona para certta.ai. A razão social no registro é 'COMBATEAFRAUDE' (grafia unida), e no aviso de privacidade 'Combate à Fraude'. Partes do aviso em PT estão em inglês. O domínio certta.com.br pertence aparentemente a outra empresa e não foi usado. A JUDIT apresenta a CAF como cliente que consome dados judiciais (pista de descoberta, não usada como evidência)."
+}

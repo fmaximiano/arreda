@@ -20,7 +20,11 @@ Arquivo de retomada: atualizado ao fim de cada etapa. Leia também `research/REC
 - Fila e status por lote em `research/QUEUE.md`. Registros em `research/records/<id>.json`.
 - Interrupção por limite de uso em 2026-12-02; lotes L1 a L4 retomados em 2026-12-03.
 
-## Pendência de decisão do mantenedor
+## Retomada (2026-12-03, 10:50 UTC)
+- Limite de uso atingido de novo; reinicia às 15:10 UTC. Lotes L5, L8, L9, L14, L18 e L20 interrompidos com registros parciais em `research/records/` (40 arquivos, todos validam). Retomar cada agente (SendMessage) ou refazer o lote pulando ids que já têm arquivo.
+- Decisões do mantenedor: commit, push e PR liberados (PR 1); merge só ao fim, após verificação independente; ofuscação óbvia de e-mail ("(arroba)") aceita; neoway/B3 explícito ao usuário; Serpro e operadoras sob o mesmo teste de escopo; seguir até o limite, salvando incrementalmente.
+
+## Decisões anteriores do mantenedor (histórico)
 - Commit/push/PR: os briefings divergem (ver RECONCILIATION.md, item 1). O push foi bloqueado pela permissão do ambiente; aguardando decisão. Só existe o commit local das etapas 0 e 1.
 
 ## Próximas etapas

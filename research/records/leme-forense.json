@@ -1,0 +1,51 @@
+{
+  "id": "leme-forense",
+  "name": "LEME Inteligência Forense",
+  "legal_name": null,
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": ["Leme Forense", "LEME", "Plataforma SONAR"],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://lemeforense.com.br/",
+  "operational_status": "active",
+  "description": "Empresa de Pinhais (PR) que presta serviços de investigação patrimonial e oferece a plataforma SONAR, que reúne e cruza informações sobre pessoas, empresas, vínculos societários e patrimônio (inclusive matrículas imobiliárias) para localizar bens de devedores pessoas físicas e jurídicas. Atende credores, instituições financeiras, investidores em direitos creditórios, escritórios de advocacia e pessoas físicas.",
+  "products": [
+    {"name": "Investigação patrimonial", "description": "Serviço de localização de bens de devedores pessoas físicas e jurídicas, no Brasil e no exterior, com pesquisa em bancos de dados e averiguação direcionada; resultados entregues ao credor.", "evidence_ids": ["ev1", "ev2", "ev3"]},
+    {"name": "Plataforma SONAR (Busca de Imóveis)", "description": "Plataforma para reunir e cruzar informações sobre pessoas, empresas, vínculos societários e patrimônio, com ferramenta de IA para leitura de matrículas imobiliárias, em testes com clientes selecionados.", "evidence_ids": ["ev4", "ev5"]}
+  ],
+  "categories": ["debt_collection", "background_check", "data_aggregation"],
+  "personal_data_types": ["name", "address", "real_estate", "assets", "corporate_roles"],
+  "primary_identifiers": [],
+  "data_sources": ["public_records", "not_disclosed"],
+  "delivery_modes": ["reports", "web_platform"],
+  "classification": "probable",
+  "rationale": "A imprensa descreve a localização de patrimônio de devedores pessoas físicas e jurídicas com pesquisa em bancos de dados (ev1, ev2), clientes empresas e pessoas físicas (ev3) e a plataforma SONAR que cruza informações sobre pessoas e patrimônio (ev4, ev5). O site oficial e a política de privacidade são renderizados por JavaScript e não fornecem trecho verificável; razão social e CNPJ não foram confirmados.",
+  "pending_checks": [
+    "identity: razão social e CNPJ não localizados em documento da empresa nem em registro público (a imprensa cita apenas a sede em Pinhais/PR).",
+    "external_sources e third_party_delivery: só há fontes secundárias (imprensa) com trecho verificável; o site lemeforense.com.br (inclusive /plataforma/ e /politica-de-privacidade/) é renderizado por JavaScript.",
+    "Confirmar quais fontes externas a plataforma SONAR consulta e se ela entrega a clientes dados de pessoas físicas (consulta por CPF, relatórios cadastrais).",
+    "privacy_channel: confirmar em leitura renderizada o e-mail de privacidade publicado na política."
+  ],
+  "next_action": "Revisar em navegador (rendered_page_review) https://lemeforense.com.br/plataforma/ e https://lemeforense.com.br/politica-de-privacidade/ para registrar fontes, entrega e canal; procurar CNPJ em documento da empresa e conferir na BrasilAPI.",
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "A política (https://lemeforense.com.br/politica-de-privacidade/) é renderizada por JavaScript. O código público da página contém o texto da política, que indica o e-mail privacidade@lemeforense.com.br para requisições de titulares e para o encarregado (seção 11), com foro em Pinhais/PR. Não foi possível obter o trecho com fetch_text.py, por isso o canal ficou pendente."
+  },
+  "evidence": [
+    {"id": "ev1", "url": "https://jornalcontabil.com.br/noticia/investigacao-pode-localizar-patrimonio-de-devedores-em-paraisos-fiscais-fora-do-pais/", "title": "Jornal Contábil: Investigação pode localizar patrimônio de devedores em paraísos fiscais fora do país", "source_type": "press", "excerpt": "Com sede no Paraná, a Leme é especializada em localizar no exterior patrimônio de pessoas físicas e jurídicas que devem a brasileiros.", "locator": null, "note": "Matéria de 2021.", "supports": ["identity", "brazil_operations", "natural_persons", "categories"], "accessed_at": "2026-12-03"},
+    {"id": "ev2", "url": "https://jornalcontabil.com.br/noticia/investigacao-pode-localizar-patrimonio-de-devedores-em-paraisos-fiscais-fora-do-pais/", "title": "Jornal Contábil: Investigação pode localizar patrimônio de devedores em paraísos fiscais fora do país", "source_type": "press", "excerpt": "Segundo Cortez, a metodologia aplicada pela Leme inclui a reunião de dados e informações elementares e a pesquisa em bancos de dados.", "locator": null, "note": null, "supports": ["external_sources", "data_sources"], "accessed_at": "2026-12-03"},
+    {"id": "ev3", "url": "https://jornalcontabil.com.br/noticia/investigacao-pode-localizar-patrimonio-de-devedores-em-paraisos-fiscais-fora-do-pais/", "title": "Jornal Contábil: Investigação pode localizar patrimônio de devedores em paraísos fiscais fora do país", "source_type": "press", "excerpt": "A Leme Inteligência Forense tem hoje mais de 200 clientes em seu portfólio, entre empresas de vários setores (incluindo instituições financeiras) e pessoas físicas.", "locator": null, "note": "A matéria menciona a sede em Pinhais, região metropolitana de Curitiba.", "supports": ["third_party_delivery", "identity"], "accessed_at": "2026-12-03"},
+    {"id": "ev4", "url": "https://paraibabusiness.com.br/ia-ja-analisou-462-mil-matriculas-imobiliarias-em-investigacoes-patrimoniais/", "title": "Paraíba Business: IA já analisou 462 mil matrículas imobiliárias em investigações patrimoniais", "source_type": "press", "excerpt": "Integrada à plataforma SONAR, utilizada para reunir e cruzar informações sobre pessoas, empresas, vínculos societários e patrimônio, a ferramenta Busca de Imóveis automatiza etapas do levantamento documental.", "locator": null, "note": "Matéria de 2026.", "supports": ["products", "natural_persons", "external_sources", "personal_data_types"], "accessed_at": "2026-12-03"},
+    {"id": "ev5", "url": "https://paraibabusiness.com.br/ia-ja-analisou-462-mil-matriculas-imobiliarias-em-investigacoes-patrimoniais/", "title": "Paraíba Business: IA já analisou 462 mil matrículas imobiliárias em investigações patrimoniais", "source_type": "press", "excerpt": "A ferramenta, em fase de testes com clientes selecionados, busca acelerar a análise de documentos usados na localização de bens de pessoas e empresas com dívidas.", "locator": null, "note": null, "supports": ["products", "operational_status"], "accessed_at": "2026-12-03"},
+    {"id": "ev6", "url": "https://investnews.com.br/financas/encontrar-bens-de-devedores-ia/", "title": "InvestNews: IA para encontrar bens de devedores", "source_type": "press", "excerpt": "Essa última aplicação também é explorada pela LEME Inteligência Forense, que desenvolveu uma ferramenta para automatizar a leitura de matrículas imobiliárias.", "locator": "Seção 'Ferramentas'", "note": null, "supports": ["products"], "accessed_at": "2026-12-03"}
+  ],
+  "discovery_sources": ["market", "search_engine"],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "O título e a meta description do site (não extraíveis por fetch_text.py) dizem: 'A LEME Inteligência Forense oferece soluções em tecnologia e serviços para pesquisa de bens e recuperação de ativos. Conheça a Plataforma SONAR.' O código da página inicial menciona 'Cruzamento de dados, localização de dados de devedores, informações cadastrais, busca de ativos.' A política nomeia uma pessoa como encarregada; o nome não foi registrado."
+}

@@ -1,0 +1,254 @@
+{
+  "id": "previnity",
+  "name": "Previnity",
+  "legal_name": "Previnity Soluções Inteligentes em Informação Ltda.",
+  "cnpj": "07166940000102",
+  "parent_company": "Bueno & Jardim Group",
+  "aliases": [
+    "PREVINITY – Soluções Inteligentes em Informação",
+    "Previnity Consulta",
+    "PREVSCORE"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://previnity.com.br/",
+  "operational_status": "active",
+  "description": "Bureau de informações e crédito de Serra Negra (SP) que vende, por créditos pré-pagos (Nitys) em painel web, em lote ou via API e webservice, consultas de localização por CPF ou CNPJ, busca de cadastros por nome, endereço, telefone ou CEP, verificação de óbito, consultas de crédito com score próprio (PREVSCORE), negativações e protestos, renda presumida e gasto estimado e consultas veiculares. Também oferece higienização e enriquecimento de bases, monitoramento de CPF e CNPJ de carteiras, negativação de devedores e plataformas de negociação de dívidas. Fornece a órgãos públicos acesso a banco de dados com dados pessoais, parentesco, endereços, telefones e óbito de pessoas físicas.",
+  "products": [
+    {
+      "name": "Consultas de localização",
+      "description": "Localização completa por CPF ou CNPJ, pesquisa por nome e endereço, por telefone e por CEP e pesquisa de óbito, pagas em Nitys.",
+      "evidence_ids": [
+        "ev2"
+      ]
+    },
+    {
+      "name": "Consultas de crédito e PREVSCORE",
+      "description": "Laudos com dívidas e restrições, score, negativações, contatos e protestos, e consulta de renda presumida e gasto estimado.",
+      "evidence_ids": [
+        "ev3",
+        "ev1"
+      ]
+    },
+    {
+      "name": "Higienização e enriquecimento de bases",
+      "description": "Atualização e complementação de cadastros e consultas em massa, por arquivo em lote, API e webservice ou painel web.",
+      "evidence_ids": [
+        "ev4",
+        "ev1"
+      ]
+    },
+    {
+      "name": "Sistema de banco de dados para órgãos públicos",
+      "description": "Acesso por pesquisa online a dados pessoais, parentesco, endereços, telefones, localização e óbito de pessoas físicas, contratado pela Polícia Federal no Amazonas.",
+      "evidence_ids": [
+        "ev6"
+      ]
+    }
+  ],
+  "categories": [
+    "people_search",
+    "data_enrichment",
+    "credit_intelligence",
+    "debt_collection",
+    "data_aggregation"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "phone",
+    "address",
+    "email",
+    "family_relations",
+    "death_records",
+    "credit_score",
+    "debts",
+    "income",
+    "birth_date",
+    "vehicles",
+    "other"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "name",
+    "address",
+    "phone"
+  ],
+  "data_sources": [
+    "commercial_partners",
+    "not_disclosed"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "batch_file",
+    "api",
+    "reports"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade: razão social e CNPJ na política de privacidade (ev5), confirmados em registro público (ev8). Brasil: sede em Serra Negra (SP) e atuação em todo o Brasil (ev1, ev5). Pessoas físicas: consultas de localização por CPF, nome, endereço e telefone e pesquisa de óbito (ev2); a política lista nome, CPF, endereço e, na higienização da base, nome de ascendentes, data de nascimento e renda presumida (ev5). Fontes externas: contrato da Polícia Federal descreve dados de pessoas físicas 'obtidos de cadastros comerciais e compiladas por empresas privadas' (ev6). Entrega a terceiros: venda de consultas avulsas (ev2), oferta a empresas por painel, lote e API (ev4) e contrato com a PF (ev6).",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://previnity.com.br/privacidade",
+    "policy_evidence_id": "ev5",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "dpo@previnity.com.br",
+        "evidence_id": "ev7",
+        "purposes": [
+          "dpo_contact",
+          "data_subject_rights",
+          "general_privacy"
+        ],
+        "scope": "Encarregado de dados da Previnity Soluções Inteligentes em Informação Ltda.; o aviso diz que qualquer solicitação relacionada à proteção de dados deve ser enviada a esse endereço.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "O aviso de privacidade é curto e voltado sobretudo a visitantes e clientes; menciona a base de dados higienizada, mas não descreve procedimento específico para titulares que constam na base."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": null
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://previnity.com.br/",
+      "title": "Previnity, página inicial",
+      "source_type": "official_website",
+      "excerpt": "A Previnity é um bureau de informações e crédito. Apoiamos empresas na concessão de crédito com segurança e ajudamos pessoas a cuidarem da própria vida financeira, sempre com dados precisos e uso responsável.",
+      "locator": null,
+      "note": "A página também diz 'Atuação em todo o Brasil', lista 'Enriquecimento e atualização cadastral' e 'Monitoramento de CPF e CNPJ da sua carteira', e afirma que 'A Previnity integra a Bueno & Jardim Group, holding com empresas em setores estratégicos da economia'.",
+      "supports": [
+        "identity",
+        "brazil_operations",
+        "parent_company",
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://previnity.com.br/consultas",
+      "title": "Previnity, Consultas avulsas e valores",
+      "source_type": "official_website",
+      "excerpt": "Localização Completa CPF/CNPJ Dados de localização vinculados a um CPF ou CNPJ. 3 R$ 1,95 a R$ 2,67 Pesquisa Nome e Endereço Busca de cadastros a partir do nome ou do endereço.",
+      "locator": "Tabela 'Consultas disponíveis', aba Localização",
+      "note": "A mesma tabela lista 'Pesquisa Óbito', 'Pesquisa por Telefone', 'Pesquisa por CEP', consultas de crédito e veiculares, pagas com Nitys após criação de conta.",
+      "supports": [
+        "natural_persons",
+        "third_party_delivery",
+        "products",
+        "primary_identifiers",
+        "personal_data_types",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://previnity.com.br/consultas",
+      "title": "Previnity, Consultas avulsas e valores",
+      "source_type": "official_website",
+      "excerpt": "Crédito Essencial Score, negativações e contatos.",
+      "locator": "Tabela 'Consultas disponíveis', aba Crédito",
+      "note": "A mesma aba lista 'Renda Presumida e Gasto Estimado'.",
+      "supports": [
+        "products",
+        "personal_data_types",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://previnity.com.br/para-empresas",
+      "title": "Previnity para empresas",
+      "source_type": "official_website",
+      "excerpt": "Higienize ou enriqueça bases inteiras sem transformar o trabalho em planilha infinita.",
+      "locator": "Seção 'Consultas em massa'",
+      "note": "A página oferece painel web, arquivo em lote, 'API e webservice' e integração sob medida.",
+      "supports": [
+        "third_party_delivery",
+        "delivery_modes",
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://previnity.com.br/privacidade",
+      "title": "Previnity, Aviso de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "Quando higienizamos nossa base de dados, podemos ter acesso também a outros dados pessoais, como nome de ascendentes, título de eleitor, data de nascimento, renda presumida, número do PIS e informações de veículos.",
+      "locator": "Seção 'Quais dados podemos coletar?'",
+      "note": "A seção 'Controlador' identifica PREVINITY SOLUÇÕES INTELIGENTES EM INFORMAÇÃO LTDA, CNPJ 07.166.940/0001-02, Serra Negra (SP).",
+      "supports": [
+        "privacy_policy",
+        "identity",
+        "legal_name",
+        "cnpj",
+        "natural_persons",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.gov.br/pf/pt-br/assuntos/licitacoes/2025/amazonas/contratos/contrato-ndeg-18-2025-sr-pf-am/sei_61732865_contrato.pdf",
+      "title": "Contrato nº 18/2025-SR/PF/AM, União (Polícia Federal no Amazonas) e Previnity",
+      "source_type": "government",
+      "excerpt": "dados pessoais e comerciais, dados de parentesco, endereços, telefones fixos, telefones móveis, localização e dados de óbito, obtidos de cadastros comerciais e compiladas por empresas privadas especializadas em confirmação de informações de crédito",
+      "locator": "Cláusula primeira, item 1.1, p. 1",
+      "note": "PDF sem texto extraível por fetch_text.py; trecho conferido com pdftotext (quebras de linha normalizadas). O objeto é 'serviço de sistema de banco de dados com fornecimento periódico de extrações de bases de dados através de pesquisa online' sobre pessoas físicas e jurídicas, para investigação policial e localização de pessoas desaparecidas. O contrato identifica a contratada como PREVINITY – SOLUÇÕES INTELIGENTES EM INFORMAÇÃO LTDA, com sede na Rua Pedro Vieira e Silva, 100, Serra Negra (SP), mas grafa o CNPJ 57.885.784/0001-08, que na BrasilAPI pertence a outra empresa, sem relação aparente; provável erro de digitação no documento.",
+      "supports": [
+        "external_sources",
+        "third_party_delivery",
+        "natural_persons",
+        "products",
+        "data_sources",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://previnity.com.br/privacidade",
+      "title": "Previnity, Aviso de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "dpo@previnity.com.br Disposições finais Este aviso é interpretado de acordo com a legislação brasileira",
+      "locator": "Seção 'Encarregado de Dados (DPO)', ao final",
+      "note": "O texto da seção diz que 'Qualquer dúvida sobre este aviso ou solicitação relacionada à proteção de dados deve ser enviada para' o encarregado, seguido do nome dele e deste e-mail; o nome foi omitido do trecho.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev8",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/07166940000102",
+      "title": "BrasilAPI, consulta CNPJ 07.166.940/0001-02",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"PREVINITY SOLUCOES INTELIGENTES EM INFORMACAO LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA; município Serra Negra (SP); CNAE principal de tratamento de dados.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "official_registry"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "O site não declara a origem dos dados da base; a origem externa ('cadastros comerciais' compilados por empresas privadas) vem do contrato da PF (ev6), que descreve o objeto contratado e não necessariamente toda a oferta comercial. Divergência: o contrato da PF grafa CNPJ diferente do publicado pela empresa (ver nota de ev6); o registro usa o CNPJ do site e da BrasilAPI. Parentesco e óbito vêm do contrato com a PF; 'nome de ascendentes' (registrado como family_relations), data de nascimento e renda presumida vêm do aviso de privacidade. 'other' em personal_data_types: título de eleitor e número do PIS, citados no aviso de privacidade como dados acessados na higienização da base. O grupo Bueno & Jardim também controla a OK Carro (consultas veiculares), segundo a página inicial."
+}

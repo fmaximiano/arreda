@@ -1,0 +1,56 @@
+{
+  "id": "veles",
+  "name": "Veles",
+  "legal_name": null,
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": ["Veles Marketing Solutions", "Veles Marketing Solution", "ID_VELES", "IA_VELES", "AUTO_VELES", "GEO_VELES", "MKT_VELES", "Lurik"],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://veles.com.br/",
+  "operational_status": "active",
+  "description": "Empresa de São Paulo (SP) que vende a empresas acesso a dados cadastrais e estratégicos para marketing, gestão de crédito, cobrança e prevenção a fraudes: plataforma de consulta de dados cadastrais (ID_VELES), API de consulta de dados cadastrais, enriquecimento e higienização de bases (IA_VELES), consulta de veículos por placa ou chassi que informa o atual proprietário e seus dados de localização (AUTO_VELES), dados demográficos e de consumo georreferenciados (GEO_VELES) e uma plataforma de dados B2B (Lurik). Segundo a empresa, os dados pessoais vêm de transações com clientes, parceiros e informações públicas e são compartilhados conforme contrato.",
+  "products": [
+    {"name": "ID_VELES", "description": "Plataforma por assinatura para consulta de dados cadastrais e estratégicos, voltada a marketing, crédito e cobrança.", "evidence_ids": ["ev1"]},
+    {"name": "API de Consulta de Dados Cadastrais", "description": "API com acesso a informações cadastrais atualizadas.", "evidence_ids": ["ev2"]},
+    {"name": "AUTO_VELES", "description": "Consulta por placa ou chassi que retorna histórico do veículo, atual proprietário e dados de localização do proprietário.", "evidence_ids": ["ev3"]},
+    {"name": "IA_VELES (enriquecimento de dados)", "description": "Enriquecimento e higienização de bases de clientes por API ou plataforma.", "evidence_ids": ["ev2"]}
+  ],
+  "categories": ["data_enrichment", "people_search", "data_aggregation", "credit_intelligence", "debt_collection"],
+  "personal_data_types": ["name", "cpf", "address", "vehicles", "demographics", "consumption"],
+  "primary_identifiers": ["vehicle_plate", "cpf"],
+  "data_sources": ["client_contributed", "commercial_partners", "public_records"],
+  "delivery_modes": ["web_platform", "api"],
+  "classification": "probable",
+  "rationale": "Há fonte primária para Brasil, pessoas físicas, fontes externas e entrega a terceiros: consulta do atual proprietário de veículos e seus dados de localização (ev3), plataforma e API de dados cadastrais (ev1, ev2), dados pessoais vindos de clientes, parceiros e informações públicas, compartilhados por contrato (ev4, ev5), e titulares que pedem exclusão da base informando o CPF (ev6). Falta a entidade jurídica: o site traz marca e endereço (ev7), mas não razão social nem CNPJ.",
+  "pending_checks": [
+    "identity: razão social e CNPJ da Veles Marketing Solutions não aparecem no site; localizar em documento da empresa ou registro público e conferir na BrasilAPI.",
+    "Verificar se a Veles vende listas de consumidores (B2C) ou só consultas e enriquecimento; as páginas lidas não descrevem mailing de pessoas físicas.",
+    "Identificar a lista de dados pessoais retornados pela ID_VELES e pela API (as páginas não detalham os campos)."
+  ],
+  "next_action": "Buscar a razão social e o CNPJ da Veles (contratos, termos da área do cliente, Lurik, registro em junta comercial) e confirmar na BrasilAPI.",
+  "privacy": {
+    "policy_url": "https://veles.com.br/lgpd-2/",
+    "policy_evidence_id": "ev4",
+    "contact_status": "official",
+    "channels": [
+      {"type": "email", "value": "exclusao@veles.com.br", "evidence_id": "ev8", "purposes": ["deletion", "data_subject_rights", "correction"], "scope": "Titulares de dados da base da Veles Marketing Solution.", "requires_identity_verification": true, "requires_login": false, "preferred": false, "notes": "A página 'Direitos dos Titulares de Dados Pessoais' pede e-mail com o assunto 'Solicitação de Exclusão de Dados – [nome completo]' e o CPF; diz que a exclusão é feita em até 15 dias corridos e que o mesmo canal atende outros direitos da LGPD."}
+    ],
+    "identity_verification_requirements": "CPF; a equipe pode pedir validação adicional de identidade (ev6).",
+    "notes": "A página LGPD (Portal da Transparência) também indica o e-mail lgpd@veles.com.br para dúvidas, atualização, inclusão e exclusão de dados, junto ao nome do encarregado; não foi registrado como canal porque o trecho literal que o liga à finalidade inclui o nome do encarregado. O 'Aviso de Privacidade' do site trata só de dados coletados no site, não da base de dados."
+  },
+  "evidence": [
+    {"id": "ev1", "url": "https://veles.com.br/id-veles/", "title": "ID_VELES, plataforma de consulta de dados cadastrais", "source_type": "official_website", "excerpt": "A ID_VELES é uma plataforma intuitiva que pode impulsionar suas estratégias de marketing, gestão de crédito e cobrança, e planejamento de cadastros ajudando a garantir o sucesso do seu negócio.", "locator": null, "note": "A página mostra planos mensais (Básico e Pro) com teste grátis.", "supports": ["products", "third_party_delivery", "delivery_modes", "categories"], "accessed_at": "2026-12-03"},
+    {"id": "ev2", "url": "https://veles.com.br/", "title": "Veles, página inicial", "source_type": "official_website", "excerpt": "Nossa API de Consulta de Dados Cadastrais oferece acesso instantâneo a informações cadastrais atualizadas.", "locator": "'API de Dados Cadastrais'", "note": "A mesma página oferece enriquecimento, higienização e tratamento de dados.", "supports": ["products", "delivery_modes", "third_party_delivery"], "accessed_at": "2026-12-03"},
+    {"id": "ev3", "url": "https://veles.com.br/auto-veles/", "title": "AUTO_VELES", "source_type": "official_website", "excerpt": "Através da placa ou chassi do veículo, você terá acesso a um rico histórico que oferece total transparência sobre a vida do automóvel, com detalhes importantes como atual proprietário, tabela fipe e os dados de localização do atual proprietário.", "locator": null, "note": null, "supports": ["natural_persons", "third_party_delivery", "personal_data_types", "primary_identifiers", "products", "brazil_operations"], "accessed_at": "2026-12-03"},
+    {"id": "ev4", "url": "https://veles.com.br/lgpd-2/", "title": "Veles, LGPD (Portal da Transparência)", "source_type": "privacy_policy", "excerpt": "Os dados pessoais que a Veles armazena são provenientes de transações com seus clientes, parceiros e/ou de informações públicas.", "locator": "'Segurança nos sistemas e no data center da Veles'", "note": "A página diz que o objeto social da Veles é 'marketing, prevenção a fraudes e análise de crédito'.", "supports": ["privacy_policy", "external_sources", "data_sources"], "accessed_at": "2026-12-03"},
+    {"id": "ev5", "url": "https://veles.com.br/lgpd-2/", "title": "Veles, LGPD (Portal da Transparência)", "source_type": "privacy_policy", "excerpt": "O acesso aos dados é mantido em segurança e apenas são compartilhados dados de acordo com contrato celebrado e em concordância com uma das bases legais contidas na Lei Geral de Proteção de Dados.", "locator": "'Segurança nos sistemas e no data center da Veles'", "note": "Os termos de uso dizem que terceiros sem contrato não podem 'consultar, coletar e retransmitir informações obtidas através de nossos serviços'.", "supports": ["third_party_delivery"], "accessed_at": "2026-12-03"},
+    {"id": "ev6", "url": "https://veles.com.br/direitos-dos-titulares-de-dados-pessoais/", "title": "Direitos dos Titulares de Dados Pessoais", "source_type": "official_website", "excerpt": "Para garantir sua segurança e evitar fraudes, solicitamos apenas que informe o seu CPF.", "locator": "'Solicitação de Exclusão de Dados Pessoais'", "note": "A página fala em exclusão dos dados pessoais 'de nossa base' e 'de todas as nossas bases'.", "supports": ["identity_verification", "natural_persons", "primary_identifiers"], "accessed_at": "2026-12-03"},
+    {"id": "ev7", "url": "https://veles.com.br/direitos-dos-titulares-de-dados-pessoais/", "title": "Direitos dos Titulares de Dados Pessoais", "source_type": "official_website", "excerpt": "Rua Gomes de Carvalho 1629 3º Andar - Vila Olímpia São Paulo - SP, CEP 04547-006", "locator": "Rodapé", "note": "O rodapé traz 'Veles Marketing Solutions® Todos Direitos Reservados 2012 -2026'; não há razão social nem CNPJ.", "supports": ["brazil_operations", "identity"], "accessed_at": "2026-12-03"},
+    {"id": "ev8", "url": "https://veles.com.br/direitos-dos-titulares-de-dados-pessoais/", "title": "Direitos dos Titulares de Dados Pessoais", "source_type": "official_website", "excerpt": "Se tiver dúvidas sobre este procedimento ou quiser exercer outros direitos previstos na LGPD (como correção de dados, portabilidade ou limitação de tratamento), entre em contato pelo canal exclusao@veles.com.br", "locator": null, "note": "A página também orienta enviar o pedido de exclusão a esse e-mail.", "supports": ["privacy_channel"], "accessed_at": "2026-12-03"}
+  ],
+  "discovery_sources": ["market"],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Mailing B2B ou B2C: não foi encontrada oferta de listas de consumidores nas páginas lidas; a Veles oferece consultas cadastrais, enriquecimento, consulta veicular com dados do proprietário e uma plataforma B2B (Lurik, em lurik.com.br, não investigada). A página GEO_VELES cita 'informações demográficas, financeiras e de comportamento e de consumo', sem dizer se são individualizadas. A página LGPD afirma que 'o CPF e o nome são anonimizados' nos sistemas, o que não foi explicado. O identificador cpf vem do pedido de exclusão (ev6); vehicle_plate da AUTO_VELES (ev3)."
+}
