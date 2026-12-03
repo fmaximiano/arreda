@@ -8,7 +8,7 @@
   "country": "US",
   "operates_in_brazil": true,
   "operational_status": "active",
-  "next_action": null,
+  "next_action": "Procurar na documentação pública a base ou parceiro consultado para CPF e confirmar a oferta a pessoas no Brasil.",
   "discovery_sources": [
     "market"
   ],
@@ -58,9 +58,10 @@
     "web_platform",
     "integrations"
   ],
-  "classification": "confirmed",
-  "rationale": "Identidade: política (ev4). Brasil: guia de KYC para fintechs brasileiras com preços e fluxos para o Brasil (ev1, ev3). Pessoas físicas e fontes externas: triagem de listas e verificação sem documento (ev1, ev2). Entrega a clientes: resultados via webhook/sessão a clientes (ev3).",
+  "classification": "probable",
+  "rationale": null,
   "pending_checks": [
+    "Fonte externa da verificação sem documento no Brasil não é nomeada; não há entidade brasileira declarada (contratante é Didit Identity, Inc.).",
     "Não há entidade brasileira declarada; a política indica Didit Identity, Inc. como contratante para a América Latina.",
     "A fonte nacional da verificação sem documento no Brasil não é nomeada; a política não cita LGPD.",
     "Canal para titulares: o e-mail vale para quando a Didit é controladora; usuários verificados devem pedir ao cliente."
@@ -142,7 +143,7 @@
       "accessed_at": "2026-12-03"
     }
   ],
-  "notes": null,
+  "notes": "Rebaixado de confirmed para probable na verificação independente (etapa 5): critério de enquadramento não demonstrado por fonte primária.",
   "id": "didit",
   "name": "Didit",
   "privacy": {

@@ -95,7 +95,12 @@
         "brazil_operations",
         "parent_company"
       ],
-      "accessed_at": "2026-12-03"
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev2",
@@ -108,7 +113,12 @@
       "supports": [
         "notes"
       ],
-      "accessed_at": "2026-12-03"
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev3",
@@ -124,7 +134,12 @@
         "data_sources",
         "third_party_delivery"
       ],
-      "accessed_at": "2026-12-03"
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev4",
@@ -140,7 +155,12 @@
         "third_party_delivery",
         "notes"
       ],
-      "accessed_at": "2026-12-03"
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev5",
@@ -156,7 +176,12 @@
         "products",
         "natural_persons"
       ],
-      "accessed_at": "2026-12-03"
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev6",
@@ -170,7 +195,12 @@
         "categories",
         "products"
       ],
-      "accessed_at": "2026-12-03"
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev7",
@@ -184,7 +214,13 @@
         "legal_name",
         "cnpj"
       ],
-      "accessed_at": "2026-12-03"
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
     },
     {
       "id": "ev8",
@@ -199,7 +235,13 @@
         "parent_company",
         "notes"
       ],
-      "accessed_at": "2026-12-03"
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
     },
     {
       "id": "ev9",
@@ -214,7 +256,13 @@
         "legal_name",
         "cnpj"
       ],
-      "accessed_at": "2026-12-03"
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "PDF convertido com pdftotext"
+      }
     },
     {
       "id": "ev10",
@@ -227,7 +275,13 @@
       "supports": [
         "privacy_policy"
       ],
-      "accessed_at": "2026-12-03"
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "PDF convertido com pdftotext"
+      }
     }
   ],
   "discovery_sources": [

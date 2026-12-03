@@ -80,7 +80,12 @@
         "products",
         "personal_data_types"
       ],
-      "accessed_at": "2026-12-03"
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev2",
@@ -95,7 +100,12 @@
         "personal_data_types",
         "data_sources"
       ],
-      "accessed_at": "2026-12-03"
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev3",
@@ -111,7 +121,12 @@
         "brazil_operations",
         "privacy_policy"
       ],
-      "accessed_at": "2026-12-03"
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev4",
@@ -125,7 +140,12 @@
         "third_party_delivery",
         "delivery_modes"
       ],
-      "accessed_at": "2026-12-03"
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev5",
@@ -138,7 +158,12 @@
       "supports": [
         "brazil_operations"
       ],
-      "accessed_at": "2026-12-03"
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     }
   ],
   "notes": "O CNPJ da Sumsub Brasil não foi pesquisado por nome (a consulta autorizada é só por CNPJ conhecido).",

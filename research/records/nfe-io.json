@@ -59,7 +59,12 @@
         "primary_identifiers",
         "categories"
       ],
-      "accessed_at": "2026-12-03"
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev2",
@@ -75,7 +80,12 @@
         "data_sources",
         "third_party_delivery"
       ],
-      "accessed_at": "2026-12-03"
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev3",
@@ -90,7 +100,12 @@
         "brazil_operations",
         "cnpj"
       ],
-      "accessed_at": "2026-12-03"
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev4",
@@ -103,7 +118,12 @@
       "supports": [
         "privacy_policy"
       ],
-      "accessed_at": "2026-12-03"
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev5",
@@ -119,7 +139,13 @@
         "cnpj",
         "operational_status"
       ],
-      "accessed_at": "2026-12-03"
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
     }
   ],
   "notes": "Produto principal é emissão de notas fiscais; o enquadramento decorre apenas da API de consulta de CPF. Também oferece consulta de CNPJ (dados de empresas), não avaliada quanto a sócios. A página da política apresentou timeouts intermitentes durante a coleta.",

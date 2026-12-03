@@ -70,7 +70,12 @@
         "delivery_modes",
         "categories"
       ],
-      "accessed_at": "2026-12-03"
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev2",
@@ -85,7 +90,12 @@
         "third_party_delivery",
         "categories"
       ],
-      "accessed_at": "2026-12-03"
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev3",
@@ -102,7 +112,12 @@
         "delivery_modes",
         "categories"
       ],
-      "accessed_at": "2026-12-03"
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev4",
@@ -118,7 +133,13 @@
         "cnpj",
         "legal_name"
       ],
-      "accessed_at": "2026-12-03"
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "PDF convertido com pdftotext"
+      }
     },
     {
       "id": "ev5",
@@ -131,7 +152,13 @@
       "supports": [
         "privacy_channel"
       ],
-      "accessed_at": "2026-12-03"
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "PDF convertido com pdftotext"
+      }
     },
     {
       "id": "ev6",
@@ -147,7 +174,13 @@
         "cnpj",
         "operational_status"
       ],
-      "accessed_at": "2026-12-03"
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
     }
   ],
   "notes": "A Infosimples afirma ser ferramenta de automação independente dos órgãos de origem e, na política, operadora (o cliente é o controlador). Os termos específicos de automação de consultas tratam o serviço como meio de consulta a dados de sites. O enquadramento no catálogo decorre da entrega de dados cadastrais de PF obtidos da Receita Federal a clientes.",

@@ -61,14 +61,15 @@
     "audience_segments",
     "reports"
   ],
-  "classification": "confirmed",
-  "rationale": "Identidade e Brasil: plataforma da TIM, operadora brasileira (ev1, ev4); razão social e CNPJ da TIM S.A. conferidos em registro público (ev4). Pessoas físicas: a base são mais de 34 milhões de clientes identificados na linha móvel que autorizaram o uso de dados para publicidade (ev3), com mensuração 1:1 (ev2). Entrega a terceiros: a TIM vende a anunciantes segmentação sobre mais de 1.300 atributos, inclusive score de crédito e geolocalização em tempo real, e relatórios de audiência (ev1, ev2); em 2026 passou a oferecê-la também por meio do UOL (ev3). Fontes externas, do ponto de vista do comprador: para a marca anunciante, os atributos, o score e a localização dos clientes da operadora são dados que ela não tem relação direta para obter; a TIM trata dados dos próprios clientes, o que sozinho não entra, mas aqui eles são ofertados a terceiros como audiências individualizáveis. Ressalva: o site não diz se o anunciante recebe dados identificáveis ou apenas ativação sobre a audiência; a classificação reflete a oferta de audiência individualizável e deve ser revisada com essa ressalva.",
+  "classification": "probable",
+  "rationale": null,
   "pending_checks": [
+    "Entrega a terceiros não comprovada: não está claro se o anunciante recebe dado individualizado ou apenas relatórios agregados (mensuração 1:1 interna à TIM). Canal de titulares não lido (403).",
     "Ler a política de privacidade da TIM S.A. e a Central de Privacidade (tim.com.br respondeu 403 do Incapsula ao acesso automatizado) para identificar o canal de titulares e sua abrangência.",
     "Confirmar se o TIM Ads é operado pela própria TIM S.A. ou por controlada, e se o anunciante recebe algum dado individualizado (além de relatórios) pelo TIM Vision.",
     "Verificar quais identificadores indexam a base: primary_identifiers registra o telefone por ser a base de linhas móveis da operadora, sem que a documentação lida o declare."
   ],
-  "next_action": null,
+  "next_action": "Ler política e materiais comerciais do TIM Ads em navegador e verificar se há segmentos individualizados ou dados entregues ao anunciante.",
   "privacy": {
     "policy_url": null,
     "policy_evidence_id": null,
@@ -149,5 +150,5 @@
   ],
   "first_verified_at": "2026-12-03",
   "last_verified_at": "2026-12-03",
-  "notes": "Unidade de negócio: o TIM Ads não foi identificado como pessoa jurídica própria; a entidade registrada é a operadora, com o TIM Ads em aliases e produtos. Os números de base (34 milhões, 1.300 pontos de dados) são declarações da empresa, não auditadas. O PDF comercial do site (timads.digital/files/tim.pdf, 2024) fala em '+34 MM de usuários acionáveis e ativos com opt-in' e em canais on network e off network. Não foi localizada apuração de autoridade sobre o TIM Ads. O identificador 'phone' é inferido de a base ser de usuários de linhas da TIM (ev3); o site não documenta o identificador."
+  "notes": "Unidade de negócio: o TIM Ads não foi identificado como pessoa jurídica própria; a entidade registrada é a operadora, com o TIM Ads em aliases e produtos. Os números de base (34 milhões, 1.300 pontos de dados) são declarações da empresa, não auditadas. O PDF comercial do site (timads.digital/files/tim.pdf, 2024) fala em '+34 MM de usuários acionáveis e ativos com opt-in' e em canais on network e off network. Não foi localizada apuração de autoridade sobre o TIM Ads. O identificador 'phone' é inferido de a base ser de usuários de linhas da TIM (ev3); o site não documenta o identificador. Rebaixado de confirmed para probable na verificação independente (etapa 5): critério de enquadramento não demonstrado por fonte primária."
 }

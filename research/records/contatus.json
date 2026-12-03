@@ -4,21 +4,59 @@
   "legal_name": "Contatus Serviços e Tecnologia Ltda.",
   "cnpj": "27759242000110",
   "parent_company": null,
-  "aliases": ["Contatus Marketing"],
+  "aliases": [
+    "Contatus Marketing"
+  ],
   "country": "BR",
   "operates_in_brazil": true,
   "website": "https://contatus.net.br/",
   "operational_status": "active",
   "description": "Empresa de Florianópolis (SC) que vende a empresas listas de mailing segmentadas de pessoas físicas e jurídicas, com filtros como idade, classe social, profissão, região, CEP, e-mail, poder de consumo e gênero, e presta serviços de higienização, padronização e enriquecimento cadastral. Segundo a política de privacidade, os dados vêm de fontes públicas, de parceiros e de cruzamentos, e são compartilhados com clientes e parceiros para marketing, prospecção, análise de crédito, prevenção a fraude e confirmação de identidade.",
   "products": [
-    {"name": "Mailing segmentado (pessoa física e empresas)", "description": "Venda de listas de contatos segmentadas de pessoas físicas (idade, classe social, profissão, região, CEP, e-mails, poder de consumo, gênero) e de empresas (inclui quadro societário), para telemarketing, e-mail, SMS, WhatsApp e mala direta.", "evidence_ids": ["ev1", "ev2"]},
-    {"name": "Higienização e enriquecimento cadastral", "description": "Limpeza, padronização e enriquecimento de cadastros de clientes, com inserção de novos dados.", "evidence_ids": ["ev3"]}
+    {
+      "name": "Mailing segmentado (pessoa física e empresas)",
+      "description": "Venda de listas de contatos segmentadas de pessoas físicas (idade, classe social, profissão, região, CEP, e-mails, poder de consumo, gênero) e de empresas (inclui quadro societário), para telemarketing, e-mail, SMS, WhatsApp e mala direta.",
+      "evidence_ids": [
+        "ev1",
+        "ev2"
+      ]
+    },
+    {
+      "name": "Higienização e enriquecimento cadastral",
+      "description": "Limpeza, padronização e enriquecimento de cadastros de clientes, com inserção de novos dados.",
+      "evidence_ids": [
+        "ev3"
+      ]
+    }
   ],
-  "categories": ["mailing_lists", "data_enrichment", "lead_generation", "data_aggregation"],
-  "personal_data_types": ["age", "gender", "occupation", "address", "email", "income", "demographics", "corporate_roles"],
+  "categories": [
+    "mailing_lists",
+    "data_enrichment",
+    "lead_generation",
+    "data_aggregation"
+  ],
+  "personal_data_types": [
+    "age",
+    "gender",
+    "occupation",
+    "address",
+    "email",
+    "income",
+    "demographics",
+    "corporate_roles"
+  ],
   "primary_identifiers": [],
-  "data_sources": ["public_records", "open_government_data", "public_web", "commercial_partners", "client_contributed"],
-  "delivery_modes": ["list_rental", "batch_file"],
+  "data_sources": [
+    "public_records",
+    "open_government_data",
+    "public_web",
+    "commercial_partners",
+    "client_contributed"
+  ],
+  "delivery_modes": [
+    "list_rental",
+    "batch_file"
+  ],
   "classification": "confirmed",
   "rationale": "Identidade: razão social e CNPJ ao final da política de privacidade (ev7), confirmados em registro público (ev10); endereço em Florianópolis (ev9). Brasil e pessoas físicas: venda de base de dados de pessoas físicas segmentada (ev1, ev2). Fontes externas: coleta e enriquecimento de dados públicos da internet e recebimento de dados de parceiros (ev4, ev6). Entrega a terceiros: venda de mailing a empresas (ev1, ev2) e compartilhamento com clientes e parceiros (ev5).",
   "pending_checks": [],
@@ -28,26 +66,267 @@
     "policy_evidence_id": "ev4",
     "contact_status": "official",
     "channels": [
-      {"type": "email", "value": "dpo@contatus.net.br", "evidence_id": "ev8", "purposes": ["dpo_contact", "data_subject_rights", "access", "correction", "deletion"], "scope": "Titulares cujos dados são armazenados pela Contatus Serviços e Tecnologia Ltda., inclusive pessoas incluídas nos mailings.", "requires_identity_verification": null, "requires_login": false, "preferred": false, "notes": "E-mail do DPO indicado na política para dúvidas, inclusão, correção ou exclusão de dados."},
-      {"type": "form", "value": "https://contatus.net.br/remover-dados", "evidence_id": "ev11", "purposes": ["data_subject_rights", "access", "correction", "deletion"], "scope": "Titulares de dados da Contatus (o formulário oferece os perfis colaborador, cliente/parceiro e pessoa física).", "requires_identity_verification": true, "requires_login": false, "preferred": false, "notes": "Página 'Solicitações de direitos dos titulares', linkada no rodapé do site. Pede nome, e-mail, telefone, CPF e foto do titular segurando documento de identificação. Nada foi preenchido ou enviado."}
+      {
+        "type": "email",
+        "value": "dpo@contatus.net.br",
+        "evidence_id": "ev8",
+        "purposes": [
+          "dpo_contact",
+          "data_subject_rights",
+          "access",
+          "correction",
+          "deletion"
+        ],
+        "scope": "Titulares cujos dados são armazenados pela Contatus Serviços e Tecnologia Ltda., inclusive pessoas incluídas nos mailings.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "E-mail do DPO indicado na política para dúvidas, inclusão, correção ou exclusão de dados."
+      },
+      {
+        "type": "form",
+        "value": "https://contatus.net.br/remover-dados",
+        "evidence_id": "ev11",
+        "purposes": [
+          "data_subject_rights",
+          "access",
+          "correction",
+          "deletion"
+        ],
+        "scope": "Titulares de dados da Contatus (o formulário oferece os perfis colaborador, cliente/parceiro e pessoa física).",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Página 'Solicitações de direitos dos titulares', linkada no rodapé do site. Pede nome, e-mail, telefone, CPF e foto do titular segurando documento de identificação. Nada foi preenchido ou enviado."
+      }
     ],
     "identity_verification_requirements": "O formulário pede nome, e-mail, telefone, CPF e foto do titular segurando documento de identificação válido (ev11).",
     "notes": null
   },
   "evidence": [
-    {"id": "ev1", "url": "https://contatus.net.br/comprar-mailing", "title": "Contatus, Comprar mailing list segmentado", "source_type": "official_website", "excerpt": "Base de dados de pessoas físicas e jurídicas, segmentadas, higienizadas e enriquecidas para atender à necessidade da sua empresa, em conformidade com a LGPD.", "locator": null, "note": null, "supports": ["brazil_operations", "natural_persons", "third_party_delivery", "products", "categories"], "accessed_at": "2026-12-03"},
-    {"id": "ev2", "url": "https://contatus.net.br/comprar-mailing", "title": "Contatus, Comprar mailing list segmentado", "source_type": "official_website", "excerpt": "Mailing pessoa física Idade Classe social Profissão Região CEP E-mails Poder de consumo. Gênero", "locator": "'Alguns dos filtros disponíveis são'", "note": "A lista de filtros para empresas inclui 'Quadro societário'.", "supports": ["natural_persons", "personal_data_types", "products"], "accessed_at": "2026-12-03"},
-    {"id": "ev3", "url": "https://contatus.net.br/comprar-mailing", "title": "Contatus, Comprar mailing list segmentado", "source_type": "official_website", "excerpt": "Enviamos uma amostra para demonstrar o layout de nosssa bases e comprovar a veracidade de nossos contatos.", "locator": "'Faça agora seu teste'", "note": "A mesma página descreve os serviços de higienização cadastral, padronização e enriquecimento de dados.", "supports": ["third_party_delivery", "delivery_modes", "products"], "accessed_at": "2026-12-03"},
-    {"id": "ev4", "url": "https://contatus.net.br/politica-de-privacidade", "title": "Política de Privacidade e Tratamento de Dados", "source_type": "privacy_policy", "excerpt": "Nós da CONTATUS, coletamos, processamos e enriquecemos seus dados, dados estes públicos disponíveis na internet, para diversas possibilidades, sejam elas para fins de marketing, ações de estudo de mercado, crédito, fraude, dentre outras.", "locator": "Seção 3, Introdução", "note": "A seção 4 diz que os dados vêm de órgãos públicos (dados abertos) e de fontes não governamentais acessíveis ao público, com cruzamento e modelagem.", "supports": ["privacy_policy", "external_sources", "data_sources", "natural_persons"], "accessed_at": "2026-12-03"},
-    {"id": "ev5", "url": "https://contatus.net.br/politica-de-privacidade", "title": "Política de Privacidade e Tratamento de Dados", "source_type": "privacy_policy", "excerpt": "A CONTATUS compartilha seus dados pessoais com empresas parceiras e clientes", "locator": "Seção 8, Compartilhamento de dados", "note": "A seção lista entre as finalidades 'prospecção de clientes e fornecimento de ofertas personalizadas', análise de crédito, prevenção a fraude e confirmação de identidade.", "supports": ["third_party_delivery"], "accessed_at": "2026-12-03"},
-    {"id": "ev6", "url": "https://contatus.net.br/politica-de-privacidade", "title": "Política de Privacidade e Tratamento de Dados", "source_type": "privacy_policy", "excerpt": "a partir do recebimento de dados de parceiros da empresa, respeitando sempre as premissas de tratamento de dados do Controlador.", "locator": "Seção 5, Quais os dados que coletamos", "note": "A mesma seção cita dados enviados por clientes para processamento.", "supports": ["external_sources", "data_sources"], "accessed_at": "2026-12-03"},
-    {"id": "ev7", "url": "https://contatus.net.br/politica-de-privacidade", "title": "Política de Privacidade e Tratamento de Dados", "source_type": "privacy_policy", "excerpt": "CONTATUS SERVIÇOS E TECNOLOGIA LTDA CNPJ/MF sob nº 27.759.242/0001-10", "locator": "Final da política", "note": null, "supports": ["identity", "legal_name", "cnpj"], "accessed_at": "2026-12-03"},
-    {"id": "ev8", "url": "https://contatus.net.br/politica-de-privacidade", "title": "Política de Privacidade e Tratamento de Dados", "source_type": "privacy_policy", "excerpt": "Assim, qualquer dúvida, informação sobre finalidade para qual seus dados está sendo utilizado, solicitação de inclusão, correção ou exclusão de dados, armazenados pela CONTATUS você pode entrar em contato diretamente com o nosso DPO pelo e-mail dpo@contatus.net.br.", "locator": "Seção 4, Origem dos dados", "note": null, "supports": ["privacy_channel"], "accessed_at": "2026-12-03"},
-    {"id": "ev9", "url": "https://contatus.net.br/comprar-mailing", "title": "Contatus, Comprar mailing list segmentado", "source_type": "official_website", "excerpt": "R. Souza Dutra, 145 - sala 1003 - Estreito, Florianópolis - SC, 88070-605", "locator": "Rodapé", "note": null, "supports": ["identity", "brazil_operations"], "accessed_at": "2026-12-03"},
-    {"id": "ev10", "url": "https://brasilapi.com.br/api/cnpj/v1/27759242000110", "title": "BrasilAPI, consulta CNPJ 27.759.242/0001-10", "source_type": "registry", "excerpt": "\"razao_social\":\"CONTATUS SERVICOS E TECNOLOGIA LTDA\"", "locator": null, "note": "Situação cadastral ATIVA; nome fantasia CONTATUS; Florianópolis/SC; CNAE principal 'Marketing direto'.", "supports": ["identity", "legal_name", "cnpj", "operational_status"], "accessed_at": "2026-12-03"},
-    {"id": "ev11", "url": "https://contatus.net.br/remover-dados", "title": "Solicitações de direitos dos titulares", "source_type": "official_website", "excerpt": "Para solicitar esses direitos à empresa, preencha o formulário abaixo e inclua uma foto do seu documento de identificação.", "locator": null, "note": "O formulário pede nome, foto segurando documento, e-mail, telefone e CPF e oferece opções como eliminação, acesso, correção e informação sobre compartilhamento.", "supports": ["privacy_channel", "identity_verification"], "accessed_at": "2026-12-03"}
+    {
+      "id": "ev1",
+      "url": "https://contatus.net.br/comprar-mailing",
+      "title": "Contatus, Comprar mailing list segmentado",
+      "source_type": "official_website",
+      "excerpt": "Base de dados de pessoas físicas e jurídicas, segmentadas, higienizadas e enriquecidas para atender à necessidade da sua empresa, em conformidade com a LGPD.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "brazil_operations",
+        "natural_persons",
+        "third_party_delivery",
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://contatus.net.br/comprar-mailing",
+      "title": "Contatus, Comprar mailing list segmentado",
+      "source_type": "official_website",
+      "excerpt": "Mailing pessoa física Idade Classe social Profissão Região CEP E-mails Poder de consumo. Gênero",
+      "locator": "'Alguns dos filtros disponíveis são'",
+      "note": "A lista de filtros para empresas inclui 'Quadro societário'.",
+      "supports": [
+        "natural_persons",
+        "personal_data_types",
+        "products"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://contatus.net.br/comprar-mailing",
+      "title": "Contatus, Comprar mailing list segmentado",
+      "source_type": "official_website",
+      "excerpt": "Enviamos uma amostra para demonstrar o layout de nosssa bases e comprovar a veracidade de nossos contatos.",
+      "locator": "'Faça agora seu teste'",
+      "note": "A mesma página descreve os serviços de higienização cadastral, padronização e enriquecimento de dados.",
+      "supports": [
+        "third_party_delivery",
+        "delivery_modes",
+        "products"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://contatus.net.br/politica-de-privacidade",
+      "title": "Política de Privacidade e Tratamento de Dados",
+      "source_type": "privacy_policy",
+      "excerpt": "Nós da CONTATUS, coletamos, processamos e enriquecemos seus dados, dados estes públicos disponíveis na internet, para diversas possibilidades, sejam elas para fins de marketing, ações de estudo de mercado, crédito, fraude, dentre outras.",
+      "locator": "Seção 3, Introdução",
+      "note": "A seção 4 diz que os dados vêm de órgãos públicos (dados abertos) e de fontes não governamentais acessíveis ao público, com cruzamento e modelagem.",
+      "supports": [
+        "privacy_policy",
+        "external_sources",
+        "data_sources",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://contatus.net.br/politica-de-privacidade",
+      "title": "Política de Privacidade e Tratamento de Dados",
+      "source_type": "privacy_policy",
+      "excerpt": "A CONTATUS compartilha seus dados pessoais com empresas parceiras e clientes",
+      "locator": "Seção 8, Compartilhamento de dados",
+      "note": "A seção lista entre as finalidades 'prospecção de clientes e fornecimento de ofertas personalizadas', análise de crédito, prevenção a fraude e confirmação de identidade.",
+      "supports": [
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://contatus.net.br/politica-de-privacidade",
+      "title": "Política de Privacidade e Tratamento de Dados",
+      "source_type": "privacy_policy",
+      "excerpt": "a partir do recebimento de dados de parceiros da empresa, respeitando sempre as premissas de tratamento de dados do Controlador.",
+      "locator": "Seção 5, Quais os dados que coletamos",
+      "note": "A mesma seção cita dados enviados por clientes para processamento.",
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://contatus.net.br/politica-de-privacidade",
+      "title": "Política de Privacidade e Tratamento de Dados",
+      "source_type": "privacy_policy",
+      "excerpt": "CONTATUS SERVIÇOS E TECNOLOGIA LTDA CNPJ/MF sob nº 27.759.242/0001-10",
+      "locator": "Final da política",
+      "note": null,
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://contatus.net.br/politica-de-privacidade",
+      "title": "Política de Privacidade e Tratamento de Dados",
+      "source_type": "privacy_policy",
+      "excerpt": "Assim, qualquer dúvida, informação sobre finalidade para qual seus dados está sendo utilizado, solicitação de inclusão, correção ou exclusão de dados, armazenados pela CONTATUS você pode entrar em contato diretamente com o nosso DPO pelo e-mail dpo@contatus.net.br.",
+      "locator": "Seção 4, Origem dos dados",
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev9",
+      "url": "https://contatus.net.br/comprar-mailing",
+      "title": "Contatus, Comprar mailing list segmentado",
+      "source_type": "official_website",
+      "excerpt": "R. Souza Dutra, 145 - sala 1003 - Estreito, Florianópolis - SC, 88070-605",
+      "locator": "Rodapé",
+      "note": null,
+      "supports": [
+        "identity",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev10",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/27759242000110",
+      "title": "BrasilAPI, consulta CNPJ 27.759.242/0001-10",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"CONTATUS SERVICOS E TECNOLOGIA LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA; nome fantasia CONTATUS; Florianópolis/SC; CNAE principal 'Marketing direto'.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
+    },
+    {
+      "id": "ev11",
+      "url": "https://contatus.net.br/remover-dados",
+      "title": "Solicitações de direitos dos titulares",
+      "source_type": "official_website",
+      "excerpt": "Para solicitar esses direitos à empresa, preencha o formulário abaixo e inclua uma foto do seu documento de identificação.",
+      "locator": null,
+      "note": "O formulário pede nome, foto segurando documento, e-mail, telefone e CPF e oferece opções como eliminação, acesso, correção e informação sobre compartilhamento.",
+      "supports": [
+        "privacy_channel",
+        "identity_verification"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    }
   ],
-  "discovery_sources": ["market", "reference_project"],
+  "discovery_sources": [
+    "market",
+    "reference_project"
+  ],
   "first_verified_at": "2026-12-03",
   "last_verified_at": "2026-12-03",
   "notes": "O site não diz por qual dado o titular é localizado na base (a oferta é por segmentação), por isso primary_identifiers ficou vazio; o formulário de titular pede nome, CPF, e-mail e telefone. A política diz que a empresa mantém uma 'lista de parceiros com que compartilhamos os dados', não publicada nas páginas lidas. A política também cita finalidades de cobrança ('rastreamento de devedores') e confirmação de identidade, mas não há página de produto específica para elas."

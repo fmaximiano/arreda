@@ -153,7 +153,12 @@
         "identity",
         "brazil_operations"
       ],
-      "accessed_at": "2026-12-02"
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev2",
@@ -167,7 +172,12 @@
         "products",
         "natural_persons"
       ],
-      "accessed_at": "2026-12-02"
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev3",
@@ -182,7 +192,12 @@
         "legal_name",
         "cnpj"
       ],
-      "accessed_at": "2026-12-02"
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev4",
@@ -197,7 +212,12 @@
         "identity_verification",
         "natural_persons"
       ],
-      "accessed_at": "2026-12-02"
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev5",
@@ -212,7 +232,12 @@
         "personal_data_types",
         "products"
       ],
-      "accessed_at": "2026-12-02"
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev6",
@@ -227,7 +252,12 @@
         "natural_persons",
         "delivery_modes"
       ],
-      "accessed_at": "2026-12-02"
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev7",
@@ -240,7 +270,12 @@
       "supports": [
         "third_party_delivery"
       ],
-      "accessed_at": "2026-12-02"
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev8",
@@ -253,7 +288,12 @@
       "supports": [
         "personal_data_types"
       ],
-      "accessed_at": "2026-12-02"
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev9",
@@ -267,7 +307,12 @@
         "personal_data_types",
         "categories"
       ],
-      "accessed_at": "2026-12-02"
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev10",
@@ -280,7 +325,12 @@
       "supports": [
         "personal_data_types"
       ],
-      "accessed_at": "2026-12-02"
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev11",
@@ -295,7 +345,12 @@
         "categories",
         "third_party_delivery"
       ],
-      "accessed_at": "2026-12-02"
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev12",
@@ -310,7 +365,12 @@
         "external_sources",
         "products"
       ],
-      "accessed_at": "2026-12-02"
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev13",
@@ -326,7 +386,12 @@
         "personal_data_types",
         "delivery_modes"
       ],
-      "accessed_at": "2026-12-02"
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev14",
@@ -340,7 +405,12 @@
         "delivery_modes",
         "products"
       ],
-      "accessed_at": "2026-12-02"
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev15",
@@ -356,7 +426,12 @@
         "personal_data_types",
         "categories"
       ],
-      "accessed_at": "2026-12-02"
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev16",
@@ -371,7 +446,12 @@
         "third_party_delivery",
         "data_sources"
       ],
-      "accessed_at": "2026-12-02"
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev17",
@@ -385,7 +465,12 @@
         "privacy_channel",
         "identity_verification"
       ],
-      "accessed_at": "2026-12-02"
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev18",
@@ -398,7 +483,12 @@
       "supports": [
         "privacy_channel"
       ],
-      "accessed_at": "2026-12-02"
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev19",
@@ -412,7 +502,12 @@
         "personal_data_types",
         "categories"
       ],
-      "accessed_at": "2026-12-02"
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev20",
@@ -425,7 +520,12 @@
       "supports": [
         "brazil_operations"
       ],
-      "accessed_at": "2026-12-02"
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev21",
@@ -439,7 +539,12 @@
         "identity_verification",
         "privacy_channel"
       ],
-      "accessed_at": "2026-12-02"
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev22",
@@ -453,7 +558,12 @@
         "privacy_channel",
         "identity_verification"
       ],
-      "accessed_at": "2026-12-02"
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev23",
@@ -466,7 +576,12 @@
       "supports": [
         "privacy_channel"
       ],
-      "accessed_at": "2026-12-02"
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     },
     {
       "id": "ev24",
@@ -481,7 +596,13 @@
         "legal_name",
         "operational_status"
       ],
-      "accessed_at": "2026-12-02"
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
     },
     {
       "id": "ev25",
@@ -495,7 +616,12 @@
         "products",
         "personal_data_types"
       ],
-      "accessed_at": "2026-12-02"
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
     }
   ],
   "discovery_sources": [
@@ -504,6 +630,6 @@
     "search_engine"
   ],
   "first_verified_at": "2026-12-02",
-  "last_verified_at": "2026-12-02",
+  "last_verified_at": "2026-12-03",
   "notes": "Origem dos dados: o site e a política não detalham as fontes da base cadastral. Há menção a 'informações públicas e privadas' (Dossiê, ev12) e a dados 'captados por nós de quaisquer fontes' (ev16); por isso data_sources traz public_records (dados judiciais e atos públicos, ev13) e not_disclosed para a parte privada. A política também prevê prazo de guarda para 'dados recebidos através de cadastros positivos' (seção 7), sem dizer de quem os recebe; não foi registrado positive_credit_registry por falta de detalhe. Os Termos e Condições de Uso licenciam o portal exclusivamente ao CNPJ contratante e proíbem revenda. A empresa também oferece biometria facial (Assertiva Autentica), SMS e discador, que não foram tratados como intermediação de dados."
 }

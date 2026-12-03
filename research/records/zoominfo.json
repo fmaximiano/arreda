@@ -8,7 +8,7 @@
   "country": "US",
   "operates_in_brazil": true,
   "operational_status": "active",
-  "next_action": null,
+  "next_action": "Procurar fonte primária que mostre dados de profissionais no Brasil à venda (documentação, página de produto ou política) e conferir a seção no navegador.",
   "discovery_sources": [
     "international_registry"
   ],
@@ -59,9 +59,10 @@
     "api",
     "integrations"
   ],
-  "classification": "confirmed",
-  "rationale": "Identidade e política (ev1). Brasil: a política, em versão PDF, traz seção para pessoas localizadas no Brasil sob a LGPD (ev5). Pessoas físicas e entrega a terceiros: perfis profissionais fornecidos a clientes B2B (ev2, ev3). Fontes externas: web pública e dados licenciados de terceiros (ev4). Canal do titular: Trust Center (ev6).",
+  "classification": "probable",
+  "rationale": null,
   "pending_checks": [
+    "Cobertura de contatos no Brasil não declarada em fonte primária; a seção Brasil da política só trata de titulares localizados no Brasil. Texto da seção lido só no PDF.",
     "A seção Brasil foi lida no PDF da política; a versão HTML obtida por script não exibiu o trecho (provável acordeão renderizado por JavaScript). Conferir em navegador. Não há cobertura declarada de contatos no Brasil em fonte primária."
   ],
   "privacy": {
@@ -190,5 +191,5 @@
       "accessed_at": "2026-12-03"
     }
   ],
-  "notes": "Sinal de descoberta: registro de data brokers da Califórnia. A política reconhece que a empresa vende/compartilha dados (opt-out de venda) sob leis estaduais dos EUA."
+  "notes": "Sinal de descoberta: registro de data brokers da Califórnia. A política reconhece que a empresa vende/compartilha dados (opt-out de venda) sob leis estaduais dos EUA. Rebaixado de confirmed para probable na verificação independente (etapa 5): critério de enquadramento não demonstrado por fonte primária."
 }

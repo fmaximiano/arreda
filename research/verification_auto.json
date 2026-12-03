@@ -1,0 +1,3445 @@
+{
+ "advice-compliance": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "alude": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "PDF convertido com pdftotext"
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "PDF convertido com pdftotext"
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "PDF convertido com pdftotext"
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "PDF convertido com pdftotext"
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "assertiva": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev25": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev10": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev11": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev12": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev13": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev14": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev15": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev16": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev17": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev18": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev19": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev20": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev21": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev22": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev23": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev24": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "base-mailing": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "bigdatacorp": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev10": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev11": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev12": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev13": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev14": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev15": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev16": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev17": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev18": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev19": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev20": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev21": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev22": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev23": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev24": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "casa-dos-dados": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "certta": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  },
+  "ev10": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "claro": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "PDF convertido com pdftotext"
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "PDF convertido com pdftotext"
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "PDF convertido com pdftotext"
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "PDF convertido com pdftotext"
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "clearbit": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "consulta-de-placa": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "contact-pro": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev10": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  },
+  "ev11": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "contatus": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev10": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  },
+  "ev11": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "cpfhub": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "credify": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "credilink": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev10": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "criteo": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev10": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "dabra": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "data-mailing": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev12": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev10": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev11": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "dataseek": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev11": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev12": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev10": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "didit": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "direct-data": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "driva": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "econodata": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "edossie": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev12": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev11": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev10": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "empresaqui": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "epsilon": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "retargetly": {
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "failed",
+   "method": "raw_text_match",
+   "note": "trecho não encontrado no texto da página (JSON bruto)"
+  }
+ },
+ "equifax-boa-vista": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev10": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev11": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev12": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev13": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev14": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev15": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "escavador": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev10": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev11": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev12": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "fg-mailing": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "fulgurite": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev10": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "ged-leads": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "guep": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "hireright": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "idcerberus": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "idwall": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "incode": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "incognia": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev10": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "PDF convertido com pdftotext"
+  }
+ },
+ "infosimples": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "PDF convertido com pdftotext"
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "PDF convertido com pdftotext"
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "judit": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev10": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "jusbrasil": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev10": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "konsulte": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "lexisnexis-risk": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "liveramp": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "locacheck": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "midia-mundial": {
+  "ev1": {
+   "status": "failed",
+   "method": "raw_text_match",
+   "note": "trecho não encontrado no texto da página"
+  },
+  "ev2": {
+   "status": "failed",
+   "method": "raw_text_match",
+   "note": "trecho não encontrado no texto da página"
+  },
+  "ev3": {
+   "status": "failed",
+   "method": "raw_text_match",
+   "note": "trecho não encontrado no texto da página"
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "neoway": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "PDF convertido com pdftotext"
+  },
+  "ev10": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "PDF convertido com pdftotext"
+  }
+ },
+ "netrin": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "failed",
+   "method": "raw_text_match",
+   "note": "trecho não encontrado no texto da página"
+  },
+  "ev10": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "nfe-io": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "nock": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "nuclea": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "PDF convertido com pdftotext"
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "PDF convertido com pdftotext"
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "ph3a": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev10": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "previnity": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "PDF convertido com pdftotext"
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "procob": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev10": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  },
+  "ev11": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "prospectei": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "quod": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "ramper": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "relinq-score": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "serasa-experian": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev10": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev11": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev12": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev13": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev14": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev16": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev15": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev17": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "serpro": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "sherlocker": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "sismix": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev10": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "speedio": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "start-io": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev11": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev12": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev10": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "sumsub": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "taboola": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "think-data": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev10": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  },
+  "ev11": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "tim-ads": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "unico": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev10": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "unit4-intouch": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "up-consultas": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "uplexis": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev7": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev8": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "PDF convertido com pdftotext"
+  },
+  "ev9": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev10": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ },
+ "vivo-ads": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "PDF convertido com pdftotext"
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "PDF convertido com pdftotext"
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "JSON bruto"
+  }
+ },
+ "zoominfo": {
+  "ev1": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev2": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev3": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev4": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  },
+  "ev5": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": "PDF convertido com pdftotext"
+  },
+  "ev6": {
+   "status": "passed",
+   "method": "raw_text_match",
+   "note": ""
+  }
+ }
+}
