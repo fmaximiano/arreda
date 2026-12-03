@@ -1,0 +1,185 @@
+{
+  "id": "faciap-bcf",
+  "name": "FACIAP (Base Centralizadora - BCF)",
+  "legal_name": "FEDERACAO DAS ASSOCIACOES COMERCIAIS E EMPRESARIAIS DO ESTADO DO PARANA - FACIAP",
+  "cnpj": "40312993000151",
+  "parent_company": null,
+  "aliases": [
+    "BCF",
+    "Base Centralizadora Faciap",
+    "Base Centralizadora Faciap de Proteção ao Crédito"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://materiais.faciap.org.br/bcf",
+  "operational_status": "active",
+  "description": "Federação das associações comerciais do Paraná que oferece a associações e empresas filiadas a BCF, birô de crédito com consulta de crédito e negativação, descrito como interligado ao SPC Brasil e à Serasa Experian.",
+  "products": [
+    {
+      "name": "BCF - consulta de crédito e negativação",
+      "description": "Consulta de crédito para vendas a prazo e concessão de crédito e inclusão de dívidas (negativação), usadas pelas associações comerciais e empresas associadas; interligada ao SPC Brasil e à Serasa Experian.",
+      "evidence_ids": [
+        "ev1",
+        "ev2",
+        "ev3",
+        "ev4",
+        "ev5"
+      ]
+    }
+  ],
+  "categories": [
+    "credit_intelligence",
+    "debt_collection"
+  ],
+  "personal_data_types": [
+    "credit_history",
+    "debts"
+  ],
+  "primary_identifiers": [
+    "cpf"
+  ],
+  "data_sources": [
+    "commercial_partners",
+    "client_contributed"
+  ],
+  "delivery_modes": [
+    "web_platform"
+  ],
+  "classification": "probable",
+  "rationale": "Há consulta de crédito oferecida a empresas associadas (ev2, ev3), rede interligada ao SPC Brasil e à Serasa Experian (ev1), cadastros de pessoas físicas (ev4, ev5) e identidade conferida (ev6, ev7). Fica probable porque as fontes não separam o que é base própria da BCF e o que é do SPC Brasil; não está demonstrado qual entidade é responsável pelos dados de pessoas físicas consultados, nem quais dados a consulta entrega.",
+  "pending_checks": [
+    "Esclarecer o papel da FACIAP/BCF: controladora de base própria ou distribuidora das consultas do SPC Brasil e da Serasa Experian (nesse caso, a responsável pode ser a entidade do SPC).",
+    "Fonte primária sobre dados entregues (campos da consulta) e identificadores usados.",
+    "Canal e política de titulares para dados da BCF (a política publicada não trata deles)."
+  ],
+  "next_action": "Ler o site da BCF/SPC Brasil e termos de adesão das associações comerciais; se a FACIAP for apenas canal de distribuição do SPC Brasil, rever escopo e responsável (possível exclusão como duplicidade).",
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Fatos: a página oficial descreve consulta e negativação e interligação com SPC Brasil e Serasa Experian. Primary_identifiers 'cpf' e data types 'credit_history/debts' derivam do tipo de serviço (consulta de crédito e negativação de CPF) e não de um campo documentado; revisar após leitura da documentação. data_sources: commercial_partners (SPC Brasil e Serasa Experian) e client_contributed (negativações enviadas pelas associadas). Números de cadastros variam entre páginas (251 ou 260 associações), por isso não são usados no registro. A relação com o SPC Brasil aparece também em outros registros do catálogo, se houver.",
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://materiais.faciap.org.br/bcf",
+      "title": "FACIAP - BCF, birô de crédito",
+      "source_type": "official_website",
+      "excerpt": "Interligada ao SPC Brasil e à Serasa Experian, a BCF compõe a maior rede de dados cadastrais do Brasil.",
+      "locator": null,
+      "note": "Página de divulgação da FACIAP. A página não esclarece qual entidade é controladora dos dados.",
+      "supports": [
+        "identity",
+        "products",
+        "external_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://materiais.faciap.org.br/bcf",
+      "title": "FACIAP - BCF, birô de crédito",
+      "source_type": "official_website",
+      "excerpt": "Tome decisões corretas com a nossa consulta de crédito e entenda melhor os hábitos de consumo de seus clientes.",
+      "locator": null,
+      "note": "A página também oferece negativação ('Recupere dívidas de maneira eficiente com a nossa solução de negativação').",
+      "supports": [
+        "products",
+        "third_party_delivery",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://materiais.faciap.org.br/bcf",
+      "title": "FACIAP - BCF, birô de crédito",
+      "source_type": "official_website",
+      "excerpt": "Temos bons motivos para ser parceiros do SPC Brasil. São 260 associações comerciais do Paraná utilizando o sistema, o que engloba mais de 50 mil empresas só no estado.",
+      "locator": null,
+      "note": "Clientes são empresas associadas por meio das associações comerciais do Paraná.",
+      "supports": [
+        "brazil_operations",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://materiais.faciap.org.br/bcf",
+      "title": "FACIAP - BCF, birô de crédito",
+      "source_type": "official_website",
+      "excerpt": "O SPC Brasil oferece informações confiáveis retiradas diretamente da Receita Federal, além de proporcionar uma resposta mais rápida da consulta",
+      "locator": null,
+      "note": "A página lista também a contagem 'milhões de cadastros de pessoa física' (valor numérico em elemento gráfico). O texto não separa o que é base própria da BCF e o que é do SPC Brasil.",
+      "supports": [
+        "external_sources",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.gazetadopovo.com.br/conteudo-publicitario/faciap/negativacao-bcf/",
+      "title": "Gazeta do Povo - conteúdo publicitário FACIAP: negativação BCF",
+      "source_type": "press",
+      "excerpt": "São 70 milhões de cadastros de pessoas jurídicas, 232 milhões de cadastros de pessoas físicas e 180 milhões de brasileiros com quem a BCF se relaciona.",
+      "locator": null,
+      "note": "Conteúdo publicitário da própria FACIAP em veículo de imprensa, não reportagem independente; os números se referem à rede interligada ao SPC Brasil e à Serasa Experian.",
+      "supports": [
+        "natural_persons",
+        "external_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://site.faciap.org.br/politicas-de-privacidade/",
+      "title": "FACIAP - Política de Privacidade",
+      "source_type": "official_website",
+      "excerpt": "Telefone: (41) 3307-7000 | Endereço Av. Sete de Setembro, 2451 – 10º andar, sala 1001 – Rebouças – 80230-010 – Curitiba – Paraná | CNPJ: 40.312.993/0001-51",
+      "locator": null,
+      "note": "Rodapé do site institucional da FACIAP.",
+      "supports": [
+        "identity",
+        "cnpj"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/40312993000151",
+      "title": "BrasilAPI - CNPJ 40312993000151",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"FEDERACAO DAS ASSOCIACOES COMERCIAIS E EMPRESARIAIS DO ESTADO DO PARANA - FACIAP\"",
+      "locator": null,
+      "note": "Consulta pontual em 2026-12-03; situação cadastral ATIVA.",
+      "supports": [
+        "cnpj",
+        "legal_name"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev8",
+      "url": "https://site.faciap.org.br/politicas-de-privacidade/",
+      "title": "FACIAP - Política de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "A presente Política de Privacidade ( “Política”) trata exclusivamente de dados pessoais de pessoas físicas (“Usuário”) que estabelecerem alguma relação com a Federação das Associações Comerciais e Empresariais do Estado do Paraná (“FACIAP”)",
+      "locator": null,
+      "note": "Escopo da política: chats, landing pages, e-mail e WhatsApp da FACIAP; não menciona os dados consultados na BCF. O e-mail transparencia@faciap.org.br aparece para revogar consentimento de comunicações e para a Encarregada, mas não foi registrado como canal da BCF.",
+      "supports": [
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "privacy": {
+    "policy_url": "https://site.faciap.org.br/politicas-de-privacidade/",
+    "policy_evidence_id": "ev8",
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "A política da FACIAP cobre usuários dos chats e landing pages, não os consultados na BCF; existe e-mail da Encarregada na política, mas sem escopo declarado para dados de crédito. Dúvida sobre destinatário e abrangência: o titular da BCF pode ter de se dirigir ao SPC Brasil ou à Serasa Experian."
+  }
+}

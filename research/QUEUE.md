@@ -24,7 +24,7 @@ Gerada a partir de `research/discovery.jsonl` (campo `candidate_id`). Cada lote 
 | L18 | Audiência e DMP | tail, retargetly, opl-digital, social-miners, liveramp, acxiom, eyeota | concluído |
 | L19 | Mensuração e redes de anúncio | nielsen, comscore, kantar-ibope-media, similarweb, taboola, teads, start-io | em andamento (sonnet) |
 | L20 | Telecom, varejo e localização | incognia, kido-dynamics, claro, tim-ads, vivo-ads, rd-ads, stix, carrefour-brasil | concluído |
-| L21 | Diversos | n-share-wifi-experience, engage-hub, mosaic-ai, economapas, zipcode, oneblinc, faciap-bcf, cacb-ac-protesto, nuclea | em andamento (sonnet) |
+| L21 | Diversos | n-share-wifi-experience, engage-hub, mosaic-ai, economapas, zipcode, oneblinc, faciap-bcf, cacb-ac-protesto, nuclea | concluído |
 | L22 | Veículos, marketplaces e outros | consulta-de-placa, vistocar, zyla-labs, techsalerator, brazilayer, nfe-io, totvs | concluído |
 | L23 | Grupos estrangeiros (consolidação) | experian, equifax | consolidar com L1 (não investigar à parte) |
 

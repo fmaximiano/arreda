@@ -1,0 +1,113 @@
+{
+  "id": "zipcode",
+  "name": "ZipCode (ZipOnline)",
+  "legal_name": null,
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": [
+    "ZipCode",
+    "ZipOnline"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": null,
+  "operational_status": "unknown",
+  "description": "Empresa brasileira de informação cadastral que, segundo imprensa e perfil institucional, mantém base de pessoas físicas e jurídicas e fornece a clientes (cobrança, crédito, marketing) consulta online (ZipOnline) para localização e enriquecimento de cadastros.",
+  "products": [
+    {
+      "name": "ZipOnline",
+      "description": "Ferramenta de consulta online à base da ZipCode para localizar pessoas físicas e empresas e atualizar cadastros; descrita por imprensa de cerca de 2010 e 2012.",
+      "evidence_ids": [
+        "ev1",
+        "ev2"
+      ]
+    }
+  ],
+  "categories": [
+    "people_search",
+    "data_enrichment",
+    "debt_collection"
+  ],
+  "personal_data_types": [
+    "other"
+  ],
+  "primary_identifiers": [],
+  "data_sources": [
+    "public_web"
+  ],
+  "delivery_modes": [
+    "web_platform"
+  ],
+  "classification": "probable",
+  "rationale": "Fontes secundárias (imprensa de 2010-2012 e descrição institucional) mostram consulta online a base de cadastros de pessoas físicas oferecida a empresas de cobrança (ev1, ev2) e dados compilados de fontes públicas e banco próprio (ev3). Faltam fonte primária atual (site, termos, política), identidade jurídica (razão social/CNPJ) e prova de que a oferta continua ativa.",
+  "pending_checks": [
+    "Localizar o site oficial atual (zipcode.com.br e ziponline.com.br não responderam pelo proxy; resultados de busca não trouxeram site) e a política de privacidade.",
+    "identity: razão social e CNPJ em documento da empresa ou registro público.",
+    "Confirmar que ZipOnline está ativo e quais dados e identificadores entrega.",
+    "Fonte primária para external_sources e third_party_delivery."
+  ],
+  "next_action": "Procurar o domínio atual da ZipCode (LinkedIn, Abemd, CNPJ) e ler produto, termos e política; se a oferta estiver descontinuada, marcar inactive.",
+  "discovery_sources": [
+    "reference_project"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "personal_data_types 'other' = dados cadastrais de consumidores, sem detalhamento nas fontes. As notícias têm mais de 10 anos; a situação atual da empresa é desconhecida. data_sources 'public_web': o perfil institucional diz que automatiza o acesso a fontes de informação públicas na internet e que possui banco de dados próprio.",
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.baguete.com.br/noticias/brascobra-e-lc-marcon-parceria-com-zipcode",
+      "title": "Baguete - Brascobra e LC Marcon: parceria com ZipCode",
+      "source_type": "press",
+      "excerpt": "A solução ZipOnline pormete às usuárias a consulta online à base de dados da ZipCode, que é composta por mais de 148 milhões de cadastros de pessoas físicas e mais de 19 milhões de informações de pessoas jurídicas.",
+      "locator": null,
+      "note": "Reportagem de cerca de 2010; o trecho tem o erro de digitação 'pormete' da fonte.",
+      "supports": [
+        "products",
+        "natural_persons",
+        "third_party_delivery",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.baguete.com.br/noticias/brascobra-e-lc-marcon-parceria-com-zipcode",
+      "title": "Baguete - Brascobra e LC Marcon: parceria com ZipCode",
+      "source_type": "press",
+      "excerpt": "adotaram a ferramenta de localização de pessoas físicas e empresas da ZipCode, especializada em prover, enriquecer e gerir informações.",
+      "locator": null,
+      "note": "Clientes são empresas de cobrança de Brasília.",
+      "supports": [
+        "products",
+        "categories",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://br.linkedin.com/company/zipcode",
+      "title": "ZipCode (LinkedIn)",
+      "source_type": "third_party_catalog",
+      "excerpt": "atuando como construtora, gestora e provedora de informações cadastrais de consumidores e empresas.",
+      "locator": null,
+      "note": "Descrição institucional publicada pela própria empresa no LinkedIn; diz ainda que a ZipCode tem banco de dados próprio e automação de acesso a fontes públicas na internet. Não é página de produto.",
+      "supports": [
+        "identity",
+        "products",
+        "data_sources",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Site oficial não localizado; busca incompleta."
+  }
+}

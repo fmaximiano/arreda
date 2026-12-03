@@ -1,0 +1,219 @@
+{
+  "id": "nuclea",
+  "name": "Núclea",
+  "legal_name": "CIP S.A.",
+  "cnpj": "44393564000107",
+  "parent_company": null,
+  "aliases": [
+    "CIP",
+    "Núclea (antiga CIP)"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.nuclea.com.br",
+  "operational_status": "active",
+  "description": "Infraestrutura do sistema financeiro brasileiro (registro, liquidação, cadastro positivo, conectividade) que também oferece a instituições clientes indicadores e scores de inteligência de dados, entre eles indicadores antifraude baseados no relacionamento bancário de pessoas físicas.",
+  "products": [
+    {
+      "name": "Indicadores de Fraude (score de vínculo pessoa física-instituição financeira)",
+      "description": "Indicadores e scores a partir do Data Lake Núclea para medir a força do vínculo entre pessoa física e instituição financeira, usados por clientes na abertura de contas, atualização cadastral e repasses, incluindo pagamentos instantâneos.",
+      "evidence_ids": [
+        "ev1",
+        "ev2"
+      ]
+    }
+  ],
+  "categories": [
+    "fraud_prevention"
+  ],
+  "personal_data_types": [
+    "other"
+  ],
+  "primary_identifiers": [],
+  "data_sources": [
+    "other"
+  ],
+  "delivery_modes": [
+    "other"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade e Brasil: aviso de privacidade com CNPJ da CIP S.A./Núclea (ev5), conferido no registro (ev6), e endereço em São Paulo (ev4). Pessoas físicas e fontes externas: o produto mede o vínculo entre pessoa física e instituição financeira com dados de relacionamento bancário do Data Lake (ev1), e a Núclea declara que em geral não coleta os dados diretamente do titular (ev3). Entrega a terceiros: indicadores fornecidos a clientes para decisão de risco (ev2). Escopo restrito ao que a fonte demonstra: o produto de fraude; os produtos de crédito lidos (ev4) tratam de empresas.",
+  "pending_checks": [],
+  "next_action": null,
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Infraestrutura de mercado regulada; registro neutro, só o que as páginas dizem. Escopo: apenas os indicadores de fraude entram como produto de dados de pessoas; registro, liquidação, duplicatas e a plataforma do Cadastro Positivo (que apenas conecta instituições e gestores de bancos de dados) não foram avaliados como oferta de dados a terceiros. A página 'Indicadores e Dados para Crédito PJ' trata de empresas. personal_data_types 'other' = relacionamento bancário/vínculo entre pessoa e instituição (a página não lista campos); data_sources 'other' = dados de instituições financeiras participantes que alimentam o Data Lake (não vêm do titular, segundo ev3); delivery_modes 'other' = canal de entrega não descrito (página comercial 'fale conosco'). primary_identifiers vazio porque a documentação lida não diz. O aviso de privacidade em PDF é de 2020 (código IN-PRI003-2020). A Núclea informa que direitos como retificação, exclusão e oposição em geral devem ser dirigidos aos responsáveis pelos dados.",
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.nuclea.com.br/indicadores-de-fraude",
+      "title": "Núclea - Indicadores de Fraude",
+      "source_type": "official_website",
+      "excerpt": "mapeamos o histórico de relacionamento bancarizado disponível em nosso Data Lake para medir a força do vínculo entre pessoa física e instituição financeira",
+      "locator": null,
+      "note": "Score de vínculo entre pessoa física e instituição financeira; a página não diz quais dados pessoais entram nem como o titular é identificado.",
+      "supports": [
+        "identity",
+        "products",
+        "natural_persons",
+        "external_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.nuclea.com.br/indicadores-de-fraude",
+      "title": "Núclea - Indicadores de Fraude",
+      "source_type": "official_website",
+      "excerpt": "Disponibilizamos essa solução para que nossos clientes tenham insights valiosos e mais segurança em sua tomada de decisão, tanto na abertura/cadastro de novas contas, quanto nas etapas de atualização cadastral e repasses monetários.",
+      "locator": null,
+      "note": "Clientes são instituições do sistema financeiro; a página não descreve o canal de entrega (API, relatórios).",
+      "supports": [
+        "third_party_delivery",
+        "categories",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.nuclea.com.br/seguranca-e-lgpd",
+      "title": "Núclea - Segurança e LGPD",
+      "source_type": "official_website",
+      "excerpt": "Como, na maioria das vezes, não coletamos os seus dados pessoais diretamente, as Instituições Financeiras e demais Instituições usuárias dos serviços da CIP também estarão sujeitos às medidas de proteção",
+      "locator": null,
+      "note": "A página diz que a Núclea trata dados pessoais que recebe dos participantes e não do titular.",
+      "supports": [
+        "external_sources",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.nuclea.com.br/scores-e-indicadores-para-credito-e-cobranca",
+      "title": "Núclea - Indicadores e Dados para Crédito PJ",
+      "source_type": "official_website",
+      "excerpt": "Av. Brigadeiro Faria Lima, 1485 – Jardim Paulistano – São Paulo – SP 01452-002",
+      "locator": null,
+      "note": "Endereço em São Paulo no rodapé do site. A página de crédito trata de pessoas jurídicas ('movimentação financeira das empresas'); não foi usada para pessoas físicas.",
+      "supports": [
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://www2.nuclea.com.br/Compliance/IN-PRI003-2020%20-%20Aviso%20de%20Privacidade%20de%20Dados%20Pessoais.pdf",
+      "title": "Núclea - Aviso de Privacidade de Dados Pessoais (PDF)",
+      "source_type": "privacy_policy",
+      "excerpt": "inscrita no CNPJ nº 44.393.564/0001-07",
+      "locator": null,
+      "note": "PDF lido com pdftotext. O aviso se identifica como 'CIP. S.A. (Núclea ou Companhia)'. Diz que a Núclea pode tratar dados pessoais por instrução dos participantes e como operadora ou segunda controladora.",
+      "supports": [
+        "identity",
+        "cnpj",
+        "legal_name",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/44393564000107",
+      "title": "BrasilAPI - CNPJ 44393564000107",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"CIP S.A.\"",
+      "locator": null,
+      "note": "Consulta pontual em 2026-12-03; situação cadastral ATIVA.",
+      "supports": [
+        "cnpj",
+        "legal_name"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://www2.nuclea.com.br/Compliance/IN-PRI003-2020%20-%20Aviso%20de%20Privacidade%20de%20Dados%20Pessoais.pdf",
+      "title": "Núclea - Aviso de Privacidade de Dados Pessoais (PDF)",
+      "source_type": "privacy_policy",
+      "excerpt": "Contato: atendimentolgpd@nuclea.com.br.",
+      "locator": null,
+      "note": "Campo 'Contato' do cabeçalho do aviso. Público-alvo do aviso: indivíduos com dados tratados pelo Conglomerado Núclea e subsidiárias.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev8",
+      "url": "https://www.nuclea.com.br/seguranca-e-lgpd",
+      "title": "Núclea - Segurança e LGPD",
+      "source_type": "official_website",
+      "excerpt": "Para atendermos aos seus direitos, solicitamos o preenchimento do formulário de requisições de atendimento aos direitos do titular dos dados pessoais.",
+      "locator": null,
+      "note": "A página linka o formulário https://www2.nuclea.com.br/SitePages/solicitacaolgpd.aspx (botão 'Acessar o formulário LGPD').",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev9",
+      "url": "https://www.nuclea.com.br/seguranca-e-lgpd",
+      "title": "Núclea - Segurança e LGPD",
+      "source_type": "official_website",
+      "excerpt": "certos direitos não poderão ser exercidos diretamente junto a nós (como a retificação, exclusão e oposição, por exemplo)",
+      "locator": null,
+      "note": "Segundo a página, nesses casos a Núclea orienta o titular a procurar diretamente os responsáveis pelos dados.",
+      "supports": [
+        "identity_verification",
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "privacy": {
+    "policy_url": "https://www2.nuclea.com.br/Compliance/IN-PRI003-2020%20-%20Aviso%20de%20Privacidade%20de%20Dados%20Pessoais.pdf",
+    "policy_evidence_id": "ev5",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "atendimentolgpd@nuclea.com.br",
+        "evidence_id": "ev7",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact",
+          "general_privacy"
+        ],
+        "scope": "Aviso de Privacidade do Conglomerado Núclea e subsidiárias; titulares de dados tratados pela Núclea (CIP S.A.)",
+        "requires_identity_verification": null,
+        "requires_login": null,
+        "preferred": false,
+        "notes": "Contato indicado no cabeçalho do aviso; o aviso aponta também o formulário do site."
+      },
+      {
+        "type": "form",
+        "value": "https://www2.nuclea.com.br/SitePages/solicitacaolgpd.aspx",
+        "evidence_id": "ev8",
+        "purposes": [
+          "data_subject_rights",
+          "access",
+          "correction",
+          "deletion"
+        ],
+        "scope": "Formulário de requisições de direitos do titular publicado na página Segurança e LGPD da Núclea",
+        "requires_identity_verification": null,
+        "requires_login": null,
+        "preferred": false,
+        "notes": "A empresa diz que alguns direitos (retificação, exclusão, oposição) podem ser redirecionados aos responsáveis pelos dados (ev9). Formulário não aberto nem enviado."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": "Canal publicado pela Núclea para titulares. Escopo limitado: a empresa informa que certos direitos devem ser exercidos junto aos responsáveis pelos dados. Aceita pessoas sem conta (não há login informado). Não se sabe se atende o produto de indicadores de fraude em particular."
+  }
+}

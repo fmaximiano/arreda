@@ -1,0 +1,256 @@
+{
+  "id": "taboola",
+  "name": "Taboola (Taboola Brasil Internet Ltda.)",
+  "legal_name": "Taboola Brasil Internet Ltda.",
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": [
+    "Taboola",
+    "Taboola Brasil",
+    "Taboola.com Ltd."
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.taboola.com",
+  "operational_status": "active",
+  "description": "Plataforma de recomendação de conteúdo e anúncios que opera, no Brasil, por meio da Taboola Brasil Internet Ltda., indicada como controladora dos dados de pessoas residentes no Brasil. Coleta, em sites e aplicativos de clientes (publishers e anunciantes), dados pseudonimizados de navegação associados a ID de cookie, ID de publicidade móvel, endereço IP e, em casos limitados, e-mail com hash, e oferece a clientes segmentos de dados próprios e de parceiros de dados para direcionar conteúdo e anúncios. Segundo a política, também divulga dados a parceiros de dados e a parceiros programáticos de demanda e oferta. Os titulares são identificados por cookie ou ID de dispositivo, não por CPF; a política em inglês tem seção específica para o Brasil, com base na LGPD.",
+  "products": [
+    {
+      "name": "Segmentos de dados e direcionamento de audiência",
+      "description": "Agrupamentos de usuários por atributos (por exemplo, entusiastas de viagem), próprios e de parceiros de dados, oferecidos a clientes para direcionar conteúdo e anúncios.",
+      "evidence_ids": [
+        "ev4",
+        "ev5"
+      ]
+    },
+    {
+      "name": "Content Discovery Platform (recomendação de conteúdo e anúncios)",
+      "description": "Plataforma de recomendação exibida em sites e apps de publishers, que reconhece navegadores e dispositivos por identificadores para personalizar conteúdo e anúncios.",
+      "evidence_ids": [
+        "ev2",
+        "ev3",
+        "ev9"
+      ]
+    }
+  ],
+  "categories": [
+    "advertising",
+    "consumer_profiling"
+  ],
+  "personal_data_types": [
+    "cookie_id",
+    "advertising_id",
+    "device_id",
+    "ip_address",
+    "online_behavior",
+    "interests"
+  ],
+  "primary_identifiers": [
+    "cookie_id",
+    "advertising_id",
+    "hashed_email"
+  ],
+  "data_sources": [
+    "online_tracking",
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "audience_segments",
+    "integrations"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade: Taboola Brasil Internet Ltda. é a controladora indicada na seção para o Brasil da política (ev1) e a entidade dos termos para anunciantes no Brasil (ev9). Brasil: seção específica com a LGPD (ev1, ev6). Pessoas físicas: dados pseudonimizados vinculados a ID de cookie, ID de publicidade e IP, tratados como dados pessoais (ev2). Fontes externas: dados coletados nos sites e apps de clientes e segmentos de parceiros de dados (ev3, ev4). Entrega a terceiros: segmentos de dados próprios e de parceiros oferecidos a clientes e divulgação a parceiros de dados para que anunciantes direcionem segmentos de audiência (ev4, ev5). Os segmentos são aplicados a navegadores e dispositivos individualmente reconhecidos.",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://policies.taboola.com/privacy-policy/",
+    "policy_evidence_id": "ev1",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "portal",
+        "value": "https://accessrequest.taboola.com/access",
+        "evidence_id": "ev6",
+        "purposes": [
+          "data_subject_rights",
+          "access",
+          "deletion",
+          "correction"
+        ],
+        "scope": "Taboola, pessoas na condição de 'Users' (navegadores e dispositivos reconhecidos nos sites de clientes). Portal global de pedidos de acesso, citado na seção do Brasil da política, para entender quais dados e comportamento a Taboola mantém sobre o titular e exercer direitos da LGPD.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Portal de domínio da Taboola linkado pela política. Pedido de titular, distinto do opt-out de anúncios. O portal não foi aberto; a política diz que clientes (contas) usam o e-mail do DPO. Como a Taboola não conhece a identidade, o pedido deve depender do identificador do navegador ou dispositivo."
+      },
+      {
+        "type": "email",
+        "value": "dpo@taboola.com",
+        "evidence_id": "ev7",
+        "purposes": [
+          "dpo_contact",
+          "data_subject_rights"
+        ],
+        "scope": "Encarregado de proteção de dados da Taboola; a política do Brasil o indica depois do contato inicial com o suporte, para dúvidas e resolução de pedidos relativos à LGPD.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "A mesma seção indica support@taboola.com como primeiro contato; o e-mail do suporte não foi registrado como canal de titular."
+      },
+      {
+        "type": "other",
+        "value": "https://policies.taboola.com/privacy-policy/#users-opting-out",
+        "evidence_id": "ev8",
+        "purposes": [
+          "opt_out"
+        ],
+        "scope": "Opt-out de anúncios com base em interesses da Taboola, no navegador (cookie de exclusão) por dispositivo e navegador; a política remete também a NAI/DAA.",
+        "requires_identity_verification": false,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Opt-out publicitário, não é pedido de titular. O link de opt-out citado na seção 2.6 não foi extraído do texto; registrada a âncora da seção. Depende de cookie e vale por navegador e dispositivo."
+      }
+    ],
+    "identity_verification_requirements": "Taboola afirma não processar nome nem e-mail; o titular precisará informar identificador de navegador ou dispositivo (não confirmado no portal).",
+    "notes": "Política global em inglês com seção 5.5 para o Brasil (controladora Taboola Brasil Internet Ltda., LGPD, ANPD). Pedido de titular identificado por cookie ou ID de dispositivo, não por CPF; a Taboola afirma não conhecer a identidade dos usuários."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://policies.taboola.com/privacy-policy/",
+      "title": "Privacy Policy | Taboola",
+      "source_type": "privacy_policy",
+      "excerpt": "If you reside in the Federative Republic of Brazil (“Brazil”), Taboola Brasil Internet Ltda. will be the controller of your Personal Data provided to, collected by or for, or processed by Taboola in connection with our Services.",
+      "locator": "5.5.1 Data Controller",
+      "note": "Seção 5.5 'Notice to Individuals in Brazil' cita a LGPD (Lei 13.709/2018) e a ANPD.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "brazil_operations",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://policies.taboola.com/privacy-policy/",
+      "title": "Privacy Policy | Taboola",
+      "source_type": "privacy_policy",
+      "excerpt": "Instead, we only process digital identifiers such as cookie IDs, IP addresses, mobile advertising IDs on your device, Taboola network browsing history and associated preferences, and in some limited circumstances, your hashed email address.",
+      "locator": "Information we collect from Users",
+      "note": "A política trata esses dados como informação pessoal (Personal Information), pseudonimizada.",
+      "supports": [
+        "natural_persons",
+        "primary_identifiers",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://policies.taboola.com/privacy-policy/",
+      "title": "Privacy Policy | Taboola",
+      "source_type": "privacy_policy",
+      "excerpt": "We automatically collect User Information when Users interact with our Services that appear on our Customers’ websites and digital properties.",
+      "locator": "Information we collect from Users",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://policies.taboola.com/privacy-policy/",
+      "title": "Privacy Policy | Taboola",
+      "source_type": "privacy_policy",
+      "excerpt": "We offer a number of data segments, both proprietary and from our data partners, to our Customers so that they may better target Users who are more likely to be interested in their content and advertisements.",
+      "locator": "How we use User Information",
+      "note": null,
+      "supports": [
+        "third_party_delivery",
+        "external_sources",
+        "products",
+        "delivery_modes",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://policies.taboola.com/privacy-policy/",
+      "title": "Privacy Policy | Taboola",
+      "source_type": "privacy_policy",
+      "excerpt": "Unaffiliated third parties. We may disclose User Information to other unaffiliated third parties, specifically with (i) our data partners, so that we can connect you with relevant content by allowing our advertisers to target specific audience segments",
+      "locator": "To whom we disclose User Information",
+      "note": "O mesmo trecho cita também parceiros programáticos de demanda e oferta.",
+      "supports": [
+        "third_party_delivery",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://policies.taboola.com/privacy-policy/",
+      "title": "Privacy Policy | Taboola",
+      "source_type": "privacy_policy",
+      "excerpt": "You have the right to request that Taboola (i) confirm whether we are processing your Personal Data, (ii) provide you with access to the Personal Data we hold about you, (iii) disclose the public and private entities",
+      "locator": "5.5.3 Your Rights to Your Personal Data",
+      "note": "O texto seguinte remete ao Data Subject Access Request Portal (https://accessrequest.taboola.com/access), linkado na página.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://policies.taboola.com/privacy-policy/",
+      "title": "Privacy Policy | Taboola",
+      "source_type": "privacy_policy",
+      "excerpt": "If you are unable to obtain the information or resolution that you seek, you may also contact our Data Protection Officer at dpo@taboola.com.",
+      "locator": "5.5.3 Your Rights to Your Personal Data",
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev8",
+      "url": "https://policies.taboola.com/privacy-policy/",
+      "title": "Privacy Policy | Taboola",
+      "source_type": "privacy_policy",
+      "excerpt": "If you do not want to receive interest-based ads from Taboola, you can disable the display of such ads by clicking on the opt-out link below.",
+      "locator": "2.6 Opting Out",
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev9",
+      "url": "https://policies.taboola.com/terms-and-conditions/brazil/",
+      "title": "Termos e Condições para o Brasil | Taboola",
+      "source_type": "terms_of_use",
+      "excerpt": "Taboola Brasil Internet Ltda. (“Taboola”) shall distribute Advertiser Content (defined below) through Taboola’s content recommendation distribution platform (the “Platform”)",
+      "locator": null,
+      "note": "Termos de distribuição de conteúdo na rede Taboola para anunciantes no Brasil.",
+      "supports": [
+        "brazil_operations",
+        "identity",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "international_registry"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Pistas: registrada na Califórnia; a própria política (seção 6) declara 'THE ENTITY MAINTAINING THIS WEBSITE IS A DATA BROKER UNDER TEXAS LAW' (fato com fonte, em https://policies.taboola.com/privacy-policy/). CNPJ de Taboola Brasil Internet Ltda. não localizado em documento lido (o contrato de publisher em PDF não traz CNPJ) e não consultado em registro. A política lista Taboola.com Ltd., Taboola Europe Limited, Taboola (Thailand) Limited e Taboola Brasil Internet Ltda. como afiliadas; controladora global não confirmada em fonte. Dados armazenados nos EUA e em Israel, segundo a política."
+}

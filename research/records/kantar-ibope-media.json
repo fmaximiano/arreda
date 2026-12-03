@@ -1,0 +1,236 @@
+{
+  "id": "kantar-ibope-media",
+  "name": "Kantar IBOPE Media (IBOPE / Fifty5Blue)",
+  "legal_name": "Ibope Audiências Ltda.",
+  "cnpj": "42196550000178",
+  "parent_company": "Fifty5Blue (adquirida pela H.I.G. Capital em agosto de 2025)",
+  "aliases": [
+    "IBOPE",
+    "Ibope",
+    "Kantar Media",
+    "Fifty5Blue",
+    "Target Group Index",
+    "Painel Signa"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.fifty5blue.com/pt/",
+  "operational_status": "active",
+  "description": "Empresa brasileira de medição de audiência e pesquisa de consumo, atual marca IBOPE do grupo Fifty5Blue (antes Kantar Media / Kantar IBOPE Media). Opera painéis de audiência e o painel Signa App, nos quais painelistas voluntários são identificados por identificadores técnicos (cookies, IDs de sessão, ID de publicidade, extensão de navegador) e as informações são combinadas com dados que plataformas de publicação online fornecem por correspondência de identificadores. Segundo os avisos de privacidade, na maioria dos casos os clientes recebem apenas insights agregados e anonimizados, e o resultado entregue é estatístico. A empresa também vende o Target Group Index (pesquisa de consumo) e oferece conexões de dados e ativação online de públicos do TGI em plataformas programáticas; em maio de 2026 anunciou parceria com a Logan para integrar atributos do TGI a 400 milhões de device IDs da Logan e gerar audiências ativáveis por device ID. Ainda não está demonstrado que a empresa entregue a terceiros dados individualizáveis por conta própria.",
+  "products": [
+    {
+      "name": "Target Group Index Audience Activation e Data Connections",
+      "description": "Ativação online, em plataformas programáticas, de targets construídos a partir do Target Group Index, além de integração do TGI com dados próprios do cliente.",
+      "evidence_ids": [
+        "ev6"
+      ]
+    },
+    {
+      "name": "Audiências exclusivas Logan + IBOPE",
+      "description": "Integração de mais de 26 mil atributos do TGI aos dispositivos clusterizados pela Logan para gerar audiências de marca ativáveis em campanhas, com probabilidade de pertencimento a segmentos calculada por device ID (ativação prevista a partir de julho de 2026).",
+      "evidence_ids": [
+        "ev5"
+      ]
+    },
+    {
+      "name": "Medição de audiência e painéis (Signa App)",
+      "description": "Medição por painelistas voluntários com SDK, extensão de navegador e correspondência de identificadores com plataformas de publicação; resultados aos clientes agregados e anonimizados na maioria dos casos.",
+      "evidence_ids": [
+        "ev3",
+        "ev4"
+      ]
+    }
+  ],
+  "categories": [
+    "advertising",
+    "market_intelligence",
+    "consumer_profiling"
+  ],
+  "personal_data_types": [
+    "cookie_id",
+    "advertising_id",
+    "device_id",
+    "ip_address",
+    "online_behavior",
+    "demographics",
+    "consumption",
+    "interests"
+  ],
+  "primary_identifiers": [
+    "cookie_id",
+    "advertising_id",
+    "device_id",
+    "hashed_email"
+  ],
+  "data_sources": [
+    "surveys_panels",
+    "online_tracking",
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "reports",
+    "audience_segments",
+    "integrations"
+  ],
+  "classification": "probable",
+  "rationale": "Identidade e Brasil: Ibope Audiências Ltda., sociedade ativa de São Paulo (ev1, ev2), marca IBOPE do grupo Fifty5Blue (ev1), com política em português e canal LGPD (ev8). Pessoas físicas: painelistas voluntários identificados por cookies, IDs de sessão e de publicidade (ev3, ev4). Fontes externas: dados de plataformas de publicação por correspondência de identificadores (ev4). Fica como provável porque a entrega demonstrada a clientes é agregada e anonimizada (escopo excluído quando só isso), e a oferta de audiências ativáveis por device ID (ev5) e de ativação online do TGI (ev6) não mostra que o IBOPE forneça dados individualizáveis a terceiros: os device IDs pertencem à Logan e o TGI é pesquisa de consumo, com disponibilidade no Brasil da ativação não confirmada.",
+  "pending_checks": [
+    "Esclarecer, em página de produto ou termos, se o 'Target Group Index Audience Activation' e as audiências Logan + IBOPE entregam a terceiros segmentos por device ID ou cookie a partir de dados do IBOPE, ou apenas modelos e atributos agregados do TGI, e se a ativação existe no Brasil (a página de conexões cita Barb, Route e JICMAIL, do Reino Unido).",
+    "Confirmar a relação entre a marca Kantar IBOPE Media e a pessoa jurídica Ibope Audiências Ltda. com documento da empresa além do aviso do Painel Signa (o aviso do Signa App declara o CNPJ), e se há outra entidade (por exemplo, Kantar IBOPE Media Ltda.) responsável pelos dados de audiência.",
+    "Ler o aviso 'Pesquisas' e a lista de plataformas de publicação participantes (portal do painelista, não público) para dimensionar o fornecimento de dados a terceiros, inclusive o arquivo diário de perfis pseudônimos compartilhado com a Meta."
+  ],
+  "next_action": "Obter documentação de produto do TGI Audience Activation no Brasil e termos da parceria com a Logan; se a entrega a terceiros se limitar a resultados agregados, reclassificar como excluded.",
+  "privacy": {
+    "policy_url": "https://www.fifty5blue.com/pt/politicas-de-privacidade/privacidade-de-dados",
+    "policy_evidence_id": "ev8",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "form",
+        "value": "https://www.fifty5blue.com/pt/politicas-de-privacidade/privacidade-de-dados",
+        "evidence_id": "ev8",
+        "purposes": [
+          "data_subject_rights",
+          "access",
+          "deletion",
+          "correction"
+        ],
+        "scope": "IBOPE (marca do grupo Fifty5Blue no Brasil). Página 'Privacidade de Dados' do site brasileiro, com formulário para titulares exercerem direitos da LGPD (acesso, correção, exclusão, portabilidade ou informações), sem exigir conta.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "O formulário não foi aberto nem preenchido; a página diz que responde dentro dos prazos legais. Os avisos de medição de audiência e do Signa App indicam e-mail do Encarregado, ofuscado pelo Cloudflare no texto extraído (não registrado por não aparecer literalmente)."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": "Política e avisos em português com base na LGPD, publicados no site brasileiro. Os avisos distinguem painelistas (Signa App) e medição de audiência. Titulares são identificados por cookie, ID de publicidade ou e-mail/usuário (com hash) no caso de correspondência com plataformas, não por CPF (o CPF é usado só para pagamento de painelistas)."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.fifty5blue.com/pt/noticias-e-recursos/kantar-media-se-torna-fifty5blue-marcando-um-passo-decisivo-a-frente-na-mensuracao-de-audiencia",
+      "title": "Kantar Media se torna Fifty5Blue",
+      "source_type": "official_website",
+      "excerpt": "Na América Latina, onde a empresa atualmente opera como Kantar IBOPE Media, continuará fazendo parte do grupo Fifty5Blue sob a marca IBOPE.",
+      "locator": null,
+      "note": "Comunicado de São Paulo (24/02/2026): separação do Grupo Kantar e aquisição pela H.I.G. Capital em agosto de 2025.",
+      "supports": [
+        "identity",
+        "parent_company",
+        "brazil_operations",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.fifty5blue.com/pt/politicas-de-privacidade/aviso-de-privacidade-signa-app-panel",
+      "title": "Aviso de Privacidade do Painel Signa App",
+      "source_type": "privacy_policy",
+      "excerpt": "O Ibope Audiências Ltda., inscrito no CNPJ/MF sob o nº 42.196.550/0001-78 (“IBOPE”), compromete-se a proteger sua privacidade.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "legal_name",
+        "cnpj",
+        "identity",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/42196550000178",
+      "title": "BrasilAPI, consulta de CNPJ 42.196.550/0001-78",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"IBOPE AUDIENCIAS LTDA\"",
+      "locator": null,
+      "note": "A mesma consulta informa situação cadastral ATIVA, natureza jurídica de sociedade limitada e CNAE de pesquisas de mercado e de opinião pública, em São Paulo. A vinculação da marca Kantar IBOPE Media a este CNPJ vem do aviso do Painel Signa (ev2).",
+      "supports": [
+        "legal_name",
+        "cnpj"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.fifty5blue.com/pt/politicas-de-privacidade/aviso-de-privacidade-fifty5blue-medicao-de-audiencia",
+      "title": "Aviso de Privacidade Fifty5Blue, Medição de Audiência",
+      "source_type": "privacy_policy",
+      "excerpt": "Isso inclui dados pessoais como endereço IP, MAC, ID de publicidade, ID de cookies e outros identificadores únicos dos dispositivos que você usa para assistir conteúdo e publicidade.",
+      "locator": null,
+      "note": "O mesmo aviso descreve a troca de dados com plataformas de publicação online: elas 'nos fornecem informações sobre o conteúdo e publicidade que seus usuários já viram' e a Fifty5Blue compartilha identificadores criptografados (e-mail ou usuário de rede social, ou ID de publicidade móvel). Os relatórios 'contêm apenas informações agregadas e não identificam indivíduos'.",
+      "supports": [
+        "natural_persons",
+        "primary_identifiers",
+        "personal_data_types",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.fifty5blue.com/pt/noticias-e-recursos/logan-e-ibope-lancam-audiencias-exclusivas",
+      "title": "Logan e Ibope lançam audiências exclusivas",
+      "source_type": "official_website",
+      "excerpt": "a Logan consegue replicar as dimensões de segmentação do Ibope na totalidade da sua base, por meio de um modelo de clusterização capaz de calcular, para cada Device ID, a probabilidade de pertencimento a diferentes segmentos.",
+      "locator": null,
+      "note": "Comunicado de 21/05/2026: integração de mais de 26 mil atributos do TGI a 400 milhões de dispositivos da Logan, em audiências ativáveis em campanhas multicanal a partir de julho de 2026; o match opera com dados determinísticos, de geolocalização e inferenciais. Os device IDs são da base da Logan.",
+      "supports": [
+        "products",
+        "third_party_delivery",
+        "delivery_modes",
+        "primary_identifiers"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.fifty5blue.com/pt/plataforma-servicos/tgi/tgi-data-connections",
+      "title": "Target Group Index Data Connections",
+      "source_type": "official_website",
+      "excerpt": "Ative campanhas online nas principais plataformas programáticas com targets prontos do Target Group Index.",
+      "locator": "Target Group Index Audience Activation",
+      "note": "A página cita conexões com métricas do Reino Unido (Barb, Route, JICMAIL), e a página não afirma disponibilidade no Brasil.",
+      "supports": [
+        "products",
+        "third_party_delivery",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.fifty5blue.com/pt/politicas-de-privacidade/aviso-de-privacidade-fifty5blue-medicao-de-audiencia",
+      "title": "Aviso de Privacidade Fifty5Blue, Medição de Audiência",
+      "source_type": "privacy_policy",
+      "excerpt": "Em todos os outros casos, os clientes recebem apenas insights agregados e anonimizados, e não recebem dados pessoais ou informações que possam identificá-lo ou ser usados para te identificar.",
+      "locator": null,
+      "note": "Fato que limita o escopo: a entrega demonstrada nos avisos de medição é agregada. O aviso do Signa App registra ainda compartilhamento diário, com consentimento, de arquivo de perfis demográficos pseudônimos de painelistas com a Meta, para medir exposição a anúncios.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev8",
+      "url": "https://www.fifty5blue.com/pt/politicas-de-privacidade/privacidade-de-dados",
+      "title": "Privacidade de Dados | IBOPE",
+      "source_type": "privacy_policy",
+      "excerpt": "Conforme a Lei Geral de Proteção de Dados (LGPD), esta página permite que você, titular dos dados, exerça seus direitos de acesso, correção, exclusão, portabilidade ou informações sobre o tratamento dos seus dados pessoais.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "privacy_channel",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "privacy_policy_trail"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Pista: citada como parceira de dados de terceiros da DMP Retargetly em conteúdo patrocinado do Meio & Mensagem (research/discovery.jsonl); essa citação não foi lida como fonte. O site antigo kantaribopemedia.com redireciona para o site da Fifty5Blue; o PDF da política de julho de 2024 não pôde ser lido (o endereço entrega página HTML). Nova pista: Logan (empresa de dados de mobilidade e device IDs na América Latina), citada em https://www.fifty5blue.com/pt/noticias-e-recursos/logan-e-ibope-lancam-audiencias-exclusivas."
+}

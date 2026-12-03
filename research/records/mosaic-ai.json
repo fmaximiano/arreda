@@ -1,0 +1,57 @@
+{
+  "id": "mosaic-ai",
+  "name": "Mosaic AI",
+  "legal_name": null,
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": [],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://mosaicai.com.br",
+  "operational_status": "active",
+  "description": "Empresa brasileira que, pelo site, publica conteúdo sobre IA, compliance e due diligence e oferece diagnóstico/consultoria de IA. Não foi possível confirmar se há produto de consulta de dados de pessoas.",
+  "products": [],
+  "categories": [],
+  "personal_data_types": [],
+  "primary_identifiers": [],
+  "data_sources": [],
+  "delivery_modes": [],
+  "classification": "unverified",
+  "rationale": "A pista era um artigo de blog sobre due diligence de terceiros. O artigo (ev1) é conteúdo educativo; o mapa do site lista páginas de score, consultoria, agente de IA para WhatsApp, automação e casos de uso, mas as páginas são renderizadas por JavaScript e não puderam ser lidas, então não há fonte sobre produto, dados ou clientes.",
+  "pending_checks": [
+    "Ler as páginas /score, /consultoria, /casos e /seguranca (renderizadas só por JavaScript) em navegador e ver se existe produto que consulte ou cruze dados de pessoas (sócios, PEP, mídia negativa) de fontes externas e entregue a terceiros.",
+    "Ler a política de privacidade e os termos (também só com JavaScript) para razão social, CNPJ e canal do titular.",
+    "Confirmar se é consultoria/desenvolvimento de IA sem base própria (nesse caso, excluir)."
+  ],
+  "next_action": "Revisar em navegador as páginas /score, /consultoria e /politica-de-privacidade; se forem só consultoria ou ferramenta sem base própria, reclassificar como excluded.",
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Sem evidência de produto de dados; o nome é genérico, e a identidade foi fixada apenas pelo domínio mosaicai.com.br da pista. A pista de descoberta era a due diligence de terceiros; a hipótese de que a empresa ofereça pesquisa de pessoas não tem fonte.",
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://mosaicai.com.br/blog/due-diligence-de-terceiros-fornecedores",
+      "title": "Mosaic AI - Due diligence de terceiros",
+      "source_type": "official_website",
+      "excerpt": "Due diligence de terceiros é o conjunto de verificações que a empresa faz para saber com quem está se relacionando antes de contratar, e para acompanhar esse parceiro depois.",
+      "locator": null,
+      "note": "Artigo de blog do site da empresa: conteúdo educativo sobre o tema, sem descrever produto de pesquisa de pessoas. O link de chamada para ação é 'Pedir um diagnóstico de IA'.",
+      "supports": [
+        "identity",
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "A política /politica-de-privacidade consta do mapa do site mas só renderiza com JavaScript; não lida."
+  }
+}

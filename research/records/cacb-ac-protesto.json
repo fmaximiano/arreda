@@ -1,0 +1,128 @@
+{
+  "id": "cacb-ac-protesto",
+  "name": "CACB – AC Protesto",
+  "legal_name": "Confederação das Associações Comerciais e Empresariais do Brasil",
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": [
+    "AC Protesto",
+    "CACB"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://cacb.org.br",
+  "operational_status": "active",
+  "description": "Sistema nacional lançado em 2026 pela Confederação das Associações Comerciais e Empresariais do Brasil (CACB) com os Cartórios de Protesto (IEPTB-BR), pelo qual empresas associadas consultam restrições de crédito e inadimplência e encaminham dívidas a protesto.",
+  "products": [
+    {
+      "name": "AC Protesto",
+      "description": "Plataforma digital para empresas associadas às associações comerciais consultarem inadimplência e restrições registradas em tabelionatos de protesto e enviarem dívidas a protesto.",
+      "evidence_ids": [
+        "ev1",
+        "ev2",
+        "ev3"
+      ]
+    }
+  ],
+  "categories": [
+    "credit_intelligence",
+    "debt_collection"
+  ],
+  "personal_data_types": [
+    "debts",
+    "credit_history"
+  ],
+  "primary_identifiers": [
+    "cpf"
+  ],
+  "data_sources": [
+    "public_records",
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "web_platform"
+  ],
+  "classification": "probable",
+  "rationale": "A CACB (ev1, ev4) lançou serviço que dá às empresas associadas acesso a informações de inadimplência, e a imprensa (ev2, ev3) descreve consulta a restrições de pessoa física ou jurídica em tabelionatos de protesto. Fica probable porque a página primária lida não menciona pessoas físicas nem campos da consulta (a menção vem de imprensa), e faltam CNPJ, termos de uso e política.",
+  "pending_checks": [
+    "Fonte primária (página do serviço, termos de uso, FAQ) que confirme consulta de pessoas físicas, dados entregues e identificadores.",
+    "CNPJ e razão social da CACB em documento da entidade ou registro público (não achado nas páginas lidas).",
+    "Política de privacidade e canal do titular do AC Protesto e da CACB; definir papel da CACB frente ao IEPTB-BR/Cartórios (operadora, controladora)."
+  ],
+  "next_action": "Procurar o portal de acesso do AC Protesto (termos, política) e a política de privacidade da CACB; conferir CNPJ por registro.",
+  "discovery_sources": [
+    "search_engine"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Entidade associativa: registrado apenas o que as fontes dizem. primary_identifiers 'cpf' e tipos 'debts/credit_history' são inferência do tipo de serviço (consulta de restrições de protesto por pessoa física/jurídica) e devem ser revistos com fonte primária. data_sources: public_records (registros de protesto dos tabelionatos) e commercial_partners (acordo com IEPTB-BR). Os protestos também têm consulta pública gratuita pelos cartórios (fora desse registro).",
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://cacb.org.br/cacb-ganha-destaque-no-correio-braziliense-com-lancamento-de-plataforma-que-reforca-seguranca-para-micro-e-pequenas-empresas/",
+      "title": "CACB - AC Protesto no Correio Braziliense",
+      "source_type": "official_website",
+      "excerpt": "A ferramenta foi apresentada ontem durante evento realizado na sede da CACB e promete facilitar o envio de dívidas a protesto e dar acesso oficial a informações sobre inadimplência para empresas associadas.",
+      "locator": null,
+      "note": "Notícia do site da CACB sobre parceria com os Cartórios do Brasil e o IEPTB-BR. Não descreve campos nem pessoas físicas.",
+      "supports": [
+        "identity",
+        "products",
+        "third_party_delivery",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://brasil61.com/n/cacb-e-cartorios-lancam-servico-com-acesso-a-informacoes-de-credito-cacb260129",
+      "title": "Brasil 61 - CACB e cartórios lançam serviço com acesso a informações de crédito",
+      "source_type": "press",
+      "excerpt": "Parceria permite que micro, pequenas e médias empresas consultem restrições de crédito, casos de inadimplência e encaminhem dívidas a protesto de forma digital",
+      "locator": null,
+      "note": "Matéria de imprensa de fevereiro de 2026 (assinada por veículo que presta serviço de conteúdo à CACB).",
+      "supports": [
+        "products",
+        "categories",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://brasil61.com/n/cacb-e-cartorios-lancam-servico-com-acesso-a-informacoes-de-credito-cacb260129",
+      "title": "Brasil 61 - CACB e cartórios lançam serviço com acesso a informações de crédito",
+      "source_type": "press",
+      "excerpt": "O associado terá, em tempo real, chance de consultar se uma pessoa física ou jurídica tem uma restrição de crédito em um dos 3.864 tabelionatos de protesto do país",
+      "locator": null,
+      "note": "Citação atribuída ao presidente do IEPTB-BR. Fonte secundária: a descrição de pessoas físicas não aparece em página da CACB lida.",
+      "supports": [
+        "natural_persons",
+        "external_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://cacb.org.br/cacb-cartorios-brasil-micro-pequenas-empresas/ac-protesto-2/",
+      "title": "CACB - AC Protesto",
+      "source_type": "official_website",
+      "excerpt": "Setor Comercial Norte, Quadra 02, bloco A, n° 190, sala 901 - Brasília/DF - CEP.: 70712-900",
+      "locator": null,
+      "note": "Página institucional da CACB sobre o AC Protesto; o texto indexado lido é de navegação e rodapé, sem descrição do serviço. Rodapé traz o endereço em Brasília.",
+      "supports": [
+        "identity",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Busca incompleta: nas páginas lidas da CACB (home, notícias, página do AC Protesto) não achei política de privacidade nem canal de titulares; não se sabe se a CACB, o IEPTB-BR ou os cartórios atendem pedidos sobre o AC Protesto."
+  }
+}
