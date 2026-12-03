@@ -25,7 +25,7 @@ Gerada a partir de `research/discovery.jsonl` (campo `candidate_id`). Cada lote 
 | L19 | Mensuração e redes de anúncio | nielsen, comscore, kantar-ibope-media, similarweb, taboola, teads, start-io | em andamento (sonnet) |
 | L20 | Telecom, varejo e localização | incognia, kido-dynamics, claro, tim-ads, vivo-ads, rd-ads, stix, carrefour-brasil | concluído |
 | L21 | Diversos | n-share-wifi-experience, engage-hub, mosaic-ai, economapas, zipcode, oneblinc, faciap-bcf, cacb-ac-protesto, nuclea | em andamento (sonnet) |
-| L22 | Veículos, marketplaces e outros | consulta-de-placa, vistocar, zyla-labs, techsalerator, brazilayer, nfe-io, totvs | em andamento (sonnet) |
+| L22 | Veículos, marketplaces e outros | consulta-de-placa, vistocar, zyla-labs, techsalerator, brazilayer, nfe-io, totvs | concluído |
 | L23 | Grupos estrangeiros (consolidação) | experian, equifax | consolidar com L1 (não investigar à parte) |
 
 Ordem de prioridade: L5, L9, L8, L14, L18, L20, L6, L11, L12, L16, L17, L15, L10, L7, L13, L19, L21, L22.

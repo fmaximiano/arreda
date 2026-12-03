@@ -1,0 +1,107 @@
+{
+  "country": "US",
+  "operates_in_brazil": null,
+  "parent_company": null,
+  "operational_status": "active",
+  "next_action": "Consultar o catálogo do Dataset Hub por conjuntos de contatos/consumidores com cobertura Brasil e reavaliar; sem eles, passar a excluded.",
+  "pending_checks": [
+    "Verificar se existe conjunto específico com pessoas físicas do Brasil (contatos de decisores ou consumidores): a oferta brasileira lida descreve empresas.",
+    "Identificar a entidade responsável pela oferta ao Brasil e se opera ou vende para clientes no Brasil.",
+    "Ler a política de privacidade completa quanto a titulares fora dos EUA e canal."
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "legal_name": null,
+  "cnpj": null,
+  "aliases": [],
+  "products": [
+    {
+      "name": "Business Data Brazil (AWS Data Exchange)",
+      "description": "Lista de empresas ativas no Brasil, atualizada mensalmente, para marketing direto e inteligência de negócios; amostra pública.",
+      "evidence_ids": [
+        "ev1"
+      ]
+    }
+  ],
+  "categories": [
+    "data_marketplace",
+    "lead_generation"
+  ],
+  "personal_data_types": [
+    "professional_contact"
+  ],
+  "primary_identifiers": [
+    "other"
+  ],
+  "data_sources": [
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "batch_file"
+  ],
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://aws.amazon.com/marketplace/pp/prodview-zycjhyfq7bodm",
+      "title": "AWS Marketplace, Business Data Brazil (Techsalerator)",
+      "source_type": "third_party_catalog",
+      "excerpt": "List of all commercially and legally active businesses in Brazil",
+      "locator": null,
+      "note": "Listagem de empresas (pessoas jurídicas); casos de uso: marketing direto e inteligência de negócios. Vendedor: Techsalerator.",
+      "supports": [
+        "products",
+        "third_party_delivery",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.techsalerator.com",
+      "title": "Techsalerator, página inicial",
+      "source_type": "official_website",
+      "excerpt": "private, licensed datasets aggregated from over 1,100 sources, covering businesses and consumers across 195 countries",
+      "locator": null,
+      "note": "Menus listam 'Contact & Decision-Maker Data' e 'Consumer Data'; não há menção a Brasil nesses produtos na página lida.",
+      "supports": [
+        "third_party_delivery",
+        "external_sources",
+        "data_sources",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.techsalerator.com/privacy-policy",
+      "title": "Techsalerator, Política de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "At Techsalerator LLC (\"Techsalerator,\" \"we,\" \"us,\" or \"our\")",
+      "locator": null,
+      "note": "A política trata de visitantes do site e clientes; direitos listados conforme localização do titular (GDPR/CCPA).",
+      "supports": [
+        "identity",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "notes": "Entidade estrangeira (EUA) sem CNPJ. O recorte brasileiro encontrado é de empresas; a inclusão no catálogo depende de conjunto com pessoas físicas do Brasil.",
+  "website": "https://www.techsalerator.com",
+  "description": "Empresa norte-americana (Techsalerator LLC, segundo a política) que licencia conjuntos de dados globais, inclusive listas de empresas do Brasil via AWS Data Exchange e catálogo de dados de contatos de decisores e de consumidores de 195 países.",
+  "rationale": null,
+  "id": "techsalerator",
+  "name": "Techsalerator",
+  "classification": "probable",
+  "discovery_sources": [
+    "market"
+  ],
+  "privacy": {
+    "policy_url": "https://www.techsalerator.com/privacy-policy",
+    "policy_evidence_id": "ev3",
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Política em inglês, voltada a visitantes e clientes; não foi verificado canal para titulares cujos dados constam dos conjuntos vendidos, nem tratamento específico do Brasil."
+  }
+}

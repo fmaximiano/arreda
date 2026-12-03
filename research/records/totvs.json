@@ -1,0 +1,85 @@
+{
+  "country": "BR",
+  "operates_in_brazil": true,
+  "parent_company": null,
+  "operational_status": "active",
+  "next_action": null,
+  "pending_checks": [],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "legal_name": "TOTVS S.A.",
+  "cnpj": "53113791000122",
+  "aliases": [],
+  "products": [],
+  "categories": [],
+  "personal_data_types": [],
+  "primary_identifiers": [],
+  "data_sources": [],
+  "delivery_modes": [],
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.totvs.com/protecao-e-privacidade-de-dados/",
+      "title": "TOTVS, Proteção e Privacidade de Dados",
+      "source_type": "privacy_policy",
+      "excerpt": "Como operadoras de dados, as empresas do Grupo TOTVS têm o compromisso de implementar medidas rígidas de segurança para proteger os dados pessoais e cumprir as diretrizes contratuais definidas pelos controladores (clientes TOTVS)",
+      "locator": null,
+      "note": "A mesma página afirma que, como desenvolvedoras de software, as empresas não se enquadram como agente de tratamento.",
+      "supports": [
+        "exclusion",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.totvs.com",
+      "title": "TOTVS, página inicial",
+      "source_type": "official_website",
+      "excerpt": "CNPJ: 53.113.791/0001-22",
+      "locator": null,
+      "note": "Menu de produtos: ERP, RH, CRM de Vendas, Marketing Digital, Crédito, Pay etc.; sem produto de consulta de dados de terceiros.",
+      "supports": [
+        "identity",
+        "cnpj",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/53113791000122",
+      "title": "BrasilAPI, consulta CNPJ 53.113.791/0001-22",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"TOTVS S.A.\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA em 2026-12-03.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "notes": "Citada como 'faltando' em projeto de referência; a unidade RD Station (marketing) e o produto de crédito não foram avaliados individualmente e, se oferecerem dados de terceiros, exigem registro próprio por entidade responsável.",
+  "website": "https://www.totvs.com",
+  "description": "Desenvolvedora brasileira de software de gestão (ERP, RH, CRM, crédito, entre outros). Pelas declarações públicas, atua como operadora dos dados que clientes armazenam nos produtos, sem oferta de bases de dados de terceiros sobre pessoas.",
+  "rationale": "A página de privacidade do grupo descreve as empresas como operadoras dos dados dos clientes e como fornecedoras de software (ev1); o site lista produtos de software e serviços (ev2); a busca por oferta de consulta de CPF ou base de pessoas não encontrou nada. Identidade em ev2 e ev3.",
+  "id": "totvs",
+  "name": "TOTVS",
+  "classification": "excluded",
+  "discovery_sources": [
+    "reference_project"
+  ],
+  "exclusion_reason": "Fornecedora de software: trata dados pessoais apenas como operadora, por conta dos clientes controladores; não foi encontrada oferta de dados de terceiros sobre pessoas físicas.",
+  "privacy": {
+    "policy_url": "https://www.totvs.com/protecao-e-privacidade-de-dados/",
+    "policy_evidence_id": "ev1",
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Registro excluído; canal de titulares não pesquisado."
+  }
+}

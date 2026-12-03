@@ -1,0 +1,244 @@
+{
+  "country": "BR",
+  "operates_in_brazil": true,
+  "operational_status": "active",
+  "parent_company": null,
+  "aliases": [
+    "Fulgurite Lists"
+  ],
+  "legal_name": "65.961.687 VINICIUS SOUZA DOS REIS",
+  "cnpj": "65961687000177",
+  "next_action": null,
+  "pending_checks": [],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Descoberta via busca por plataformas de prospecção B2B. O site publica páginas comparativas com Econodata, Apollo, Lusha e outras. A política afirma não incluir CPF nem e-mails pessoais. O nome do encarregado consta da política e não foi registrado. A razão social é nome de empresário individual.",
+  "id": "fulgurite",
+  "name": "Fulgurite",
+  "website": "https://fulgurite.io",
+  "description": "Plataforma de listas B2B e enriquecimento em cascata que entrega a empresas clientes e-mail e celular profissionais de pessoas por cargo, área, setor e porte, a partir de fontes públicas, fornecedores de dados e contribuições de clientes.",
+  "products": [
+    {
+      "name": "Fulgurite Lists (busca, listas e enriquecimento em cascata)",
+      "description": "Plataforma web para buscar pessoas e empresas por cargo, nível, setor, porte e estado, e obter e-mail e celular verificados, com enriquecimento de listas do cliente.",
+      "evidence_ids": [
+        "ev4",
+        "ev6",
+        "ev8"
+      ]
+    },
+    {
+      "name": "Fulgurite GTM",
+      "description": "Serviço em que o time da Fulgurite opera a prospecção outbound do cliente (listas, e-mail e LinkedIn).",
+      "evidence_ids": [
+        "ev8"
+      ]
+    }
+  ],
+  "categories": [
+    "lead_generation",
+    "data_enrichment"
+  ],
+  "personal_data_types": [
+    "name",
+    "corporate_roles",
+    "occupation",
+    "employment",
+    "professional_contact",
+    "email",
+    "phone",
+    "social_media"
+  ],
+  "primary_identifiers": [
+    "name",
+    "email"
+  ],
+  "data_sources": [
+    "public_web",
+    "commercial_partners",
+    "client_contributed",
+    "public_records"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "integrations"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade pela política e pelo registro (ev1 a ev3). Pessoas físicas: nome, cargo, e-mail e telefone profissionais na Base Fulgurite (ev4). Fontes externas: provedores terceiros, fontes públicas e listas de clientes (ev5, ev6). Entrega a terceiros: contatos profissionais disponibilizados a empresas clientes para prospecção (ev7, ev8).",
+  "privacy": {
+    "policy_url": "https://fulgurite.io/privacidade/",
+    "policy_evidence_id": "ev1",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "privacidade@fulgurite.io",
+        "evidence_id": "ev9",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact",
+          "access",
+          "correction",
+          "deletion",
+          "opt_out"
+        ],
+        "scope": "Profissionais cujos dados constam da Base Fulgurite (Parte B da política); não exige ser cliente. Para dados que vieram de listas enviadas por clientes e já entregues, a empresa pode encaminhar o pedido ao cliente (cláusula 12.3).",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "A política (cláusula 12.1) diz que o titular pode pedir pelo e-mail \"sem prejuízo de outros canais\". O mesmo e-mail é o do encarregado (cláusula 1.2). Há remoção para Lista de Supressão após pedido."
+      }
+    ],
+    "identity_verification_requirements": "A política diz que a Fulgurite poderá pedir informações para confirmar a identidade do solicitante (ev10).",
+    "notes": "contact@fulgurite.io é para outros assuntos, não para titulares."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://fulgurite.io/privacidade/",
+      "title": "Política de Privacidade da Fulgurite",
+      "source_type": "privacy_policy",
+      "excerpt": "inscrita no CNPJ sob o nº 65.961.687/0001-77",
+      "locator": "Cláusula 1.1",
+      "note": "A razão social é nome de empresário individual (CNPJ de pessoa física empresária); o nome do titular não é reproduzido aqui além da razão social registrada.",
+      "supports": [
+        "identity",
+        "cnpj",
+        "legal_name",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://fulgurite.io/privacidade/",
+      "title": "Política de Privacidade da Fulgurite",
+      "source_type": "privacy_policy",
+      "excerpt": "que opera a Fulgurite Lists sob o nome comercial Fulgurite (\"Fulgurite\").",
+      "locator": "Cláusula 1.1",
+      "note": null,
+      "supports": [
+        "identity",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/65961687000177",
+      "title": "BrasilAPI, consulta de CNPJ 65.961.687/0001-77",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"65.961.687 VINICIUS SOUZA DOS REIS\"",
+      "locator": null,
+      "note": "Resposta JSON com situação cadastral ATIVA, município São Paulo/SP.",
+      "supports": [
+        "cnpj",
+        "legal_name",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://fulgurite.io/privacidade/",
+      "title": "Política de Privacidade da Fulgurite",
+      "source_type": "privacy_policy",
+      "excerpt": "A Base Fulgurite reúne Dados de Contato Profissional, isto é, informações de uma pessoa natural no contexto profissional, como nome, cargo, senioridade, área, empresa em que trabalha, domínio, email e telefone profissionais",
+      "locator": "Cláusula 8.1",
+      "note": "A cláusula 8.3 declara que a base não inclui CPF, RG, e-mails pessoais nem dados sensíveis.",
+      "supports": [
+        "natural_persons",
+        "personal_data_types",
+        "primary_identifiers"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://fulgurite.io/privacidade/",
+      "title": "Política de Privacidade da Fulgurite",
+      "source_type": "privacy_policy",
+      "excerpt": "Os dados da Base Fulgurite podem, portanto, ter origem em listas enviadas por Clientes da Fulgurite.",
+      "locator": "Cláusula 9.2",
+      "note": "A cláusula 9.1 lista como fontes: fontes públicas, fornecedores de dados terceiros, contribuições de Clientes e processos próprios de busca e verificação.",
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://fulgurite.io",
+      "title": "Fulgurite (página inicial)",
+      "source_type": "official_website",
+      "excerpt": "Buscamos os dados do lead em +20 provedores diferentes.",
+      "locator": "Enriquecimento em cascata",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://fulgurite.io/privacidade/",
+      "title": "Política de Privacidade da Fulgurite",
+      "source_type": "privacy_policy",
+      "excerpt": "A Fulgurite trata os dados da Parte B para disponibilizar contatos profissionais a empresas Clientes, para prospecção comercial B2B",
+      "locator": "Cláusula 10.1",
+      "note": "A cláusula 11.1 diz que, após a entrega, cada Cliente atua como controlador independente.",
+      "supports": [
+        "third_party_delivery",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev8",
+      "url": "https://fulgurite.io",
+      "title": "Fulgurite (página inicial)",
+      "source_type": "official_website",
+      "excerpt": "Filtre pessoas e empresas por cargo, nível, área, setor, porte e estado. Ver é grátis: só paga quando pede o contato.",
+      "locator": "Seção Todas as fontes. Todo o Brasil.",
+      "note": "Também: \"Ache telefones & emails de leads B2B.\" e rodapé \"Listas B2B do mercado brasileiro, com contatos verificados.\"",
+      "supports": [
+        "products",
+        "delivery_modes",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev9",
+      "url": "https://fulgurite.io/privacidade/",
+      "title": "Política de Privacidade da Fulgurite",
+      "source_type": "privacy_policy",
+      "excerpt": "O Titular pode pedir para sair da Base Fulgurite pelo email privacidade@fulgurite.io, sem prejuízo de outros canais que a Fulgurite venha a oferecer",
+      "locator": "Cláusula 12.1",
+      "note": "Parte B da política, dirigida aos profissionais da Base Fulgurite (não clientes). A cláusula 1.2 indica o mesmo e-mail para o encarregado.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev10",
+      "url": "https://fulgurite.io/privacidade/",
+      "title": "Política de Privacidade da Fulgurite",
+      "source_type": "privacy_policy",
+      "excerpt": "A Fulgurite poderá pedir informações para confirmar a identidade do solicitante.",
+      "locator": "Cláusula 17.2",
+      "note": null,
+      "supports": [
+        "identity_verification"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ]
+}

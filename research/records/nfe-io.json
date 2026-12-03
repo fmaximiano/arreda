@@ -1,0 +1,144 @@
+{
+  "country": "BR",
+  "operates_in_brazil": true,
+  "parent_company": null,
+  "operational_status": "active",
+  "next_action": null,
+  "pending_checks": [],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "legal_name": "NFE.IO HUB SERVICOS DE TECNOLOGIA LTDA",
+  "cnpj": "18792479000101",
+  "aliases": [],
+  "products": [
+    {
+      "name": "Consulta de CPF (Receita Federal e Irrestrita)",
+      "description": "API que devolve nome, nome social, nascimento e situação cadastral do CPF, por coleta no portal público da RFB ou por base comercial.",
+      "evidence_ids": [
+        "ev1",
+        "ev2"
+      ]
+    }
+  ],
+  "categories": [
+    "data_enrichment"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "birth_date"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "birth_date"
+  ],
+  "data_sources": [
+    "open_government_data",
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "api"
+  ],
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://nfe.io/docs/documentacao/consultas/consulta-cpf-irrestrita/index.md",
+      "title": "NFE.io, documentação: Consulta de CPF Irrestrita",
+      "source_type": "api_docs",
+      "excerpt": "Esta modalidade consulta a situação cadastral de um CPF diretamente em uma base de dados irrestrita.",
+      "locator": null,
+      "note": "Exige CPF e data de nascimento como entrada; retorna name, socialName, federalTaxNumber, birthOn e status. Depende de habilitação comercial na conta.",
+      "supports": [
+        "products",
+        "natural_persons",
+        "third_party_delivery",
+        "external_sources",
+        "data_sources",
+        "delivery_modes",
+        "personal_data_types",
+        "primary_identifiers",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://nfe.io/docs/documentacao/consultas/consulta-cpf-receita-federal/index.md",
+      "title": "NFE.io, documentação: Consulta de CPF Receita Federal",
+      "source_type": "api_docs",
+      "excerpt": "A API faz a coleta direta no portal público da RFB a cada requisição e retorna a situação cadastral correspondente.",
+      "locator": null,
+      "note": "Modalidade de menor custo para volume alto.",
+      "supports": [
+        "products",
+        "external_sources",
+        "data_sources",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://nfe.io",
+      "title": "NFE.io, página inicial (rodapé)",
+      "source_type": "official_website",
+      "excerpt": "Rua Cláudio Soares, 72 - Conj 1701 - Edifício Ahead - Pinheiros, São Paulo - SP",
+      "locator": null,
+      "note": "O rodapé traz também 'CNPJ: 18.792.479/0001-01' e a oferta de consultas de CPF, CNPJ e notas fiscais.",
+      "supports": [
+        "identity",
+        "brazil_operations",
+        "cnpj"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://nfe.io/politica-de-privacidade-de-dados/",
+      "title": "NFE.io, Política de Privacidade de Dados",
+      "source_type": "privacy_policy",
+      "excerpt": "Esta Política tem como objetivo principal garantir a conformidade da NFE.io com a Lei Geral de Proteção de Dados Pessoais",
+      "locator": null,
+      "note": "A política trata dos dados de clientes e usuários da NFE.io; não menciona as pessoas cujo CPF é consultado. Nomeia o encarregado, com contato por telefone e e-mail ofuscado na página (não registrado).",
+      "supports": [
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/18792479000101",
+      "title": "BrasilAPI, consulta CNPJ 18.792.479/0001-01",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"NFE.IO HUB SERVICOS DE TECNOLOGIA LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA em 2026-12-03.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "notes": "Produto principal é emissão de notas fiscais; o enquadramento decorre apenas da API de consulta de CPF. Também oferece consulta de CNPJ (dados de empresas), não avaliada quanto a sócios. A página da política apresentou timeouts intermitentes durante a coleta.",
+  "website": "https://nfe.io",
+  "description": "Plataforma paulistana de emissão de notas fiscais que também oferece a clientes, por API, consulta de CPF: com CPF e data de nascimento informados, devolve nome, nome social, data de nascimento e situação cadastral, a partir da página pública da Receita Federal ou de uma base comercial.",
+  "rationale": "Identidade: razão social e CNPJ no site (ev3) e em registro público (ev5). Brasil: sede em São Paulo (ev3). Pessoas físicas: consulta por CPF e nascimento devolve nome e situação (ev1). Fontes externas: portal da Receita Federal e base comercial (ev1, ev2). Entrega a terceiros: API vendida a clientes com chave (ev1).",
+  "id": "nfe-io",
+  "name": "NFE.io",
+  "classification": "confirmed",
+  "discovery_sources": [
+    "market",
+    "search_engine"
+  ],
+  "privacy": {
+    "policy_url": "https://nfe.io/politica-de-privacidade-de-dados/",
+    "policy_evidence_id": "ev4",
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "A política nomeia o encarregado (DPO), mas o e-mail aparece ofuscado no HTML e não pôde ser copiado literalmente; além disso, o texto cobre clientes e usuários, não os titulares cujo CPF é consultado. Canal para esses titulares não encontrado."
+  }
+}
