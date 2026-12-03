@@ -20,7 +20,7 @@ Gerada a partir de `research/discovery.jsonl` (campo `candidate_id`). Cada lote 
 | L14 | Identidade e antifraude (BR) | idwall, unico, certta, allowme, brscan, serpro, netrin | concluído |
 | L15 | Risco e identidade (estrangeiras) | lexisnexis-risk, transunion, mastercard-ekata, incode, sumsub, didit, oscilar | concluído |
 | L16 | Background check | guep, hireright, first-advantage, checkr, hs-prevent, sherlocker | pendente |
-| L17 | Dados judiciais e compliance | escavador, jusbrasil, judit, tramitafind, alude, auto-crivo, advice-compliance | em andamento (sonnet) |
+| L17 | Dados judiciais e compliance | escavador, jusbrasil, judit, tramitafind, alude, auto-crivo, advice-compliance | concluído |
 | L18 | Audiência e DMP | tail, retargetly, opl-digital, social-miners, liveramp, acxiom, eyeota | concluído |
 | L19 | Mensuração e redes de anúncio | nielsen, comscore, kantar-ibope-media, similarweb, taboola, teads, start-io | em andamento (sonnet) |
 | L20 | Telecom, varejo e localização | incognia, kido-dynamics, claro, tim-ads, vivo-ads, rd-ads, stix, carrefour-brasil | concluído |
