@@ -1,0 +1,286 @@
+{
+  "id": "netrin",
+  "name": "Netrin",
+  "legal_name": "NETRIN CONSULTORIA E SERVICOS EM TECNOLOGIA DA INFORMACAO LTDA.",
+  "cnpj": "13384727000161",
+  "parent_company": null,
+  "aliases": [
+    "Netrin SafePartner",
+    "Audicon"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://netrin.com.br",
+  "operational_status": "active",
+  "description": "Empresa brasileira de gestão de risco de terceiros. Pela plataforma e pela API, empresas clientes consultam pessoas físicas por CPF e recebem dossiês de background check e dados cadastrais reunidos de mais de mil fontes públicas e privadas (tribunais, listas restritivas e PEP, mídia, quadro societário, crédito e protestos), além de validação de CPF contra a Receita Federal, OCR de documentos, biometria facial e validação de dados bancários e chave Pix.",
+  "products": [
+    {
+      "name": "Background Check",
+      "description": "Dossiês sobre pessoas físicas e jurídicas com processos, antecedentes, listas restritivas e PEP, mídia negativa, sócios e pessoas relacionadas, crédito e protestos, dados cadastrais e score de risco; via plataforma e lote.",
+      "evidence_ids": [
+        "ev1"
+      ]
+    },
+    {
+      "name": "API de Dados",
+      "description": "Consultas via API em mais de mil fontes oficiais públicas e privadas (por exemplo Receita Federal/CPF, antecedentes, CNJ, Portal da Transparência).",
+      "evidence_ids": [
+        "ev2"
+      ]
+    },
+    {
+      "name": "Antifraude de pessoa física / Validação de Identidade",
+      "description": "Checagem da situação cadastral do CPF (inclusive titular falecido e listas restritivas), cruzamento com bases públicas e privadas, OCR de documento, face match e prova de vida.",
+      "evidence_ids": [
+        "ev3"
+      ]
+    }
+  ],
+  "categories": [
+    "background_check",
+    "fraud_prevention",
+    "data_enrichment"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "birth_date",
+    "gender",
+    "mother_name",
+    "address",
+    "phone",
+    "email",
+    "corporate_roles",
+    "lawsuits",
+    "pep_status",
+    "sanctions_lists",
+    "death_records",
+    "debts",
+    "income",
+    "credit_history",
+    "biometrics",
+    "document_images"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "name",
+    "birth_date",
+    "biometrics"
+  ],
+  "data_sources": [
+    "public_records",
+    "open_government_data",
+    "commercial_partners",
+    "client_contributed"
+  ],
+  "delivery_modes": [
+    "api",
+    "web_platform",
+    "batch_file",
+    "reports"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade pela política (ev6) e pelo registro público (ev7). Brasil, pessoas físicas e fontes externas: o background check consulta CPF em mais de mil fontes e 90 tribunais (ev1) e o antifraude cruza o CPF com bases públicas e privadas (ev3); a política declara automação de consultas a dados públicos, bureaus privados e banco de dados próprio (ev4). Entrega a terceiros: as consultas são entregues a clientes por plataforma e API (ev2, ev4).",
+  "pending_checks": [],
+  "next_action": null,
+  "discovery_sources": [
+    "market",
+    "search_engine"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "O endereço do DPO está oculto por proteção antispam no texto extraído; a verificação independente por texto bruto (raw_text_match) pode não encontrar o excerpt de ev9 e exigirá revisão da página renderizada. Netrin atua como operadora em parte dos casos (dados dos clientes), conforme o aviso. Origem: spin-off da Insi (página institucional).",
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://netrin.com.br/plataforma/background-check/",
+      "title": "Netrin - Background Check automatizado",
+      "source_type": "official_website",
+      "excerpt": "Com a Netrin, as análises são realizadas com consultas em mais de +1.000 fontes de dados e cobertura de +90 tribunais, garantindo uma avaliação mais ampla e confiável.",
+      "locator": null,
+      "note": "A página lista processos vinculados ao CPF ou CNPJ, antecedentes criminais, listas restritivas e PEP, mídia negativa, sócios e pessoas relacionadas com 'endereços e dados de contato', débitos, protestos e renda presumida, e dossiês em PDF e lote para clientes.",
+      "supports": [
+        "external_sources",
+        "natural_persons",
+        "brazil_operations",
+        "products",
+        "categories",
+        "third_party_delivery",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://netrin.com.br/api-de-dados/",
+      "title": "Netrin - API de Dados",
+      "source_type": "official_website",
+      "excerpt": "Tenha acesso a informações em tempo real, em +1000 fontes oficiais públicas e privadas, para garantir a eficiência na gestão de riscos, assertividade na tomada de decisões e adequação às regras de compliance.",
+      "locator": null,
+      "note": "O catálogo da página lista APIs como Receita Federal / CPF, Receita Federal / IRPF, Antecedentes Criminais / Polícia Federal, API de PEP, CNJ / Mandados de Prisão e Portal da Transparência / Busca.",
+      "supports": [
+        "third_party_delivery",
+        "external_sources",
+        "delivery_modes",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://netrin.com.br/casos-de-uso/antifraude-de-pessoa-fisica/",
+      "title": "Netrin - Antifraude de Pessoa Física no Onboarding",
+      "source_type": "official_website",
+      "excerpt": "A Netrin confirma a situação cadastral do CPF em tempo real e sinaliza documentos suspensos, cancelados, de titular falecido ou de menores de idade, além de verificar a presença em listas restritivas.",
+      "locator": null,
+      "note": "A mesma página diz que a solução cruza o CPF 'com mais de 1.000 bases públicas e privadas' e inclui OCR, face match (selfie contra a foto do documento) e prova de vida.",
+      "supports": [
+        "external_sources",
+        "natural_persons",
+        "personal_data_types",
+        "primary_identifiers",
+        "categories",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://netrin.com.br/aviso-de-privacidade/",
+      "title": "Netrin - Aviso de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "Por meio da plataforma NETRIN, fornecemos soluções de tecnologia para automação de consultas a dados públicos, bureaus privados, banco de dados próprio mantido sob responsabilidade da NETRIN",
+      "locator": null,
+      "note": "Seção sobre dados relacionados à prestação dos serviços. O aviso também cita compartilhamento com clientes das informações resultantes de consultas a dados públicos, parceiros ou bureaus de dados.",
+      "supports": [
+        "external_sources",
+        "third_party_delivery",
+        "data_sources",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://netrin.com.br/aviso-de-privacidade/",
+      "title": "Netrin - Aviso de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "realizamos o tratamento de dados pessoais de identificação de titulares, tais como nome, CPF, data de nascimento, gênero, nome da genitora do titular, dentre outros.",
+      "locator": null,
+      "note": "Tratamento nas soluções de automação de consulta, Background Check, Liveness Check e OCR; a solução 'ID Validation' trata dados biométricos.",
+      "supports": [
+        "personal_data_types",
+        "natural_persons",
+        "primary_identifiers"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://netrin.com.br/aviso-de-privacidade/",
+      "title": "Netrin - Aviso de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "A NETRIN CONSULTORIA E SERVIÇOS EM TI LTDA. (“NETRIN”) sabe o quanto é importante conhecer e estar seguro sobre a utilização dos dados pessoais que tem em seu poder.",
+      "locator": null,
+      "note": "A política, em português, é publicada no site da empresa. Grafia 'EM TI' no aviso difere da razão social no registro ('EM TECNOLOGIA DA INFORMACAO').",
+      "supports": [
+        "identity",
+        "legal_name",
+        "privacy_policy",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/13384727000161",
+      "title": "BrasilAPI - CNPJ 13.384.727/0001-61",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"NETRIN CONSULTORIA E SERVICOS EM TECNOLOGIA DA INFORMACAO LTDA.\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA; São Leopoldo/RS. CNPJ localizado por busca e conferido no registro; o aviso de privacidade não traz CNPJ.",
+      "supports": [
+        "cnpj",
+        "legal_name",
+        "identity",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev8",
+      "url": "https://netrin.com.br/aviso-de-privacidade/",
+      "title": "Netrin - Aviso de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "exercê-los clicando aqui para acessar o Formulário de Requisição de Dados (DSAR) ou por meio do e-mail",
+      "locator": null,
+      "note": "Seção 'Direitos dos Titulares'. O link 'aqui' aponta para um formulário hospedado em forms.monday.com, linkado explicitamente pela página da Netrin. O e-mail ao final da frase aparece protegido por script antispam da página.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev9",
+      "url": "https://netrin.com.br/aviso-de-privacidade/",
+      "title": "Netrin - Aviso de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "Contato: dpo.netrin@netrin.com.br",
+      "locator": "Encarregado de Dados Pessoais (DPO)",
+      "note": "Seção 'Encarregado de Dados Pessoais (DPO)': o encarregado é terceirizado (DPO Expert) e responsável por atender solicitações de titulares. No texto renderizado o endereço aparece como '[email protected]' (proteção de e-mail do Cloudflare); o endereço foi decodificado do atributo data-cfemail do HTML da própria página, sem dedução. Nomes de pessoas omitidos.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev10",
+      "url": "https://netrin.com.br/aviso-de-privacidade/",
+      "title": "Netrin - Aviso de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "poderemos solicitar dados ou informações adicionais para a confirmação da identidade e da autenticidade do titular",
+      "locator": null,
+      "note": "Trecho de 'Direitos dos Titulares'; a solicitação por e-mail é atendida quando a empresa tiver certeza da identidade. Na mesma seção: nos casos em que a Netrin for Operador, as requisições são repassadas ao Controlador.",
+      "supports": [
+        "identity_verification"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "privacy": {
+    "policy_url": "https://netrin.com.br/aviso-de-privacidade/",
+    "policy_evidence_id": "ev6",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "form",
+        "value": "https://forms.monday.com/forms/a444af68fac66e11fe4d16742fbe1f45?r=use1",
+        "evidence_id": "ev8",
+        "purposes": [
+          "data_subject_rights"
+        ],
+        "scope": "Titulares de dados tratados pela Netrin (NETRIN CONSULTORIA E SERVIÇOS EM TI LTDA.), conforme o aviso de privacidade; o aviso diz que, quando a Netrin é Operador, o pedido é repassado ao Controlador (cliente).",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Formulário externo (monday.com) linkado pela política da Netrin. A página não declara preferência entre formulário e e-mail. Pedidos feitos na plataforma exigem login de usuário, mas o formulário não aparenta exigir."
+      },
+      {
+        "type": "email",
+        "value": "dpo.netrin@netrin.com.br",
+        "evidence_id": "ev9",
+        "purposes": [
+          "dpo_contact",
+          "data_subject_rights"
+        ],
+        "scope": "Encarregado (terceirizado) responsável por atender solicitações de titulares e da ANPD sobre dados pessoais tratados pela Netrin; abrange titulares sem conta.",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Endereço protegido por Cloudflare no HTML renderizado; ver nota da evidência ev9. A política cita também o e-mail na frase de direitos dos titulares (ev8)."
+      }
+    ],
+    "identity_verification_requirements": "A Netrin pode solicitar dados ou informações adicionais para confirmar a identidade e a autenticidade do titular (ev10).",
+    "notes": null
+  }
+}

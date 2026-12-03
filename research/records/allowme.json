@@ -1,0 +1,76 @@
+{
+  "id": "allowme",
+  "name": "AllowMe",
+  "legal_name": "ALLOWME TECNOLOGIAS LTDA.",
+  "cnpj": "24950911000148",
+  "parent_company": "Serasa Experian",
+  "aliases": [
+    "Allowme Tecnologias"
+  ],
+  "country": "BR",
+  "operates_in_brazil": null,
+  "website": null,
+  "operational_status": "merged",
+  "description": "Empresa brasileira de software antifraude (autenticação e prevenção a fraude), incorporada pela Serasa Experian. O CNPJ próprio consta como baixado por incorporação e a oferta passou a integrar o portfólio de Autenticação e Prevenção à Fraude da Serasa Experian.",
+  "products": [],
+  "categories": [
+    "fraud_prevention"
+  ],
+  "personal_data_types": [],
+  "primary_identifiers": [],
+  "data_sources": [],
+  "delivery_modes": [],
+  "classification": "excluded",
+  "rationale": "Entidade distinta deixou de existir: o comunicado da Serasa Experian cita a incorporação da AllowMe (ev1) e o registro público mostra o CNPJ baixado por incorporação em 2024-04-30 (ev2). Qualquer atividade com dados pessoais é da Serasa Experian, já catalogada em serasa-experian.",
+  "pending_checks": [],
+  "next_action": null,
+  "discovery_sources": [
+    "search_engine"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Deixar a consolidação decidir: registrar como alias/produto de serasa-experian ou manter excluída. Limitação: allowme.global (502 do proxy) e allowme.com.br (falha de certificado) não foram lidos; a conclusão de 'entidade não distinta' se apoia no registro público (CNPJ baixado por incorporação) e no comunicado da Serasa Experian, sem leitura de site, política ou termos próprios da AllowMe.",
+  "exclusion_reason": "Pessoa jurídica extinta por incorporação à Serasa Experian; não há entidade responsável distinta a catalogar. A consolidação pode registrar AllowMe como alias de serasa-experian.",
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.serasaexperian.com.br/sala-de-imprensa/institucional/serasa-experian-conclui-aquisicao-da-clearsale-e-assume-a-lideranca-em-autenticacao-e-prevencao-a-fraude/",
+      "title": "Serasa Experian conclui aquisição da ClearSale",
+      "source_type": "official_website",
+      "excerpt": "somando-se a movimentos estratégicos anteriores como a incorporação da BrScan e da AllowMe",
+      "locator": "Declaração do CEO",
+      "note": "Declaração do CEO da Serasa Experian no comunicado de imprensa sobre a ClearSale.",
+      "supports": [
+        "parent_company",
+        "operational_status",
+        "exclusion"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/24950911000148",
+      "title": "BrasilAPI - CNPJ 24.950.911/0001-48",
+      "source_type": "registry",
+      "excerpt": "\"descricao_motivo_situacao_cadastral\":\"INCORPORACAO\"",
+      "locator": null,
+      "note": "Razão social \"ALLOWME TECNOLOGIAS LTDA.\"; situação cadastral BAIXADA em 2024-04-30; UF PE. CNPJ localizado por busca e conferido no registro.",
+      "supports": [
+        "cnpj",
+        "legal_name",
+        "identity",
+        "operational_status",
+        "exclusion"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "not_found",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Entidade extinta por incorporação; sem site, política ou canal próprios verificados. allowme.global e allowme.com.br não puderam ser acessados pelo ambiente de pesquisa (erro de proxy/TLS), então a existência de site próprio ativo não foi confirmada nem descartada por leitura direta. Pedidos de titulares devem ser tratados pelo canal da Serasa Experian (ver serasa-experian)."
+  }
+}
