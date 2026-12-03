@@ -1,0 +1,78 @@
+{
+  "id": "marketdata",
+  "name": "Marketdata",
+  "legal_name": null,
+  "cnpj": null,
+  "parent_company": "WPP (grupo, via VML Enterprise Solutions)",
+  "aliases": [
+    "Marketdata Match",
+    "Marketdata&Match"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.marketdata.com.br/",
+  "operational_status": "active",
+  "description": "Consultoria brasileira de CRM, dados e martech (Marketdata Match, fundada em 2000) que atua para empresas clientes em estratégia de relacionamento, gestão de dados de clientes (first-party), automação de marketing, analytics e comunicação orientada por dados. Segundo o texto institucional do grupo, estrutura e unifica os dados dos próprios clientes, não vende listas ou bases de terceiros.",
+  "products": [],
+  "categories": [
+    "other"
+  ],
+  "personal_data_types": [],
+  "primary_identifiers": [],
+  "data_sources": [
+    "client_contributed"
+  ],
+  "delivery_modes": [
+    "integrations"
+  ],
+  "classification": "excluded",
+  "rationale": "Prestadora de serviços de CRM e martech que trabalha sobre dados de clientes (first-party) de seus contratantes, conforme descrição institucional (ev1). Não há, nas fontes lidas, oferta de listas, consultas ou segmentos de pessoas físicas obtidos de fontes externas e entregues a terceiros.",
+  "exclusion_reason": "Processa a base de dados dos próprios clientes (gestão de first-party data, martech e analytics), sem oferta de dados de terceiros sobre pessoas físicas, segundo a descrição institucional do grupo (ev1). Reavaliar se o site da empresa, que não pôde ser lido, mostrar produto de listas ou enriquecimento com dados externos.",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "not_found",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "O site marketdata.com.br é um aplicativo renderizado por JavaScript (texto vazio ao acesso automatizado, com script do Incapsula); não foi contornado. A política de privacidade e o canal de titulares não puderam ser lidos. Por não haver tratamento de dados como controladora de dados de terceiros comprovado, a busca de canal não foi aprofundada."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.vml.com/news/behind-the-brand-marketdata",
+      "title": "VML, Behind the Brand: Marketdata&Match",
+      "source_type": "press",
+      "excerpt": "We structure, unify, and manage first-party data, ensuring the necessary quality and governance for a unique and actionable customer view.",
+      "locator": "Pilar 'Customer Data Management'",
+      "note": "Texto do grupo VML (WPP) de 24/11/2025: a Marketdata&Match reúne consultoria, análise, gestão de dados e martech, com mais de 600 profissionais, fundada em 2000, e é parceira da Salesforce. Não é página da empresa; é fonte secundária do grupo.",
+      "supports": [
+        "exclusion",
+        "brazil_operations",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.marketdata.com.br/",
+      "title": "Marketdata Match (site)",
+      "source_type": "official_website",
+      "excerpt": "A Marketdata Match é uma das mais completas empresas de marketing de relacionamento do mercado latino-americano.",
+      "locator": "Meta description da página inicial",
+      "note": "Trecho do HTML estático (meta description); o corpo da página exige JavaScript e não foi lido. O fetch_text.py não extrai este trecho por ser metadado.",
+      "supports": [
+        "identity",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Descoberta pela lista de associados da ABEMD (logo 'Marketdata Match'). O CNPJ não foi confirmado em documento da empresa: um site agregador associa o domínio à razão social 'Marketdata Solutions Brasil Ltda', informação não usada. Limitação: o site é SPA com proteção anti-bot e não foi lido; a exclusão se apoia na descrição institucional do grupo."
+}

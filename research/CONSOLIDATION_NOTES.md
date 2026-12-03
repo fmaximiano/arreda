@@ -17,3 +17,7 @@
 - eyeota (probable): sem prova de atuação no Brasil (só depoimento YouGov); parent Dun & Bradstreet. Canais globais.
 - datafour e unit4-intouch: mesma entidade (Unitfour Tecnologia da Informação Ltda., CNPJ 07583629000150); DataFour é produto. Fundir em um registro (id unitfour ou manter unit4-intouch) na etapa 4. "Unit4" é só domínio; não confundir com a fornecedora de ERP Unit4.
 - pgmais (unverified): site com erro 520 da Cloudflare; revisitar. risk-money (probable): site é só login.
+- think-data (confirmed provisório): parceira de Serasa, Claro, Vivo e TIM segundo o site; canal é formulário que exige CPF, RG/CNH e selfie (requires_identity_verification). Mailing da empresa é B2B.
+- infortexto (probable): CNPJ inapto desde 2018; sem oferta atual; só atividade passada documentada em ação do MPDFT. operational_status unknown. Candidata a inactive/excluded se nada surgir.
+- marketdata (excluded): consultoria CRM/martech do grupo WPP/VML; site SPA com Incapsula; reabrir se alguém ler no navegador.
+- help-data (probable): única fonte é reportagem antiga; sem site nem CNPJ.

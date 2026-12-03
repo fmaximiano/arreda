@@ -1,0 +1,160 @@
+{
+  "id": "infortexto",
+  "name": "Infortexto (Lembrete Digital)",
+  "legal_name": "Infortexto Ltda",
+  "cnpj": "64336662000110",
+  "parent_company": null,
+  "aliases": [
+    "Lembrete Digital",
+    "Loja Infortexto"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": null,
+  "operational_status": "unknown",
+  "description": "Empresa de Belo Horizonte (MG) que, até pelo menos setembro de 2020, vendia por loja virtual (domínio lojainfortexto.com.br, marca 'Lembrete Digital') listas segmentadas de e-mail, SMS, mala direta e telemarketing, inclusive por profissão e por bairro de cidades como São Paulo. Segundo a petição do Ministério Público do Distrito Federal e Territórios, as listas continham nomes, e-mails, endereços postais e contatos para SMS de pessoas naturais. A oferta atual não foi comprovada: o domínio não responde nas consultas feitas em 2026.",
+  "products": [
+    {
+      "name": "Listas segmentadas de e-mail, SMS, mala direta e telemarketing",
+      "description": "Loja virtual de listas de contatos por localidade, bairro e profissão (inclusive profissionais liberais e de saúde), para e-mail marketing, SMS, mala direta postal e telemarketing, conforme a petição do MPDFT e capturas do Internet Archive (2018 a 2020).",
+      "evidence_ids": [
+        "ev1",
+        "ev2",
+        "ev4"
+      ]
+    }
+  ],
+  "categories": [
+    "mailing_lists"
+  ],
+  "personal_data_types": [
+    "name",
+    "email",
+    "address",
+    "phone",
+    "occupation"
+  ],
+  "primary_identifiers": [],
+  "data_sources": [
+    "not_disclosed"
+  ],
+  "delivery_modes": [
+    "list_rental",
+    "batch_file"
+  ],
+  "classification": "probable",
+  "rationale": null,
+  "pending_checks": [
+    "Comprovar oferta atual: o domínio lojainfortexto.com.br não resolveu em 2026-12-03 e a última captura do Internet Archive é de 2020-09-22; procurar novo site ou marca da empresa.",
+    "Origem dos dados (external_sources) não declarada em fonte primária da empresa: a petição do MPDFT não a informa.",
+    "Entrega a terceiros comprovada apenas pela petição do MPDFT e por capturas arquivadas, não por página atual da empresa.",
+    "Canal de privacidade não localizado: sem site ativo, não há política ou canal publicado."
+  ],
+  "next_action": "Procurar site ou marca atual (busca por razão social e CNPJ, Registro.br, andamento processual no TJDFT); se não houver oferta atual, reclassificar como excluded com fonte.",
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "not_found",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Nenhum site da empresa estava acessível (lojainfortexto.com.br e lembretedigital.com.br não resolveram em 2026-12-03). Capturas arquivadas de 2020 mostram apenas a loja, sem política de privacidade lida. O e-mail e o telefone da ré na petição estão mascarados ou são de contato comercial e não foram usados."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.mpdft.mp.br/portal/pdf/Ac%CC%A7a%CC%83o_Civil_Pu%CC%81blico_-_Infortexto_-_MPDFT_-_XXXXXX.pdf",
+      "title": "MPDFT, Ação Civil Pública contra Infortexto Ltda (PDF)",
+      "source_type": "government",
+      "excerpt": "identificou a comercialização maciça de dados pessoais de brasileiros através do site intitulado “lembrete digital”, com o domínio lojainfortexto.com.br",
+      "locator": "Petição inicial, p. 2",
+      "note": "Texto extraído com pdftotext. A petição afirma que o site vendia dados de 500.000 pessoas naturais da cidade de São Paulo (nomes, e-mails, endereços postais, contatos para SMS), segmentados por profissão. É alegação do autor da ação.",
+      "supports": [
+        "brazil_operations",
+        "natural_persons",
+        "third_party_delivery",
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.mpdft.mp.br/portal/pdf/Ac%CC%A7a%CC%83o_Civil_Pu%CC%81blico_-_Infortexto_-_MPDFT_-_XXXXXX.pdf",
+      "title": "MPDFT, Ação Civil Pública contra Infortexto Ltda (PDF)",
+      "source_type": "government",
+      "excerpt": "o mencionado site comercializa dados pessoais de 500.000 (quinhentas mil) pessoas naturais da cidade de São Paulo 3, consistentes em nomes; e-mails, endereços postais ou contatos para SMS",
+      "locator": "Petição inicial, p. 2",
+      "note": "Texto extraído com pdftotext; o '3' é a chamada de nota de rodapé.",
+      "supports": [
+        "natural_persons",
+        "personal_data_types",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.mpdft.mp.br/portal/pdf/Ac%CC%A7a%CC%83o_Civil_Pu%CC%81blico_-_Infortexto_-_MPDFT_-_XXXXXX.pdf",
+      "title": "MPDFT, Ação Civil Pública contra Infortexto Ltda (PDF)",
+      "source_type": "government",
+      "excerpt": "Em desfavor da Infortexto LTDA1, Sociedade Empresária Limitada, CNPJ n. 64.336.662/0001-10",
+      "locator": "Petição inicial, p. 1",
+      "note": "Texto extraído com pdftotext. A petição afirma que a titularidade do domínio e do CNPJ foi conferida no Whois e na Receita Federal.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://web.archive.org/web/20200922141010/http://lojainfortexto.com.br/",
+      "title": "Internet Archive, captura de lojainfortexto.com.br em 22/09/2020",
+      "source_type": "third_party_catalog",
+      "excerpt": "Listas para Email Marketing",
+      "locator": "Menu da loja",
+      "note": "Captura arquivada: o menu lista 'Listas para Email Marketing', 'Listas para SMS Marketing', 'Listas para Mala Direta Postal', 'Listas para Telemarketing' e 'Listas por Cidades'. É a última captura disponível (108 capturas de 2007 a 2020). Fonte secundária de arquivo.",
+      "supports": [
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://teletime.com.br/23/09/2020/juiz-encerra-primeiro-processo-com-base-na-lgpd-sem-julgar-merito/",
+      "title": "TELETIME, Juiz encerra primeiro processo com base na LGPD sem julgar mérito",
+      "source_type": "press",
+      "excerpt": "o domínio lojainfortexto.com.br saiu do ar e está \"em manutenção\"",
+      "locator": null,
+      "note": "A reportagem (23/09/2020) diz que o juiz extinguiu a ação sem resolução de mérito por falta de interesse processual, por o site estar em manutenção. Não houve julgamento de mérito.",
+      "supports": [
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/64336662000110",
+      "title": "BrasilAPI, consulta CNPJ 64.336.662/0001-10",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"INFORTEXTO LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral INAPTA desde 2018-09-25 (omissão de declarações); Belo Horizonte/MG; CNAE principal 'Suporte técnico, manutenção e outros serviços em tecnologia da informação'.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "research_press"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Fato com fonte: em 2020 o MPDFT ajuizou ação civil pública, apontada como a primeira com fundamento na LGPD, contra a empresa (ev1), pedindo o congelamento do domínio; o processo foi extinto sem resolução de mérito porque o site estava em manutenção (ev5). A ação foi proposta antes da vigência plena da LGPD (18/09/2020) e não houve decisão sobre a licitude da oferta. A situação cadastral INAPTA já existia desde 2018 (ev6). Em 2026-12-03 os domínios lojainfortexto.com.br e lembretedigital.com.br não resolveram e a página inicial do domínio não foi acessível; não se sabe se a empresa opera sob outra marca."
+}
