@@ -1,0 +1,53 @@
+{
+  "id": "shiftdata",
+  "name": "ShiftData",
+  "legal_name": null,
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": ["Shift Data", "ShiftData Tecnologia", "EVO", "EVO+", "Hummer", "URUS"],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.shiftdata.com.br/",
+  "operational_status": "active",
+  "description": "Plataforma de São Paulo (SP) que vende a empresas consultas de CPF e CNPJ, análise de crédito, consultas jurídicas e veiculares, prospecção e integração via API. O EVO reúne em uma consulta dados cadastrais, vínculos, participações empresariais e perfis de pessoas físicas e empresas, com resumo por inteligência artificial; o EVO+ localiza pessoas e empresas a partir de nome, telefone, e-mail ou endereço, sem o documento. As consultas cadastrais usam a base QUOD e uma base de parceiros (HOT). A empresa também oferece segmentação de públicos de pessoas físicas e jurídicas para prospecção (URUS) e enriquecimento e higienização de bases em lote (Hummer).",
+  "products": [
+    {"name": "EVO", "description": "Consulta unificada de CPF e CNPJ com dados cadastrais, situação do documento, vínculos, participações empresariais e perfis, com resumo por IA.", "evidence_ids": ["ev1"]},
+    {"name": "EVO+ (Localizador Avançado)", "description": "Busca de pessoas físicas e jurídicas por nome, telefone, e-mail, endereço ou CEP, com filtros de localização.", "evidence_ids": ["ev2"]},
+    {"name": "Consultas Cadastrais (bases HOT e QUOD)", "description": "Consultas de dados cadastrais por CPF e CNPJ nas bases QUOD e de parceiros.", "evidence_ids": ["ev3"]},
+    {"name": "URUS e Look a Like", "description": "Segmentação de pessoas físicas e jurídicas por filtros geográficos e de perfil para prospecção.", "evidence_ids": ["ev4"]},
+    {"name": "Hummer", "description": "Enriquecimento e higienização de bases cadastrais em lote.", "evidence_ids": ["ev5"]}
+  ],
+  "categories": ["people_search", "data_enrichment", "credit_intelligence", "lead_generation", "background_check"],
+  "personal_data_types": ["name", "cpf", "phone", "email", "address", "family_relations", "corporate_roles", "lawsuits", "vehicles", "credit_score"],
+  "primary_identifiers": ["cpf", "name", "phone", "email", "address"],
+  "data_sources": ["commercial_partners", "public_records"],
+  "delivery_modes": ["web_platform", "api", "batch_file"],
+  "classification": "probable",
+  "rationale": "Oferta comprovada em fontes primárias da própria empresa: localização de pessoas físicas por nome, telefone, e-mail e endereço (ev2), consultas cadastrais com dados de parceiros e da QUOD (ev3, ev6) e segmentação de pessoas físicas (ev4), vendidas a empresas pela plataforma e por API (ev1). Falta identificar a pessoa jurídica responsável: o site não publica razão social nem CNPJ.",
+  "pending_checks": [
+    "identity: o site não publica razão social nem CNPJ; não foi localizado registro público vinculando a marca ShiftData a uma pessoa jurídica (busca na web devolveu apenas empresas homônimas sem vínculo demonstrado).",
+    "Canal de privacidade: a página LGPD não indica e-mail, formulário ou encarregado; só remete ao formulário comercial de cadastro."
+  ],
+  "next_action": "Procurar razão social e CNPJ em termos de uso do portal (portal.shiftdata.com.br, renderizado por JavaScript), notas fiscais/contratos públicos ou registro de marca no INPI, e conferir na BrasilAPI.",
+  "privacy": {
+    "policy_url": "https://www.shiftdata.com.br/lgpd",
+    "policy_evidence_id": "ev7",
+    "contact_status": "not_found",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "O 'Aviso de Privacidade' em /lgpd é genérico, não identifica controlador nem encarregado e não publica canal para titulares; os botões 'Fale com nossa Equipe' e 'Solicitar Informações' levam ao formulário comercial de cadastro (/cadastro). O e-mail contato@shiftdata.com.br aparece como contato geral e não foi registrado como canal de privacidade. O aviso afirma que a empresa 'não comercializa dados pessoais'."
+  },
+  "evidence": [
+    {"id": "ev1", "url": "https://www.shiftdata.com.br", "title": "ShiftData, página inicial", "source_type": "official_website", "excerpt": "O EVO da ShiftData reúne informações cadastrais e categorias de dados sobre pessoas físicas e empresas em uma experiência de consulta unificada.", "locator": "Seção 'EVO | Consulta unificada com IA'", "note": "A página cita '150+ Fontes de Dados Público e Parceiros', '2k+ Clientes Atendidos', 'APIs e opções de processamento de bases' e sede em 'São Paulo - SP, Brasil'; o EVO mostra 'vínculos, participações empresariais e perfis'.", "supports": ["brazil_operations", "natural_persons", "third_party_delivery", "products", "delivery_modes", "personal_data_types"], "accessed_at": "2026-12-03"},
+    {"id": "ev2", "url": "https://www.shiftdata.com.br/solucoes/evo-plus", "title": "ShiftData, EVO+ Localizador Avançado", "source_type": "official_website", "excerpt": "O EVO+ da ShiftData permite pesquisar pessoas físicas e jurídicas a partir de nome, telefone, e-mail ou endereço. Refine a busca por localização e outras características disponíveis e encontre registros para continuar sua análise no EVO.", "locator": null, "note": null, "supports": ["natural_persons", "third_party_delivery", "products", "primary_identifiers", "categories"], "accessed_at": "2026-12-03"},
+    {"id": "ev3", "url": "https://www.shiftdata.com.br/solucoes/consultas-cadastrais", "title": "ShiftData, Consultas Cadastrais", "source_type": "official_website", "excerpt": "Conheça as pesquisas por CPF e CNPJ, as opções de bases HOT e QUOD e as consultas específicas de documentos, de acordo com a disponibilidade de cada serviço.", "locator": null, "note": null, "supports": ["products", "external_sources", "data_sources"], "accessed_at": "2026-12-03"},
+    {"id": "ev4", "url": "https://www.shiftdata.com.br/solucoes/prospeccao-clientes", "title": "ShiftData, Prospecção de Clientes", "source_type": "official_website", "excerpt": "Escolha entre pessoas físicas e jurídicas e combine filtros para delimitar o público que deseja prospectar.", "locator": "Seção 'URUS · Segmentação de públicos'", "note": null, "supports": ["products", "categories", "natural_persons"], "accessed_at": "2026-12-03"},
+    {"id": "ev5", "url": "https://www.shiftdata.com.br/solucoes/hummer", "title": "ShiftData, Hummer", "source_type": "official_website", "excerpt": "Com o Hummer da ShiftData, sua empresa pode processar registros em lote, validar informações e complementar dados disponíveis.", "locator": null, "note": null, "supports": ["products", "delivery_modes", "categories"], "accessed_at": "2026-12-03"},
+    {"id": "ev6", "url": "https://www.shiftdata.com.br/precos", "title": "ShiftData, Preços", "source_type": "official_website", "excerpt": "Retorna Apenas Dados Cadastrais de Parceiros", "locator": "Item 'Cadastral HOT'", "note": "O item 'Cadastral QUOD' 'Retorna Apenas Dados Cadastrais da QUOD'.", "supports": ["external_sources", "data_sources", "third_party_delivery"], "accessed_at": "2026-12-03"},
+    {"id": "ev7", "url": "https://www.shiftdata.com.br/lgpd", "title": "ShiftData, Aviso de Privacidade (LGPD)", "source_type": "privacy_policy", "excerpt": "Garantimos o exercício dos direitos previstos na LGPD, como acesso, correção, anonimização, portabilidade, eliminação e revogação do consentimento.", "locator": "Seção 'Direitos do Titular'", "note": "A página não indica canal específico, controlador nem encarregado.", "supports": ["privacy_policy"], "accessed_at": "2026-12-03"}
+  ],
+  "discovery_sources": ["market"],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "As consultas cadastrais revendem dados da QUOD (registro próprio no catálogo, se houver) e de parceiros não identificados ('HOT'). Os tipos de dado vínculos, participações, processos e veículos vêm das descrições do EVO e das consultas jurídicas e veiculares na página inicial."
+}

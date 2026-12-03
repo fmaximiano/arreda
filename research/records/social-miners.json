@@ -1,0 +1,42 @@
+{
+  "id": "social-miners",
+  "name": "Social Miner",
+  "legal_name": "Social Miner Internet Ltda.",
+  "cnpj": "20151978000161",
+  "parent_company": "Locaweb",
+  "aliases": ["Social Miners", "SocialMiner"],
+  "country": "BR",
+  "operates_in_brazil": null,
+  "website": null,
+  "operational_status": "merged",
+  "description": "Startup brasileira fundada em 2014 que oferecia plataforma SaaS a e-commerces e varejistas para interagir em tempo real com os visitantes das lojas (mensagens comportamentais, web push, cadastro e automação de campanhas). Foi adquirida pela Locaweb em 2020 para integração com a All iN, empresa de marketing digital do grupo. A pessoa jurídica Social Miner Internet Ltda. foi baixada por incorporação em 29/10/2021, e o domínio socialminer.com redireciona para o site da All iN. Pelas fontes localizadas, o produto tratava dados de visitantes das lojas dos próprios clientes.",
+  "products": [
+    {"name": "Plataforma Social Miner (descontinuada como marca própria)", "description": "SaaS de automação de marketing e personalização para e-commerces: mensagens comportamentais e web pushes a visitantes da loja do cliente, conversão de visitantes em cadastros e campanhas ao longo da jornada de compra.", "evidence_ids": ["ev2"]}
+  ],
+  "categories": ["advertising"],
+  "personal_data_types": ["online_behavior", "cookie_id", "email"],
+  "primary_identifiers": ["cookie_id", "email"],
+  "data_sources": ["client_contributed"],
+  "delivery_modes": ["web_platform"],
+  "classification": "excluded",
+  "rationale": "A entidade foi baixada por incorporação em 2021 (ev1) e a marca deixou de operar de forma independente após a compra pela Locaweb e a integração com a All iN (ev2). O produto documentado era uma ferramenta de automação de marketing aplicada aos visitantes dos e-commerces dos próprios clientes (ev2), sem fonte que demonstre venda ou fornecimento de dados ou segmentos de pessoas a terceiros.",
+  "exclusion_reason": "Oferta encerrada como entidade e marca próprias (Social Miner Internet Ltda. baixada por incorporação em 2021; domínio redirecionado para a All iN, do grupo Locaweb); além disso, o produto descrito era ferramenta de automação de marketing que trata a base de visitantes do próprio cliente, sem intermediação de dados demonstrada.",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "not_found",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "O site da Social Miner não pôde ser lido: https://www.socialminer.com e https://socialminer.com respondem com certificado TLS expirado (não contornado) e http://socialminer.com redireciona (301) para https://allin.com.br/?ref=socialminer, que também tem certificado expirado. Não há política própria acessível."
+  },
+  "evidence": [
+    {"id": "ev1", "url": "https://brasilapi.com.br/api/cnpj/v1/20151978000161", "title": "BrasilAPI, consulta de CNPJ 20.151.978/0001-61", "source_type": "registry", "excerpt": "\"razao_social\": \"SOCIAL MINER INTERNET LTDA\", \"descricao_situacao_cadastral\": \"BAIXADA\", \"data_situacao_cadastral\": \"2021-10-29\", \"descricao_motivo_situacao_cadastral\": \"INCORPORACAO\"", "locator": null, "note": "Trecho montado com campos literais do JSON. Início de atividade em 2014-04-28, São Paulo; CNAE 'Desenvolvimento e licenciamento de programas de computador customizáveis'. O vínculo marca-CNPJ aparece também na política de privacidade da Lett Digital, que cita 'Social Miner (Social Miner Internet LTDA – CNPJ 20.151.978/0001-61)' como parceira.", "supports": ["identity", "legal_name", "cnpj", "operational_status", "exclusion"], "accessed_at": "2026-12-03"},
+    {"id": "ev2", "url": "https://tiinside.com.br/23/09/2020/locaweb-anuncia-a-compra-da-social-miner/", "title": "Locaweb anuncia a compra da Social Miner (TI Inside, 2020)", "source_type": "press", "excerpt": "A plataforma permite interações em tempo real com os visitantes dos e-commerces, através de mensagens comportamentais, web pushes personalizados e outros canais inteligentes, sempre alinhado à estratégia definida pelo cliente.", "locator": null, "note": "A matéria também diz que, com a integração das soluções da Social Miner e da All iN (adquirida pela Locaweb em 2013), seria oferecida uma suíte para e-commerces e varejistas.", "supports": ["products", "parent_company", "exclusion"], "accessed_at": "2026-12-03"}
+  ],
+  "discovery_sources": ["research_press"],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "A pista veio de estudo da Coding Rights (via Teletime, 2020) que trata a Social Miner como empresa de marketing de dados pessoais; não foi lido o estudo original. Se a consolidação quiser seguir a oferta herdada, a pista é a All iN (Locaweb), plataforma de automação de marketing, que não foi investigada aqui."
+}
