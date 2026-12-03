@@ -89,6 +89,8 @@ Para cada critério há ao menos uma evidência cujo `supports` o declara:
 
 ## Privacidade (`privacy`)
 
+**Distinção importante:** o modelo atual registra a existência documentada de canais, mas não uma decisão de que eles estão **aptos ao envio de determinado requerimento**. Um canal publicado pode atender apenas os próprios usuários de um serviço, enquanto pessoas consultadas por terceiros necessitam contatar o controlador efetivo. Na dúvida material sobre a abrangência, o status apropriado é `pending`. A proposta de avaliação operacional é descrita em [`REVIEW_QUEUE.md`](REVIEW_QUEUE.md) e **não está implementada no schema ou no validador**.
+
 | Campo | Tipo | Regra |
 |---|---|---|
 | `policy_url` | URL ou `null` | Política de privacidade aplicável ao Brasil. |
