@@ -1,0 +1,203 @@
+{
+  "id": "guep",
+  "name": "GUEP",
+  "legal_name": "GUEP SOLUCOES CORPORATIVAS S/A",
+  "cnpj": "19011529000139",
+  "parent_company": null,
+  "aliases": [
+    "GUÉP",
+    "Guep Technology",
+    "Kavuka"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://guep.com.br",
+  "operational_status": "active",
+  "description": "Empresa brasileira de tecnologia com sede em Santo André (SP). Pelo produto Guep Background Check, clientes empresariais enviam CPFs e CNPJs (em lote ou por API/SDK integrada a sistemas de recrutamento) e recebem dossiês com processos judiciais, antecedentes criminais, validação cadastral, restrições financeiras, listas restritivas, vínculos societários e mídia adversa, com score de risco, para avaliar candidatos, terceiros e fornecedores.",
+  "products": [
+    {
+      "name": "Guep Background Check (BGC)",
+      "description": "Dossiê de background check de pessoas e empresas, montado a partir de mais de 450 fontes públicas e bases legalmente permitidas, com score de risco e trilha de auditoria, entregue ao cliente por planilha, API ou SDK.",
+      "evidence_ids": [
+        "ev1",
+        "ev2",
+        "ev3"
+      ]
+    },
+    {
+      "name": "Kavuka (RH, background check e contratação)",
+      "description": "Linha de soluções de RH da GUEP para KYE, verificação de antecedentes e análise de risco de pessoas.",
+      "evidence_ids": [
+        "ev5"
+      ]
+    }
+  ],
+  "categories": [
+    "background_check",
+    "fraud_prevention"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "lawsuits",
+    "debts",
+    "sanctions_lists",
+    "corporate_roles",
+    "social_media",
+    "other"
+  ],
+  "primary_identifiers": [
+    "cpf"
+  ],
+  "data_sources": [
+    "public_records",
+    "open_government_data",
+    "public_web",
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "api",
+    "sdk",
+    "batch_file",
+    "web_platform",
+    "reports"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade e CNPJ por política e BrasilAPI (ev4, ev6); atuação no Brasil pela sede em Santo André e política com LGPD (ev4); produto de background check sobre pessoas por CPF (ev1, ev2), com consulta a mais de 450 fontes públicas (ev3) e entrega do dossiê ao cliente, inclusive para triagem de candidatos (ev2, ev7).",
+  "pending_checks": [
+    "Canal do titular consultado: a política da GUEP declara aplicar-se apenas aos sites da empresa e o canal do DPO não é apresentado como destinado a candidatos pesquisados pelos clientes; confirmar se a GUEP atua como operadora."
+  ],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://guep.com.br/privacidade",
+    "policy_evidence_id": "ev8",
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "A política (atualização de junho de 2026) lista um e-mail de encarregado (DPO) e direitos LGPD, mas diz que 'estas regras de privacidade aplicam-se apenas aos sites administrados pela GUÉP' e trata de clientes, parceiros e visitantes; não menciona candidatos ou pessoas consultadas no background check. Por dúvida sobre destinatário e abrangência, o canal não foi registrado como oficial. Não há canal específico do candidato verificado."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://guep.com.br/en/solucoes/background-check",
+      "title": "Guep Background Check",
+      "source_type": "official_website",
+      "excerpt": "Guep Background Check is the structured investigation of people and companies: lawsuits, criminal records, registry validation, financial restrictions, sanctions, ownership ties and adverse media",
+      "locator": null,
+      "note": "Página em inglês do site brasileiro; a versão em português está no mesmo domínio.",
+      "supports": [
+        "products",
+        "natural_persons",
+        "personal_data_types",
+        "categories",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://guep.com.br/en/solucoes/background-check",
+      "title": "Guep Background Check",
+      "source_type": "official_website",
+      "excerpt": "Upload CPFs and CNPJs in batch by spreadsheet or connect your ATS and systems via API/SDK",
+      "locator": "How it works, 01 Upload",
+      "note": null,
+      "supports": [
+        "third_party_delivery",
+        "primary_identifiers",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://guep.com.br/en/solucoes/background-check",
+      "title": "Guep Background Check",
+      "source_type": "official_website",
+      "excerpt": "The engine scans over 450 public sources — courts across the country, criminal records, the federal registry, restrictive lists and adverse media.",
+      "locator": "How it works, 02 Scan",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://guep.com.br/privacidade",
+      "title": "Política de Privacidade, LGPD e Cookies da GUÉP",
+      "source_type": "privacy_policy",
+      "excerpt": "GUÉP Soluções Corporativas S/A — Av. Andrade Neves, nº 268, Santo André/SP, CEP 09175-360",
+      "locator": "Encarregado de Proteção de Dados (DPO)",
+      "note": "A política cita a GUÉP SOLUÇÕES CORPORATIVAS S/A como controladora dos sites e a LGPD.",
+      "supports": [
+        "identity",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://guep.com.br/en/solucoes/background-check",
+      "title": "Guep Background Check",
+      "source_type": "official_website",
+      "excerpt": "Candidate screening and admission with a single standard across teams and documented proportionality",
+      "locator": "Segments, HR & Recruiting",
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "third_party_delivery",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/19011529000139",
+      "title": "BrasilAPI - CNPJ 19011529000139",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"GUEP SOLUCOES CORPORATIVAS S/A\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA, município Santo André/SP, nome fantasia GUEP TECHNOLOGY.",
+      "supports": [
+        "identity"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://guep.com.br/solucoes/lgpd",
+      "title": "LGPD Guep",
+      "source_type": "official_website",
+      "excerpt": "titulares atendidos no prazo com identidade verificada",
+      "locator": null,
+      "note": "Página de produto de adequação à LGPD (consultoria para clientes); não é canal de pedido de titulares.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev8",
+      "url": "https://guep.com.br/privacidade",
+      "title": "Política de Privacidade da GUÉP",
+      "source_type": "privacy_policy",
+      "excerpt": "estas regras de privacidade aplicam-se apenas aos sites administrados pela GUÉP",
+      "locator": null,
+      "note": "Escopo declarado da política.",
+      "supports": [
+        "privacy_policy",
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market",
+    "search_engine"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "'other' em personal_data_types: antecedentes criminais e mídia adversa citados na oferta. A GUEP também oferece soluções de transporte (pesquisa e cadastro de motoristas, score de risco do condutor), não lidas em detalhe. Não se verificou se a GUEP fornece dados próprios; a página fala em fontes públicas e bases legalmente permitidas."
+}

@@ -1,0 +1,241 @@
+{
+  "parent_company": null,
+  "aliases": [],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "operational_status": "active",
+  "pending_checks": [],
+  "next_action": null,
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "A política (versão 1.6, vigente a partir de 10/11/2026) trata sobretudo de usuários e assinantes; a origem dos dados de decisores e o canal do titular estão na página LGPD. Termos de uso em /termos-e-condicoes-de-uso. A política afirma legítimo interesse (art. 7º, IX) para prospecção B2B.",
+  "id": "ramper",
+  "name": "Ramper",
+  "legal_name": "RAMPER DESENVOLVIMENTO DE SOFTWARE LTDA",
+  "cnpj": "29138927000174",
+  "website": "https://www.ramper.com.br/",
+  "description": "Plataforma de prospecção B2B (Ramper GTM) que oferece a clientes uma base de empresas e decisores do Brasil, com descoberta de e-mail corporativo, WhatsApp e LinkedIn de cada decisor, e ferramentas de cadência e CRM.",
+  "products": [
+    {
+      "name": "Base de decisores B2B",
+      "description": "Base de empresas e decisores filtrável por segmento, porte, região, cargo e CNAE.",
+      "evidence_ids": [
+        "ev2"
+      ]
+    },
+    {
+      "name": "Descoberta de e-mail/telefone",
+      "description": "Revela, sob demanda e por contato pago, e-mail corporativo, WhatsApp e LinkedIn de decisores, individualmente ou em massa.",
+      "evidence_ids": [
+        "ev3",
+        "ev6"
+      ]
+    }
+  ],
+  "categories": [
+    "lead_generation",
+    "data_enrichment"
+  ],
+  "personal_data_types": [
+    "name",
+    "corporate_roles",
+    "occupation",
+    "professional_contact",
+    "email",
+    "phone",
+    "social_media"
+  ],
+  "primary_identifiers": [
+    "name",
+    "email"
+  ],
+  "data_sources": [
+    "public_web",
+    "commercial_partners",
+    "social_media",
+    "client_contributed"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "integrations",
+    "other"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade e CNPJ pela política (ev1) e pelo registro (ev9). Pessoas físicas: decisores com cargo, e-mail corporativo, WhatsApp e LinkedIn (ev2, ev3, ev4). Fontes externas: parceiros de enriquecimento que reúnem informações profissionais de fontes públicas e inferência de e-mails a partir da base própria (ev5, ev6). Entrega a terceiros: o contato do decisor é revelado ao cliente assinante (ev3).",
+  "privacy": {
+    "policy_url": "https://www.ramper.com.br/politica-de-privacidade",
+    "policy_evidence_id": "ev1",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "privacidade@ramper.com.br",
+        "evidence_id": "ev7",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact",
+          "general_privacy"
+        ],
+        "scope": "Titulares em geral, inclusive prospects que não são clientes; a página LGPD é dirigida a clientes e a titulares de dados.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "A página identifica o encarregado como consultoria externa; nomes de pessoas não registrados."
+      },
+      {
+        "type": "form",
+        "value": "https://docs.google.com/forms/d/1nm_-kyg7D8pVsVrjf2YEO3Gc6Rq03QkMd33KhzXvlx8/viewform?edit_requested=true",
+        "evidence_id": "ev8",
+        "purposes": [
+          "data_subject_rights"
+        ],
+        "scope": "Formulário de requisição de direitos do titular, linkado pela página LGPD da Ramper; não exige conta.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Formulário hospedado em Google Forms, linkado explicitamente pela página da empresa."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": "A página LGPD informa que o descadastro pelo link nos e-mails bloqueia o contato automaticamente, mas pedidos por outros canais só bloqueiam quando o cliente Ramper faz o procedimento manualmente na plataforma; a Ramper se declara controladora, ao lado do cliente."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.ramper.com.br/politica-de-privacidade",
+      "title": "Política de Privacidade da Ramper",
+      "source_type": "privacy_policy",
+      "excerpt": "RAMPER DESENVOLVIMENTO DE SOFTWARE LTDA, com sede em São Paulo, Estado de São Paulo, na Rua Voluntários da Pátria, 2.468, 10º Andar, Santana, inscrita no CNPJ/ME sob o nº 29.138.927/0001-74",
+      "locator": "Controladora",
+      "note": null,
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "brazil_operations",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.ramper.com.br/plataforma",
+      "title": "Ramper GTM, plataforma",
+      "source_type": "official_website",
+      "excerpt": "Milhões de empresas e decisores do Brasil, em uma base validada e enriquecida. Filtre por segmento, porte, região, cargo, CNAE, data de fundação e capital social.",
+      "locator": "Big Data, Base de decisores B2B",
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "products",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.ramper.com.br/plataforma",
+      "title": "Ramper GTM, plataforma",
+      "source_type": "official_website",
+      "excerpt": "E-mail corporativo, WhatsApp e LinkedIn de cada decisor, descobertos quando você pede. Você paga só pelo contato que a plataforma revela.",
+      "locator": "Big Data, Descoberta de e-mail e telefone",
+      "note": "A página exibe telefones de exemplo mascarados; não registrados.",
+      "supports": [
+        "natural_persons",
+        "third_party_delivery",
+        "personal_data_types",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.ramper.com.br/lei-geral-de-protecao-de-dados",
+      "title": "LGPD e proteção de dados, Ramper",
+      "source_type": "privacy_policy",
+      "excerpt": "Coletamos apenas dados triviais como, por exemplo, nome, empresa na qual trabalha, cargo que ocupa e e-mail corporativo.",
+      "locator": "FAQ, Sou cliente Ramper",
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "personal_data_types",
+        "primary_identifiers"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.ramper.com.br/politica-de-privacidade",
+      "title": "Política de Privacidade da Ramper",
+      "source_type": "privacy_policy",
+      "excerpt": "(ii) de parceiros de enriquecimento que reúnem informações profissionais a partir de fontes públicas e contribuições de usuários;",
+      "locator": "Origem dos dados",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.ramper.com.br/lei-geral-de-protecao-de-dados",
+      "title": "LGPD e proteção de dados, Ramper",
+      "source_type": "privacy_policy",
+      "excerpt": "a Ramper faz uma análise dos possíveis endereços de e-mail, baseados em combinações já existentes em sua base de dados.",
+      "locator": "FAQ, Como a Ramper consegue o e-mail",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "third_party_delivery",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.ramper.com.br/lei-geral-de-protecao-de-dados",
+      "title": "LGPD e proteção de dados, Ramper",
+      "source_type": "privacy_policy",
+      "excerpt": "Você pode nos enviar as suas solicitações através do e-mail: privacidade@ramper.com.br.",
+      "locator": "Direitos do titular",
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev8",
+      "url": "https://www.ramper.com.br/lei-geral-de-protecao-de-dados",
+      "title": "LGPD e proteção de dados, Ramper",
+      "source_type": "privacy_policy",
+      "excerpt": "Formulário de Requisição de Direitos do Titular de Dados Pessoais",
+      "locator": "Direitos do titular",
+      "note": "O link 'Requisição LGPD Ramper' da página aponta para o formulário Google Forms registrado no canal.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev9",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/29138927000174",
+      "title": "BrasilAPI, consulta de CNPJ 29.138.927/0001-74",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"RAMPER DESENVOLVIMENTO DE SOFTWARE LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA, município São Paulo.",
+      "supports": [
+        "cnpj",
+        "legal_name",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market",
+    "reference_project"
+  ]
+}
