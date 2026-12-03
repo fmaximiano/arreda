@@ -1,0 +1,182 @@
+{
+  "id": "sherlocker",
+  "name": "Sherlocker",
+  "legal_name": "SHERLOCKER LTDA",
+  "cnpj": "59913706000197",
+  "parent_company": null,
+  "aliases": [],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.sherlocker.com.br",
+  "operational_status": "active",
+  "description": "Plataforma brasileira de investigação por assinatura. O assinante informa CPF, CNPJ, telefone ou e-mail e a plataforma cruza mais de 50 bases (Receita, juntas comerciais, tribunais e redes sociais), exibe em grafo os vínculos societários e familiares e gera dossiês e relatórios para execução, compliance, crédito e due diligence, além de monitoramento de alterações.",
+  "products": [
+    {
+      "name": "Plataforma de investigação Sherlocker",
+      "description": "Busca por CPF, CNPJ, telefone ou e-mail, com grafo de conexões, rastreio de ativos, dossiês e relatórios gerados com IA e monitoramento de alterações, entregues ao assinante na plataforma web.",
+      "evidence_ids": [
+        "ev2",
+        "ev3",
+        "ev4",
+        "ev5"
+      ]
+    }
+  ],
+  "categories": [
+    "background_check",
+    "people_search",
+    "data_aggregation"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "birth_date",
+    "phone",
+    "email",
+    "corporate_roles",
+    "family_relations",
+    "assets",
+    "lawsuits",
+    "social_media",
+    "other"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "phone",
+    "email",
+    "name"
+  ],
+  "data_sources": [
+    "public_records",
+    "public_web",
+    "social_media",
+    "open_government_data"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "reports"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade e CNPJ pelo rodapé do site e BrasilAPI (ev1, ev7); atuação no Brasil pelas fontes e usos brasileiros (ev2, ev4); busca por CPF de pessoas físicas, com vínculos familiares (ev2, ev3); mais de 50 bases externas (ev2, ev4); dossiês e relatórios entregues a assinantes (ev5).",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://www.sherlocker.com.br/politica-de-privacidade",
+    "policy_evidence_id": "ev6",
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": "A política diz que o atendimento de direitos pode vir acompanhado de pedido de informações adicionais para confirmar a identidade e a autenticidade do titular.",
+    "notes": "A política (30/09/2025) trata dos dados coletados por contato, assinatura, conta, login e chat do site e lista direitos LGPD e um e-mail de encarregado para 'fazer uma solicitação', mas não menciona as pessoas pesquisadas na plataforma. Por dúvida sobre abrangência para o titular consultado, o canal não foi registrado como oficial. Não há canal específico para pessoas investigadas."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.sherlocker.com.br/",
+      "title": "Sherlocker - página inicial",
+      "source_type": "official_website",
+      "excerpt": "© 2026 Sherlocker Ltda · CNPJ 59.913.706/0001-97",
+      "locator": "Rodapé",
+      "note": null,
+      "supports": [
+        "identity"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.sherlocker.com.br/",
+      "title": "Sherlocker - página inicial",
+      "source_type": "official_website",
+      "excerpt": "Insira CPF, CNPJ, telefone ou e-mail. Em segundos, cruzamos +50 bases de dados que você levaria dias para consultar manualmente.",
+      "locator": "Do CPF à prova em 3 cliques",
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "external_sources",
+        "primary_identifiers",
+        "brazil_operations",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.sherlocker.com.br/",
+      "title": "Sherlocker - página inicial",
+      "source_type": "official_website",
+      "excerpt": "Visualize em um grafo interativo todos os vínculos ocultos: sócios laranjas, holdings, empresas inativas e conexões familiares.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "personal_data_types",
+        "products",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.sherlocker.com.br/",
+      "title": "Sherlocker - página inicial",
+      "source_type": "official_website",
+      "excerpt": "Receita, Juntas, tribunais e redes sociais — cruzados automaticamente em segundos.",
+      "locator": "+50 Fontes de Dados",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.sherlocker.com.br/",
+      "title": "Sherlocker - página inicial",
+      "source_type": "official_website",
+      "excerpt": "Gere dossiês com IA. Prontos para IDPJ, due diligence ou análises de risco.",
+      "locator": null,
+      "note": "Oferta por assinatura a advogados, investigadores, analistas de crédito e compliance; plano Starter com relatórios prontos para petição.",
+      "supports": [
+        "third_party_delivery",
+        "delivery_modes",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.sherlocker.com.br/politica-de-privacidade",
+      "title": "Política de Privacidade - Sherlocker",
+      "source_type": "privacy_policy",
+      "excerpt": "Para fazer perguntas sobre as nossas práticas de privacidade ou para fazer uma solicitação, entre em contato:",
+      "locator": "7. Contato",
+      "note": "O e-mail do encarregado aparece na linha seguinte; não registrado como canal por incerteza de abrangência.",
+      "supports": [
+        "privacy_policy",
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/59913706000197",
+      "title": "BrasilAPI - CNPJ 59913706000197",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"SHERLOCKER LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA, São Paulo/SP.",
+      "supports": [
+        "identity"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market",
+    "search_engine"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "'other' em personal_data_types: patrimônio (assets), veículos e participações, e perfil de redes sociais citados na oferta; 'rastreio de ativos' e uso por advogados de execução e investigadores indicam uso para localizar devedores (também debt_collection), não classificado nessa categoria por falta de texto oficial explícito sobre cobrança. Indício, sem fonte específica de ilicitude. O site cita 'API' no rodapé, não lida."
+}

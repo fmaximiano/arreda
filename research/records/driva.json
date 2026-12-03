@@ -1,0 +1,200 @@
+{
+  "parent_company": null,
+  "aliases": [
+    "Driva Mind"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "operational_status": "active",
+  "pending_checks": [],
+  "next_action": null,
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "www.driva.com.br redireciona para driva.io. A FAQ da página LGPD está colapsada no texto extraído (respostas sobre venda de dados a terceiros e base legal dos e-mails não lidas). Os comparativos de concorrentes (ex.: Ramper vs Driva) não foram usados como fonte.",
+  "id": "driva",
+  "name": "Driva",
+  "legal_name": "DRIVA TECNOLOGIA LTDA",
+  "cnpj": "35965725000107",
+  "website": "https://driva.io/",
+  "description": "Plataforma de inteligência de mercado e prospecção B2B com base de empresas e decisores do Brasil (quadro societário, e-mail corporativo público, telefone comercial e LinkedIn público), enriquecimento de contatos, exportação ao CRM e agente de IA (Mind).",
+  "products": [
+    {
+      "name": "Inteligência de Mercado / Geração de Leads",
+      "description": "Base de 27 milhões de empresas e decisores, com enriquecimento de e-mail, telefone e LinkedIn e listas exportáveis.",
+      "evidence_ids": [
+        "ev2",
+        "ev3",
+        "ev5"
+      ]
+    },
+    {
+      "name": "Mind (agente de GTM)",
+      "description": "Agente de IA que encontra decisores, enriquece contatos e monta cadências de LinkedIn, e-mail e WhatsApp.",
+      "evidence_ids": [
+        "ev3"
+      ]
+    }
+  ],
+  "categories": [
+    "lead_generation",
+    "data_enrichment",
+    "market_intelligence"
+  ],
+  "personal_data_types": [
+    "name",
+    "corporate_roles",
+    "professional_contact",
+    "email",
+    "phone",
+    "social_media"
+  ],
+  "primary_identifiers": [
+    "name"
+  ],
+  "data_sources": [
+    "public_records",
+    "public_web",
+    "social_media"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "integrations",
+    "batch_file",
+    "other"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade e CNPJ pela política (ev1) e registro (ev9). Pessoas físicas: base de 'empresas e decisores' com quadro societário, e-mail corporativo, telefone comercial e LinkedIn (ev2, ev3, ev4). Fontes: dados públicos e tornados públicos, inclusive LinkedIn público (ev4). Entrega a terceiros: clientes enriquecem e exportam os contatos, e a página os orienta sobre os dados que exportam (ev3, ev5).",
+  "privacy": {
+    "policy_url": "https://driva.io/politica-de-privacidade",
+    "policy_evidence_id": "ev1",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "other",
+        "value": "E-mail do encarregado de dados e de pedidos de exclusão, publicado em https://driva.io/lgpd (aparece mascarado no texto extraído, protegido por script)",
+        "evidence_id": "ev6",
+        "purposes": [
+          "data_subject_rights",
+          "deletion",
+          "dpo_contact"
+        ],
+        "scope": "Qualquer pessoa física titular de dados mantidos na base; atendimento declarado em até 15 dias; não exige ser cliente.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "O endereço de e-mail não consta literalmente no texto extraído (mascarado como '[email protected]'), por isso o tipo 'other'; confirmar em página renderizada. A página indica um encarregado nomeado, não registrado aqui."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": "A seção 'Solicitar Exclusão' fala em remoção da base para titulares; a política (seção 14) repete o contato do DPO."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://driva.io/politica-de-privacidade",
+      "title": "Política de Privacidade da Driva",
+      "source_type": "privacy_policy",
+      "excerpt": "Driva Tecnologia LTDA (CNPJ 35.965.725/0001-07)",
+      "locator": "14. Contato e DPO",
+      "note": "Endereço em Curitiba/PR.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "brazil_operations",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://driva.io/",
+      "title": "Driva, inteligência de mercado B2B",
+      "source_type": "official_website",
+      "excerpt": "Dados exclusivos de 27 milhões de empresas e decisores do Brasil.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://driva.io/",
+      "title": "Driva, inteligência de mercado B2B",
+      "source_type": "official_website",
+      "excerpt": "O Mind é enriquecido com 14 bilhões de dados de 27 milhões de empresas. Ele te ajuda mapear e chegar no seu mercado, gerar leads qualificados, encontrar os decisores certos e montar cadências de engajamento do zero em uma única conversa.",
+      "locator": "Mind",
+      "note": "Demonstração na página mostra enriquecimento de e-mail, telefone e LinkedIn de decisores e exportação ao CRM.",
+      "supports": [
+        "natural_persons",
+        "third_party_delivery",
+        "products",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://driva.io/lgpd",
+      "title": "Compromisso com a LGPD, Driva",
+      "source_type": "privacy_policy",
+      "excerpt": "Todos os dados disponibilizados na Driva são coletados de fontes legítimas, com base legal documentada.",
+      "locator": "Bases Legais para Tratamento",
+      "note": "A tabela lista como dados públicos: CNPJ e dados cadastrais, quadro societário, e-mail corporativo público, telefone comercial público e 'Informações de LinkedIn público' (dados tornados públicos).",
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://driva.io/lgpd",
+      "title": "Compromisso com a LGPD, Driva",
+      "source_type": "privacy_policy",
+      "excerpt": "Armazenamento seguro — Proteja os dados que exportar",
+      "locator": "Use os Dados com Responsabilidade",
+      "note": "Orientação ao cliente; no mesmo bloco: 'Finalidade legítima — Use os dados apenas para prospecção comercial B2B'.",
+      "supports": [
+        "third_party_delivery",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://driva.io/lgpd",
+      "title": "Compromisso com a LGPD, Driva",
+      "source_type": "privacy_policy",
+      "excerpt": "Se você é um titular de dados e deseja que suas informações pessoais sejam removidas da nossa base, pode solicitar a qualquer momento.",
+      "locator": "Solicitar Exclusão",
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/35965725000107",
+      "title": "BrasilAPI, consulta de CNPJ 35.965.725/0001-07",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"DRIVA TECNOLOGIA LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA.",
+      "supports": [
+        "cnpj",
+        "legal_name",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ]
+}
