@@ -1,0 +1,189 @@
+{
+  "id": "ged-leads",
+  "name": "Ged Leads",
+  "legal_name": null,
+  "cnpj": "12267059000120",
+  "parent_company": null,
+  "aliases": [
+    "GED LEADS Marketing Digital",
+    "GEDLeads"
+  ],
+  "website": "https://gedleads.com.br/",
+  "description": "Empresa de Limeira (SP) que vende listagens segmentadas em Excel de pessoas físicas (nome, endereço, celular validado por operadoras e e-mails, segmentáveis por renda, localidade, idade, profissão e hobby) e de empresas (CNPJ, sócios, telefone, e-mail), em pacotes de 1 mil a 30 mil registros com preço tabelado, além de ferramenta de envio de e-mail e WhatsApp marketing.",
+  "products": [
+    {
+      "name": "Listagens Físicas Brasil (B2C)",
+      "description": "Planilhas de pessoas físicas com nome, endereço, celular, e-mails e segmentação por renda, idade, profissão, hobby e localidade.",
+      "evidence_ids": [
+        "ev2",
+        "ev3"
+      ]
+    },
+    {
+      "name": "Listagens Jurídicas Brasil (B2B)",
+      "description": "Planilhas de empresas, com dados cadastrais, telefone, e-mail e nomes dos sócios.",
+      "evidence_ids": [
+        "ev4"
+      ]
+    }
+  ],
+  "categories": [
+    "mailing_lists",
+    "lead_generation",
+    "consumer_profiling"
+  ],
+  "personal_data_types": [
+    "name",
+    "address",
+    "phone",
+    "email",
+    "income",
+    "age",
+    "occupation",
+    "interests",
+    "corporate_roles"
+  ],
+  "primary_identifiers": [
+    "other"
+  ],
+  "data_sources": [
+    "public_records",
+    "open_government_data",
+    "public_web",
+    "social_media"
+  ],
+  "delivery_modes": [
+    "batch_file",
+    "list_rental"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade: CNPJ nos termos de uso (ev1), com situação ativa em registro público (ev7). Brasil: oferta para todo o Brasil (ev2). Pessoas físicas: listagens B2C com nome, endereço, celular e e-mails (ev3). Fontes externas: Receita Federal e Sintegra para empresas (ev5) e sites, Facebook e Google Maps (ev6). Entrega a terceiros: venda por pacotes (ev3, ev6).",
+  "pending_checks": [],
+  "privacy": {
+    "policy_url": "https://gedleads.com.br/site/termos/",
+    "policy_evidence_id": "ev1",
+    "contact_status": "not_found",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Os termos e a política (mesma página) tratam de condições de venda e não trazem canal para pedidos de titulares. O site publica apenas e-mail e WhatsApp de atendimento comercial, que não foram registrados como canal de privacidade."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://gedleads.com.br/site/termos/",
+      "title": "Ged Leads, Termos e Política de Privacidade",
+      "source_type": "terms_of_use",
+      "excerpt": "CNPJ 12.267.059/0001-20",
+      "locator": "Abertura",
+      "note": "Os termos se identificam como 'GED LEADS Marketing Digital'.",
+      "supports": [
+        "identity",
+        "cnpj",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://gedleads.com.br/site/",
+      "title": "Ged Leads, página inicial",
+      "source_type": "official_website",
+      "excerpt": "LISTAGENS ATIVAS FÍSICAS E JURÍDICAS DE TODO BRASIL",
+      "locator": "Título",
+      "note": null,
+      "supports": [
+        "brazil_operations",
+        "third_party_delivery",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://gedleads.com.br/site/",
+      "title": "Ged Leads, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Listagens Físicas Brasil (B2C) Transforme sua estratégia de comunicação com nossas Listagens de Pessoas Físicas em Excel com nome, endereço, telefone e e-mail 100% validados!",
+      "locator": "Seção B2C",
+      "note": "A página lista segmentação por renda, localidade, idade, profissão e hobby e pacotes de R$ 200 (1 mil) a R$ 1.200 (30 mil).",
+      "supports": [
+        "natural_persons",
+        "personal_data_types",
+        "third_party_delivery",
+        "products",
+        "categories",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://gedleads.com.br/site/",
+      "title": "Ged Leads, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Listagens Jurídicas Brasil (B2B) Transforme suas estratégias com nossas Listagens Jurídicas em Excel com telefones 100% validados e personalizadas para o seu negócio!",
+      "locator": "Seção B2B",
+      "note": "Os campos incluem 'Nomes dos Sócios'.",
+      "supports": [
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://gedleads.com.br/site/",
+      "title": "Ged Leads, página inicial (FAQ)",
+      "source_type": "official_website",
+      "excerpt": "Os dados são atualizados diariamente com informações fornecidas pela Receita Federal e pelos Sintegra Estaduais.",
+      "locator": "FAQ, 'origem das listagens'",
+      "note": "A resposta trata das listagens de empresas e sócios.",
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://gedleads.com.br/site/termos/",
+      "title": "Ged Leads, Termos e Política de Privacidade",
+      "source_type": "terms_of_use",
+      "excerpt": "Todos Os Dados São Conseguidos Através De Sites, Pesquisas, Cadastros, Facebook, Google Maps entre outros locais que a pessoa ou a empresa deixam os contatos (endereço, email, telefone) abertos a pesquisa pública",
+      "locator": "Cláusula 1",
+      "note": "A cláusula 2 diz que a empresa cede os dados 'exclusivamente para uso nas campanhas publicitárias da contratante'; a cláusula 5 proíbe revenda pelo cliente.",
+      "supports": [
+        "external_sources",
+        "third_party_delivery",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/12267059000120",
+      "title": "BrasilAPI, consulta CNPJ 12267059000120",
+      "source_type": "registry",
+      "excerpt": "\"descricao_situacao_cadastral\":\"ATIVA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA; CNAE 'Edição de cadastros, listas e de outros produtos gráficos'; Limeira/SP; início de atividade em 2010. É empresário individual: a razão social é o nome da pessoa física, que não foi transcrita.",
+      "supports": [
+        "identity",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market",
+    "search_engine"
+  ],
+  "notes": "Mailing B2C e B2B. Empresário individual (razão social é nome de pessoa, omitido aqui). A página diz seguir a LGPD e que os dados são 'não sensíveis e de origem pública' e dispensam autorização, tese jurídica da própria empresa. Indício, não fato: coleta em redes sociais e mapas para revenda como lista pode não corresponder à finalidade original dos dados; esta nota não conclui sobre licitude. Os termos mencionam e-mail de atendimento comercial e não de titulares.",
+  "country": "BR",
+  "operates_in_brazil": true,
+  "operational_status": "active",
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "next_action": null
+}

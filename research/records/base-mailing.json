@@ -1,0 +1,186 @@
+{
+  "id": "base-mailing",
+  "name": "Base Mailing",
+  "legal_name": null,
+  "cnpj": "40016561000101",
+  "parent_company": null,
+  "aliases": [
+    "Base Mailing - Marketing Direto"
+  ],
+  "website": "https://basemailing.com.br/",
+  "description": "Empresa de São Paulo (SP) que vende listas de mailing e de contatos segmentadas para marketing direto, WhatsApp, SMS e telemarketing, de pessoas físicas (faixa etária, classe social presumida por bairro, funcionários públicos, profissionais liberais, empresários e região) e de pessoas jurídicas (CNAE, porte, região), com cobertura nacional e orçamento por WhatsApp. Declara formar a base a partir de fontes públicas na internet e de robôs de coleta (crawlers).",
+  "products": [
+    {
+      "name": "Listas de mailing e de contatos segmentadas (pessoa física e jurídica)",
+      "description": "Listas para mala direta, telemarketing, SMS e WhatsApp, segmentadas por atributos de pessoas físicas e de empresas, cotadas pelo WhatsApp.",
+      "evidence_ids": [
+        "ev2",
+        "ev3"
+      ]
+    }
+  ],
+  "categories": [
+    "mailing_lists",
+    "lead_generation"
+  ],
+  "personal_data_types": [
+    "name",
+    "phone",
+    "email",
+    "address",
+    "age",
+    "demographics",
+    "occupation"
+  ],
+  "primary_identifiers": [
+    "other"
+  ],
+  "data_sources": [
+    "public_web"
+  ],
+  "delivery_modes": [
+    "batch_file",
+    "list_rental"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade: CNPJ e marca no rodapé do site (ev1), com situação cadastral ativa em registro público (ev6). Brasil: sede em São Paulo e oferta para todo o Brasil (ev2). Pessoas físicas: segmentação por faixa etária, classe social presumida, profissão e região (ev3). Fontes externas: origem declarada em fontes públicas da internet e crawlers (ev4). Entrega a terceiros: venda de listas a clientes (ev2, ev5).",
+  "pending_checks": [],
+  "privacy": {
+    "policy_url": "https://basemailing.com.br/",
+    "policy_evidence_id": "ev7",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "form",
+        "value": "https://basemailing.com.br/",
+        "evidence_id": "ev7",
+        "purposes": [
+          "data_subject_rights",
+          "deletion"
+        ],
+        "scope": "Pedido de exclusão de informações do formulário ou do banco de dados da Base Mailing, feito pelo formulário de contato do site; não distingue titulares sem relação com a empresa.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Instrução na seção 'Segurança das informações' da página inicial; formulário de contato ao fim da mesma página. Nada foi preenchido ou enviado."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": "Não há política de privacidade em página própria: a seção 'Segurança das informações' da página inicial funciona como política."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://basemailing.com.br/",
+      "title": "Base Mailing, página inicial (rodapé)",
+      "source_type": "official_website",
+      "excerpt": "©2009 - 2026 - Base Mailing - Marketing Direto - contato@basemailing.com.br - CNPJ: 40.016.561/0001-01",
+      "locator": "Rodapé",
+      "note": null,
+      "supports": [
+        "identity",
+        "cnpj"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://basemailing.com.br/",
+      "title": "Base Mailing, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Segmentamos Listas de Mailing de Empresas e Contatos para Campanhas de Marketing Direto Online para todo o Brasil, Orçamentos pelo Whatsapp. com fontes e dados Anônimos e Públicos.",
+      "locator": "Apresentação",
+      "note": "A página afirma sede em São Paulo Capital e mais de 15 anos de atuação.",
+      "supports": [
+        "brazil_operations",
+        "third_party_delivery",
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://basemailing.com.br/",
+      "title": "Base Mailing, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Pessoa Física Faixa Etária; Faixa Classe Social Presumido por Bairros Funcionários Públicos; Profissionais Liberais Empresários Região (Estado, Cidade, Bairro).",
+      "locator": "'Fazemos a Segmentação da Lista de Mailing da seguinte Maneira'",
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "personal_data_types",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://basemailing.com.br/",
+      "title": "Base Mailing, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Origem da base: Fortes Públicas em sites da Internet; Robôs (Crawlers)",
+      "locator": "'Origem da base'",
+      "note": "'Fortes' é erro de digitação do site, provavelmente por 'Fontes'. A mesma página diz 'Não comercializamos dados confidenciais de terceiros'.",
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://basemailing.com.br/",
+      "title": "Base Mailing, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Comprar Lista de Contatos Whatsapp por Cidades Listas 100% Ativas, Validadas e Segmentadas de Clientes ou Empresas, por Cidade, Bairro ou Região de todo o Brasil.",
+      "locator": "Título",
+      "note": "A página não detalha o formato de entrega; 'batch_file' e 'list_rental' foram marcados pela natureza de lista adquirida pelo cliente.",
+      "supports": [
+        "third_party_delivery",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/40016561000101",
+      "title": "BrasilAPI, consulta CNPJ 40016561000101",
+      "source_type": "registry",
+      "excerpt": "\"descricao_situacao_cadastral\":\"ATIVA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA; CNAE 'Promoção de vendas'; São Paulo/SP; início de atividade em 2020. É empresário individual: a razão social é o nome da pessoa física, que não foi transcrita.",
+      "supports": [
+        "identity",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://basemailing.com.br/",
+      "title": "Base Mailing, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Para excluir ou deletar as informações cedidas no formulário ou em nosso banco de dados, solicite através do formulário de contato abaixo.",
+      "locator": "'Segurança das informações'",
+      "note": null,
+      "supports": [
+        "privacy_policy",
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market",
+    "search_engine"
+  ],
+  "notes": "Mailing B2C e B2B: a oferta inclui pessoas físicas e jurídicas. A empresa é empresário individual (razão social é o nome do titular, omitido aqui). A página cita o código de ética da ABEMD e diz usar apenas 'dados de forte domínio público'; não informa base legal nem canal específico para titulares. Indício, não fato: a origem por crawlers de sites públicos não equivale a consentimento do titular para a venda; esta nota não conclui sobre licitude.",
+  "country": "BR",
+  "operates_in_brazil": true,
+  "operational_status": "active",
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "next_action": null
+}

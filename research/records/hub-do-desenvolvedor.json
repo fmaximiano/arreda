@@ -1,0 +1,141 @@
+{
+  "country": "BR",
+  "operates_in_brazil": true,
+  "parent_company": null,
+  "operational_status": "active",
+  "next_action": "Procurar política de privacidade e identificação do CNPJ em páginas internas (login, planos, documentação) e registrar origem dos dados de PF.",
+  "pending_checks": [
+    "Razão social e CNPJ não aparecem no site nem nos termos; confirmar em documento da empresa ou registro público.",
+    "Origem declarada dos telefones, endereços e nome da mãe (a página diz apenas 'direto na Receita'; os termos falam em 'dados empresariais públicos').",
+    "Política de privacidade e canal para titulares não localizados (os termos a mencionam, sem link; URLs candidatas retornaram 404)."
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "legal_name": null,
+  "cnpj": null,
+  "aliases": [],
+  "products": [
+    {
+      "name": "WebService de Dados por CPF",
+      "description": "Dados cadastrais de pessoa física por CPF via API REST (JSON/XML).",
+      "evidence_ids": [
+        "ev1",
+        "ev2",
+        "ev3"
+      ]
+    }
+  ],
+  "categories": [
+    "data_enrichment",
+    "debt_collection"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "birth_date",
+    "phone",
+    "address",
+    "mother_name"
+  ],
+  "primary_identifiers": [
+    "cpf"
+  ],
+  "data_sources": [
+    "not_disclosed"
+  ],
+  "delivery_modes": [
+    "api"
+  ],
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.hubdodesenvolvedor.com.br/detalhes/cadastral-cpf/",
+      "title": "Hub do Desenvolvedor, WebService de Dados por CPF",
+      "source_type": "official_website",
+      "excerpt": "Com o WebService de Dados Cadastrais você obterá Nome Completo, Data de Nascimento, Telefones e Endereços, Nome da Mãe e muito mais!",
+      "locator": null,
+      "note": "A página também diz 'Direto na Receita' e que a API usa a base cadastral completa.",
+      "supports": [
+        "products",
+        "natural_persons",
+        "third_party_delivery",
+        "personal_data_types",
+        "primary_identifiers",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.hubdodesenvolvedor.com.br/detalhes/cadastral-cpf/",
+      "title": "Hub do Desenvolvedor, WebService de Dados por CPF",
+      "source_type": "official_website",
+      "excerpt": "No setor de cobrança, o enriquecimento de dados é uma ferramenta valiosa para localizar devedores.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "third_party_delivery",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.hubdodesenvolvedor.com.br/",
+      "title": "Hub do Desenvolvedor, página inicial",
+      "source_type": "official_website",
+      "excerpt": "A integração é feita via API REST, com retorno em JSON ou XML.",
+      "locator": null,
+      "note": "Planos com créditos mensais para consultas de CNPJ e CPF.",
+      "supports": [
+        "delivery_modes",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.hubdodesenvolvedor.com.br/termos-de-utilizacao/",
+      "title": "Hub do Desenvolvedor, Termos de Utilização",
+      "source_type": "terms_of_use",
+      "excerpt": "Estes termos regulam o uso de nosso serviço de subscrição que permite aos subscritores consultar dados empresariais públicos de forma automatizada.",
+      "locator": null,
+      "note": "Os termos descrevem o serviço como dados empresariais públicos e não identificam a pessoa jurídica.",
+      "supports": [
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.hubdodesenvolvedor.com.br/",
+      "title": "Hub do Desenvolvedor, rodapé",
+      "source_type": "official_website",
+      "excerpt": "Belo Horizonte BR",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "notes": "Identidade jurídica não confirmada; nenhum CNPJ foi atribuído por inferência. Teste gratuito e consulta de demonstração existem no site, não foram usados.",
+  "id": "hub-do-desenvolvedor",
+  "name": "Hub do Desenvolvedor",
+  "website": "https://www.hubdodesenvolvedor.com.br",
+  "description": "Biblioteca de APIs de Belo Horizonte (MG) vendida por assinatura com créditos mensais. O WebService de Dados por CPF é anunciado como retornando nome completo, data de nascimento, telefones, endereços e nome da mãe, e a página cita uso por empresas de cobrança para localizar devedores. A mesma assinatura inclui consultas de CNPJ, CEP e rastreio.",
+  "classification": "probable",
+  "rationale": "Oferta demonstrada: a página do produto anuncia dados de PF por CPF (nome, nascimento, telefones, endereços, nome da mãe) a empresas, por API paga (ev1, ev2, ev3), com operação em Belo Horizonte (ev5). Faltam identidade jurídica e fonte primária da origem dos dados de telefone e endereço.",
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Termos citam uma Política de Privacidade, mas o site não a linka; /privacidade/ e /politica-de-privacidade/ deram 404. O rodapé traz telefone/WhatsApp e e-mail comercial (protegido), não canal de titular."
+  },
+  "discovery_sources": [
+    "market"
+  ]
+}

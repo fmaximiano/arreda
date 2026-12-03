@@ -1,0 +1,167 @@
+{
+  "id": "midia-mundial",
+  "name": "Mídia Mundial",
+  "legal_name": "MIDIA DIIGITAL SOLUCOES PARA MARKETING E T.I LTDA",
+  "cnpj": "58169718000196",
+  "parent_company": null,
+  "aliases": [
+    "Midia Mundial"
+  ],
+  "website": "https://www.midiamundial.com.br/",
+  "description": "Empresa de São Paulo (SP) que vende, sob demanda, mailing list e leads segmentados em Excel de pessoas físicas (telefone fixo ou celular, e-mail pessoal, faixa etária, gênero, renda estimada, profissão, escolaridade, região, operadora, assinante de TV, servidores públicos) e de pessoas jurídicas, com filtro de números com WhatsApp. Declara usar apenas informações públicas disponíveis na internet.",
+  "products": [
+    {
+      "name": "Mailing list segmentado (pessoas físicas e jurídicas)",
+      "description": "Listas em Excel sob orçamento por WhatsApp, com filtros por renda estimada, faixa etária, profissão, escolaridade, região, operadora e outros.",
+      "evidence_ids": [
+        "ev2",
+        "ev3"
+      ]
+    }
+  ],
+  "categories": [
+    "mailing_lists",
+    "lead_generation",
+    "consumer_profiling"
+  ],
+  "personal_data_types": [
+    "name",
+    "phone",
+    "email",
+    "age",
+    "gender",
+    "income",
+    "occupation",
+    "education",
+    "address",
+    "demographics"
+  ],
+  "primary_identifiers": [
+    "other"
+  ],
+  "data_sources": [
+    "public_web"
+  ],
+  "delivery_modes": [
+    "batch_file",
+    "list_rental"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade: CNPJ no rodapé (ev1) e razão social em registro público (ev6). Brasil: listas para qualquer lugar do Brasil (ev2). Pessoas físicas: filtros por renda estimada, idade, profissão e e-mail pessoal (ev3). Fontes externas: informações públicas da internet (ev4). Entrega a terceiros: fornecimento de mailing sob demanda a clientes (ev5).",
+  "pending_checks": [
+    "Confirmar se há canal para pedidos de titulares (a política só trata dados do formulário do site e do opt-out da newsletter)."
+  ],
+  "privacy": {
+    "policy_url": "https://www.midiamundial.com.br/privacy-policy/",
+    "policy_evidence_id": "ev4",
+    "contact_status": "not_found",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "A política (ev4) trata de dados do formulário do site e de opt-out de newsletter; não traz canal para titulares incluídos nas listas. O e-mail de contato comercial do rodapé não foi registrado como canal de privacidade."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.midiamundial.com.br/mailing-list/",
+      "title": "Mídia Mundial, Mailing List (rodapé)",
+      "source_type": "official_website",
+      "excerpt": "Mídia Mundial CNPJ: 58.169.718/0001-96",
+      "locator": "Rodapé",
+      "note": null,
+      "supports": [
+        "identity",
+        "cnpj"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.midiamundial.com.br/mailing-list/",
+      "title": "Mídia Mundial, Mailing List",
+      "source_type": "official_website",
+      "excerpt": "Receba seu mailing list de qualquer público-alvo de sua escolha em uma lista no Excel. Temos pessoas físicas, pessoas jurídicas, sócios de empresas, profissionais autônomos como médicos, engenheiros",
+      "locator": "Texto de abertura",
+      "note": "A mesma página diz 'Tudo isso em qualquer lugar do Brasil'.",
+      "supports": [
+        "brazil_operations",
+        "natural_persons",
+        "third_party_delivery",
+        "products",
+        "categories",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.midiamundial.com.br/mailing-list/",
+      "title": "Mídia Mundial, Mailing List",
+      "source_type": "official_website",
+      "excerpt": "Pessoa Física Fixo ou Celular E-mail (Pessoal) Faixa Etária (Maiores de Idade) Gênero Renda Estimada Profissão ou Cargo Grau de Escolaridade Região / Faixa de CEP",
+      "locator": "'Filtros disponíveis'",
+      "note": "Filtros adicionais: operadora de telefonia, assinante de TV, servidores públicos, marca de veículos (SP).",
+      "supports": [
+        "natural_persons",
+        "personal_data_types",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.midiamundial.com.br/privacy-policy/",
+      "title": "Mídia Mundial, Política de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "A Mídia Mundial utiliza em suas bases de dados somente informações públicas que estão disponíveis na internet. Não utilizamos dados sigilosos em hipótese alguma.",
+      "locator": "'Origem da base e método de coleta de dados'",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.midiamundial.com.br/faq/",
+      "title": "Mídia Mundial, FAQ",
+      "source_type": "official_website",
+      "excerpt": "Trabalhamos com o fornecimento de mailing list/leads segmentados sob demanda para todo o Brasil. Você informa os filtros, e realizamos uma pesquisa para verificar a quantidade disponível.",
+      "locator": "FAQ",
+      "note": "A mesma página diz 'Trabalhamos somente com informações opt-in' e que não possuem CPF nem score.",
+      "supports": [
+        "third_party_delivery",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/58169718000196",
+      "title": "BrasilAPI, consulta CNPJ 58.169.718/0001-96",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"MIDIA DIIGITAL SOLUCOES PARA MARKETING E T.I LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA; CNAE 'Marketing direto'; São Paulo/SP; início de atividade em 2024-11-21. O CNPJ é recente, embora o site diga atuar há mais de uma década (marca possivelmente anterior à empresa).",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market",
+    "search_engine"
+  ],
+  "notes": "Mailing B2C e B2B. A página de mailing, na primeira consulta, exibiu uma tela de verificação anti-robô e foi lida normalmente em nova tentativa, sem contorno. Indício, não fato: o site diz trabalhar 'somente com informações opt-in' e ao mesmo tempo 'somente dados públicos', sem explicar como o consentimento para cessão é obtido; esta nota não conclui sobre licitude.",
+  "country": "BR",
+  "operates_in_brazil": true,
+  "operational_status": "active",
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "next_action": null
+}

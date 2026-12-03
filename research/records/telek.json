@@ -1,0 +1,94 @@
+{
+  "id": "telek",
+  "name": "Telek",
+  "legal_name": "TELEK COMERCIO E SERVICOS LTDA",
+  "cnpj": "13332837000180",
+  "parent_company": null,
+  "aliases": [
+    "Telek Sistemas"
+  ],
+  "website": "https://www.telek.com.br/",
+  "description": "Empresa de Uberlândia (MG) que, segundo o site atual, desenvolve soluções de atendimento (chatbots, URAs, discadores e BI). A descoberta apontou uma página antiga de mailing personalizado, que hoje retorna erro 404 e não aparece no site vigente.",
+  "products": [],
+  "categories": [
+    "mailing_lists"
+  ],
+  "personal_data_types": [],
+  "primary_identifiers": [],
+  "data_sources": [
+    "not_disclosed"
+  ],
+  "delivery_modes": [],
+  "classification": "unverified",
+  "rationale": null,
+  "pending_checks": [
+    "Não há oferta de mailing no site atual; a página de mailing da descoberta retorna 404. Confirmar, por arquivo público ou contato institucional, se a oferta existiu e se ainda existe, antes de decidir entre excluir ou investigar.",
+    "Origem, alcance (pessoas físicas ou só empresas) e entrega a terceiros desconhecidos."
+  ],
+  "next_action": "Procurar versão arquivada da página de mailing e outras páginas do site; se nada indicar oferta vigente, reclassificar como excluída por oferta inexistente.",
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Busca de canal não realizada, porque não há oferta de dados comprovada."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.telek.com.br/",
+      "title": "Telek, página inicial",
+      "source_type": "official_website",
+      "excerpt": "TELEK COMERCIO E SERVICOS LTDA - CNPJ: 13.332.837/0001-80",
+      "locator": "Rodapé",
+      "note": null,
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.telek.com.br/",
+      "title": "Telek, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Com mais de 14 anos de experiência a Telek Sistemas é especializada em soluções de atendimento integradas para empresas, oferecendo desenvolvimento, suporte e implantação de soluções como chatbots inteligentes e integrados, URAs com integrações, discadores",
+      "locator": "Apresentação",
+      "note": "O texto não menciona venda de mailing ou listas de contatos.",
+      "supports": [
+        "brazil_operations",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/13332837000180",
+      "title": "BrasilAPI, consulta CNPJ 13.332.837/0001-80",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"TELEK COMERCIO E SERVICOS LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA; Uberlândia/MG; início de atividade em 2011.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market",
+    "search_engine"
+  ],
+  "notes": "A URL da descoberta (produtostelmailing.html) retornou 404 em 2026-12-03, também em nova tentativa. A consulta a arquivo público da web foi limitada por excesso de requisições (429). Não se afirma que a oferta foi encerrada: falta prova.",
+  "country": "BR",
+  "operates_in_brazil": true,
+  "operational_status": "active",
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03"
+}

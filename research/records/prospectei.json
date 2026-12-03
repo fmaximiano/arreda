@@ -7,9 +7,9 @@
   "operates_in_brazil": true,
   "operational_status": "active",
   "pending_checks": [
-    "E-mail de privacidade protegido por script anti-spam na política (aparece como '[email protected]' no texto); não consta literalmente, então o canal não foi registrado. Confirmar em navegador renderizado."
+    "Confirmar o endereço de e-mail do canal em página renderizada (aparece mascarado no texto) e se o canal atende sócios e decisores da base que não são clientes."
   ],
-  "next_action": "Confirmar o e-mail do canal de privacidade em página renderizada e registrar o canal.",
+  "next_action": "Verificar canal e abrangência em página renderizada.",
   "first_verified_at": "2026-12-03",
   "last_verified_at": "2026-12-03",
   "notes": "A FAQ afirma que dados de pessoas jurídicas não são dados pessoais sensíveis e que as informações são de domínio público; no mesmo FAQ oferece nome, cargo e contato de decisores. A razão social no registro é 'TIX LTDA' e nos termos 'Tix Soluções em Tecnologia da Informação Ltda'.",
@@ -68,10 +68,27 @@
   "privacy": {
     "policy_url": "https://prospectei.app.br/politica-de-privacidade/",
     "policy_evidence_id": "ev7",
-    "contact_status": "pending",
-    "channels": [],
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "other",
+        "value": "E-mail de privacidade publicado na seção 7 da política (mascarado por script no texto extraído)",
+        "evidence_id": "ev9",
+        "purposes": [
+          "data_subject_rights",
+          "access",
+          "correction",
+          "deletion"
+        ],
+        "scope": "Política escrita para dados de formulário do site e do app Prospectei Visita; não declara se atende sócios e decisores da base que não são clientes.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Endereço não consta literalmente no texto extraído; confirmar em página renderizada."
+      }
+    ],
     "identity_verification_requirements": null,
-    "notes": "A política (atualizada em 22/11/2026) prevê pedido de acesso, correção, exclusão e revogação de consentimento por e-mail, mas o endereço aparece mascarado no texto extraído. A política descreve apenas dados de formulário do site e do app Prospectei Visita; não menciona sócios e decisores da base, nem se atende titulares que não são clientes."
+    "notes": "A política (22/11/2026) não menciona os dados de sócios e decisores da base."
   },
   "evidence": [
     {
@@ -188,6 +205,19 @@
         "cnpj",
         "legal_name",
         "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev9",
+      "url": "https://prospectei.app.br/politica-de-privacidade/",
+      "title": "Política de Privacidade da Prospectei",
+      "source_type": "privacy_policy",
+      "excerpt": "Você pode, a qualquer momento, solicitar acesso, correção ou exclusão dos seus dados, além de revogar o consentimento, escrevendo para",
+      "locator": "7. Seus direitos",
+      "note": "O endereço de e-mail que segue aparece mascarado ('[email protected]') no texto extraído.",
+      "supports": [
+        "privacy_channel"
       ],
       "accessed_at": "2026-12-03"
     }
