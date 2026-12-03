@@ -3,8 +3,14 @@
   "operates_in_brazil": true,
   "parent_company": null,
   "operational_status": "active",
-  "next_action": null,
-  "pending_checks": [],
+  "next_action": "Revisão humana em navegador do rodapé de todas as páginas, da política nova e da origem dos dados de contato; reexaminar até 2027-03. Até lá, não disponibilizar para envio.",
+  "pending_checks": [
+    "Identidade do responsável: a página do produto Placa Dados indica Md Trabalhos e Soluções Digitais LTDA (ev7, ev8), as demais páginas indicam CONSULTA DE PLACA LTDA (ev3, ev5). Determinar qual pessoa jurídica é controladora do tratamento.",
+    "Origem dos telefones, e-mails e CPF do proprietário não declarada; a política lista apenas fontes veiculares oficiais (DETRAN/SENATRAN, FIPE). Os termos falam em APIs comerciais e parceiros não nomeados.",
+    "Funcionamento efetivo da oferta não demonstrado (sem relatório de exemplo); o blog do próprio site contradiz a oferta (ev9).",
+    "Política de privacidade atualizada em 2026-12-03, depois da leitura que gerou ev4: reler e conferir se passou a indicar encarregado, prazo e procedimento de verificação.",
+    "Reconferir ev5 na BrasilAPI (bloqueada ao acesso automatizado em 2026-12-03)."
+  ],
   "first_verified_at": "2026-12-03",
   "last_verified_at": "2026-12-03",
   "legal_name": "CONSULTA DE PLACA LTDA",
@@ -16,7 +22,9 @@
       "description": "Relatório com nome completo, CPF, endereço, telefones, e-mails do proprietário, RENAVAM e chassi.",
       "evidence_ids": [
         "ev1",
-        "ev2"
+        "ev2",
+        "ev6",
+        "ev10"
       ]
     },
     {
@@ -156,15 +164,155 @@
         "method": "raw_text_match",
         "note": "JSON bruto"
       }
+    },
+    {
+      "id": "ev6",
+      "url": "https://consultadeplaca.net/produtos/placa-dados",
+      "title": "Consulta de Placa, produto Placa Dados",
+      "source_type": "official_website",
+      "excerpt": "Celulares e fixos associados ao titular, prontos para WhatsApp e ligação.",
+      "locator": null,
+      "note": "A mesma página anuncia nome completo, CPF ou CNPJ do dono, endereços e e-mails ao preço de R$ 14,97 por consulta.",
+      "supports": [
+        "products",
+        "natural_persons",
+        "personal_data_types",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://consultadeplaca.net/produtos/placa-dados",
+      "title": "Consulta de Placa, produto Placa Dados (rodapé)",
+      "source_type": "official_website",
+      "excerpt": "Md Trabalhos e Soluções Digitais LTDA",
+      "locator": null,
+      "note": "O rodapé desta página indica como empresa responsável Md Trabalhos e Soluções Digitais LTDA, CNPJ 34.755.004/0001-00, Sala A83 do mesmo endereço; a página inicial, /produtos, termos e política indicam CONSULTA DE PLACA LTDA (ev3). Divergência confirmada por duas leituras independentes em 2026-12-03.",
+      "supports": [
+        "identity",
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://minhareceita.org/34755004000100",
+      "title": "Minha Receita, CNPJ 34.755.004/0001-00",
+      "source_type": "registry",
+      "excerpt": "MD TRABALHOS E SOLUCOES DIGITAIS LTDA",
+      "locator": null,
+      "note": "Espelho de terceiros dos dados da Receita (a BrasilAPI recusou o acesso automatizado por robots em 2026-12-03). Ativa, início em 2019, Fortaleza/CE. Sócios não registrados.",
+      "supports": [
+        "identity",
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
+    },
+    {
+      "id": "ev9",
+      "url": "https://consultadeplaca.net/blog/consultar-proprietario-veiculo-pela-placa-2026",
+      "title": "Consulta de Placa, blog sobre consulta de proprietário",
+      "source_type": "official_website",
+      "excerpt": "Em consultadeplaca.net, o usuário encontra apenas informações do automóvel.",
+      "locator": null,
+      "note": "Contraevidência: o próprio blog afirma que o site só traz dados do veículo e que oferta paga de nome ou CPF estaria fora da legalidade, o que contradiz ev1 e a página do produto.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
+    },
+    {
+      "id": "ev10",
+      "url": "https://consultadeplaca.net/assinaturas",
+      "title": "Consulta de Placa, planos",
+      "source_type": "official_website",
+      "excerpt": "relatório completo com proprietário, telefones, e-mails, endereços e dados técnicos do veículo",
+      "locator": null,
+      "note": "Planos de assinatura de R$ 19,90 a R$ 499,90.",
+      "supports": [
+        "products",
+        "personal_data_types",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
+    },
+    {
+      "id": "ev11",
+      "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2016/portaria0152016_nova3.pdf",
+      "title": "Portaria DENATRAN 15/2016",
+      "source_type": "government",
+      "excerpt": "sendo vedado qualquer tipo de intermediação.",
+      "locator": null,
+      "note": "Contexto regulatório citado em notes; vigência atual dos dispositivos não confirmada (Portaria SENATRAN 139/2025 não lida).",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
+    },
+    {
+      "id": "ev12",
+      "url": "https://www.gov.br/pt-br/servicos/emitir-o-certificado-de-registro-e-licenciamento-de-veiculo-digital-crlv-e",
+      "title": "gov.br, Emitir o CRLV-e",
+      "source_type": "government",
+      "excerpt": "Este serviço é gratuito para o cidadão.",
+      "locator": null,
+      "note": "Contexto citado em notes sobre a menção a emissão de CRLV-e nos termos.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
     }
   ],
-  "notes": "CNPJ com atividade iniciada em 2026-11-04 (CNAE de portais e provedores de conteúdo), isto é, empresa muito recente. A política cita como bases legais o art. 7º, IV, IX e X da LGPD; o enquadramento dessas bases não foi avaliado. A origem dos dados de contato do proprietário (telefone, e-mail) não é detalhada nas fontes lidas; a política lista apenas DETRAN/SENATRAN, FIPE e bases públicas para os dados veiculares.",
+  "notes": "Indícios registrados na auditoria de 2026-12-03, não constatações: (a) duas pessoas jurídicas no mesmo endereço aparecem como responsáveis; o CNPJ da CONSULTA DE PLACA LTDA tem início em 2026-11-04, posterior aos domínios consultadeplaca.net (2026-01-29) e consultadeplaca.com (2024-12-10, redireciona ao .net); (b) a política rotula como art. 7º, IV o texto do inciso III da LGPD (execução de políticas públicas pela administração) e cita o inciso X (proteção do crédito) sem relação clara com a finalidade; (c) as fontes declaradas são veiculares, enquanto a Portaria DENATRAN 15/2016 (página gov.br) veda a cessão a terceiros e qualquer intermediação de dados obtidos; vigência atual não confirmada; (d) os termos listam emissão de CRLV-e, serviço oficial prestado gratuitamente ao proprietário pelo governo; (e) métricas de uso divergem entre páginas. O llms-full.txt contém convite genérico a agentes de IA, ignorado. Nada disso foi tratado como prova de irregularidade.",
   "website": "https://consultadeplaca.net",
-  "description": "Plataforma de Fortaleza (CE) de consulta veicular por placa. Além de dados do veículo, vende relatórios pagos que, segundo a documentação do próprio serviço, trazem nome, CPF, endereço, telefones e e-mails do proprietário, e oferece API de consulta básica a sistemas de clientes.",
-  "rationale": "Identidade: razão social e CNPJ em termos e documentação (ev1, ev3) e em registro público (ev5). Brasil: sede em Fortaleza e cobertura dos 27 estados (ev1). Pessoas físicas: relatório traz nome, CPF, endereço, telefones e e-mails do proprietário (ev1). Fontes externas: fontes públicas, APIs comerciais e parceiros (ev2). Entrega a terceiros: consultas pagas a usuários (ev1, ev2).",
+  "description": "Plataforma de Fortaleza (CE) de consulta veicular por placa. Anuncia relatórios pagos que, segundo as páginas do próprio serviço, trazem nome, CPF, endereços, telefones e e-mails do proprietário, e API de consulta a sistemas de clientes. Duas pessoas jurídicas aparecem como responsáveis em páginas diferentes do site.",
+  "rationale": "Rebaixado para probable na auditoria de 2026-12-03. A oferta de dados do proprietário é anunciada em várias páginas (ev1, ev6, ev10), mas a identidade do responsável é contraditória (ev7 x ev3), a origem dos dados de contato não é declarada e o próprio site se contradiz (ev9). Classificação anterior: confirmed, com base em ev1 a ev5.",
   "id": "consulta-de-placa",
   "name": "Consulta de Placa",
-  "classification": "confirmed",
+  "classification": "probable",
   "discovery_sources": [
     "search_engine"
   ],
@@ -174,6 +322,6 @@
     "contact_status": "pending",
     "channels": [],
     "identity_verification_requirements": null,
-    "notes": "A política prevê pedido do proprietário do veículo por e-mail, mas o endereço está ofuscado no HTML (proteção contra robôs) e não pôde ser copiado literalmente; o e-mail geral de contato do documento para LLMs não é canal declarado para titulares. Obter o endereço por leitura da página renderizada."
+    "notes": "A política reconhece pedidos do proprietário do veículo consultado (não usuário), por e-mail ofuscado no HTML. Desofuscado por dois auditores, é o e-mail geral de suporte e vendas, em domínio .com distinto do site; não é canal específico de titulares. Não há encarregado, prazo nem procedimento de verificação; o formulário de contato não tem opção LGPD; o controlador é indeterminado entre duas pessoas jurídicas. Auditoria operacional de 2026-12-03: do_not_contact."
   }
 }

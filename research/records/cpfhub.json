@@ -40,7 +40,8 @@
   ],
   "data_sources": [
     "commercial_partners",
-    "public_records"
+    "public_records",
+    "client_contributed"
   ],
   "delivery_modes": [
     "api",
@@ -175,9 +176,68 @@
         "method": "raw_text_match",
         "note": "JSON bruto"
       }
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.cpfhub.io/privacidade",
+      "title": "CPFHub.io, Política v5.0, seção 11",
+      "source_type": "privacy_policy",
+      "excerpt": "Se o seu CPF foi consultado na CPFHub.io, você pode exercer esses direitos diretamente conosco.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://www.cpfhub.io/privacidade",
+      "title": "CPFHub.io, Política v5.0, seção 4.2",
+      "source_type": "privacy_policy",
+      "excerpt": "quando a consulta de um Cliente é confirmada em fonte oficial, o resultado pode atualizar a base",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
+    },
+    {
+      "id": "ev9",
+      "url": "https://www.cpfhub.io/",
+      "title": "CPFHub.io, consulta Simples",
+      "source_type": "official_website",
+      "excerpt": "Nome, gênero e nascimento na hora.",
+      "locator": null,
+      "note": "Com apenas o CPF, devolve nome, gênero e data de nascimento (enriquecimento, não mera validação).",
+      "supports": [
+        "personal_data_types",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
     }
   ],
-  "notes": "A empresa declara não operar como data broker nem vender listas (política e página de compliance); o enquadramento no catálogo decorre da oferta de consulta de dados de PF obtidos de fontes externas a clientes, não de autodeclaração. Pista inicial vinha de TabNews e apis.io. Empresa fundada em 2024 segundo a página Sobre.",
+  "notes": "A empresa declara não operar como data broker nem vender listas (política e página de compliance); o enquadramento no catálogo decorre da oferta de consulta de dados de PF obtidos de fontes externas a clientes, não de autodeclaração. Pista inicial vinha de TabNews e apis.io. Marca lançada em 2024 segundo a página Sobre; a pessoa jurídica tem início de atividade em 2009 segundo espelho de terceiros dos dados abertos da Receita (a reconfirmar na BrasilAPI). Documentos na versão 5.0, vigente desde 24/10/2026.",
   "id": "cpfhub",
   "name": "CPFHub",
   "website": "https://www.cpfhub.io",
@@ -201,11 +261,11 @@
         "requires_identity_verification": null,
         "requires_login": false,
         "preferred": false,
-        "notes": "Prazo declarado de 15 dias."
+        "notes": "Prazo declarado de 15 dias. Política omissa sobre o uso dos dados enviados em pedidos de titulares; recomenda-se enviar apenas CPF e e-mail de resposta, não enviar nascimento ou documento no primeiro contato e pedir que os dados do pedido não alimentem a base. Não há compromisso de informar quais clientes consultaram o CPF (ev7)."
       }
     ],
-    "identity_verification_requirements": null,
-    "notes": "A política (v5.0) distingue a CPFHub.io como controladora da base de validação e operadora nas consultas dos clientes."
+    "identity_verification_requirements": "Pode pedir informações que confirmem a identidade antes de responder; documentos não especificados (política v5.0, seção 11).",
+    "notes": "A política (v5.0) distingue a CPFHub.io como controladora da base de validação e operadora nas consultas dos clientes. Oposição e eliminação na base de validação são analisadas conforme legítimo interesse (art. 18, §2º). A base é realimentada por resultados de consultas de clientes confirmados em fonte oficial (ev8)."
   },
   "discovery_sources": [
     "market",

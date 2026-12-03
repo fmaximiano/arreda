@@ -115,11 +115,11 @@
         "requires_identity_verification": true,
         "requires_login": false,
         "preferred": false,
-        "notes": "Seção 'Fale Conosco sobre a LGPD' da página LGPD, para contato com o DPO e exercício de direitos. O FAQ da mesma página afirma que o titular pode conhecer, editar e pedir exclusão após validar a identidade (ev8). Nada foi preenchido ou enviado."
+        "notes": "Seção 'Fale Conosco sobre a LGPD' da página LGPD, para contato com o DPO e exercício de direitos. O FAQ da mesma página afirma que o titular pode conhecer, editar e pedir exclusão após validar a identidade (ev8). Nada foi preenchido ou enviado. Não há e-mail do encarregado publicado. O arreda não deve coletar nem repassar documento ou selfie."
       }
     ],
-    "identity_verification_requirements": "O formulário pede nome, CPF, data de nascimento, nome da mãe, e-mail, telefone validado por código SMS, foto de RG ou CNH (frente e verso), selfie e endereço (ev7).",
-    "notes": "Não há e-mail do DPO publicado nas páginas lidas. A página também lista a 'Política de Cookies e Privacidade' como seção interna da página LGPD."
+    "identity_verification_requirements": "O formulário (10 etapas) pede nome, CPF, data de nascimento, nome da mãe, e-mail confirmado, telefone validado por SMS, foto de RG ou CNH frente e verso, selfie e endereço completo, além de caixa de consentimento sem objeto declarado e CAPTCHA. Não informa retenção das imagens nem alternativa sem documento (ev7, relido em 2026-12-03).",
+    "notes": "Não há e-mail do DPO publicado nas páginas lidas. A página também lista a 'Política de Cookies e Privacidade' como seção interna da página LGPD. Para o produto de revenda de consulta da Serasa Experian, a controladora é a Serasa S.A. Auditoria de 2026-12-03: review_required pela extensão das exigências de identificação."
   },
   "evidence": [
     {
@@ -354,5 +354,5 @@
   ],
   "first_verified_at": "2026-12-03",
   "last_verified_at": "2026-12-03",
-  "notes": "O mailing oferecido é B2B (pessoas jurídicas e decisores de compra); as pessoas físicas entram pelos produtos de localização e enriquecimento, que partem de CPF/CNPJ enviados pelo cliente. A página inicial descreve 'Quebra de Captcha' como técnica dos robôs de rastreamento nas fontes de fé pública (indício a avaliar, sem decisão sobre legalidade). O site diz que a empresa é parceira exclusiva de Serasa Experian, Claro, Vivo e TIM; a relação com a Serasa Experian (revenda de consulta CPF/CNPJ) não foi detalhada. A empresa afirma tratar só dados cadastrais e não sensíveis, mas lista Bolsa Família, seguro desemprego e óbito entre os campos retornados. Pistas: o anúncio na OHub e a página 'Descobrir CPF pelo nome' (blog) descrevem busca de CPF por nome para cobrança, sem página de produto própria lida."
+  "notes": "O mailing oferecido é B2B (pessoas jurídicas e decisores de compra); as pessoas físicas entram pelos produtos de localização e enriquecimento, que partem de CPF/CNPJ enviados pelo cliente. A página inicial descreve 'Quebra de Captcha' como técnica dos robôs de rastreamento nas fontes de fé pública (indício a avaliar, sem decisão sobre legalidade). O site diz que a empresa é parceira exclusiva de Serasa Experian, Claro, Vivo e TIM; a relação com a Serasa Experian (revenda de consulta CPF/CNPJ) não foi detalhada. A empresa afirma tratar só dados cadastrais e não sensíveis, mas lista Bolsa Família, seguro desemprego e óbito entre os campos retornados. Pistas: o anúncio na OHub e a página 'Descobrir CPF pelo nome' (blog) descrevem busca de CPF por nome para cobrança, sem página de produto própria lida. Em 2026-12-03 o site lista também Localização de Veículos por Placa, Telefone Hot, KYC Valida Identidade e Think SMS, não avaliados individualmente."
 }

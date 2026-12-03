@@ -10,7 +10,7 @@
   "next_action": null,
   "first_verified_at": "2026-12-03",
   "last_verified_at": "2026-12-03",
-  "notes": "Site de consulta CNPJ com oferta paga a terceiros (exportação, API). Os contatos de empresa (telefone, e-mail) podem ser corporativos; a fonte não demonstra se os contatos associados a sócios são pessoais. O blog de higienização de dados (pista de busca) não foi lido. A política diz que a empresa trata dados de fontes públicas e de terceiros, sem listar parceiros.",
+  "notes": "Site de consulta CNPJ com oferta paga a terceiros (exportação, API). Os contatos de empresa (telefone, e-mail) podem ser corporativos; a fonte não demonstra se os contatos associados a sócios são pessoais. O blog de higienização de dados (pista de busca) não foi lido. A política diz que a empresa trata dados de fontes públicas e de terceiros, sem listar parceiros. Auditoria de 2026-12-03: na API, os campos de telefone e e-mail são da empresa; os do sócio são nome, documento e faixa etária. email e phone em personal_data_types não estão demonstrados como contatos pessoais.",
   "id": "empresaqui",
   "name": "EmpresAqui",
   "legal_name": "EMPRESAQUI TECNOLOGIA DA INFORMACAO LTDA",
@@ -78,10 +78,10 @@
         "requires_identity_verification": null,
         "requires_login": false,
         "preferred": false,
-        "notes": "O endereço é publicado como 'juridico@empresaqui.com' (sem '.br'), conforme o texto da política; não corrigido."
+        "notes": "O endereço é publicado como 'juridico@empresaqui.com' (sem '.br'), conforme o texto da política; não corrigido. A política diz que a eliminação é atendida quando juridicamente possível (ev10) e que dados exportados ficam sob responsabilidade dos clientes como controladores (ev9)."
       }
     ],
-    "identity_verification_requirements": null,
+    "identity_verification_requirements": "A política diz que a empresa pode solicitar informações adicionais para confirmar identidade e legitimidade de quem solicita; não lista documentos.",
     "notes": null
   },
   "evidence": [
@@ -241,6 +241,44 @@
         "checked_at": "2026-12-03",
         "method": "raw_text_match",
         "note": "JSON bruto"
+      }
+    },
+    {
+      "id": "ev9",
+      "url": "https://www.empresaqui.com.br/termos.php",
+      "title": "Termos de Uso da EmpresAqui",
+      "source_type": "terms_of_use",
+      "excerpt": "você passa a atuar como controlador desses dados, na forma da Lei nº 13.709/2018 (LGPD).",
+      "locator": "7.4",
+      "note": "Quem exporta os dados passa a ser controlador próprio.",
+      "supports": [
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
+    },
+    {
+      "id": "ev10",
+      "url": "https://www.empresaqui.com.br/politica.php",
+      "title": "Política de Privacidade da EmpresAqui",
+      "source_type": "privacy_policy",
+      "excerpt": "O pedido de eliminação é atendido quando juridicamente possível.",
+      "locator": "8. Direitos do usuário",
+      "note": null,
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
       }
     }
   ],
