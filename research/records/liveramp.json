@@ -239,7 +239,8 @@
   "discovery_sources": [
     "international_registry",
     "reference_project",
-    "research_press"
+    "research_press",
+    "search_engine"
   ],
   "first_verified_at": "2026-12-03",
   "last_verified_at": "2026-12-03",

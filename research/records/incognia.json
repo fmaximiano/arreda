@@ -226,7 +226,8 @@
   ],
   "discovery_sources": [
     "research_press",
-    "search_engine"
+    "search_engine",
+    "market"
   ],
   "first_verified_at": "2026-12-03",
   "last_verified_at": "2026-12-03",

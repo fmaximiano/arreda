@@ -6,7 +6,11 @@
   "parent_company": "Experian plc",
   "aliases": [
     "Serasa",
-    "Serasa S.A."
+    "Serasa S.A.",
+    "ClearSale",
+    "Clear Sale",
+    "AllowMe",
+    "BrScan"
   ],
   "country": "BR",
   "operates_in_brazil": true,
@@ -331,6 +335,58 @@
         "notes"
       ],
       "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev14",
+      "url": "https://www.serasaexperian.com.br/sala-de-imprensa/institucional/serasa-experian-conclui-aquisicao-da-clearsale-e-assume-a-lideranca-em-autenticacao-e-prevencao-a-fraude/",
+      "title": "Serasa Experian conclui aquisição da ClearSale (sala de imprensa, 02/04/2025)",
+      "source_type": "official_website",
+      "excerpt": "A Serasa Experian, primeira e maior datatech do Brasil, conclui hoje a aquisição da ClearSale, empresa referência em soluções antifraude em diversos segmentos, que se destaca pela sua ampla cobertura de proteção transacional.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev15",
+      "url": "https://www.serasaexperian.com.br/novas-marcas/clearsale",
+      "title": "ClearSale agora é Serasa Experian",
+      "source_type": "official_website",
+      "excerpt": "A ClearSale passa a integrar a Serasa Experian, combinando sua reconhecida expertise em prevenção à fraude com a robustez de dados e inteligência da maior datatech do país.",
+      "locator": null,
+      "note": "Destino atual dos domínios br.clear.sale e www.clearsale.com.br.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev16",
+      "url": "https://www.serasaexperian.com.br/sala-de-imprensa/institucional/serasa-experian-conclui-aquisicao-da-clearsale-e-assume-a-lideranca-em-autenticacao-e-prevencao-a-fraude/",
+      "title": "Serasa Experian conclui aquisição da ClearSale",
+      "source_type": "official_website",
+      "excerpt": "somando-se a movimentos estratégicos anteriores como a incorporação da BrScan e da AllowMe",
+      "locator": "Declaração do CEO",
+      "note": "Declaração do CEO da Serasa Experian no comunicado de imprensa sobre a ClearSale.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev17",
+      "url": "https://brscan.com.br",
+      "title": "brscan.com.br (redireciona para Serasa Experian - Antifraude)",
+      "source_type": "official_website",
+      "excerpt": "Autenticação e Prevenção à Fraude",
+      "locator": null,
+      "note": "A consulta a https://brscan.com.br e https://www.brscan.com.br terminou em https://www.serasaexperian.com.br/solucoes/antifraude/ (final_url do fetch). O trecho é do menu da página de destino.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
     }
   ],
   "discovery_sources": [
@@ -338,9 +394,11 @@
     "market",
     "official_registry",
     "research_press",
-    "reference_project"
+    "reference_project",
+    "search_engine",
+    "privacy_policy_trail"
   ],
   "first_verified_at": "2026-12-03",
   "last_verified_at": "2026-12-03",
-  "notes": "Indício judicial: em 2021 o TJDFT, em ação do MPDFT, confirmou liminar e determinou que a Serasa deixasse de comercializar dados pessoais pelos produtos Lista Online e Prospecção de Clientes (ev13); o desfecho de recursos não foi verificado e esses produtos não foram localizados no site atual. A ClearSale aparece no site como 'nova marca' da Serasa Experian (antifraude para vendas online): deve ser avaliada na consolidação, sem transferência de evidência entre registros. Gestor de Banco de Dados do Cadastro Positivo: a lista oficial do Banco Central não pôde ser lida (página renderizada por JavaScript)."
+  "notes": "Indício judicial: em 2021 o TJDFT, em ação do MPDFT, confirmou liminar e determinou que a Serasa deixasse de comercializar dados pessoais pelos produtos Lista Online e Prospecção de Clientes (ev13); o desfecho de recursos não foi verificado e esses produtos não foram localizados no site atual. A ClearSale aparece no site como 'nova marca' da Serasa Experian (antifraude para vendas online): deve ser avaliada na consolidação, sem transferência de evidência entre registros. Gestor de Banco de Dados do Cadastro Positivo: a lista oficial do Banco Central não pôde ser lida (página renderizada por JavaScript). A Clear Sale S.A. (CNPJ baixado por incorporação em 2026-04-01 no registro público) foi adquirida pela Serasa Experian (comunicado da Serasa, 2025). A marca ClearSale passa a constar como alias; a atividade antifraude da ClearSale não foi avaliada neste registro. AllowMe Tecnologias Ltda. teve o CNPJ baixado por incorporação em 2024-04-30 e consta no comunicado da Serasa Experian sobre incorporações; marca registrada como alias. BrScan Processamento de Dados e Tecnologia Ltda. teve o CNPJ baixado por incorporação em 2021-08-31; brscan.com.br redireciona para a página de antifraude da Serasa Experian; marca registrada como alias."
 }

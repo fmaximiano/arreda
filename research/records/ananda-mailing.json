@@ -1,0 +1,40 @@
+{
+  "id": "ananda-mailing",
+  "name": "Ananda Mailing",
+  "legal_name": null,
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": [],
+  "country": "BR",
+  "operates_in_brazil": null,
+  "website": "https://anandamailing.com.br",
+  "operational_status": "unknown",
+  "description": null,
+  "products": [],
+  "categories": [],
+  "personal_data_types": [],
+  "primary_identifiers": [],
+  "data_sources": [],
+  "delivery_modes": [],
+  "classification": "unverified",
+  "rationale": null,
+  "pending_checks": [
+    "Identificação da entidade (razão social e CNPJ), atuação no Brasil, oferta a pessoas físicas, fontes e entrega a terceiros: ainda não investigados com fonte primária."
+  ],
+  "next_action": "Investigar a partir da pista de descoberta: Mailing de consumidores filtrado por região, profissão, classe social, estado civil, gênero, idade, renda; mailing_lists",
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Canal de titulares ainda não pesquisado."
+  },
+  "evidence": [],
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": null,
+  "last_verified_at": null,
+  "notes": "Registro mínimo criado na consolidação a partir de pista de descoberta; sem evidência. O país 'BR' é valor padrão do campo, não informação verificada."
+}

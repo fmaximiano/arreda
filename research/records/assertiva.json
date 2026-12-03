@@ -4,23 +4,99 @@
   "legal_name": "Assertiva Tecnologia da Informação Ltda.",
   "cnpj": "15724796000100",
   "parent_company": null,
-  "aliases": ["Assertiva Soluções", "Assertiva Localize", "Assertiva Dossiê", "Assertiva Análise 360", "Assertiva Veículos"],
+  "aliases": [
+    "Assertiva Soluções",
+    "Assertiva Localize",
+    "Assertiva Dossiê",
+    "Assertiva Análise 360",
+    "Assertiva Veículos"
+  ],
   "country": "BR",
   "operates_in_brazil": true,
   "website": "https://assertiva.com.br/",
   "operational_status": "active",
   "description": "Empresa de Campinas (SP) que se apresenta como bureau de crédito e informações cadastrais. Vende a empresas consultas por CPF, CNPJ, nome, e-mail ou telefone (Assertiva Localize, unitária, em lote ou via API) que retornam telefones, e-mails, WhatsApp, endereços, data de nascimento, nome da mãe, pessoas relacionadas, participações societárias, histórico profissional, redes sociais, score e renda presumida de pessoas físicas. Também oferece dossiês com informações públicas e privadas de pessoas físicas (Assertiva Dossiê), análise de crédito, consulta de veículos por CPF e ferramentas de cobrança.",
   "products": [
-    {"name": "Assertiva Localize", "description": "Consulta cadastral e localização por CPF, CNPJ, e-mail, nome e telefone, unitária, em lote (upload de base) ou com alerta de mudança cadastral; retorna contatos, endereços, data de nascimento, nome da mãe, pessoas relacionadas e, nos níveis superiores, score de crédito e renda presumida.", "evidence_ids": ["ev2", "ev5", "ev6", "ev7", "ev8", "ev9", "ev10", "ev11"]},
-    {"name": "Assertiva Dossiê", "description": "Documento com mais de 20 categorias de informações públicas e privadas de pessoas físicas (dados cadastrais, fiscais, judiciais, atos públicos), voltado a investigação jurídica e busca de bens.", "evidence_ids": ["ev12", "ev13"]},
-    {"name": "Assertiva API", "description": "Integração via API às consultas cadastrais, de crédito e de veículos.", "evidence_ids": ["ev14"]},
-    {"name": "Assertiva Veículos", "description": "Consulta de veículos, inclusive pesquisa de veículos por CPF.", "evidence_ids": ["ev25"]}
+    {
+      "name": "Assertiva Localize",
+      "description": "Consulta cadastral e localização por CPF, CNPJ, e-mail, nome e telefone, unitária, em lote (upload de base) ou com alerta de mudança cadastral; retorna contatos, endereços, data de nascimento, nome da mãe, pessoas relacionadas e, nos níveis superiores, score de crédito e renda presumida.",
+      "evidence_ids": [
+        "ev2",
+        "ev5",
+        "ev6",
+        "ev7",
+        "ev8",
+        "ev9",
+        "ev10",
+        "ev11"
+      ]
+    },
+    {
+      "name": "Assertiva Dossiê",
+      "description": "Documento com mais de 20 categorias de informações públicas e privadas de pessoas físicas (dados cadastrais, fiscais, judiciais, atos públicos), voltado a investigação jurídica e busca de bens.",
+      "evidence_ids": [
+        "ev12",
+        "ev13"
+      ]
+    },
+    {
+      "name": "Assertiva API",
+      "description": "Integração via API às consultas cadastrais, de crédito e de veículos.",
+      "evidence_ids": [
+        "ev14"
+      ]
+    },
+    {
+      "name": "Assertiva Veículos",
+      "description": "Consulta de veículos, inclusive pesquisa de veículos por CPF.",
+      "evidence_ids": [
+        "ev25"
+      ]
+    }
   ],
-  "categories": ["data_enrichment", "people_search", "data_aggregation", "credit_intelligence", "debt_collection", "background_check", "fraud_prevention"],
-  "personal_data_types": ["name", "cpf", "birth_date", "mother_name", "phone", "email", "address", "family_relations", "corporate_roles", "employment", "social_media", "credit_score", "income", "debts", "lawsuits", "vehicles"],
-  "primary_identifiers": ["cpf", "name", "email", "phone"],
-  "data_sources": ["public_records", "not_disclosed"],
-  "delivery_modes": ["web_platform", "api", "batch_file", "reports"],
+  "categories": [
+    "data_enrichment",
+    "people_search",
+    "data_aggregation",
+    "credit_intelligence",
+    "debt_collection",
+    "background_check",
+    "fraud_prevention"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "birth_date",
+    "mother_name",
+    "phone",
+    "email",
+    "address",
+    "family_relations",
+    "corporate_roles",
+    "employment",
+    "social_media",
+    "credit_score",
+    "income",
+    "debts",
+    "lawsuits",
+    "vehicles"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "name",
+    "email",
+    "phone"
+  ],
+  "data_sources": [
+    "public_records",
+    "not_disclosed"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "api",
+    "batch_file",
+    "reports"
+  ],
   "classification": "confirmed",
   "rationale": "Identidade: razão social e CNPJ no rodapé do site (ev3), confirmados em registro público (ev24); sede em Campinas (ev1). Brasil e pessoas físicas: política aplicável a titulares do Brasil e base cadastral com nome, CPF, endereço, telefone e e-mail (ev15, ev20); consultas de pessoas físicas por CPF (ev5, ev6). Fontes externas: dados 'captados por nós de quaisquer fontes' para atualizar a base (ev16) e informações públicas e privadas de pessoas físicas no Dossiê (ev12, ev13). Entrega a terceiros: consultas restritas a empresas (ev7), dados disponibilizados a parceiros (ev16), API (ev14) e enriquecimento em lote (ev11).",
   "pending_checks": [],
@@ -30,40 +106,403 @@
     "policy_evidence_id": "ev15",
     "contact_status": "official",
     "channels": [
-      {"type": "form", "value": "https://assertiva.com.br/institucional/lgpd/requisicao/", "evidence_id": "ev18", "purposes": ["data_subject_rights", "access", "correction", "deletion"], "scope": "Titulares de dados tratados pela Assertiva Tecnologia da Informação Ltda., inclusive pessoas cujos dados estão na base cadastral (política aplicável a todos os titulares de dados do Brasil).", "requires_identity_verification": true, "requires_login": false, "preferred": true, "notes": "A política chama a página da LGPD de 'canal de atendimento exclusivo' e diz que o titular deve solicitar 'exclusivamente por este canal' (ev18); a página da LGPD leva ao formulário 'Atendimento ao Titular de Dados'. O formulário pede nome, CPF, data de nascimento, e-mail, celular, endereço, frente e verso de RG ou CNH e selfie (ev21, ev22). Prazo de resposta declarado de 15 dias. Formulário aberto sem login na data do acesso."},
-      {"type": "email", "value": "privacidade@assertivasolucoes.com.br", "evidence_id": "ev17", "purposes": ["dpo_contact", "data_subject_rights"], "scope": "Encarregado da Assertiva Tecnologia da Informação Ltda.", "requires_identity_verification": true, "requires_login": false, "preferred": false, "notes": "E-mail do encarregado na política, condicionado à identificação por documento oficial com foto. A página do formulário também o indica como alternativa se o envio falhar (ev23)."}
+      {
+        "type": "form",
+        "value": "https://assertiva.com.br/institucional/lgpd/requisicao/",
+        "evidence_id": "ev18",
+        "purposes": [
+          "data_subject_rights",
+          "access",
+          "correction",
+          "deletion"
+        ],
+        "scope": "Titulares de dados tratados pela Assertiva Tecnologia da Informação Ltda., inclusive pessoas cujos dados estão na base cadastral (política aplicável a todos os titulares de dados do Brasil).",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": true,
+        "notes": "A política chama a página da LGPD de 'canal de atendimento exclusivo' e diz que o titular deve solicitar 'exclusivamente por este canal' (ev18); a página da LGPD leva ao formulário 'Atendimento ao Titular de Dados'. O formulário pede nome, CPF, data de nascimento, e-mail, celular, endereço, frente e verso de RG ou CNH e selfie (ev21, ev22). Prazo de resposta declarado de 15 dias. Formulário aberto sem login na data do acesso."
+      },
+      {
+        "type": "email",
+        "value": "privacidade@assertivasolucoes.com.br",
+        "evidence_id": "ev17",
+        "purposes": [
+          "dpo_contact",
+          "data_subject_rights"
+        ],
+        "scope": "Encarregado da Assertiva Tecnologia da Informação Ltda.",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "E-mail do encarregado na política, condicionado à identificação por documento oficial com foto. A página do formulário também o indica como alternativa se o envio falhar (ev23)."
+      }
     ],
     "identity_verification_requirements": "Documento oficial com foto (política, ev17); o formulário exige frente e verso de RG ou CNH e selfie, além de CPF, data de nascimento, celular e endereço (ev21, ev22).",
     "notes": "O e-mail atendimento@assertivasolucoes.com.br aparece no site como atendimento ao cliente e não foi registrado; a política diz que os demais canais atendem só parceiros e clientes. A política reserva à empresa a opção de bloquear as informações de consulta em vez de excluí-las quando houver outra base legal."
   },
   "evidence": [
-    {"id": "ev1", "url": "https://assertiva.com.br/", "title": "Assertiva, página inicial", "source_type": "official_website", "excerpt": "A Assertiva é uma datatech brasileira, com sede em Campinas (SP), que oferece uma plataforma completa para todo o ciclo de crédito", "locator": "Perguntas frequentes, 'O que é a Assertiva?'", "note": "O domínio assertivasolucoes.com.br redireciona para assertiva.com.br.", "supports": ["identity", "brazil_operations"], "accessed_at": "2026-12-02"},
-    {"id": "ev2", "url": "https://assertiva.com.br/", "title": "Assertiva, página inicial", "source_type": "official_website", "excerpt": "Consulte dados cadastrais de clientes pelo CPF ou CNPJ e encontre os contatos mais atualizados.", "locator": "Card 'Assertiva Localize'", "note": null, "supports": ["products", "natural_persons"], "accessed_at": "2026-12-02"},
-    {"id": "ev3", "url": "https://assertiva.com.br/institucional/lgpd/", "title": "LGPD, Lei Geral de Proteção de Dados Pessoais", "source_type": "official_website", "excerpt": "Assertiva Tecnologia da Informacao Ltda - CNPJ/MF 15.724.796/0001-00 - R. Comunidade Lusíada, 8 - Campinas - SP", "locator": "Rodapé", "note": null, "supports": ["identity", "legal_name", "cnpj"], "accessed_at": "2026-12-02"},
-    {"id": "ev4", "url": "https://assertiva.com.br/institucional/lgpd/", "title": "LGPD, Lei Geral de Proteção de Dados Pessoais", "source_type": "official_website", "excerpt": "A qualquer momento e depois de ter a validação de sua identidade confirmada, o titular do dado pode conhecer, editar e solicitar a exclusão de suas informações da nossa base de dados nos termos da lei.", "locator": "'Eu posso retirar meus dados do banco de dados da Assertiva?'", "note": "A resposta continua indicando o formulário de Atendimento ao Titular de Dados.", "supports": ["privacy_channel", "identity_verification", "natural_persons"], "accessed_at": "2026-12-02"},
-    {"id": "ev5", "url": "https://assertiva.com.br/plataforma/localize/", "title": "Assertiva Localize", "source_type": "official_website", "excerpt": "Acesse informações atualizadas dos seus clientes, incluindo consulta de telefone, e-mails e WhatsApp, dados de pessoas relacionadas, endereços, data de nascimento e nome da mãe, além de consulta de dívidas no CPF e CNPJ", "locator": null, "note": "O trecho continua com 'participações em empresas e possível histórico profissional'.", "supports": ["natural_persons", "personal_data_types", "products"], "accessed_at": "2026-12-02"},
-    {"id": "ev6", "url": "https://assertiva.com.br/plataforma/localize/", "title": "Assertiva Localize", "source_type": "official_website", "excerpt": "Encontre os dados do seu cliente fazendo buscas pelo CPF, CNPJ, e-mail, nome e telefone de pessoas físicas ou jurídicas. Consulta unitária ou em lote.", "locator": null, "note": null, "supports": ["primary_identifiers", "natural_persons", "delivery_modes"], "accessed_at": "2026-12-02"},
-    {"id": "ev7", "url": "https://assertiva.com.br/plataforma/localize/", "title": "Assertiva Localize", "source_type": "official_website", "excerpt": "Atendendo à LGPD, somente empresas podem realizar essas consultas, especificando pelo menos uma das hipóteses legais previstas na lei.", "locator": null, "note": null, "supports": ["third_party_delivery"], "accessed_at": "2026-12-02"},
-    {"id": "ev8", "url": "https://assertiva.com.br/plataforma/localize/", "title": "Assertiva Localize", "source_type": "official_website", "excerpt": "Telefones de pessoas de referência; Relacionamentos e convívios familiares; Índice de probabilidade de negociação.", "locator": "Nível 'Conexões', CPF", "note": null, "supports": ["personal_data_types"], "accessed_at": "2026-12-02"},
-    {"id": "ev9", "url": "https://assertiva.com.br/plataforma/localize/", "title": "Assertiva Localize", "source_type": "official_website", "excerpt": "Score de crédito comportamental; Renda ou faturamento presumidos;", "locator": "Nível 'Estratégica', CPF e CNPJ", "note": null, "supports": ["personal_data_types", "categories"], "accessed_at": "2026-12-02"},
-    {"id": "ev10", "url": "https://assertiva.com.br/plataforma/localize/", "title": "Assertiva Localize", "source_type": "official_website", "excerpt": "Dados cadastrais e de contatos; Participações em empresas; Histórico profissional; Redes sociais.", "locator": "Nível 'Identificação', CPF", "note": null, "supports": ["personal_data_types"], "accessed_at": "2026-12-02"},
-    {"id": "ev11", "url": "https://assertiva.com.br/plataforma/localize/", "title": "Assertiva Localize", "source_type": "official_website", "excerpt": "Suba sua base de dados na nossa plataforma Escolha um layout personalizado Extraia sua base com as informações atualizadas", "locator": "'Consulta em Lote'", "note": null, "supports": ["delivery_modes", "categories", "third_party_delivery"], "accessed_at": "2026-12-02"},
-    {"id": "ev12", "url": "https://assertiva.com.br/plataforma/dossie/", "title": "Assertiva Dossiê", "source_type": "official_website", "excerpt": "Acesse mais de 20 categorias de informações públicas e privadas de pessoas físicas em um único documento.", "locator": null, "note": null, "supports": ["natural_persons", "external_sources", "products"], "accessed_at": "2026-12-02"},
-    {"id": "ev13", "url": "https://assertiva.com.br/plataforma/dossie/", "title": "Assertiva Dossiê", "source_type": "official_website", "excerpt": "Centraliza informações estratégicas: acesse dados cadastrais, fiscais, judiciais, atos públicos em um único documento.", "locator": null, "note": null, "supports": ["external_sources", "data_sources", "personal_data_types", "delivery_modes"], "accessed_at": "2026-12-02"},
-    {"id": "ev14", "url": "https://assertiva.com.br/plataforma/api/", "title": "Assertiva API", "source_type": "official_website", "excerpt": "Nossa API oferece acesso direto e atualizado à maior base de dados cadastrais do Brasil.", "locator": null, "note": "A documentação técnica da API não é pública: a página diz que a equipe a envia ao cliente.", "supports": ["delivery_modes", "products"], "accessed_at": "2026-12-02"},
-    {"id": "ev15", "url": "https://assertiva.com.br/institucional/politica-de-privacidade/", "title": "Política de Privacidade", "source_type": "privacy_policy", "excerpt": "A ASSERTIVA, sendo um bureau de crédito e informações cadastrais, trata os dados categorizados como cadastrais que apoiam e suportar o ciclo de proteção ao crédito e o combate à fraude, tais como: nome, CPF, endereço, telefone e e-mail", "locator": "Seção 3, 'Dados pessoais cadastrais'", "note": null, "supports": ["privacy_policy", "natural_persons", "personal_data_types", "categories"], "accessed_at": "2026-12-02"},
-    {"id": "ev16", "url": "https://assertiva.com.br/institucional/politica-de-privacidade/", "title": "Política de Privacidade", "source_type": "privacy_policy", "excerpt": "fornecidos a nós ou captados por nós de quaisquer fontes, pelo prazo estabelecido nesta Política, para atualização da base de dados, visando mantê-la exata nos termos da lei, podendo tais informações serem utilizadas pela Assertiva e disponibilizados aos nossos parceiros", "locator": "Seção 8", "note": "A frase continua listando proteção do crédito, cobrança, prevenção a fraudes, autenticação e 'enriquecimento (complementação de cadastro de clientes)'.", "supports": ["external_sources", "third_party_delivery", "data_sources"], "accessed_at": "2026-12-02"},
-    {"id": "ev17", "url": "https://assertiva.com.br/institucional/politica-de-privacidade/", "title": "Política de Privacidade", "source_type": "privacy_policy", "excerpt": "que poderá receber comunicações através do contato de endereço de e-mail: privacidade@assertivasolucoes.com.br, mediante a correta identificação do titular, através de documento oficial com foto", "locator": "Seção 9, 'Encarregado ou DPO'", "note": "O trecho é precedido pelo nome do encarregado, não registrado.", "supports": ["privacy_channel", "identity_verification"], "accessed_at": "2026-12-02"},
-    {"id": "ev18", "url": "https://assertiva.com.br/institucional/politica-de-privacidade/", "title": "Política de Privacidade", "source_type": "privacy_policy", "excerpt": "Os titulares que queiram exercer os direitos previstos em lei ou retirar suas dúvidas possuem um canal de atendimento exclusivo para esta finalidade (https://assertiva.com.br/institucional/lgpd/)", "locator": "Seção 9", "note": "A página indicada traz o link 'Atendimento ao Titular de Dados' para o formulário em /institucional/lgpd/requisicao/.", "supports": ["privacy_channel"], "accessed_at": "2026-12-02"},
-    {"id": "ev19", "url": "https://assertiva.com.br/institucional/politica-de-privacidade/", "title": "Política de Privacidade", "source_type": "privacy_policy", "excerpt": "A Assertiva poderá tratar dados creditícios, como score, negativações e protestos que dão base e suportam o ciclo de proteção ao crédito.", "locator": "Seção 3, 'Dados creditícios'", "note": null, "supports": ["personal_data_types", "categories"], "accessed_at": "2026-12-02"},
-    {"id": "ev20", "url": "https://assertiva.com.br/institucional/politica-de-privacidade/", "title": "Política de Privacidade", "source_type": "privacy_policy", "excerpt": "Esta Política se aplica a todos os indivíduos que interagem com nossos serviços, bem como, a todos os titulares de dados do Brasil.", "locator": "Abertura", "note": null, "supports": ["brazil_operations"], "accessed_at": "2026-12-02"},
-    {"id": "ev21", "url": "https://assertiva.com.br/institucional/lgpd/requisicao/", "title": "Atendimento ao Titular de Dados", "source_type": "official_website", "excerpt": "Frente do RG ou CNH * (JPG, PNG ou PDF · máx. 5 MB) Verso do RG ou CNH * (JPG, PNG ou PDF · máx. 5 MB) Selfie * (JPG, PNG ou PDF · máx. 5 MB)", "locator": "Formulário, seção 'Documentos'", "note": "Campos obrigatórios do formulário; nada foi preenchido ou enviado.", "supports": ["identity_verification", "privacy_channel"], "accessed_at": "2026-12-02"},
-    {"id": "ev22", "url": "https://assertiva.com.br/institucional/lgpd/requisicao/", "title": "Atendimento ao Titular de Dados", "source_type": "official_website", "excerpt": "Ao solicitar as informações presentes no formulário abaixo, realizamos as verificações necessárias para garantir a proteção e privacidade dos dados do titular, assim como, a confirmação e autenticação de sua identidade.", "locator": null, "note": null, "supports": ["privacy_channel", "identity_verification"], "accessed_at": "2026-12-02"},
-    {"id": "ev23", "url": "https://assertiva.com.br/institucional/lgpd/requisicao/", "title": "Atendimento ao Titular de Dados", "source_type": "official_website", "excerpt": "Você pode enviar sua solicitação no e-mail: privacidade@assertivasolucoes.com.br", "locator": "Mensagem de falha no envio do formulário", "note": null, "supports": ["privacy_channel"], "accessed_at": "2026-12-02"},
-    {"id": "ev24", "url": "https://brasilapi.com.br/api/cnpj/v1/15724796000100", "title": "BrasilAPI, consulta de CNPJ 15.724.796/0001-00", "source_type": "registry", "excerpt": "\"razao_social\":\"ASSERTIVA TECNOLOGIA DA INFORMACAO LTDA\"", "locator": null, "note": "Resposta JSON com situação cadastral ATIVA, nome fantasia ASSERTIVA SOLUCOES, município Campinas/SP.", "supports": ["cnpj", "legal_name", "operational_status"], "accessed_at": "2026-12-02"},
-    {"id": "ev25", "url": "https://assertiva.com.br/", "title": "Assertiva, página inicial", "source_type": "official_website", "excerpt": "Consulta de veículos Pesquisa de veículos por CPF", "locator": "Menu 'Soluções', item 'Veículos'", "note": null, "supports": ["products", "personal_data_types"], "accessed_at": "2026-12-02"}
+    {
+      "id": "ev1",
+      "url": "https://assertiva.com.br/",
+      "title": "Assertiva, página inicial",
+      "source_type": "official_website",
+      "excerpt": "A Assertiva é uma datatech brasileira, com sede em Campinas (SP), que oferece uma plataforma completa para todo o ciclo de crédito",
+      "locator": "Perguntas frequentes, 'O que é a Assertiva?'",
+      "note": "O domínio assertivasolucoes.com.br redireciona para assertiva.com.br.",
+      "supports": [
+        "identity",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-02"
+    },
+    {
+      "id": "ev2",
+      "url": "https://assertiva.com.br/",
+      "title": "Assertiva, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Consulte dados cadastrais de clientes pelo CPF ou CNPJ e encontre os contatos mais atualizados.",
+      "locator": "Card 'Assertiva Localize'",
+      "note": null,
+      "supports": [
+        "products",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-02"
+    },
+    {
+      "id": "ev3",
+      "url": "https://assertiva.com.br/institucional/lgpd/",
+      "title": "LGPD, Lei Geral de Proteção de Dados Pessoais",
+      "source_type": "official_website",
+      "excerpt": "Assertiva Tecnologia da Informacao Ltda - CNPJ/MF 15.724.796/0001-00 - R. Comunidade Lusíada, 8 - Campinas - SP",
+      "locator": "Rodapé",
+      "note": null,
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj"
+      ],
+      "accessed_at": "2026-12-02"
+    },
+    {
+      "id": "ev4",
+      "url": "https://assertiva.com.br/institucional/lgpd/",
+      "title": "LGPD, Lei Geral de Proteção de Dados Pessoais",
+      "source_type": "official_website",
+      "excerpt": "A qualquer momento e depois de ter a validação de sua identidade confirmada, o titular do dado pode conhecer, editar e solicitar a exclusão de suas informações da nossa base de dados nos termos da lei.",
+      "locator": "'Eu posso retirar meus dados do banco de dados da Assertiva?'",
+      "note": "A resposta continua indicando o formulário de Atendimento ao Titular de Dados.",
+      "supports": [
+        "privacy_channel",
+        "identity_verification",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-02"
+    },
+    {
+      "id": "ev5",
+      "url": "https://assertiva.com.br/plataforma/localize/",
+      "title": "Assertiva Localize",
+      "source_type": "official_website",
+      "excerpt": "Acesse informações atualizadas dos seus clientes, incluindo consulta de telefone, e-mails e WhatsApp, dados de pessoas relacionadas, endereços, data de nascimento e nome da mãe, além de consulta de dívidas no CPF e CNPJ",
+      "locator": null,
+      "note": "O trecho continua com 'participações em empresas e possível histórico profissional'.",
+      "supports": [
+        "natural_persons",
+        "personal_data_types",
+        "products"
+      ],
+      "accessed_at": "2026-12-02"
+    },
+    {
+      "id": "ev6",
+      "url": "https://assertiva.com.br/plataforma/localize/",
+      "title": "Assertiva Localize",
+      "source_type": "official_website",
+      "excerpt": "Encontre os dados do seu cliente fazendo buscas pelo CPF, CNPJ, e-mail, nome e telefone de pessoas físicas ou jurídicas. Consulta unitária ou em lote.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "primary_identifiers",
+        "natural_persons",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-02"
+    },
+    {
+      "id": "ev7",
+      "url": "https://assertiva.com.br/plataforma/localize/",
+      "title": "Assertiva Localize",
+      "source_type": "official_website",
+      "excerpt": "Atendendo à LGPD, somente empresas podem realizar essas consultas, especificando pelo menos uma das hipóteses legais previstas na lei.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-02"
+    },
+    {
+      "id": "ev8",
+      "url": "https://assertiva.com.br/plataforma/localize/",
+      "title": "Assertiva Localize",
+      "source_type": "official_website",
+      "excerpt": "Telefones de pessoas de referência; Relacionamentos e convívios familiares; Índice de probabilidade de negociação.",
+      "locator": "Nível 'Conexões', CPF",
+      "note": null,
+      "supports": [
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-02"
+    },
+    {
+      "id": "ev9",
+      "url": "https://assertiva.com.br/plataforma/localize/",
+      "title": "Assertiva Localize",
+      "source_type": "official_website",
+      "excerpt": "Score de crédito comportamental; Renda ou faturamento presumidos;",
+      "locator": "Nível 'Estratégica', CPF e CNPJ",
+      "note": null,
+      "supports": [
+        "personal_data_types",
+        "categories"
+      ],
+      "accessed_at": "2026-12-02"
+    },
+    {
+      "id": "ev10",
+      "url": "https://assertiva.com.br/plataforma/localize/",
+      "title": "Assertiva Localize",
+      "source_type": "official_website",
+      "excerpt": "Dados cadastrais e de contatos; Participações em empresas; Histórico profissional; Redes sociais.",
+      "locator": "Nível 'Identificação', CPF",
+      "note": null,
+      "supports": [
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-02"
+    },
+    {
+      "id": "ev11",
+      "url": "https://assertiva.com.br/plataforma/localize/",
+      "title": "Assertiva Localize",
+      "source_type": "official_website",
+      "excerpt": "Suba sua base de dados na nossa plataforma Escolha um layout personalizado Extraia sua base com as informações atualizadas",
+      "locator": "'Consulta em Lote'",
+      "note": null,
+      "supports": [
+        "delivery_modes",
+        "categories",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-02"
+    },
+    {
+      "id": "ev12",
+      "url": "https://assertiva.com.br/plataforma/dossie/",
+      "title": "Assertiva Dossiê",
+      "source_type": "official_website",
+      "excerpt": "Acesse mais de 20 categorias de informações públicas e privadas de pessoas físicas em um único documento.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "external_sources",
+        "products"
+      ],
+      "accessed_at": "2026-12-02"
+    },
+    {
+      "id": "ev13",
+      "url": "https://assertiva.com.br/plataforma/dossie/",
+      "title": "Assertiva Dossiê",
+      "source_type": "official_website",
+      "excerpt": "Centraliza informações estratégicas: acesse dados cadastrais, fiscais, judiciais, atos públicos em um único documento.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "personal_data_types",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-02"
+    },
+    {
+      "id": "ev14",
+      "url": "https://assertiva.com.br/plataforma/api/",
+      "title": "Assertiva API",
+      "source_type": "official_website",
+      "excerpt": "Nossa API oferece acesso direto e atualizado à maior base de dados cadastrais do Brasil.",
+      "locator": null,
+      "note": "A documentação técnica da API não é pública: a página diz que a equipe a envia ao cliente.",
+      "supports": [
+        "delivery_modes",
+        "products"
+      ],
+      "accessed_at": "2026-12-02"
+    },
+    {
+      "id": "ev15",
+      "url": "https://assertiva.com.br/institucional/politica-de-privacidade/",
+      "title": "Política de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "A ASSERTIVA, sendo um bureau de crédito e informações cadastrais, trata os dados categorizados como cadastrais que apoiam e suportar o ciclo de proteção ao crédito e o combate à fraude, tais como: nome, CPF, endereço, telefone e e-mail",
+      "locator": "Seção 3, 'Dados pessoais cadastrais'",
+      "note": null,
+      "supports": [
+        "privacy_policy",
+        "natural_persons",
+        "personal_data_types",
+        "categories"
+      ],
+      "accessed_at": "2026-12-02"
+    },
+    {
+      "id": "ev16",
+      "url": "https://assertiva.com.br/institucional/politica-de-privacidade/",
+      "title": "Política de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "fornecidos a nós ou captados por nós de quaisquer fontes, pelo prazo estabelecido nesta Política, para atualização da base de dados, visando mantê-la exata nos termos da lei, podendo tais informações serem utilizadas pela Assertiva e disponibilizados aos nossos parceiros",
+      "locator": "Seção 8",
+      "note": "A frase continua listando proteção do crédito, cobrança, prevenção a fraudes, autenticação e 'enriquecimento (complementação de cadastro de clientes)'.",
+      "supports": [
+        "external_sources",
+        "third_party_delivery",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-02"
+    },
+    {
+      "id": "ev17",
+      "url": "https://assertiva.com.br/institucional/politica-de-privacidade/",
+      "title": "Política de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "que poderá receber comunicações através do contato de endereço de e-mail: privacidade@assertivasolucoes.com.br, mediante a correta identificação do titular, através de documento oficial com foto",
+      "locator": "Seção 9, 'Encarregado ou DPO'",
+      "note": "O trecho é precedido pelo nome do encarregado, não registrado.",
+      "supports": [
+        "privacy_channel",
+        "identity_verification"
+      ],
+      "accessed_at": "2026-12-02"
+    },
+    {
+      "id": "ev18",
+      "url": "https://assertiva.com.br/institucional/politica-de-privacidade/",
+      "title": "Política de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "Os titulares que queiram exercer os direitos previstos em lei ou retirar suas dúvidas possuem um canal de atendimento exclusivo para esta finalidade (https://assertiva.com.br/institucional/lgpd/)",
+      "locator": "Seção 9",
+      "note": "A página indicada traz o link 'Atendimento ao Titular de Dados' para o formulário em /institucional/lgpd/requisicao/.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-02"
+    },
+    {
+      "id": "ev19",
+      "url": "https://assertiva.com.br/institucional/politica-de-privacidade/",
+      "title": "Política de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "A Assertiva poderá tratar dados creditícios, como score, negativações e protestos que dão base e suportam o ciclo de proteção ao crédito.",
+      "locator": "Seção 3, 'Dados creditícios'",
+      "note": null,
+      "supports": [
+        "personal_data_types",
+        "categories"
+      ],
+      "accessed_at": "2026-12-02"
+    },
+    {
+      "id": "ev20",
+      "url": "https://assertiva.com.br/institucional/politica-de-privacidade/",
+      "title": "Política de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "Esta Política se aplica a todos os indivíduos que interagem com nossos serviços, bem como, a todos os titulares de dados do Brasil.",
+      "locator": "Abertura",
+      "note": null,
+      "supports": [
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-02"
+    },
+    {
+      "id": "ev21",
+      "url": "https://assertiva.com.br/institucional/lgpd/requisicao/",
+      "title": "Atendimento ao Titular de Dados",
+      "source_type": "official_website",
+      "excerpt": "Frente do RG ou CNH * (JPG, PNG ou PDF · máx. 5 MB) Verso do RG ou CNH * (JPG, PNG ou PDF · máx. 5 MB) Selfie * (JPG, PNG ou PDF · máx. 5 MB)",
+      "locator": "Formulário, seção 'Documentos'",
+      "note": "Campos obrigatórios do formulário; nada foi preenchido ou enviado.",
+      "supports": [
+        "identity_verification",
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-02"
+    },
+    {
+      "id": "ev22",
+      "url": "https://assertiva.com.br/institucional/lgpd/requisicao/",
+      "title": "Atendimento ao Titular de Dados",
+      "source_type": "official_website",
+      "excerpt": "Ao solicitar as informações presentes no formulário abaixo, realizamos as verificações necessárias para garantir a proteção e privacidade dos dados do titular, assim como, a confirmação e autenticação de sua identidade.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "privacy_channel",
+        "identity_verification"
+      ],
+      "accessed_at": "2026-12-02"
+    },
+    {
+      "id": "ev23",
+      "url": "https://assertiva.com.br/institucional/lgpd/requisicao/",
+      "title": "Atendimento ao Titular de Dados",
+      "source_type": "official_website",
+      "excerpt": "Você pode enviar sua solicitação no e-mail: privacidade@assertivasolucoes.com.br",
+      "locator": "Mensagem de falha no envio do formulário",
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-02"
+    },
+    {
+      "id": "ev24",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/15724796000100",
+      "title": "BrasilAPI, consulta de CNPJ 15.724.796/0001-00",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"ASSERTIVA TECNOLOGIA DA INFORMACAO LTDA\"",
+      "locator": null,
+      "note": "Resposta JSON com situação cadastral ATIVA, nome fantasia ASSERTIVA SOLUCOES, município Campinas/SP.",
+      "supports": [
+        "cnpj",
+        "legal_name",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-02"
+    },
+    {
+      "id": "ev25",
+      "url": "https://assertiva.com.br/",
+      "title": "Assertiva, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Consulta de veículos Pesquisa de veículos por CPF",
+      "locator": "Menu 'Soluções', item 'Veículos'",
+      "note": null,
+      "supports": [
+        "products",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-02"
+    }
   ],
-  "discovery_sources": ["initial_list", "reference_project"],
+  "discovery_sources": [
+    "initial_list",
+    "reference_project",
+    "search_engine"
+  ],
   "first_verified_at": "2026-12-02",
   "last_verified_at": "2026-12-02",
   "notes": "Origem dos dados: o site e a política não detalham as fontes da base cadastral. Há menção a 'informações públicas e privadas' (Dossiê, ev12) e a dados 'captados por nós de quaisquer fontes' (ev16); por isso data_sources traz public_records (dados judiciais e atos públicos, ev13) e not_disclosed para a parte privada. A política também prevê prazo de guarda para 'dados recebidos através de cadastros positivos' (seção 7), sem dizer de quem os recebe; não foi registrado positive_credit_registry por falta de detalhe. Os Termos e Condições de Uso licenciam o portal exclusivamente ao CNPJ contratante e proíbem revenda. A empresa também oferece biometria facial (Assertiva Autentica), SMS e discador, que não foram tratados como intermediação de dados."

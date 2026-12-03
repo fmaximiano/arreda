@@ -222,7 +222,8 @@
     }
   ],
   "discovery_sources": [
-    "initial_list"
+    "initial_list",
+    "search_engine"
   ],
   "first_verified_at": "2026-12-03",
   "last_verified_at": "2026-12-03",

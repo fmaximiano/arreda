@@ -12,7 +12,8 @@
   "discovery_sources": [
     "official_registry",
     "international_registry",
-    "reference_project"
+    "reference_project",
+    "market"
   ],
   "first_verified_at": "2026-12-03",
   "last_verified_at": "2026-12-03",

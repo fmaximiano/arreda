@@ -9,7 +9,8 @@
     "Boa Vista Serviços",
     "Boa Vista SCPC",
     "BVS",
-    "SCPC"
+    "SCPC",
+    "Konduto"
   ],
   "country": "BR",
   "operates_in_brazil": true,
@@ -38,6 +39,13 @@
       "evidence_ids": [
         "ev9",
         "ev10"
+      ]
+    },
+    {
+      "name": "Konduto Valida",
+      "description": "API de consulta e enriquecimento cadastral de pessoas físicas por CPF, telefone, e-mail ou nome e data de nascimento.",
+      "evidence_ids": [
+        "ev13"
       ]
     }
   ],
@@ -278,15 +286,59 @@
         "parent_company"
       ],
       "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev13",
+      "url": "https://www.equifax.com.br/negocios/produto/konduto-valida/",
+      "title": "Konduto Valida (Equifax BoaVista)",
+      "source_type": "official_website",
+      "excerpt": "Valide, enriqueça e complete a sua base de dados de clientes! Com recursos de alta tecnologia, você contará com uma visão integrada do indivíduo através da compilação histórica e qualificação da base de dados cadastrais da Equifax BoaVista.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "products",
+        "external_sources",
+        "third_party_delivery",
+        "brazil_operations",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev14",
+      "url": "https://www.equifax.com.br/negocios/produto/konduto-valida/",
+      "title": "Konduto Valida (Equifax BoaVista)",
+      "source_type": "official_website",
+      "excerpt": "Boa Vista Serviços S.A. CNPJ 11.725.176/0001-27",
+      "locator": null,
+      "note": "Rodapé da página de produto onde a Equifax BoaVista oferece Konduto Valida, Konduto Performance e Konduto Completo; konduto.com redireciona para equifax.com.br.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev15",
+      "url": "https://startupi.com.br/boa-vista-conclui-aquisicao-da-empresa-de-solucoes-antifraude-konduto/",
+      "title": "Boa Vista conclui aquisição da empresa de soluções antifraude Konduto (Startupi, 2021)",
+      "source_type": "press",
+      "excerpt": "A Boa Vista, empresa de inteligência analítica para a tomada de decisões em concessão de crédito e negócios em geral, anuncia a conclusão da aquisição da Konduto, empresa de fornecimento de soluções antifraude no Brasil.",
+      "locator": null,
+      "note": "A Boa Vista Serviços S.A. foi depois adquirida pela Equifax; o rodapé do site atual traz 'Copyright 2026 Equifax Inc.'.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
     }
   ],
   "discovery_sources": [
     "initial_list",
     "market",
     "research_press",
-    "reference_project"
+    "reference_project",
+    "privacy_policy_trail"
   ],
   "first_verified_at": "2026-12-03",
   "last_verified_at": "2026-12-03",
-  "notes": "Decisão de entidade: no Brasil, o site equifax.com.br, o aviso de privacidade e o SCPC são da Boa Vista Serviços S.A. (CNPJ 11.725.176/0001-27); a Equifax do Brasil é holding que a detém integralmente desde agosto de 2023 (ev12). Não se localizou, em fonte primária lida, operação de dados ao consumidor em nome próprio da Equifax do Brasil, por isso há um único registro, com Equifax como marca. Indício judicial (fonte de imprensa, ev11): a 3ª Turma do STJ condenou a Boa Vista por disponibilizar a terceiros dados cadastrais de consumidor sem autorização; a 4ª Turma tem entendimento diverso em caso semelhante, segundo a mesma imprensa."
+  "notes": "Decisão de entidade: no Brasil, o site equifax.com.br, o aviso de privacidade e o SCPC são da Boa Vista Serviços S.A. (CNPJ 11.725.176/0001-27); a Equifax do Brasil é holding que a detém integralmente desde agosto de 2023 (ev12). Não se localizou, em fonte primária lida, operação de dados ao consumidor em nome próprio da Equifax do Brasil, por isso há um único registro, com Equifax como marca. Indício judicial (fonte de imprensa, ev11): a 3ª Turma do STJ condenou a Boa Vista por disponibilizar a terceiros dados cadastrais de consumidor sem autorização; a 4ª Turma tem entendimento diverso em caso semelhante, segundo a mesma imprensa. A Konduto passou à Boa Vista (hoje Equifax Boa Vista); konduto.com redireciona para equifax.com.br e o produto Konduto Valida é publicado no site da Equifax Boa Vista, com rodapé da Boa Vista Serviços S.A. Marca registrada como alias; o canal do encarregado da Equifax Boa Vista não foi estendido à Konduto por inferência."
 }
