@@ -1,0 +1,155 @@
+{
+  "country": "BR",
+  "operates_in_brazil": true,
+  "parent_company": null,
+  "operational_status": "active",
+  "next_action": null,
+  "pending_checks": [],
+  "discovery_sources": [
+    "market",
+    "search_engine"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "id": "up-consultas",
+  "name": "Up Consultas",
+  "legal_name": "UP CONSULTAS ANALISE DE CREDITO LTDA",
+  "cnpj": "51577321000194",
+  "aliases": [
+    "UP Consultas",
+    "upconsultas"
+  ],
+  "website": "https://upconsultas.com.br",
+  "description": "Plataforma de Americana (SP) que vende, por créditos pré-pagos ou plano pós-pago, consultas de CPF (score, restrições financeiras, protestos, situação cadastral), CNPJ, veículos e busca de bens vinculados a CPF ou CNPJ, além de certificado digital, notificação extrajudicial e protesto. Pelos termos, a empresa não possui banco de dados próprio e se vale de bancos de dados de terceiros.",
+  "products": [
+    {
+      "name": "Consulta de CPF",
+      "description": "Relatório por CPF com score, restrições financeiras, protestos e situação cadastral.",
+      "evidence_ids": [
+        "ev1"
+      ]
+    },
+    {
+      "name": "Busca de Bens",
+      "description": "Patrimônio vinculado a CPF ou CNPJ e matrícula de imóveis.",
+      "evidence_ids": [
+        "ev1"
+      ]
+    }
+  ],
+  "categories": [
+    "credit_intelligence",
+    "data_aggregation"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "credit_score",
+    "debts",
+    "assets",
+    "real_estate"
+  ],
+  "primary_identifiers": [
+    "cpf"
+  ],
+  "data_sources": [
+    "commercial_partners",
+    "public_records"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "reports"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade: CNPJ no rodapé do site (ev1, ev2) e razão social no registro público (ev5). Brasil: consultas 'a nível Brasil' com cobrança em reais (ev1). Pessoas físicas e entrega a terceiros: relatórios por CPF vendidos a usuários cadastrados (ev1). Fontes externas: os termos declaram que a empresa não possui banco de dados próprio e usa bancos de terceiros (ev3).",
+  "privacy": {
+    "policy_url": "https://upconsultas.com.br/politica-de-privacidade.html",
+    "policy_evidence_id": "ev2",
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "A política e a página LGPD indicam um e-mail do encarregado, mas o texto obtido o mostra ofuscado ('[email protected]'), sem endereço literal; por regra nenhum e-mail foi deduzido. A página LGPD diz que o titular deve informar nome completo e CPF. Reverificar em navegador comum."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://upconsultas.com.br/",
+      "title": "Up Consultas, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Score, restrições financeiras, protestos e situação cadastral.",
+      "locator": null,
+      "note": "A página também descreve 'Busca de Bens: Patrimônio vinculado a CPF ou CNPJ e matrícula de imóveis' e 'Consultas a nível Brasil'. Nenhuma consulta foi feita.",
+      "supports": [
+        "natural_persons",
+        "third_party_delivery",
+        "products",
+        "personal_data_types",
+        "primary_identifiers",
+        "delivery_modes",
+        "categories",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://upconsultas.com.br/politica-de-privacidade.html",
+      "title": "Up Consultas, Política de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "Com estabelecimentos clientes da Up Consultas, para consulta de proteção ao crédito;",
+      "locator": null,
+      "note": "O rodapé traz 'CNPJ: 51.577.321/0001-94'.",
+      "supports": [
+        "privacy_policy",
+        "identity",
+        "cnpj",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://upconsultas.com.br/termos-de-uso.html",
+      "title": "Up Consultas, Termos de Uso",
+      "source_type": "terms_of_use",
+      "excerpt": "ou seja, a CONTRATADA não possui banco de dados próprio, socorrendo-se de bancos de dados de terceiros",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://upconsultas.com.br/lgpd.html",
+      "title": "Up Consultas, LGPD",
+      "source_type": "privacy_policy",
+      "excerpt": "Não. A Up Consultas é apenas uma das empresas que atuam nesse setor. Para remover seus dados de outras bases, é necessário contatar individualmente cada empresa em que você possui cadastro.",
+      "locator": null,
+      "note": "A página trata de pedidos de remoção da base da empresa, o que indica tratamento de dados de quem não é cliente.",
+      "supports": [
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/51577321000194",
+      "title": "BrasilAPI, consulta CNPJ 51.577.321/0001-94",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"UP CONSULTAS ANALISE DE CREDITO LTDA\"",
+      "locator": null,
+      "note": "Situação ATIVA; Americana (SP).",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "notes": null
+}

@@ -1,0 +1,230 @@
+{
+  "id": "hireright",
+  "name": "HireRight (BGC Brasil)",
+  "legal_name": "BGC BRASIL ASSESSORIA LTDA",
+  "cnpj": "29314983000112",
+  "parent_company": "HireRight",
+  "aliases": [
+    "BGC Brasil",
+    "BGC",
+    "HireRight"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.bgcbrasil.com.br",
+  "operational_status": "active",
+  "description": "Empresa brasileira de background check, fundada em 2017 e adquirida pela HireRight em 2025. Pela plataforma BGC Brasil (site, API ou SDK), empresas clientes consultam pessoas físicas, empresas e veículos e recebem relatórios com checagens trabalhistas, financeiras, criminais, de mídias negativas e de listas restritivas, obtidos em mais de 200 fontes nacionais e internacionais, com indicação automatizada de risco. Este registro descreve a entidade brasileira BGC Brasil Assessoria Ltda.; a HireRight global não é descrita aqui.",
+  "products": [
+    {
+      "name": "Background check (pessoa física e jurídica)",
+      "description": "Verificação de antecedentes de pessoas físicas (checagens trabalhista, financeira, de mídias negativas, de registro de classe, listas restritivas e endereço) e de empresas, para KYC, KYP e KYE.",
+      "evidence_ids": [
+        "ev2",
+        "ev3",
+        "ev4"
+      ]
+    },
+    {
+      "name": "Antecedentes criminais",
+      "description": "Verificação de antecedentes criminais de pessoas, tema do início da empresa e oferta atual.",
+      "evidence_ids": [
+        "ev1",
+        "ev2"
+      ]
+    }
+  ],
+  "categories": [
+    "background_check"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "rg",
+    "lawsuits",
+    "debts",
+    "sanctions_lists",
+    "employment",
+    "document_images",
+    "other"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "name"
+  ],
+  "data_sources": [
+    "public_records",
+    "commercial_partners",
+    "client_contributed"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "api",
+    "sdk",
+    "reports",
+    "integrations"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade e CNPJ pelo aviso de privacidade e BrasilAPI (ev1, ev8); atuação brasileira pela oferta nacional (ev3, ev5); pessoas físicas consultadas (ev2); mais de 200 fontes externas (ev4); entrega a clientes por site, API ou SDK, com a BGC como operadora (ev6, ev7). Aquisição pela HireRight por imprensa (ev9), usada só em parent_company.",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://www.bgcbrasil.com.br/politica-de-privacidade",
+    "policy_evidence_id": "ev1",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "privacy@bgcbrasil.com.br",
+        "evidence_id": "ev7",
+        "purposes": [
+          "data_subject_rights",
+          "general_privacy"
+        ],
+        "scope": "BGC Brasil Assessoria Ltda., plataforma BGC Brasil; atende titulares (inclusive candidatos consultados por clientes) sem exigir conta, mas a BGC atua como operadora e encaminha o pedido ao cliente controlador.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "A política aconselha o titular a procurar primeiro a empresa que lhe deu acesso à plataforma (cliente controlador); o e-mail serve para a BGC repassar o contato ao cliente. Não há prazo nem exigência de identificação declarados."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": "Canal da entidade brasileira (aviso de agosto de 2025). Não foi encontrada página de privacidade da HireRight global aplicável ao Brasil; nenhum canal da matriz foi atribuído a esta entidade."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.bgcbrasil.com.br/politica-de-privacidade",
+      "title": "Aviso de Privacidade da BGC Brasil",
+      "source_type": "privacy_policy",
+      "excerpt": "compromisso da BGC BRASIL ASSESSORIA LTDA., empresa inscrita no CNPJ/ME nº 29.314.983/0001-12",
+      "locator": "Preâmbulo",
+      "note": null,
+      "supports": [
+        "identity",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.bgcbrasil.com.br/politica-de-privacidade",
+      "title": "Aviso de Privacidade da BGC Brasil",
+      "source_type": "privacy_policy",
+      "excerpt": "a BGC realizará o tratamento de dados pessoais tais como nome, e-mail, CPF, RG, dados presentes em registros públicos, cópias de processos judiciais e foto",
+      "locator": "2. Informações que podemos coletar",
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "personal_data_types",
+        "primary_identifiers"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.bgcbrasil.com.br",
+      "title": "BGC Brasil - página inicial",
+      "source_type": "official_website",
+      "excerpt": "Atuamos em todo o território nacional, com buscas em tribunais de 1ª e 2ª instância.",
+      "locator": null,
+      "note": "Seção de soluções lista, para pessoa física: checagem trabalhista, financeira, mídias negativas, registro de classes, listas restritivas e de endereço.",
+      "supports": [
+        "brazil_operations",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.bgcbrasil.com.br",
+      "title": "BGC Brasil - página inicial",
+      "source_type": "official_website",
+      "excerpt": "Verifique informações trabalhistas, financeiras, criminais, listas restritivas, status do registro, dados cadastrais, débitos trabalhistas e outras fontes nacionais e internacionais.",
+      "locator": "Vantagens, Mais de 200 fontes de consulta",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.bgcbrasil.com.br",
+      "title": "BGC Brasil - página inicial",
+      "source_type": "official_website",
+      "excerpt": "Conheça seu cliente (KYC), parceiros (KYP) ou funcionários (KYE) através de uma rápida verificação",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "products",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.bgcbrasil.com.br",
+      "title": "BGC Brasil - página inicial",
+      "source_type": "official_website",
+      "excerpt": "Acesso via site, API ou SDK de modo plug and play",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "third_party_delivery",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.bgcbrasil.com.br/politica-de-privacidade",
+      "title": "Aviso de Privacidade da BGC Brasil",
+      "source_type": "privacy_policy",
+      "excerpt": "encaminhe um e-mail ao endereço privacy@bgcbrasil.com.br que remeteremos ao cliente com a maior brevidade possível",
+      "locator": "6. Direitos dos titulares de dados pessoais",
+      "note": "A política define a empresa cliente como controladora e a BGC como operadora; os dados são gerados conforme a necessidade e a finalidade do cliente.",
+      "supports": [
+        "privacy_channel",
+        "third_party_delivery",
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev8",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/29314983000112",
+      "title": "BrasilAPI - CNPJ 29314983000112",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"BGC BRASIL ASSESSORIA LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA, Niterói/RJ.",
+      "supports": [
+        "identity"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev9",
+      "url": "https://www.financialcontent.com/article/bizwire-2025-10-6-hireright-acquires-bgc-brasil-expanding-services-in-latin-americas-largest-background-screening-market",
+      "title": "HireRight Acquires BGC Brasil (Business Wire)",
+      "source_type": "press",
+      "excerpt": "HireRight, a leading provider of global background screening services and workforce solutions, has acquired BGC Brasil",
+      "locator": null,
+      "note": "Comunicado da HireRight de 06/10/2025 republicado; descreve a BGC Brasil como empresa brasileira com mais de 200 fontes e parceira da HireRight desde 2022.",
+      "supports": [
+        "parent_company",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market",
+    "search_engine"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "'other' em personal_data_types: antecedentes criminais e checagem de mídias negativas. Descoberta como 'HireRight (BGC Brasil)' e 'BGC Brasil'; unificados nesta entidade brasileira. A HireRight (matriz estrangeira) não teve entidade brasileira, política ou canal verificados nesta rodada."
+}

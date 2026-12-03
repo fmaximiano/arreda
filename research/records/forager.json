@@ -1,0 +1,207 @@
+{
+  "cnpj": null,
+  "legal_name": null,
+  "parent_company": null,
+  "aliases": [
+    "Forager"
+  ],
+  "country": "US",
+  "operates_in_brazil": null,
+  "operational_status": "active",
+  "next_action": "Buscar termos de uso/página de cobertura por país e razão social; verificar se a página /pt-br traz dados de contatos no Brasil.",
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "id": "forager",
+  "name": "Forager.ai",
+  "website": "https://www.forager.ai",
+  "description": "Empresa estadunidense (Flórida) que compila e vende dados de contato de profissionais (nome, e-mail e telefone comerciais, cargo, perfis profissionais) e de empresas por API e feeds de dados a plataformas de vendas e recrutamento. O site tem versão em português com preços em reais.",
+  "products": [
+    {
+      "name": "API e feed de dados de pessoas e empresas",
+      "description": "Enriquecimento e busca de pessoas, feed licenciado e compartilhamento de dados em plataformas de dados.",
+      "evidence_ids": [
+        "ev2",
+        "ev3"
+      ]
+    }
+  ],
+  "categories": [
+    "data_aggregation",
+    "lead_generation",
+    "data_enrichment"
+  ],
+  "personal_data_types": [
+    "professional_contact",
+    "name",
+    "email",
+    "phone",
+    "occupation",
+    "employment",
+    "corporate_roles",
+    "social_media"
+  ],
+  "primary_identifiers": [
+    "name",
+    "email",
+    "phone"
+  ],
+  "data_sources": [
+    "public_web",
+    "commercial_partners",
+    "social_media"
+  ],
+  "delivery_modes": [
+    "api",
+    "batch_file",
+    "integrations"
+  ],
+  "classification": "probable",
+  "rationale": "Pessoas físicas, fontes externas e entrega a terceiros demonstrados pela política da própria empresa (ev1 a ev3). Falta atuação no Brasil: há versão em português e preços em BRL, o que não basta, e a política cita CCPA e GDPR, sem LGPD. Falta também razão social.",
+  "pending_checks": [
+    "brazil_operations: sem cobertura de contatos no Brasil, menção à LGPD ou entidade brasileira em fonte primária; site traduzido e moeda BRL são insuficientes.",
+    "identity: razão social da entidade não localizada (política indica Forager.ai, Gulf Stream, FL)."
+  ],
+  "privacy": {
+    "policy_url": "https://www.forager.ai/privacy",
+    "policy_evidence_id": "ev1",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "form",
+        "value": "https://app.forager.ai/privacy/data-removal",
+        "evidence_id": "ev5",
+        "purposes": [
+          "opt_out",
+          "deletion",
+          "data_subject_rights"
+        ],
+        "scope": "Pessoas cujos dados constam do Business Contact Data da Forager.ai, mesmo sem usar os serviços.",
+        "requires_identity_verification": false,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Formulário de opt-out de venda linkado na seção 4.D da política; a política diz que não é preciso verificar identidade para remover o registro. Não aberto nem enviado."
+      },
+      {
+        "type": "form",
+        "value": "https://app.forager.ai/privacy/data-request",
+        "evidence_id": "ev5",
+        "purposes": [
+          "access",
+          "data_subject_rights"
+        ],
+        "scope": "Mesmo escopo; pedido de dados.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Link 'Request Data Form' na política."
+      },
+      {
+        "type": "email",
+        "value": "privacy@forager.ai",
+        "evidence_id": "ev4",
+        "purposes": [
+          "data_subject_rights",
+          "general_privacy"
+        ],
+        "scope": "Mesmo escopo; contato de privacidade da política.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Indicado na seção de contato como alternativa ao formulário de direitos do consumidor."
+      }
+    ],
+    "identity_verification_requirements": "Para remover o registro (opt-out de venda), a política diz que não é preciso verificar identidade; pede só nome, e-mail ou telefone comercial para localizar o registro.",
+    "notes": null
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.forager.ai/privacy",
+      "title": "Política de Privacidade da Forager.ai",
+      "source_type": "privacy_policy",
+      "excerpt": "Individuals whose data we collect and sell as part of our Business Contact Data database, even if they do not directly use our services",
+      "locator": "Seção 1",
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "identity",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.forager.ai/privacy",
+      "title": "Política de Privacidade da Forager.ai",
+      "source_type": "privacy_policy",
+      "excerpt": "Forager.ai collects, compiles, and sells Business Contact Data, which consists of publicly available or third-party sourced information about business professionals.",
+      "locator": "Seção 4",
+      "note": null,
+      "supports": [
+        "third_party_delivery",
+        "products",
+        "categories",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.forager.ai/privacy",
+      "title": "Política de Privacidade da Forager.ai",
+      "source_type": "privacy_policy",
+      "excerpt": "Publicly Available Sources: Company websites, professional directories, and publicly accessible social media profiles.",
+      "locator": "Seção 4.B",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.forager.ai/privacy",
+      "title": "Política de Privacidade da Forager.ai",
+      "source_type": "privacy_policy",
+      "excerpt": "Consumer Rights Contact Form · privacy@forager.ai",
+      "locator": "Seção 1, Contact Information",
+      "note": "Endereço postal: Gulf Stream, FL, EUA.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.forager.ai/privacy",
+      "title": "Política de Privacidade da Forager.ai",
+      "source_type": "privacy_policy",
+      "excerpt": "If your professional information is included in our Business Contact Data, you can opt out of its sale.",
+      "locator": "Seção 4.D",
+      "note": "Links 'Opt Out Form' (app.forager.ai/privacy/data-removal) e 'Request Data Form' (app.forager.ai/privacy/data-request).",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.forager.ai/pt-br",
+      "title": "Forager.ai em português",
+      "source_type": "official_website",
+      "excerpt": "800M+ pessoas e 65M+ empresas, por API ou feed de dados.",
+      "locator": null,
+      "note": "Versão pt-BR com preços em BRL; não demonstra cobertura brasileira.",
+      "supports": [
+        "products",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "notes": "Política aplica-se a CCPA, GDPR e 'outras leis internacionais'; LGPD não é citada."
+}

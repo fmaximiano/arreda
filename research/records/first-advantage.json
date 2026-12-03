@@ -1,0 +1,176 @@
+{
+  "id": "first-advantage",
+  "name": "First Advantage",
+  "legal_name": null,
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": [],
+  "country": "US",
+  "operates_in_brazil": true,
+  "website": "https://fadv.com",
+  "operational_status": "active",
+  "description": "Empresa global de background screening. Pela política de privacidade para o Brasil, presta a empresas clientes no Brasil serviços de verificação de antecedentes de candidatos, empregados e terceiros, a partir de registros públicos, ex-empregadores, instituições de ensino e provedores especializados, e entrega um relatório ao solicitante. A entidade jurídica brasileira (razão social e CNPJ) não foi identificada em fonte da empresa.",
+  "products": [
+    {
+      "name": "Background screening (Brasil)",
+      "description": "Relatório de verificação (identificação, histórico profissional e acadêmico, registros judiciais e regulatórios e, quando permitido, antecedentes criminais) entregue exclusivamente à empresa solicitante.",
+      "evidence_ids": [
+        "ev1",
+        "ev2",
+        "ev3",
+        "ev4"
+      ]
+    }
+  ],
+  "categories": [
+    "background_check"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "birth_date",
+    "address",
+    "email",
+    "phone",
+    "employment",
+    "education",
+    "lawsuits",
+    "other"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "name",
+    "birth_date"
+  ],
+  "data_sources": [
+    "public_records",
+    "client_contributed",
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "reports"
+  ],
+  "classification": "probable",
+  "rationale": null,
+  "pending_checks": [
+    "Entidade brasileira (razão social e CNPJ) não identificada em documento da empresa; a política não nomeia a controladora ou operadora local e o CNPJ não foi localizado em registro público.",
+    "Confirmar a abrangência do e-mail LATAM: a política cobre o Brasil, mas o canal é compartilhado com a América Latina e a entidade atendida não é nomeada."
+  ],
+  "next_action": "Localizar a entidade brasileira do grupo First Advantage em documento da empresa ou registro público (CNPJ via BrasilAPI) e, achada, promover a confirmed sem herdar nada da matriz.",
+  "privacy": {
+    "policy_url": "https://fadv.com/privacy-center/non-us-residents/brazil-en/",
+    "policy_evidence_id": "ev1",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "Privacy.Latam@fadv.com",
+        "evidence_id": "ev5",
+        "purposes": [
+          "data_subject_rights",
+          "general_privacy"
+        ],
+        "scope": "Política de privacidade da First Advantage para o Brasil (LGPD); atende titulares avaliados, como candidatos, embora a empresa possa encaminhar o pedido ao cliente que solicitou a verificação. A entidade responsável não é nomeada.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Endereço regional (LATAM) publicado na política brasileira."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": "A política diz que, em muitos casos, a First Advantage encaminha o pedido à empresa que solicitou a verificação (controladora). Existe também página de direitos para não residentes nos EUA, não lida."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://fadv.com/privacy-center/non-us-residents/brazil-en/",
+      "title": "First Advantage - Privacy Policy Brazil (EN)",
+      "source_type": "privacy_policy",
+      "excerpt": "First Advantage provides background screening and related analysis services to companies in Brazil and around the world.",
+      "locator": "Who is First Advantage and what do we do?",
+      "note": "Política com data de atualização de 3 março 2026, citando a LGPD (Lei 13.709/2018).",
+      "supports": [
+        "identity",
+        "brazil_operations",
+        "products",
+        "privacy_policy",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://fadv.com/privacy-center/non-us-residents/brazil-en/",
+      "title": "First Advantage - Privacy Policy Brazil (EN)",
+      "source_type": "privacy_policy",
+      "excerpt": "Data subject: The person to whom the personal data refers—usually the candidate, employee, or third party evaluated in the verification process.",
+      "locator": "Important terms",
+      "note": null,
+      "supports": [
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://fadv.com/privacy-center/non-us-residents/brazil-en/",
+      "title": "First Advantage - Privacy Policy Brazil (EN)",
+      "source_type": "privacy_policy",
+      "excerpt": "Previous employers and references",
+      "locator": "Where we get information",
+      "note": "A lista inclui instituições de ensino, ex-empregadores e referências, registros públicos e órgãos governamentais e provedores especializados de verificação. Dados tratados: nome, documento de identificação, data de nascimento, contato, histórico profissional e acadêmico, registros judiciais e regulatórios e, quando permitido, antecedentes criminais.",
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://fadv.com/privacy-center/non-us-residents/brazil-en/",
+      "title": "First Advantage - Privacy Policy Brazil (EN)",
+      "source_type": "privacy_policy",
+      "excerpt": "we deliver the report exclusively to the requester",
+      "locator": "How we use your information",
+      "note": null,
+      "supports": [
+        "third_party_delivery",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://fadv.com/privacy-center/non-us-residents/brazil-en/",
+      "title": "First Advantage - Privacy Policy Brazil (EN)",
+      "source_type": "privacy_policy",
+      "excerpt": "E-mail: Privacy.Latam@fadv.com",
+      "locator": "Contact us",
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://fadv.com/privacy-center/non-us-residents/brazil-en/",
+      "title": "First Advantage - Privacy Policy Brazil (EN)",
+      "source_type": "privacy_policy",
+      "excerpt": "In many cases, we may direct your request to the company that requested the verification, which is responsible for the final decision on processing.",
+      "locator": "Your rights",
+      "note": null,
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "'other' em personal_data_types: antecedentes criminais e informações de saúde ocupacional, citados na política como dados sensíveis tratados quando permitido. A política cita 'Social Security Number or other identification document'; o uso de CPF como identificador não foi expresso e foi inferido apenas pelo contexto brasileiro, por isso a verificação deve confirmá-lo. Nenhum canal ou entidade da matriz foi atribuído a subsidiária brasileira além do que a política brasileira publica."
+}

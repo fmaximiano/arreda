@@ -1,0 +1,194 @@
+{
+  "cnpj": null,
+  "legal_name": "Lusha Systems Inc.",
+  "parent_company": null,
+  "aliases": [
+    "Lusha Systems Ltd."
+  ],
+  "country": "US",
+  "operates_in_brazil": null,
+  "operational_status": "active",
+  "next_action": "Verificar em navegador as páginas de remoção/acesso e procurar página em português/seção LGPD.",
+  "discovery_sources": [
+    "market",
+    "international_registry"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "id": "lusha",
+  "name": "Lusha",
+  "website": "https://www.lusha.com",
+  "description": "Empresa com sede em Boston (EUA) e operação em Israel que mantém banco de contatos B2B (nome, cargo, e-mail comercial, telefones, perfis profissionais) a partir de fontes públicas e corretores de dados, disponibilizado a clientes por plataforma, extensão de navegador e API. Registrada como data broker na Califórnia.",
+  "products": [
+    {
+      "name": "Lusha B2B Database",
+      "description": "Cartões de contato profissional consultados por clientes para vendas, marketing e recrutamento.",
+      "evidence_ids": [
+        "ev2",
+        "ev3",
+        "ev4"
+      ]
+    }
+  ],
+  "categories": [
+    "lead_generation",
+    "data_enrichment"
+  ],
+  "personal_data_types": [
+    "professional_contact",
+    "name",
+    "email",
+    "phone",
+    "occupation",
+    "employment",
+    "corporate_roles",
+    "social_media",
+    "education"
+  ],
+  "primary_identifiers": [
+    "name",
+    "email"
+  ],
+  "data_sources": [
+    "public_web",
+    "commercial_partners",
+    "client_contributed",
+    "social_media"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "api",
+    "integrations"
+  ],
+  "classification": "probable",
+  "rationale": "Identidade, pessoas físicas, fontes externas e entrega a terceiros demonstrados em fonte primária (ev1 a ev4). Brasil: apenas menção genérica de alinhamento voluntário à lei brasileira de proteção de dados (ev5), sem cobertura de contatos no Brasil, entidade brasileira ou seção para titulares brasileiros.",
+  "pending_checks": [
+    "brazil_operations: confirmar cobertura de contatos no Brasil ou aviso para titulares brasileiros; a menção a 'Brazil’s data protection act' é de alinhamento voluntário em artigo da Central de Privacidade.",
+    "Canal: o e-mail do encarregado aparece ofuscado ('[email protected]') no texto obtido; só os formulários foram registrados. O conteúdo da página de remoção não foi extraído (formulário renderizado por script)."
+  ],
+  "privacy": {
+    "policy_url": "https://www.lusha.com/legal/privacy-notice/",
+    "policy_evidence_id": "ev1",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "form",
+        "value": "https://www.lusha.com/privacy-center/request-removal/",
+        "evidence_id": "ev6",
+        "purposes": [
+          "opt_out",
+          "deletion",
+          "data_subject_rights"
+        ],
+        "scope": "Contatos e visitantes (Contacts) no Lusha B2B Database; Lusha Systems Inc. e Lusha Systems Ltd. são controladoras conjuntas. Não exige conta.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Link 'here to remove your data from our service' no aviso de privacidade; a política diz que o e-mail vai à lista de supressão. Não aberto nem enviado."
+      },
+      {
+        "type": "form",
+        "value": "https://www.lusha.com/privacy-center/request-access-data/",
+        "evidence_id": "ev6",
+        "purposes": [
+          "access",
+          "data_subject_rights"
+        ],
+        "scope": "Mesmo escopo; acesso aos dados e à fonte.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Link 'click here to access your data and information about its source' no aviso de privacidade."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": null
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.lusha.com/legal/privacy-notice/",
+      "title": "Aviso de Privacidade da Lusha",
+      "source_type": "privacy_policy",
+      "excerpt": "Lusha Systems Inc. is an incorporated company established in Delaware, with its registered office at 800 Boylston Street, Suite 1410, Boston, MA 02199 USA.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "identity",
+        "legal_name",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.lusha.com/legal/privacy-notice/",
+      "title": "Aviso de Privacidade da Lusha",
+      "source_type": "privacy_policy",
+      "excerpt": "Lusha collects personal information related to your profession, similar to the information you would find on a business card or in a business email signature block.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.lusha.com/legal/privacy-notice/",
+      "title": "Aviso de Privacidade da Lusha",
+      "source_type": "privacy_policy",
+      "excerpt": "We store this information in our database, and make it available to our customers, who use this information to conduct their own business-to-business (B2B) sales, marketing, and recruiting activities.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "third_party_delivery",
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.lusha.com/legal/privacy-notice/",
+      "title": "Aviso de Privacidade da Lusha",
+      "source_type": "privacy_policy",
+      "excerpt": "Publicly available sources: We source the categories of data listed in section “3.1 Data about Contacts” from trusted data brokers and also use publicly available APIs to collect data from publicly available sources.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.lusha.com/privacy-articles/how-does-lusha-process-its-data/",
+      "title": "Central de Privacidade da Lusha, como a Lusha processa dados",
+      "source_type": "official_website",
+      "excerpt": "Lusha also voluntarily adheres to certain privacy principles that are adopted around the world and is aligned with the GDPR (European General Data Protection Regulation), Brazil’s data protection act, and other relevant privacy laws.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.lusha.com/legal/privacy-notice/",
+      "title": "Aviso de Privacidade da Lusha",
+      "source_type": "privacy_policy",
+      "excerpt": "Just click here to access your data and information about its source, or here to remove your data from our service.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "notes": "Pista: registro de data brokers da Califórnia. O artigo da Central de Privacidade afirma que a Lusha é data broker registrada na Califórnia."
+}

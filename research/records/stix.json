@@ -1,0 +1,194 @@
+{
+  "id": "stix",
+  "name": "STIX Fidelidade e Inteligência",
+  "legal_name": "STIX FIDELIDADE E INTELIGENCIA S.A.",
+  "cnpj": "31688927000190",
+  "parent_company": null,
+  "aliases": [
+    "Stix",
+    "Programa Stix",
+    "Pontos Stix"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.soustix.com.br/",
+  "operational_status": "active",
+  "description": "Administradora do Programa Stix, programa de fidelidade em coalizão em que clientes acumulam e resgatam pontos em empresas parceiras (por exemplo, Pão de Açúcar, Extra, Drogasil e Droga Raia). Segundo sua política, a STIX recebe e compartilha dados cadastrais e de uso dos participantes (inclusive CPF) com as empresas parceiras e suas controladoras, e esses dados também podem ser usados em ações de publicidade da STIX ou das parceiras.",
+  "products": [
+    {
+      "name": "Programa Stix (coalizão de fidelidade)",
+      "description": "Programa de pontos com cadastro por CPF, no qual os dados dos participantes circulam entre a STIX e as marcas parceiras para acúmulo, resgate e comunicação.",
+      "evidence_ids": [
+        "ev2",
+        "ev3",
+        "ev4"
+      ]
+    }
+  ],
+  "categories": [
+    "data_aggregation",
+    "advertising"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "email",
+    "phone",
+    "purchase_history"
+  ],
+  "primary_identifiers": [
+    "cpf"
+  ],
+  "data_sources": [
+    "own_platform_users",
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "integrations"
+  ],
+  "classification": "probable",
+  "rationale": "Identidade (ev1, ev6) e Brasil (programa nacional, ev1) confirmados; pessoas físicas: participantes cadastrados por CPF (ev2). Entrega a terceiros e fontes externas: a política declara que o compartilhamento de dados com empresas parceiras é 'a essência' da coalizão (ev2) e que dados podem ser compartilhados para ações de publicidade das parceiras (ev3), de modo que, do ponto de vista de cada parceira, parte dos dados sobre o participante vem de outras empresas, fora de sua relação direta. Esse é o fluxo do funcionamento da fidelidade (pontos), não a oferta de scores, segmentos ou audiências a anunciantes; não se encontrou produto de inteligência de consumidor vendido a terceiros, apesar de 'Inteligência' na razão social. Por isso fica probable. A RD Saúde informa que não compartilha com a STIX dados de compras além do total de pontos (ev5).",
+  "pending_checks": [
+    "Verificar se a STIX oferece a parceiras ou anunciantes externos produtos de inteligência, segmentação, audiências ou retail media baseados nos dados da coalizão (o site soustix.com.br só renderiza com JavaScript).",
+    "Identificar quais dados cada parceira recebe das demais e em que condições (a política em PDF é genérica).",
+    "Ler a versão atual da política em soustix.com.br/politicas-de-privacidade (JavaScript)."
+  ],
+  "next_action": "Procurar materiais comerciais B2B da STIX (mídia kit, página de parceiros) e a nota técnica da ANPD sobre drogarias e programas de fidelidade (gov.br exigiu autenticação) para decidir entre confirmed e excluded.",
+  "privacy": {
+    "policy_url": "https://stixstoragepro.blob.core.windows.net/docs/PoliticaDePrivacidade.pdf",
+    "policy_evidence_id": "ev2",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "leidaprivacidade@soustix.com.br",
+        "evidence_id": "ev7",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact",
+          "general_privacy"
+        ],
+        "scope": "Participantes do Programa Stix, perante a STIX Fidelidade e Inteligência S.A.",
+        "requires_identity_verification": null,
+        "requires_login": null,
+        "preferred": false,
+        "notes": "A política diz que a STIX pode solicitar informações complementares para verificar a identidade. Não declara canal para quem não é participante."
+      }
+    ],
+    "identity_verification_requirements": "A política prevê que a STIX poderá solicitar informações complementares ao exercício de direitos.",
+    "notes": "A política lida é o PDF hospedado no armazenamento da própria STIX, citado como política vigente pelo regulamento; a versão do site soustix.com.br não renderiza sem JavaScript e não foi comparada. O regulamento diz que a política está em soustix.com.br/politicas-de-privacidade."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://stixstoragepro.blob.core.windows.net/docs/RegulamentoStix.pdf",
+      "title": "Regulamento do Programa Stix",
+      "source_type": "terms_of_use",
+      "excerpt": "É um programa de ﬁdelidade desenvolvido e gerenciado pela STIX FIDELIDADE E INTELIGÊNCIA S.A (STIX), sociedade inscrita no CNPJ/ME sob o n. 31.688.927/0001-90",
+      "locator": "item 1.1",
+      "note": "PDF lido com pdftotext.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "brazil_operations",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://stixstoragepro.blob.core.windows.net/docs/PoliticaDePrivacidade.pdf",
+      "title": "Política de Privacidade e Cookies da STIX",
+      "source_type": "privacy_policy",
+      "excerpt": "o compartilhamento de dados com empresas parceiras conveniadas é a essência do programa de fidelidade no chamado formato de coalizão",
+      "locator": "Seção 4",
+      "note": "PDF lido com pdftotext. O cadastro exige CPF e nome completo (regulamento, item 4.3).",
+      "supports": [
+        "natural_persons",
+        "third_party_delivery",
+        "privacy_policy",
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://stixstoragepro.blob.core.windows.net/docs/PoliticaDePrivacidade.pdf",
+      "title": "Política de Privacidade e Cookies da STIX",
+      "source_type": "privacy_policy",
+      "excerpt": "Dados pessoais também podem ser compartilhados para a realização de ações de publicidade próprias da STIX ou dos Parceiras Stix.",
+      "locator": "Seção 4, item b",
+      "note": "O trecho mantém a concordância do original ('dos Parceiras Stix').",
+      "supports": [
+        "external_sources",
+        "third_party_delivery",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://stixstoragepro.blob.core.windows.net/docs/RegulamentoStix.pdf",
+      "title": "Regulamento do Programa Stix",
+      "source_type": "terms_of_use",
+      "excerpt": "Seus dados são compartilhados com as Parceiras do Programa, fornecedores, prestadores de serviços e funcionários da STIX.",
+      "locator": "item 4.1, a",
+      "note": null,
+      "supports": [
+        "third_party_delivery",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://rdsaude.com.br/wp-content/uploads/2026/05/Politica-de-Privacidade-Raia-Drogasil.pdf",
+      "title": "Política de Privacidade Raia Drogasil S.A. (RD Saúde, maio de 2026)",
+      "source_type": "privacy_policy",
+      "excerpt": "Em hipótese alguma compartilharemos com a STIX informações ou Dados Pessoais Sensíveis relacionados às suas compras",
+      "locator": null,
+      "note": "A política da RD Saúde acrescenta que, para clientes que participem da STIX, informa apenas o total de pontos acumulados em cada compra.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/31688927000190",
+      "title": "BrasilAPI: consulta CNPJ 31.688.927/0001-90",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"STIX FIDELIDADE E INTELIGENCIA S.A.\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://stixstoragepro.blob.core.windows.net/docs/PoliticaDePrivacidade.pdf",
+      "title": "Política de Privacidade e Cookies da STIX",
+      "source_type": "privacy_policy",
+      "excerpt": "fique à vontade para entrar em contato conosco no e-mail leidaprivacidade@soustix.com.br",
+      "locator": "item 3.4",
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "privacy_policy_trail"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Escopo: coalizão de fidelidade que compartilha dados entre parceiras entra no catálogo apenas se houver oferta de dados ou audiências a terceiros; aqui o compartilhamento comprovado serve à operação do programa. A política menciona cookies de marketing de parceiros de publicidade no site (seção 8), sem relação com audiências vendidas. Segundo o regulamento, a STIX é afiliada da Companhia Brasileira de Distribuição e da Raia Drogasil (item 4.2); a controladora não foi registrada por falta de fonte primária sobre a estrutura societária atual. Pistas: a nota técnica da ANPD sobre drogarias (processo 00261.001371/2023-32) cita a STIX, mas o PDF exigiu autenticação e não foi lido."
+}

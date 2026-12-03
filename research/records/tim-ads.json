@@ -66,7 +66,7 @@
   "pending_checks": [
     "Ler a política de privacidade da TIM S.A. e a Central de Privacidade (tim.com.br respondeu 403 do Incapsula ao acesso automatizado) para identificar o canal de titulares e sua abrangência.",
     "Confirmar se o TIM Ads é operado pela própria TIM S.A. ou por controlada, e se o anunciante recebe algum dado individualizado (além de relatórios) pelo TIM Vision.",
-    "Verificar quais identificadores indexam a base (a única referência é o login por número de telefone no portal de recompensas)."
+    "Verificar quais identificadores indexam a base: primary_identifiers registra o telefone por ser a base de linhas móveis da operadora, sem que a documentação lida o declare."
   ],
   "next_action": null,
   "privacy": {
@@ -142,19 +142,6 @@
         "operational_status"
       ],
       "accessed_at": "2026-12-03"
-    },
-    {
-      "id": "ev5",
-      "url": "https://timads.digital/login",
-      "title": "TIM Ads: portal (login)",
-      "source_type": "official_website",
-      "excerpt": "Para acessar o portal informe o número onde deseja receber suas recompensas.",
-      "locator": null,
-      "note": "Portal de recompensas do TIM Ads acessado pelo número de telefone; indicação indireta do identificador usado.",
-      "supports": [
-        "primary_identifiers"
-      ],
-      "accessed_at": "2026-12-03"
     }
   ],
   "discovery_sources": [
@@ -162,5 +149,5 @@
   ],
   "first_verified_at": "2026-12-03",
   "last_verified_at": "2026-12-03",
-  "notes": "Unidade de negócio: o TIM Ads não foi identificado como pessoa jurídica própria; a entidade registrada é a operadora, com o TIM Ads em aliases e produtos. Os números de base (34 milhões, 1.300 pontos de dados) são declarações da empresa, não auditadas. O PDF comercial do site (timads.digital/files/tim.pdf, 2024) fala em '+34 MM de usuários acionáveis e ativos com opt-in' e em canais on network e off network. Não foi localizada apuração de autoridade sobre o TIM Ads."
+  "notes": "Unidade de negócio: o TIM Ads não foi identificado como pessoa jurídica própria; a entidade registrada é a operadora, com o TIM Ads em aliases e produtos. Os números de base (34 milhões, 1.300 pontos de dados) são declarações da empresa, não auditadas. O PDF comercial do site (timads.digital/files/tim.pdf, 2024) fala em '+34 MM de usuários acionáveis e ativos com opt-in' e em canais on network e off network. Não foi localizada apuração de autoridade sobre o TIM Ads. O identificador 'phone' é inferido de a base ser de usuários de linhas da TIM (ev3); o site não documenta o identificador."
 }

@@ -1,0 +1,188 @@
+{
+  "cnpj": null,
+  "legal_name": "Snovio Inc.",
+  "parent_company": null,
+  "aliases": [
+    "Snovio"
+  ],
+  "country": "US",
+  "operates_in_brazil": null,
+  "operational_status": "active",
+  "next_action": "Procurar página de cobertura por país ou termos que citem LGPD; verificar se há operação brasileira.",
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "id": "snov-io",
+  "name": "Snov.io",
+  "website": "https://snov.io",
+  "description": "Plataforma de prospecção e e-mail outbound que oferece localizador de e-mails e telefones de profissionais (por domínio, nome ou perfil do LinkedIn) e busca em banco de dados de prospects, além de campanhas e CRM. Site e política disponíveis em português (/br/).",
+  "products": [
+    {
+      "name": "Localizador de e-mails e telefones / Pesquisa no banco de dados",
+      "description": "Ferramentas que geram ou coletam contatos comerciais de prospects para os clientes.",
+      "evidence_ids": [
+        "ev2",
+        "ev3"
+      ]
+    }
+  ],
+  "categories": [
+    "lead_generation",
+    "data_enrichment"
+  ],
+  "personal_data_types": [
+    "name",
+    "email",
+    "phone",
+    "professional_contact",
+    "occupation",
+    "social_media"
+  ],
+  "primary_identifiers": [
+    "name",
+    "email"
+  ],
+  "data_sources": [
+    "public_web",
+    "social_media",
+    "client_contributed"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "api",
+    "integrations"
+  ],
+  "classification": "probable",
+  "rationale": "Identidade (ev1), pessoas físicas e entrega: ferramentas de localização de e-mails e telefones para clientes com dados de prospects (ev2, ev3). Fontes públicas (ev4). Falta atuação no Brasil: só há versão em português do site e da política, que não citam LGPD, Brasil como mercado, nem entidade brasileira.",
+  "pending_checks": [
+    "brazil_operations: sem cobertura de contatos no Brasil, menção à LGPD ou entidade brasileira; página e política traduzidas não bastam.",
+    "Política orientada ao GDPR; sem seção brasileira."
+  ],
+  "privacy": {
+    "policy_url": "https://snov.io/br/politica-de-privacidade",
+    "policy_evidence_id": "ev1",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "form",
+        "value": "https://app.snov.io/clear-email/",
+        "evidence_id": "ev6",
+        "purposes": [
+          "opt_out",
+          "deletion",
+          "data_subject_rights"
+        ],
+        "scope": "Titulares cujo e-mail consta do banco de dados da Snovio Inc.; a funcionalidade 'Clear from list' não exige ser cliente.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Remove o e-mail do banco e dos resultados de pesquisa depois da confirmação do e-mail. Não aberto nem enviado."
+      },
+      {
+        "type": "email",
+        "value": "snovio_dpo@snov.io",
+        "evidence_id": "ev5",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact"
+        ],
+        "scope": "Mesmo escopo, via encarregado (DPO).",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "A política lista também help@snov.io, que é e-mail de suporte geral e não foi registrado."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": null
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://snov.io/br/politica-de-privacidade",
+      "title": "Política de Privacidade da Snov.io (pt-BR)",
+      "source_type": "privacy_policy",
+      "excerpt": "Esta Política de Privacidade (“Política”) aplica-se entre você e a Snovio Inc. (“Snovio”, “Empresa”, “nós”, “nosso/a”), proprietária e fornecedora deste site https://snov.io/",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "identity",
+        "legal_name",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://snov.io/br/politica-de-privacidade",
+      "title": "Política de Privacidade da Snov.io (pt-BR)",
+      "source_type": "privacy_policy",
+      "excerpt": "Coletamos e processamos dados pessoais de terceiros (principalmente informações relacionadas aos interesses comerciais ou ocupação do titular dos dados) que foram fornecidos a nós pelo cliente manualmente, por meio de integrações, ou gerados/coletados",
+      "locator": "Dados de Prospect",
+      "note": "A frase segue listando Localizador de E-mails, Localizador de Prospects no LinkedIn e Pesquisa no Banco de Dados.",
+      "supports": [
+        "natural_persons",
+        "personal_data_types",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://snov.io/br/politica-de-privacidade",
+      "title": "Política de Privacidade da Snov.io (pt-BR)",
+      "source_type": "privacy_policy",
+      "excerpt": "As ferramentas da Snov.io são projetadas especificamente para geração/coleta de contatos de negócios.",
+      "locator": "Dados de Prospect",
+      "note": null,
+      "supports": [
+        "third_party_delivery",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://snov.io/br/politica-de-privacidade",
+      "title": "Política de Privacidade da Snov.io (pt-BR)",
+      "source_type": "privacy_policy",
+      "excerpt": "contidos em várias fontes disponíveis publicamente (por exemplo, plataformas de redes sociais) foram carregados em nossa Plataforma como parte dos Dados Comerciais",
+      "locator": "Definição de 'pessoa relacionada'",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://snov.io/br/politica-de-privacidade",
+      "title": "Política de Privacidade da Snov.io (pt-BR)",
+      "source_type": "privacy_policy",
+      "excerpt": "enviando uma solicitação à Snov.io por e-mail help@snov.io, snovio_dpo@snov.io ou por meio de qualquer outra forma de comunicação disponível;",
+      "locator": "Direitos dos titulares",
+      "note": "A política diz 'Nós NÃO vendemos seus dados.'",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://snov.io/br/politica-de-privacidade",
+      "title": "Política de Privacidade da Snov.io (pt-BR)",
+      "source_type": "privacy_policy",
+      "excerpt": "usando a funcionalidade Snovio Clear from list, que funciona da seguinte forma: uma vez que a solicitação é enviada através do formulário dedicado e o e-mail é confirmado, removeremos o e-mail de nosso banco de dados",
+      "locator": "Direitos dos titulares",
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "notes": "Pista: guia brasileiro de prospecção (página em português). A política afirma que a Snov.io não vende dados; a entrega se dá por acesso às ferramentas de busca."
+}

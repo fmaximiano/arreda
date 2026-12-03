@@ -1,0 +1,163 @@
+{
+  "cnpj": null,
+  "legal_name": "MobileWorks, Inc.",
+  "parent_company": null,
+  "aliases": [
+    "MobileWorks, Inc. dba LeadGenius"
+  ],
+  "country": "US",
+  "operates_in_brazil": null,
+  "operational_status": "active",
+  "next_action": "Ler /solutions/privacy-compliance e /legal/terms em navegador; procurar descrição de fontes e do opt-out do banco de contatos.",
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "id": "leadgenius",
+  "name": "LeadGenius",
+  "website": "https://www.leadgenius.com",
+  "description": "Empresa de São Francisco (EUA) que fornece dados de contato B2B de tomadores de decisão, montados com IA e revisão humana, a equipes comerciais; o site anuncia cobertura de contatos em EMEA, LATAM e APAC.",
+  "products": [
+    {
+      "name": "Dados de contatos B2B e comitês de compra",
+      "description": "Contatos de tomadores de decisão em contas-alvo, com entrega flexível.",
+      "evidence_ids": [
+        "ev2",
+        "ev3"
+      ]
+    }
+  ],
+  "categories": [
+    "lead_generation",
+    "data_enrichment"
+  ],
+  "personal_data_types": [
+    "professional_contact",
+    "name",
+    "email",
+    "phone",
+    "occupation",
+    "employment",
+    "corporate_roles"
+  ],
+  "primary_identifiers": [
+    "name",
+    "email"
+  ],
+  "data_sources": [
+    "public_web",
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "api",
+    "integrations"
+  ],
+  "classification": "probable",
+  "rationale": "Identidade pela política (ev1). O site apresenta dados de contatos B2B e cobertura em LATAM (ev2, ev3, ev4), mas a política não descreve o banco de contatos nem seus titulares, e não cita LGPD ou Brasil.",
+  "pending_checks": [
+    "brazil_operations: LATAM genérico; sem menção ao Brasil, LGPD ou entidade brasileira.",
+    "natural_persons/external_sources/third_party_delivery: a política cobre clientes e visitantes e só cita contatos de forma genérica; falta fonte primária que descreva origem e entrega dos contatos nominais (termos, páginas de produto).",
+    "Canal para titulares que não são clientes: a política indica privacy@leadgenius.com para conta e UE e optout@leadgenius.com para opt-out de venda (Califórnia); não há canal declarado para o banco de contatos."
+  ],
+  "privacy": {
+    "policy_url": "https://www.leadgenius.com/legal/privacy",
+    "policy_evidence_id": "ev1",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "privacy@leadgenius.com",
+        "evidence_id": "ev5",
+        "purposes": [
+          "general_privacy",
+          "access",
+          "deletion",
+          "data_subject_rights"
+        ],
+        "scope": "Contas de clientes e titulares da UE/Reino Unido; não declarado para contatos do banco de dados nem para o Brasil.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Pode ser usado, mas a política não diz que atende titulares brasileiros."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": "optout@leadgenius.com (opt-out de venda, California) aparece na política, mas não foi registrado por ser limitado a residentes da Califórnia."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.leadgenius.com/legal/privacy",
+      "title": "Política de Privacidade da LeadGenius",
+      "source_type": "privacy_policy",
+      "excerpt": "MobileWorks, Inc. dba LeadGenius",
+      "locator": "Contato",
+      "note": null,
+      "supports": [
+        "identity",
+        "legal_name",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.leadgenius.com",
+      "title": "LeadGenius, página inicial",
+      "source_type": "official_website",
+      "excerpt": "LeadGenius delivers real-time, compliant B2B contact data—powered by AI + Human-in-the-Loop, with global coverage and flexible delivery.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "products",
+        "categories",
+        "third_party_delivery",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.leadgenius.com",
+      "title": "LeadGenius, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Contact Coverage & Buying CommitteesGet full visibility into every decision‑maker across your target accounts.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.leadgenius.com",
+      "title": "LeadGenius, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Access contacts in EMEA, LATAM, and APAC where others fall short.",
+      "locator": null,
+      "note": "Cobertura regional declarada; não cita o Brasil.",
+      "supports": [
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.leadgenius.com/legal/privacy",
+      "title": "Política de Privacidade da LeadGenius",
+      "source_type": "privacy_policy",
+      "excerpt": "Access, Modify, Delete Account Information via your account or by emailing privacy@leadgenius.com.",
+      "locator": "Your Choices",
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "notes": null
+}

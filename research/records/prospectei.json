@@ -1,0 +1,198 @@
+{
+  "parent_company": null,
+  "aliases": [
+    "Tix Soluções em Tecnologia da Informação Ltda"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "operational_status": "active",
+  "pending_checks": [
+    "E-mail de privacidade protegido por script anti-spam na política (aparece como '[email protected]' no texto); não consta literalmente, então o canal não foi registrado. Confirmar em navegador renderizado."
+  ],
+  "next_action": "Confirmar o e-mail do canal de privacidade em página renderizada e registrar o canal.",
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "A FAQ afirma que dados de pessoas jurídicas não são dados pessoais sensíveis e que as informações são de domínio público; no mesmo FAQ oferece nome, cargo e contato de decisores. A razão social no registro é 'TIX LTDA' e nos termos 'Tix Soluções em Tecnologia da Informação Ltda'.",
+  "id": "prospectei",
+  "name": "Prospectei",
+  "legal_name": "TIX LTDA",
+  "cnpj": "18354752000116",
+  "website": "https://prospectei.app.br/",
+  "description": "Plataforma de prospecção B2B que oferece a clientes uma base de mais de 27 milhões de empresas brasileiras, com telefones, e-mails, sócios e decisores (nome, cargo e contato), exportação, API e enriquecimento em lote.",
+  "products": [
+    {
+      "name": "Plataforma Prospectei",
+      "description": "Busca de empresas com filtros, dados de sócios, administradores e decisores, listas, exportação e CRM.",
+      "evidence_ids": [
+        "ev2",
+        "ev3"
+      ]
+    },
+    {
+      "name": "Enriquecimento e API",
+      "description": "Enriquecimento por CNPJ, em lote ou via API, com sócios, decisores, telefones e e-mails; integração com CRMs e exportação em Excel.",
+      "evidence_ids": [
+        "ev4"
+      ]
+    }
+  ],
+  "categories": [
+    "lead_generation",
+    "data_enrichment"
+  ],
+  "personal_data_types": [
+    "name",
+    "corporate_roles",
+    "occupation",
+    "professional_contact",
+    "email",
+    "phone"
+  ],
+  "primary_identifiers": [
+    "name"
+  ],
+  "data_sources": [
+    "public_records",
+    "open_government_data",
+    "public_web",
+    "social_media"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "api",
+    "batch_file",
+    "integrations"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade e CNPJ pelos termos (ev1) e pelo registro (ev8). Pessoas físicas: sócios, administradores e decisores com nome, cargo e contato (ev2, ev3). Fontes externas: Receita Federal e mais de 100 fontes, incluindo sites corporativos e redes sociais (ev5). Entrega a terceiros: plataforma por assinatura, exportação e API (ev3, ev4, ev6).",
+  "privacy": {
+    "policy_url": "https://prospectei.app.br/politica-de-privacidade/",
+    "policy_evidence_id": "ev7",
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "A política (atualizada em 22/11/2026) prevê pedido de acesso, correção, exclusão e revogação de consentimento por e-mail, mas o endereço aparece mascarado no texto extraído. A política descreve apenas dados de formulário do site e do app Prospectei Visita; não menciona sócios e decisores da base, nem se atende titulares que não são clientes."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://prospectei.app.br/termos-de-uso/",
+      "title": "Termos de Uso da Prospectei",
+      "source_type": "terms_of_use",
+      "excerpt": "Tix Soluções em Tecnologia da Informação Ltda (“TIX Soluções” ou “nós”), inscrita no",
+      "locator": "Preâmbulo",
+      "note": "O CNPJ 18.354.752/0001-16 está na linha seguinte do texto, com sede em Timbó/SC.",
+      "supports": [
+        "identity",
+        "cnpj",
+        "brazil_operations",
+        "legal_name"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://prospectei.app.br/",
+      "title": "Prospectei, plataforma de prospecção B2B",
+      "source_type": "official_website",
+      "excerpt": "Sim. Além dos sócios e administradores da Receita Federal, a Prospectei traz decisores — nome, cargo e contato de diretores e gerentes — para você falar diretamente com quem decide a compra",
+      "locator": "FAQ, decisores",
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "personal_data_types",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://prospectei.app.br/",
+      "title": "Prospectei, plataforma de prospecção B2B",
+      "source_type": "official_website",
+      "excerpt": "a plataforma disponibiliza telefones, e-mails e informações de sócios e decisores para embasar o contato comercial.",
+      "locator": "FAQ, telefone e e-mail",
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "third_party_delivery",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://prospectei.app.br/",
+      "title": "Prospectei, plataforma de prospecção B2B",
+      "source_type": "official_website",
+      "excerpt": "Há API de integração e conexão direta com os principais CRMs (como HubSpot e Pipedrive), além de exportação em Excel (.xlsx) nos layouts dos principais CRMs.",
+      "locator": "FAQ, API",
+      "note": null,
+      "supports": [
+        "delivery_modes",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://prospectei.app.br/",
+      "title": "Prospectei, plataforma de prospecção B2B",
+      "source_type": "official_website",
+      "excerpt": "enriquecidos com mais de 100 fontes de informação, incluindo sites corporativos e redes sociais.",
+      "locator": "FAQ, De onde vêm os dados",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://prospectei.app.br/termos-de-uso/",
+      "title": "Termos de Uso da Prospectei",
+      "source_type": "terms_of_use",
+      "excerpt": "Revender, sublicenciar, redistribuir ou tornar pública a base de dados, no todo ou em parte;",
+      "locator": "Condutas vedadas ao cliente",
+      "note": "Mostra que a base é licenciada a clientes sob assinatura.",
+      "supports": [
+        "third_party_delivery",
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://prospectei.app.br/politica-de-privacidade/",
+      "title": "Política de Privacidade da Prospectei",
+      "source_type": "privacy_policy",
+      "excerpt": "A empresa responsável é a TIX LTDA (Prospectei), de Timbó/SC.",
+      "locator": "Abertura",
+      "note": null,
+      "supports": [
+        "privacy_policy",
+        "identity"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev8",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/18354752000116",
+      "title": "BrasilAPI, consulta de CNPJ 18.354.752/0001-16",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"TIX LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA.",
+      "supports": [
+        "cnpj",
+        "legal_name",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ]
+}

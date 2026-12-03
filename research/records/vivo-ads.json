@@ -116,9 +116,9 @@
       "url": "https://www.terra.com.br/especial/anuncie/_especs/formato-vivoads-retail-media.pdf",
       "title": "Vivo Ads: formato Retail Media (2025)",
       "source_type": "official_website",
-      "excerpt": "Utilizamos o maior Data Lake da América Latina para entender hábitos de consumo, geolocalização e comportamento mobile.",
+      "excerpt": "Uso de machine learning para identificar consumidores com maior propensão à conversão",
       "locator": null,
-      "note": "PDF lido com pdftotext. Descreve modelo de propensão, 'coleta de dados anonimizados para traçar perfis de consumidores' e 'definição de audiências para campanhas personalizadas'.",
+      "note": "PDF lido com pdftotext. O mesmo documento diz usar 'o maior Data Lake da América Latina para entender hábitos de consumo, geolocalização e comportamento mobile' (texto em colunas, não copiável como trecho contínuo), cita 'coleta de dados anonimizados para traçar perfis de consumidores' e 'definição de audiências para campanhas personalizadas'.",
       "supports": [
         "external_sources",
         "third_party_delivery",
