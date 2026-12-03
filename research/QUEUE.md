@@ -10,7 +10,7 @@ Gerada a partir de `research/discovery.jsonl` (campo `candidate_id`). Cada lote 
 | L4 | Publicidade | navegg, epsilon, criteo | concluído |
 | L5 | Consulta cadastral / localização (BR) | procob, credilink, previnity, direct-data, ph3a, shiftdata, think-data | concluído |
 | L6 | APIs de consulta por CPF (BR) | data-stone, credify, fontedata, idcerberus, dabra, konsulte, up-consultas | concluído |
-| L7 | APIs e hubs de consulta (BR) | api-brasil, cpf-cnpj, cpfhub, hub-do-desenvolvedor, infosimples, mega-consultas, consultacpfecnpj, antifraude-brasil | em andamento (sonnet) |
+| L7 | APIs e hubs de consulta (BR) | api-brasil, cpf-cnpj, cpfhub, hub-do-desenvolvedor, infosimples | concluído |
 | L8 | Localização de devedores e investigação | localize, datafour, pgmais, leme-forense, edossie, sismix, hunter, locacheck, relinq-score, risk-money, unit4-intouch | concluído |
 | L9 | Mailing B2C (1) | data-mailing, marketdata, contatus, contact-pro, telekall, infortexto, help-data, veles | concluído |
 | L10 | Mailing B2C (2) | base-mailing, personale, ged-leads, ananda-mailing, fg-mailing, midia-mundial, telek, data-base-brasil | em andamento (sonnet) |
@@ -24,8 +24,8 @@ Gerada a partir de `research/discovery.jsonl` (campo `candidate_id`). Cada lote 
 | L18 | Audiência e DMP | tail, retargetly, opl-digital, social-miners, liveramp, acxiom, eyeota | concluído |
 | L19 | Mensuração e redes de anúncio | nielsen, comscore, kantar-ibope-media, similarweb, taboola, teads, start-io | em andamento (sonnet) |
 | L20 | Telecom, varejo e localização | incognia, kido-dynamics, claro, tim-ads, vivo-ads, rd-ads, stix, carrefour-brasil | concluído |
-| L21 | Diversos | n-share-wifi-experience, engage-hub, mosaic-ai, economapas, zipcode, oneblinc, faciap-bcf, cacb-ac-protesto, nuclea | pendente |
-| L22 | Veículos, marketplaces e outros | consulta-de-placa, vistocar, zyla-labs, techsalerator, brazilayer, nfe-io, totvs | pendente |
+| L21 | Diversos | n-share-wifi-experience, engage-hub, mosaic-ai, economapas, zipcode, oneblinc, faciap-bcf, cacb-ac-protesto, nuclea | em andamento (sonnet) |
+| L22 | Veículos, marketplaces e outros | consulta-de-placa, vistocar, zyla-labs, techsalerator, brazilayer, nfe-io, totvs | em andamento (sonnet) |
 | L23 | Grupos estrangeiros (consolidação) | experian, equifax | consolidar com L1 (não investigar à parte) |
 
 Ordem de prioridade: L5, L9, L8, L14, L18, L20, L6, L11, L12, L16, L17, L15, L10, L7, L13, L19, L21, L22.
