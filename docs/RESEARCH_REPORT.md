@@ -91,10 +91,20 @@ Dez entidades: Acxiom (oferta para o Brasil só por marketplace de terceiros), E
 - A saturação não foi atingida formalmente nas frentes de pesquisa oficial e de rastro em políticas (os pesquisadores pararam com 47 e 71 pistas). Há 83 candidatos aguardando investigação ou prova.
 - 35 `unverified` são registros mínimos, sem evidência, que dependem de investigação.
 - Portais bloqueados por Cloudflare, Incapsula e Akamai, páginas só com JavaScript e a lista do BCB não foram lidos por script.
-- Canais de titulares dos grandes birôs (Serasa) e de operadoras ficaram `pending` quando o portal exige JavaScript.
+- Alguns portais de titulares de grandes birôs e de operadoras não puderam ter funcionamento e requisitos de acesso verificados quando exigiam JavaScript; os status dos respectivos registros refletem as evidências de cada canal.
 - O e-mail de contato de alguns registros veio mascarado e foi tratado como `pending`.
 - A conferência de que cada canal funciona (entrega, resposta, escopo para não clientes) não foi feita e não deve ser automática.
 
 ## Fontes promissoras não exploradas
 
 Frentes que pararam antes da saturação (pesquisa oficial e rastro em políticas), a lista de gestores de bancos de dados do Banco Central lida em navegador (a página depende de JavaScript) e os registros estrangeiros de data brokers, hoje usados só pela descoberta inicial.
+
+## Revisão operacional posterior à pesquisa
+
+A conclusão de 71 registros `confirmed` expressa o **enquadramento documental na definição operacional do arreda**. Não representa 71 destinos prontos para envio, comprovação de posse de dados de qualquer pessoa, nem conclusão sobre legalidade das atividades. Dos 71, 54 tinham canal publicado como `official`, mas a publicação não equivale a teste de atendimento nem assegura abrangência para titulares que não são clientes.
+
+A revisão documental do projeto em 2026-12-03 identificou pendências adicionais a tratar **antes de usar os registros como destinatários**. Exemplos: `consulta-de-placa` (identificação, oferta e canal demandam conferência independente prioritária), `casa-dos-dados` (canal geral não demonstra atendimento a sócios não cadastrados), `infosimples` e `serpro` (papéis de controlador e operador variam conforme produto), `think-data` (exigências extensas de identificação), `vivo-ads` (distinção entre ativação de audiência e disponibilização de dados) e `start-io` (comprovação de operação brasileira e abrangência do canal).
+
+Esses pontos são **achados duvidosos ou pendências de adequação operacional**, não acusações nem reclassificações efetivadas. A relação com prioridades e critérios de saída está em [`REVIEW_QUEUE.md`](REVIEW_QUEUE.md). As contagens anteriores, referentes à primeira rodada, permanecem inalteradas.
+
+A proposta de produto é um **pedido inicial único por destinatário**, reunindo acesso e providências de eliminação/oposição quando legalmente cabíveis, em vez de exigir dois envios sucessivos. Ver [`PRODUCT_FLOW.md`](PRODUCT_FLOW.md).
