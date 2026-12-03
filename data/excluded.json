@@ -1,1 +1,1088 @@
-[]
+[
+  {
+    "id": "acxiom",
+    "name": "Acxiom",
+    "legal_name": "Acxiom, LLC",
+    "cnpj": null,
+    "parent_company": "Omnicom",
+    "aliases": [
+      "Acxiom International",
+      "Real ID"
+    ],
+    "country": "US",
+    "operates_in_brazil": null,
+    "website": "https://www.acxiom.com/",
+    "operational_status": "active",
+    "description": "Empresa norte-americana de dados e resolução de identidade para marketing (Acxiom, LLC, Conway, Arkansas), hoje apresentada em seu site como a fundação de dados e identidade da Omnicom. A única oferta ligada ao Brasil encontrada é o produto Brazil Consumer Segmentation, vendido no AWS Data Exchange: classificação socioeconômica e geodemográfica de vizinhanças, anonimizada em nível de setor censitário (no mínimo 100 indivíduos por unidade), sem dado individualizado por pessoa. Não foi localizada entidade brasileira, política de privacidade específica para o Brasil nem oferta de dados individualizados de pessoas no Brasil. Fora do escopo do catálogo, nos termos desta pesquisa, enquanto não houver oferta individualizada.",
+    "products": [
+      {
+        "name": "Brazil Consumer Segmentation – Code Sector (AWS Data Exchange)",
+        "description": "Arquivo anual (.dbf com mapas) de segmentação geodemográfica por setor censitário do Brasil, com dados agregados e anonimizados (mínimo de 100 indivíduos por setor), usado para análise de mercado e segmentação por região.",
+        "evidence_ids": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    ],
+    "categories": [
+      "market_intelligence"
+    ],
+    "personal_data_types": [
+      "demographics",
+      "income"
+    ],
+    "primary_identifiers": [
+      "address"
+    ],
+    "data_sources": [
+      "open_government_data",
+      "commercial_partners"
+    ],
+    "delivery_modes": [
+      "batch_file"
+    ],
+    "classification": "excluded",
+    "rationale": "A oferta encontrada para o Brasil é estatística agregada e anonimizada por setor censitário (ev1, ev2), sem entrega de dado individualizável. Não há, nas fontes consultadas, entidade brasileira nem política específica para o Brasil (ev3). A exclusão se limita ao que foi encontrado: a Acxiom oferece globalmente produtos de identidade (Real ID) e dados de consumidores em outros países, e pode ter ofertas individualizadas para o Brasil não localizadas.",
+    "exclusion_reason": "A única oferta encontrada para o Brasil (AWS Data Exchange, Brazil Consumer Segmentation) é agregada e anonimizada por setor censitário, com no mínimo 100 indivíduos por unidade geográfica; sem fornecimento de dados individualizáveis de pessoas no Brasil. Reavaliar se surgir oferta de dados de pessoas ou identificadores no Brasil.",
+    "pending_checks": [
+      "Verificar se a Acxiom (ou a Omnicom) oferece dados ou identidade de pessoas individualizadas no Brasil por outro produto ou contrato.",
+      "Ler o Data Use Agreement citado na listagem da AWS (não consultado)."
+    ],
+    "next_action": "Reavaliar se surgir fonte primária de oferta individualizada para o Brasil.",
+    "privacy": {
+      "policy_url": "https://www.acxiom.com/privacy/international-privacy-notice/",
+      "policy_evidence_id": "ev3",
+      "contact_status": "not_found",
+      "channels": [],
+      "identity_verification_requirements": null,
+      "notes": "O Privacy Center da Acxiom não lista o Brasil; há portal internacional para 'all other countries' (mediante formulário externo no OneTrust, não registrado por não haver evidência de que atenda o Brasil). Sem canal específico encontrado."
+    },
+    "evidence": [
+      {
+        "id": "ev1",
+        "url": "https://aws.amazon.com/marketplace/pp/prodview-6h3x4kbfbxgdm",
+        "title": "Brazil Consumer Segmentation – Code Sector | AWS Marketplace (Acxiom)",
+        "source_type": "third_party_catalog",
+        "excerpt": "Data has been anonymized to the code sector level, representing no fewer than 100 individuals per geography aggregated. File contains data for 316,574 code sectors.",
+        "locator": "Geographic Level of Aggregation",
+        "note": "Listagem de terceiro (AWS Data Exchange), vendedor Acxiom. Mostra que a oferta encontrada para o Brasil é agregada por setor censitário, sem dado individualizado.",
+        "supports": [
+          "exclusion",
+          "products",
+          "delivery_modes"
+        ],
+        "accessed_at": "2026-12-03"
+      },
+      {
+        "id": "ev2",
+        "url": "https://aws.amazon.com/marketplace/pp/prodview-6h3x4kbfbxgdm",
+        "title": "Brazil Consumer Segmentation – Code Sector | AWS Marketplace (Acxiom)",
+        "source_type": "third_party_catalog",
+        "excerpt": "Brazil Consumer Segmentation provides a powerful set of consumer classification systems that assess the socio-economic and geodemographic portraits of neighborhoods across Brazil.",
+        "locator": "Overview",
+        "note": "A mesma página diz que o produto 'classifies households' em categorias com base em 'census, government and commercial data'.",
+        "supports": [
+          "exclusion",
+          "products"
+        ],
+        "accessed_at": "2026-12-03"
+      },
+      {
+        "id": "ev3",
+        "url": "https://www.acxiom.com/privacy/international-privacy-notice/",
+        "title": "Acxiom International Privacy Notice",
+        "source_type": "privacy_policy",
+        "excerpt": "The name of our company is Acxiom, LLC. Our principal place of business is 301 Dave Ward Drive, Conway, Arkansas, USA.",
+        "locator": "Who We Are",
+        "note": "O aviso internacional não menciona o Brasil nem a LGPD (busca por 'Brazil', 'Brasil' e 'LGPD' sem resultado). A página 'Privacy Center / All Countries' lista direitos para Canadá, México, Alemanha, Itália, França e 'all other countries'.",
+        "supports": [
+          "identity",
+          "legal_name",
+          "privacy_policy"
+        ],
+        "accessed_at": "2026-12-03"
+      },
+      {
+        "id": "ev4",
+        "url": "https://www.acxiom.com/about/",
+        "title": "About Acxiom",
+        "source_type": "official_website",
+        "excerpt": "As the connected data and identity foundation for Omnicom (OMC), Acxiom unifies, connects, and prepares data for AI-driven marketing and decision-making",
+        "locator": "About Acxiom",
+        "note": "Fonte primária do site da empresa sobre a controladora atual (Omnicom); notícias do mesmo site usam 'Omnicom’s Acxiom'.",
+        "supports": [
+          "parent_company"
+        ],
+        "accessed_at": "2026-12-03"
+      }
+    ],
+    "discovery_sources": [
+      "market",
+      "research_press",
+      "international_registry"
+    ],
+    "first_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-03",
+    "notes": "Pistas: listagem AWS Data Exchange, discussion paper da Data Privacy Brasil (2022) e registro da Califórnia. A listagem da AWS é fonte secundária (catálogo de terceiro) para o conteúdo do produto; o site da Acxiom não descreve o produto brasileiro."
+  },
+  {
+    "id": "engage-hub",
+    "name": "Engage Hub",
+    "legal_name": "Engage Hub Ltd",
+    "cnpj": null,
+    "parent_company": null,
+    "aliases": [
+      "Engage Hub Ltd"
+    ],
+    "country": "GB",
+    "operates_in_brazil": true,
+    "website": "https://engagehub.com/",
+    "operational_status": "active",
+    "description": "Empresa britânica de plataforma de comunicação e engajamento de clientes (atendimento, jornadas, mensagens). Segundo a imprensa, forneceu à TIM a solução de geolocalização usada na plataforma de publicidade TIM Ads, operada pela operadora com dados da própria base.",
+    "products": [
+      {
+        "name": "Plataforma de engajamento e atendimento por IA",
+        "description": "Software que automatiza comunicações personalizadas e atendimento em canais digitais para as empresas clientes, sobre os dados dos clientes delas.",
+        "evidence_ids": [
+          "ev1"
+        ]
+      },
+      {
+        "name": "Solução de geolocalização para o TIM Ads",
+        "description": "Projeto de publicidade com geolocalização em tempo real contratado pela TIM em 2021; a notícia não descreve fornecimento de dados de pessoas a terceiros.",
+        "evidence_ids": [
+          "ev3"
+        ]
+      }
+    ],
+    "categories": [
+      "advertising"
+    ],
+    "personal_data_types": [],
+    "primary_identifiers": [],
+    "data_sources": [],
+    "delivery_modes": [],
+    "classification": "excluded",
+    "rationale": "O site oficial (ev1) descreve software de comunicação e atendimento; a política (ev2) trata de visitantes do site. A imprensa (ev3) mostra a empresa como fornecedora de solução de geolocalização para a TIM, cuja base é da operadora. Não há fonte de dados externa à relação com o titular nem fornecimento de dados, perfis ou segmentos a terceiros pela Engage Hub.",
+    "pending_checks": [],
+    "next_action": null,
+    "discovery_sources": [
+      "market"
+    ],
+    "first_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-03",
+    "notes": "A TIM (operadora) tem o papel de agregadora de dados em TIM Ads; vale tratá-la como pista em outra investigação de operadoras. A Engage Hub não foi investigada em produtos de dados porque o site não descreve nenhum. CNPJ brasileiro não localizado; legal_name é o do controlador britânico segundo a política.",
+    "evidence": [
+      {
+        "id": "ev1",
+        "url": "https://engagehub.com/",
+        "title": "Engage Hub (site oficial)",
+        "source_type": "official_website",
+        "excerpt": "Automate personalised, contextual communications at scale, across every digital channel, with Engage Hub’s AI platform.",
+        "locator": null,
+        "note": "Plataforma de comunicação e atendimento ao cliente; os clientes usam o software com os seus próprios dados de clientes.",
+        "supports": [
+          "identity",
+          "products",
+          "exclusion"
+        ],
+        "accessed_at": "2026-12-03"
+      },
+      {
+        "id": "ev2",
+        "url": "https://engagehub.com/privacy-policy/",
+        "title": "Engage Hub - Privacy Policy",
+        "source_type": "privacy_policy",
+        "excerpt": "the data controller is Engage Hub Ltd of 86-90 Paul Street, London,EC2A 4NE.",
+        "locator": null,
+        "note": "Política do Reino Unido, voltada a visitantes do site e a contatos de marketing da empresa. Não menciona Brasil nem LGPD.",
+        "supports": [
+          "identity",
+          "privacy_policy"
+        ],
+        "accessed_at": "2026-12-03"
+      },
+      {
+        "id": "ev3",
+        "url": "https://teletime.com.br/14/06/2021/tim-escolhe-engage-hub-para-segmentacao-geografica-no-tim-ads/",
+        "title": "Teletime - TIM escolhe Engage Hub para segmentação geográfica no TIM Ads",
+        "source_type": "press",
+        "excerpt": "A TIM anunciou uma parceria com a empresa de soluções de engajamento Engage Hub para projetos de publicidade com geolocalização em tempo real na plataforma TIM Ads.",
+        "locator": null,
+        "note": "O acordo faz parte da estratégia da TIM de monetizar dados da própria base; o notícia atribui à Engage Hub a solução de geolocalização, não uma base de dados de pessoas.",
+        "supports": [
+          "brazil_operations",
+          "exclusion"
+        ],
+        "accessed_at": "2026-12-03"
+      }
+    ],
+    "privacy": {
+      "policy_url": "https://engagehub.com/privacy-policy/",
+      "policy_evidence_id": "ev2",
+      "contact_status": "not_found",
+      "channels": [],
+      "identity_verification_requirements": null,
+      "notes": "Política britânica (GDPR) sem escopo Brasil/LGPD; canal de titulares não avaliado a fundo porque a empresa foi excluída do escopo."
+    },
+    "exclusion_reason": "Ferramenta de engajamento/atendimento sem base própria de pessoas: o site descreve uma plataforma que o cliente usa com os seus próprios dados, e a única atuação no Brasil identificada (TIM Ads) é a de fornecedora de tecnologia para a operadora, que é quem monetiza a base de clientes dela."
+  },
+  {
+    "id": "kido-dynamics",
+    "name": "Kido Dynamics",
+    "legal_name": "Kido Dynamics SA",
+    "cnpj": null,
+    "parent_company": null,
+    "aliases": [
+      "KIDO Dynamics"
+    ],
+    "country": "CH",
+    "operates_in_brazil": true,
+    "website": "https://www.kidodynamics.com/",
+    "operational_status": "active",
+    "description": "Empresa suíça de análise de mobilidade que transforma dados de operadoras de telefonia anonimizados em indicadores agregados de fluxo de pessoas, origem e destino, permanência e visitação, vendidos a varejo, mídia out of home, turismo e transportes. No Brasil, segundo a imprensa, desenvolveu com a Claro a plataforma Claro Geodata.",
+    "products": [
+      {
+        "name": "Plataforma Kido Dynamics (mobility insights)",
+        "description": "Indicadores agregados de mobilidade (trajetórias, estadias, visitas a pontos de interesse, audiência OOH) gerados a partir de dados anonimizados de operadoras.",
+        "evidence_ids": [
+          "ev1",
+          "ev2"
+        ]
+      },
+      {
+        "name": "Claro Geodata (parceria com a Claro)",
+        "description": "Plataforma web da Claro com contagens de pessoas por região e período, recortes demográficos e matrizes origem-destino, desenvolvida em parceria com a Kido Dynamics, segundo a imprensa.",
+        "evidence_ids": [
+          "ev3",
+          "ev4"
+        ]
+      }
+    ],
+    "categories": [
+      "market_intelligence"
+    ],
+    "personal_data_types": [
+      "geolocation",
+      "demographics"
+    ],
+    "primary_identifiers": [],
+    "data_sources": [
+      "telecom_operators"
+    ],
+    "delivery_modes": [
+      "web_platform",
+      "reports"
+    ],
+    "classification": "excluded",
+    "rationale": "A própria empresa descreve a oferta como insights de mobilidade produzidos a partir de dados de telecomunicações anonimizados (ev1), entregues como indicadores agregados de fluxo, estadias e audiência (ev2). No Brasil, a parceria conhecida é a Claro Geodata, que, segundo a imprensa, entrega contagens e recortes por sexo, idade e classe social 'tudo de maneira anonimizada' (ev3), consultados pelos clientes em plataforma web por região e período (ev4). Não foi encontrada entrega de dados, perfis ou segmentos individualizáveis a terceiros.",
+    "exclusion_reason": "Estatística agregada e anonimizada de mobilidade (contagens de pessoas por área e período), sem entrega de dados individualizáveis a terceiros, segundo a empresa (ev1, ev2) e a descrição da Claro Geodata (ev3, ev4).",
+    "pending_checks": [],
+    "next_action": null,
+    "privacy": {
+      "policy_url": "https://www.kidodynamics.com/privacy-policy/",
+      "policy_evidence_id": "ev5",
+      "contact_status": "not_found",
+      "channels": [],
+      "identity_verification_requirements": null,
+      "notes": "A política localizada cobre apenas usuários do site da Kido Dynamics SA (Lausanne); não trata dos dados de assinantes de operadoras nem do Brasil. O e-mail genérico de contato que aparece nela não foi registrado como canal de titular. No Brasil, os dados de origem são de assinantes da Claro, controladora dos dados de rede (ver registro claro)."
+    },
+    "evidence": [
+      {
+        "id": "ev1",
+        "url": "https://www.kidodynamics.com/",
+        "title": "Kido Dynamics (página inicial)",
+        "source_type": "official_website",
+        "excerpt": "By applying Social Physics we turn the huge amounts of anonymised telco data into actionable foot and road traffic mobility insights",
+        "locator": null,
+        "note": null,
+        "supports": [
+          "exclusion",
+          "identity",
+          "data_sources",
+          "categories"
+        ],
+        "accessed_at": "2026-12-03"
+      },
+      {
+        "id": "ev2",
+        "url": "https://www.kidodynamics.com/",
+        "title": "Kido Dynamics (página inicial)",
+        "source_type": "official_website",
+        "excerpt": "Data monetisation is key for telecom operators.",
+        "locator": null,
+        "note": "Depoimento de cliente na página, que também descreve 'stays & visits insights', segmentação sociodemográfica de visitantes de pontos de interesse e medição de audiência OOH.",
+        "supports": [
+          "products",
+          "data_sources"
+        ],
+        "accessed_at": "2026-12-03"
+      },
+      {
+        "id": "ev3",
+        "url": "https://www.mobiletime.com.br/noticias/22/11/2024/claro-geodata/",
+        "title": "Claro Geodata: plataforma analisa fluxo de pessoas através de dados da rede móvel (Mobile Time)",
+        "source_type": "press",
+        "excerpt": "Cruzando com informações cadastrais e do IBGE, é possível fazer recortes por sexo, idade e classe social – tudo de maneira anonimizada.",
+        "locator": null,
+        "note": "Reportagem de 22/11/2024.",
+        "supports": [
+          "exclusion",
+          "personal_data_types"
+        ],
+        "accessed_at": "2026-12-03"
+      },
+      {
+        "id": "ev4",
+        "url": "https://www.mobiletime.com.br/noticias/22/11/2024/claro-geodata/",
+        "title": "Claro Geodata: plataforma analisa fluxo de pessoas através de dados da rede móvel (Mobile Time)",
+        "source_type": "press",
+        "excerpt": "A Claro Geodata foi desenvolvida em parceria com uma startup suíça chamada Kido Dynamics.",
+        "locator": null,
+        "note": "A mesma reportagem informa que os clientes acessam a plataforma pela web e veem os dados da região e do período contratados, com atraso de cerca de 20 dias.",
+        "supports": [
+          "brazil_operations",
+          "products"
+        ],
+        "accessed_at": "2026-12-03"
+      },
+      {
+        "id": "ev5",
+        "url": "https://www.kidodynamics.com/privacy-policy/",
+        "title": "Privacy Policy – Kido Dynamics",
+        "source_type": "privacy_policy",
+        "excerpt": "This Privacy Policy summarises the practices carried out by KIDO DYNAMICS SA",
+        "locator": null,
+        "note": "Política do site; endereço em Lausanne, Suíça.",
+        "supports": [
+          "privacy_policy",
+          "legal_name"
+        ],
+        "accessed_at": "2026-12-03"
+      }
+    ],
+    "discovery_sources": [
+      "market"
+    ],
+    "first_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-03",
+    "notes": "Atuação no Brasil sustentada apenas por imprensa (ev4); a página da Claro Geodata não cita a Kido. CNPJ brasileiro não localizado."
+  },
+  {
+    "id": "marketdata",
+    "name": "Marketdata",
+    "legal_name": null,
+    "cnpj": null,
+    "parent_company": "WPP (grupo, via VML Enterprise Solutions)",
+    "aliases": [
+      "Marketdata Match",
+      "Marketdata&Match"
+    ],
+    "country": "BR",
+    "operates_in_brazil": true,
+    "website": "https://www.marketdata.com.br/",
+    "operational_status": "active",
+    "description": "Consultoria brasileira de CRM, dados e martech (Marketdata Match, fundada em 2000) que atua para empresas clientes em estratégia de relacionamento, gestão de dados de clientes (first-party), automação de marketing, analytics e comunicação orientada por dados. Segundo o texto institucional do grupo, estrutura e unifica os dados dos próprios clientes, não vende listas ou bases de terceiros.",
+    "products": [],
+    "categories": [
+      "other"
+    ],
+    "personal_data_types": [],
+    "primary_identifiers": [],
+    "data_sources": [
+      "client_contributed"
+    ],
+    "delivery_modes": [
+      "integrations"
+    ],
+    "classification": "excluded",
+    "rationale": "Prestadora de serviços de CRM e martech que trabalha sobre dados de clientes (first-party) de seus contratantes, conforme descrição institucional (ev1). Não há, nas fontes lidas, oferta de listas, consultas ou segmentos de pessoas físicas obtidos de fontes externas e entregues a terceiros.",
+    "exclusion_reason": "Processa a base de dados dos próprios clientes (gestão de first-party data, martech e analytics), sem oferta de dados de terceiros sobre pessoas físicas, segundo a descrição institucional do grupo (ev1). Reavaliar se o site da empresa, que não pôde ser lido, mostrar produto de listas ou enriquecimento com dados externos.",
+    "pending_checks": [],
+    "next_action": null,
+    "privacy": {
+      "policy_url": null,
+      "policy_evidence_id": null,
+      "contact_status": "not_found",
+      "channels": [],
+      "identity_verification_requirements": null,
+      "notes": "O site marketdata.com.br é um aplicativo renderizado por JavaScript (texto vazio ao acesso automatizado, com script do Incapsula); não foi contornado. A política de privacidade e o canal de titulares não puderam ser lidos. Por não haver tratamento de dados como controladora de dados de terceiros comprovado, a busca de canal não foi aprofundada."
+    },
+    "evidence": [
+      {
+        "id": "ev1",
+        "url": "https://www.vml.com/news/behind-the-brand-marketdata",
+        "title": "VML, Behind the Brand: Marketdata&Match",
+        "source_type": "press",
+        "excerpt": "We structure, unify, and manage first-party data, ensuring the necessary quality and governance for a unique and actionable customer view.",
+        "locator": "Pilar 'Customer Data Management'",
+        "note": "Texto do grupo VML (WPP) de 24/11/2025: a Marketdata&Match reúne consultoria, análise, gestão de dados e martech, com mais de 600 profissionais, fundada em 2000, e é parceira da Salesforce. Não é página da empresa; é fonte secundária do grupo.",
+        "supports": [
+          "exclusion",
+          "brazil_operations",
+          "categories"
+        ],
+        "accessed_at": "2026-12-03"
+      },
+      {
+        "id": "ev2",
+        "url": "https://www.marketdata.com.br/",
+        "title": "Marketdata Match (site)",
+        "source_type": "official_website",
+        "excerpt": "A Marketdata Match é uma das mais completas empresas de marketing de relacionamento do mercado latino-americano.",
+        "locator": "Meta description da página inicial",
+        "note": "Trecho do HTML estático (meta description); o corpo da página exige JavaScript e não foi lido. O fetch_text.py não extrai este trecho por ser metadado.",
+        "supports": [
+          "identity",
+          "brazil_operations"
+        ],
+        "accessed_at": "2026-12-03"
+      }
+    ],
+    "discovery_sources": [
+      "market"
+    ],
+    "first_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-03",
+    "notes": "Descoberta pela lista de associados da ABEMD (logo 'Marketdata Match'). O CNPJ não foi confirmado em documento da empresa: um site agregador associa o domínio à razão social 'Marketdata Solutions Brasil Ltda', informação não usada. Limitação: o site é SPA com proteção anti-bot e não foi lido; a exclusão se apoia na descrição institucional do grupo."
+  },
+  {
+    "id": "n-share-wifi-experience",
+    "name": "N Share WiFi Experience",
+    "legal_name": null,
+    "cnpj": null,
+    "parent_company": null,
+    "aliases": [
+      "N-Share",
+      "N-SHARE WiFi Marketing",
+      "WideIntelligence"
+    ],
+    "country": "BR",
+    "operates_in_brazil": true,
+    "website": "https://www.n-share.com.br",
+    "operational_status": "inactive",
+    "description": "Empresa de Porto Alegre que operou plataforma de Wi-Fi com captação de dados de usuários conectados para estabelecimentos clientes (Wi-Fi marketing). Segundo o site oficial, a operação de Wi-Fi marketing durou de 2013 a 2020; hoje a empresa atua com desenvolvimento de negócios e capacitação.",
+    "products": [
+      {
+        "name": "Plataforma de Wi-Fi marketing (WideIntelligence)",
+        "description": "Wi-Fi para lojas e eventos em que o usuário cumpre uma ação (check-in, cadastro, pesquisa) para se conectar; dados e relatórios de comportamento ficam com o estabelecimento cliente. Oferta encerrada em 2020 segundo o site oficial.",
+        "evidence_ids": [
+          "ev1",
+          "ev3",
+          "ev4"
+        ]
+      }
+    ],
+    "categories": [
+      "advertising"
+    ],
+    "personal_data_types": [],
+    "primary_identifiers": [],
+    "data_sources": [],
+    "delivery_modes": [],
+    "classification": "excluded",
+    "rationale": "Pista vinda de catálogo B2B desatualizado. O site oficial (ev1, ev2) afirma que a plataforma de Wi-Fi funcionou de 2013 a 2020 e que a empresa mudou de atividade; a reportagem antiga (ev3) descreve dados captados para o cliente da rede, não fornecimento de perfis a terceiros externos à relação. Sem oferta atual de dados de pessoas, fica fora do escopo.",
+    "pending_checks": [],
+    "next_action": null,
+    "discovery_sources": [
+      "market"
+    ],
+    "first_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-03",
+    "notes": "Registro de encerramento; não se afirma nada sobre a legalidade de práticas passadas. CNPJ e razão social não aparecem em documento da empresa consultado, por isso ficam nulos. Existe o e-mail genérico de contato no site, não registrado como canal de titular. A lista dos dados que a plataforma captou antes de 2020 não foi verificada.",
+    "evidence": [
+      {
+        "id": "ev1",
+        "url": "https://www.n-share.com.br",
+        "title": "N-SHARE (site oficial)",
+        "source_type": "official_website",
+        "excerpt": "De 2013 a 2020, construímos uma plataforma inteligente de Wi-Fi que conectou milhões de usuários a marcas como Renner, Coca-Cola, iPlace, Santander e Facebook.",
+        "locator": null,
+        "note": "A página diz que a operação de Wi-Fi marketing foi de 2013 a 2020 e que a empresa hoje atua em desenvolvimento de negócios e capacitação.",
+        "supports": [
+          "identity",
+          "operational_status",
+          "exclusion"
+        ],
+        "accessed_at": "2026-12-03"
+      },
+      {
+        "id": "ev2",
+        "url": "https://www.n-share.com.br",
+        "title": "N-SHARE (site oficial)",
+        "source_type": "official_website",
+        "excerpt": "Cofundador da N-SHARE WiFi Marketing, que operou até 2020, e parceiro de várias startups ao longo da jornada",
+        "locator": null,
+        "note": "Texto de apresentação de um dos fundadores, no mesmo site; o nome da pessoa não é registrado.",
+        "supports": [
+          "operational_status",
+          "exclusion"
+        ],
+        "accessed_at": "2026-12-03"
+      },
+      {
+        "id": "ev3",
+        "url": "https://www.baguete.com.br/noticias/n-share-quer-crescer-no-varejo",
+        "title": "Baguete - N-Share quer crescer no varejo",
+        "source_type": "press",
+        "excerpt": "A empresa oferece possibilidades de wi-fi marketing que exigem diferentes ações do consumidor para fornecer conexão, como fazer check-in na página do Facebook do local",
+        "locator": null,
+        "note": "Reportagem antiga (aprox. 2015) sobre a oferta de Wi-Fi para lojas; descreve captação de dados para o próprio estabelecimento cliente.",
+        "supports": [
+          "products",
+          "categories"
+        ],
+        "accessed_at": "2026-12-03"
+      },
+      {
+        "id": "ev4",
+        "url": "https://www.b2bstack.com.br/product/n-share-wifi-experience",
+        "title": "B2B Stack - N Share Wifi Experience",
+        "source_type": "third_party_catalog",
+        "excerpt": "Nossa plataforma WideIntelligence permite que empresas levem experiências com conteúdo de qualidade e ganhem insights baseados em geolocalização.",
+        "locator": null,
+        "note": "Verbete de catálogo desatualizado (pista de descoberta); o site oficial informa que a operação de Wi-Fi terminou em 2020.",
+        "supports": [
+          "products"
+        ],
+        "accessed_at": "2026-12-03"
+      }
+    ],
+    "privacy": {
+      "policy_url": null,
+      "policy_evidence_id": null,
+      "contact_status": "not_found",
+      "channels": [],
+      "identity_verification_requirements": null,
+      "notes": "Site atual (n-share.com.br) não traz política de privacidade nem canal de titulares; só um contato comercial genérico. Operação de Wi-Fi encerrada em 2020."
+    },
+    "exclusion_reason": "Oferta encerrada: o site oficial informa que a operação de Wi-Fi marketing durou de 2013 a 2020 e que a empresa atua hoje em desenvolvimento de negócios e capacitação. Além disso, as fontes antigas descrevem captação de dados do público para o próprio estabelecimento cliente, sem venda de audiência ou perfis a anunciantes."
+  },
+  {
+    "id": "similarweb",
+    "name": "Similarweb",
+    "legal_name": "Similarweb Ltd.",
+    "cnpj": null,
+    "parent_company": null,
+    "aliases": [
+      "Similarweb Inc.",
+      "Similarweb Brasil"
+    ],
+    "country": "IL",
+    "operates_in_brazil": true,
+    "website": "https://www.similarweb.com",
+    "operational_status": "active",
+    "description": "Empresa israelense de inteligência de mercado digital, com escritórios em São Paulo e Florianópolis. Vende análises de tráfego, audiência e comportamento digital a partir de painéis de usuários com consentimento e de parceiros de dados, em plataforma, API e arquivos de dados (Data as a Service). Segundo a empresa, os dados fornecidos são agregados e anonimizados, não individualizáveis. Os titulares dos painéis e das extensões de navegador não são identificados por CPF.",
+    "products": [
+      {
+        "name": "Data as a Service e parcerias de dados",
+        "description": "Conjuntos de dados de tráfego, tendências de busca e desempenho de mercado licenciados a empresas, descritos pela empresa como agregados e anonimizados.",
+        "evidence_ids": [
+          "ev1"
+        ]
+      }
+    ],
+    "categories": [
+      "market_intelligence"
+    ],
+    "personal_data_types": [
+      "online_behavior"
+    ],
+    "primary_identifiers": [],
+    "data_sources": [
+      "surveys_panels",
+      "commercial_partners"
+    ],
+    "delivery_modes": [
+      "api",
+      "batch_file",
+      "web_platform"
+    ],
+    "classification": "excluded",
+    "rationale": "Fora do escopo por ser estatística agregada anônima: a página de parcerias de dados da empresa declara que todos os dados são agregados, anonimizados e coletados de painéis com consentimento e parceiros (ev1), e a política de privacidade mostra que os dados pessoais tratados são de clientes, usuários e visitantes do próprio site (ev3). Escritórios em São Paulo e Florianópolis (ev2) sustentam a presença no Brasil, mas nenhuma fonte lida indica fornecimento de dados, segmentos ou perfis individualizáveis a terceiros.",
+    "pending_checks": [],
+    "next_action": null,
+    "privacy": {
+      "policy_url": "https://www.similarweb.com/corp/legal/privacy-policy/",
+      "policy_evidence_id": "ev3",
+      "contact_status": "not_found",
+      "channels": [],
+      "identity_verification_requirements": null,
+      "notes": "A política de privacidade em inglês indica dpo@similarweb.com e privacy@similarweb.com para pedidos de clientes e visitantes do site; não foi localizado canal para pessoas cujos dados compõem painéis ou extensões, nem menção ao Brasil ou à LGPD. Por ser registro excluído, não se registrou canal."
+    },
+    "evidence": [
+      {
+        "id": "ev1",
+        "url": "https://www.similarweb.com/corp/daas/data-partnerships/",
+        "title": "Data Partnerships | Similarweb",
+        "source_type": "official_website",
+        "excerpt": "Yes, privacy is at the core of our data methodology. All data is aggregated, anonymized, and collected through fully compliant, privacy-first sources, including opt-in user panels and trusted data partners.",
+        "locator": "Perguntas frequentes",
+        "note": "A mesma página oferece Data as a Service, API, Data Hub e Data Feeds.",
+        "supports": [
+          "exclusion",
+          "products",
+          "data_sources",
+          "delivery_modes"
+        ],
+        "accessed_at": "2026-12-03"
+      },
+      {
+        "id": "ev2",
+        "url": "https://www.similarweb.com/corp/daas/data-partnerships/",
+        "title": "Data Partnerships | Similarweb",
+        "source_type": "official_website",
+        "excerpt": "Rua Jaceru, 225 - Vila Gertrudes, São Paulo, Brazil, 04705-000",
+        "locator": "Rodapé, escritórios",
+        "note": "O rodapé lista também escritório em Florianópolis/SC.",
+        "supports": [
+          "brazil_operations"
+        ],
+        "accessed_at": "2026-12-03"
+      },
+      {
+        "id": "ev3",
+        "url": "https://www.similarweb.com/corp/legal/privacy-policy/",
+        "title": "Privacy Policy | Similarweb",
+        "source_type": "privacy_policy",
+        "excerpt": "Similarweb Ltd., together with its group companies listed below (“Similarweb,” “we,” “our,” or “us”) provides innovative market intelligence services to our customers and users (“you”).",
+        "locator": null,
+        "note": "A política trata de dados de clientes, usuários e visitantes do site e diz que a seção californiana não se aplica a 'dados agregados' ou 'desidentificados'.",
+        "supports": [
+          "privacy_policy",
+          "identity",
+          "legal_name"
+        ],
+        "accessed_at": "2026-12-03"
+      }
+    ],
+    "discovery_sources": [
+      "international_registry"
+    ],
+    "first_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-03",
+    "notes": "Registrada no registro de data brokers da Califórnia (pista de descoberta), mas a oferta lida é agregada. A página de metodologia (https://support.similarweb.com/hc/articles/360001631538) respondeu 403 ao acesso automatizado e não foi contornada; a política da extensão de navegador, que alimenta o painel, não foi lida. Reavaliar se surgir produto com dados em nível de usuário ou segmentos por ID. A política admite 'vender' ou 'compartilhar' identificadores de visitantes do próprio site com redes de anúncios (uso de marketing da empresa, não produto).",
+    "exclusion_reason": "Produto de inteligência de mercado com dados de painéis e parceiros fornecidos apenas de forma agregada e anonimizada, sem entrega de dados individualizáveis a terceiros; os dados pessoais tratados pela política são de clientes e visitantes do site."
+  },
+  {
+    "id": "social-miners",
+    "name": "Social Miner",
+    "legal_name": "Social Miner Internet Ltda.",
+    "cnpj": "20151978000161",
+    "parent_company": "Locaweb",
+    "aliases": [
+      "Social Miners",
+      "SocialMiner"
+    ],
+    "country": "BR",
+    "operates_in_brazil": null,
+    "website": null,
+    "operational_status": "merged",
+    "description": "Startup brasileira fundada em 2014 que oferecia plataforma SaaS a e-commerces e varejistas para interagir em tempo real com os visitantes das lojas (mensagens comportamentais, web push, cadastro e automação de campanhas). Foi adquirida pela Locaweb em 2020 para integração com a All iN, empresa de marketing digital do grupo. A pessoa jurídica Social Miner Internet Ltda. foi baixada por incorporação em 29/10/2021, e o domínio socialminer.com redireciona para o site da All iN. Pelas fontes localizadas, o produto tratava dados de visitantes das lojas dos próprios clientes.",
+    "products": [
+      {
+        "name": "Plataforma Social Miner (descontinuada como marca própria)",
+        "description": "SaaS de automação de marketing e personalização para e-commerces: mensagens comportamentais e web pushes a visitantes da loja do cliente, conversão de visitantes em cadastros e campanhas ao longo da jornada de compra.",
+        "evidence_ids": [
+          "ev2"
+        ]
+      }
+    ],
+    "categories": [
+      "advertising"
+    ],
+    "personal_data_types": [
+      "online_behavior",
+      "cookie_id",
+      "email"
+    ],
+    "primary_identifiers": [
+      "cookie_id",
+      "email"
+    ],
+    "data_sources": [
+      "client_contributed"
+    ],
+    "delivery_modes": [
+      "web_platform"
+    ],
+    "classification": "excluded",
+    "rationale": "A entidade foi baixada por incorporação em 2021 (ev1) e a marca deixou de operar de forma independente após a compra pela Locaweb e a integração com a All iN (ev2). O produto documentado era uma ferramenta de automação de marketing aplicada aos visitantes dos e-commerces dos próprios clientes (ev2), sem fonte que demonstre venda ou fornecimento de dados ou segmentos de pessoas a terceiros.",
+    "exclusion_reason": "Oferta encerrada como entidade e marca próprias (Social Miner Internet Ltda. baixada por incorporação em 2021; domínio redirecionado para a All iN, do grupo Locaweb); além disso, o produto descrito era ferramenta de automação de marketing que trata a base de visitantes do próprio cliente, sem intermediação de dados demonstrada.",
+    "pending_checks": [],
+    "next_action": null,
+    "privacy": {
+      "policy_url": null,
+      "policy_evidence_id": null,
+      "contact_status": "not_found",
+      "channels": [],
+      "identity_verification_requirements": null,
+      "notes": "O site da Social Miner não pôde ser lido: https://www.socialminer.com e https://socialminer.com respondem com certificado TLS expirado (não contornado) e http://socialminer.com redireciona (301) para https://allin.com.br/?ref=socialminer, que também tem certificado expirado. Não há política própria acessível."
+    },
+    "evidence": [
+      {
+        "id": "ev1",
+        "url": "https://brasilapi.com.br/api/cnpj/v1/20151978000161",
+        "title": "BrasilAPI, consulta de CNPJ 20.151.978/0001-61",
+        "source_type": "registry",
+        "excerpt": "\"razao_social\": \"SOCIAL MINER INTERNET LTDA\", \"descricao_situacao_cadastral\": \"BAIXADA\", \"data_situacao_cadastral\": \"2021-10-29\", \"descricao_motivo_situacao_cadastral\": \"INCORPORACAO\"",
+        "locator": null,
+        "note": "Trecho montado com campos literais do JSON. Início de atividade em 2014-04-28, São Paulo; CNAE 'Desenvolvimento e licenciamento de programas de computador customizáveis'. O vínculo marca-CNPJ aparece também na política de privacidade da Lett Digital, que cita 'Social Miner (Social Miner Internet LTDA – CNPJ 20.151.978/0001-61)' como parceira.",
+        "supports": [
+          "identity",
+          "legal_name",
+          "cnpj",
+          "operational_status",
+          "exclusion"
+        ],
+        "accessed_at": "2026-12-03"
+      },
+      {
+        "id": "ev2",
+        "url": "https://tiinside.com.br/23/09/2020/locaweb-anuncia-a-compra-da-social-miner/",
+        "title": "Locaweb anuncia a compra da Social Miner (TI Inside, 2020)",
+        "source_type": "press",
+        "excerpt": "A plataforma permite interações em tempo real com os visitantes dos e-commerces, através de mensagens comportamentais, web pushes personalizados e outros canais inteligentes, sempre alinhado à estratégia definida pelo cliente.",
+        "locator": null,
+        "note": "A matéria também diz que, com a integração das soluções da Social Miner e da All iN (adquirida pela Locaweb em 2013), seria oferecida uma suíte para e-commerces e varejistas.",
+        "supports": [
+          "products",
+          "parent_company",
+          "exclusion"
+        ],
+        "accessed_at": "2026-12-03"
+      }
+    ],
+    "discovery_sources": [
+      "research_press"
+    ],
+    "first_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-03",
+    "notes": "A pista veio de estudo da Coding Rights (via Teletime, 2020) que trata a Social Miner como empresa de marketing de dados pessoais; não foi lido o estudo original. Se a consolidação quiser seguir a oferta herdada, a pista é a All iN (Locaweb), plataforma de automação de marketing, que não foi investigada aqui."
+  },
+  {
+    "id": "teads",
+    "name": "Teads",
+    "legal_name": "Teads Inc.",
+    "cnpj": null,
+    "parent_company": null,
+    "aliases": [
+      "Teads Holding",
+      "Teads Sao Paulo"
+    ],
+    "country": "US",
+    "operates_in_brazil": true,
+    "website": "https://www.teads.com",
+    "operational_status": "active",
+    "description": "Plataforma de publicidade em vídeo e outstream que exibe campanhas de anunciantes em sites, aplicativos e CTV de publishers parceiros, com escritório em São Paulo. Coleta por tags, SDK e pixels dados pseudonimizados (ID de cookie, ID de dispositivo, IP) em sites de parceiros e de anunciantes e recebe dados de parceiros de dados; oferece a clientes serviços de grafo omnichannel para mensuração, remarketing e retargeting. A política declara que não compartilha perfis de usuários com parceiros que coletam dados por sua tecnologia. Os titulares são identificados por ID de cookie e de dispositivo, não por CPF.",
+    "products": [
+      {
+        "name": "Plataforma de anúncios Teads e grafo omnichannel",
+        "description": "Exibição de campanhas em inventário de publishers parceiros e serviços de grafo omnichannel para mensuração, remarketing e retargeting a clientes.",
+        "evidence_ids": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    ],
+    "categories": [
+      "advertising"
+    ],
+    "personal_data_types": [
+      "cookie_id",
+      "device_id",
+      "ip_address",
+      "online_behavior"
+    ],
+    "primary_identifiers": [
+      "cookie_id",
+      "device_id"
+    ],
+    "data_sources": [
+      "online_tracking",
+      "commercial_partners"
+    ],
+    "delivery_modes": [],
+    "classification": "excluded",
+    "rationale": "Rede de anúncios que serve campanhas em inventário de publishers parceiros (ev1) e declara que não compartilha seus perfis de usuários com terceiros que coletam dados por sua tecnologia, apenas dados pontuais como bid request (ev3). Nenhuma fonte lida mostra que a Teads forneça a terceiros dados, segmentos ou audiências individualizáveis; o serviço de grafo omnichannel é usado para remarketing e retargeting dentro de campanhas (ev2). A atuação no Brasil é demonstrada pelo escritório em São Paulo (ev4).",
+    "pending_checks": [],
+    "next_action": null,
+    "privacy": {
+      "policy_url": "https://privacy-policy.teads.com/",
+      "policy_evidence_id": "ev1",
+      "contact_status": "pending",
+      "channels": [],
+      "identity_verification_requirements": null,
+      "notes": "A política de usuários é global (GDPR, UK GDPR e leis estaduais dos EUA), sem menção ao Brasil ou à LGPD. Há formulário de direitos (Teads User Rights Form), botão de opt-out de anúncios personalizados (user-privacy.teads.tv) e e-mails privacy@teads.com e dpo@teads.com, mas não está claro que atendam titulares brasileiros. Por ser registro excluído, não se registraram canais."
+    },
+    "evidence": [
+      {
+        "id": "ev1",
+        "url": "https://privacy-policy.teads.com/",
+        "title": "User Privacy Policy | Teads",
+        "source_type": "privacy_policy",
+        "excerpt": "Advertisers or their intermediaries (e.g., media agencies) display their advertising campaigns through Teads technology on the websites, mobile apps or Connected TV apps of our publisher partners.",
+        "locator": "2. Who we are, what we do",
+        "note": null,
+        "supports": [
+          "privacy_policy",
+          "natural_persons",
+          "products",
+          "categories",
+          "exclusion"
+        ],
+        "accessed_at": "2026-12-03"
+      },
+      {
+        "id": "ev2",
+        "url": "https://privacy-policy.teads.com/",
+        "title": "User Privacy Policy | Teads",
+        "source_type": "privacy_policy",
+        "excerpt": "Teads also provides Omnichannel graph services to its clients which allows for campaign reach measurement and planning, performance, cross-device remarketing and retargeting.",
+        "locator": "2. Who we are, what we do",
+        "note": "A mesma seção diz que a Teads processa cookies, IDs de dispositivo e IPs e os vincula a um domicílio. Fica em aberto se o grafo é fornecido como dado ou só usado dentro das campanhas.",
+        "supports": [
+          "products",
+          "primary_identifiers",
+          "exclusion"
+        ],
+        "accessed_at": "2026-12-03"
+      },
+      {
+        "id": "ev3",
+        "url": "https://privacy-policy.teads.com/",
+        "title": "User Privacy Policy | Teads",
+        "source_type": "privacy_policy",
+        "excerpt": "In such cases, Teads does not share its user profiles with these third parties; however, we share certain data points (such as bid request data)",
+        "locator": "Trusted Partners",
+        "note": "A coleta ocorre em sites e apps de publishers, em sites de anunciantes e a partir de parceiros de dados (data partners).",
+        "supports": [
+          "exclusion",
+          "third_party_delivery"
+        ],
+        "accessed_at": "2026-12-03"
+      },
+      {
+        "id": "ev4",
+        "url": "https://www.teads.com/teads-offices/",
+        "title": "Escritórios | Teads",
+        "source_type": "official_website",
+        "excerpt": "Teads Sao Paulo Av. das Nações Unidas, 12901, Torre Norte, São Paulo, SP, 04578-910, 12th floor, Room 12-113 (Wework), Brazil",
+        "locator": "Brazil",
+        "note": "A política identifica Teads Inc. e suas subsidiárias como as entidades abrangidas; a entidade brasileira não foi identificada.",
+        "supports": [
+          "brazil_operations",
+          "identity"
+        ],
+        "accessed_at": "2026-12-03"
+      }
+    ],
+    "discovery_sources": [
+      "international_registry"
+    ],
+    "first_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-03",
+    "notes": "Registrada no registro de data brokers da Califórnia (pista de descoberta). A política admite que, sob leis estaduais dos EUA, compartilhamentos para publicidade direcionada podem ser 'venda'; isso não demonstra entrega de dados a terceiros no Brasil. Reavaliar se surgir oferta de audiências, grafo de identidade ou segmentos fornecidos a terceiros. Entidade brasileira e CNPJ não localizados.",
+    "exclusion_reason": "Rede de anúncios que serve anúncios em sites e apps de parceiros sem fornecer dados individualizáveis a terceiros: a política declara que a Teads não compartilha seus perfis de usuários com parceiros que coletam dados pela sua tecnologia."
+  },
+  {
+    "id": "telekall",
+    "name": "Telekall Infoservice",
+    "legal_name": null,
+    "cnpj": "12193228000124",
+    "parent_company": null,
+    "aliases": [
+      "Telekall",
+      "Telekall Infoservices"
+    ],
+    "country": "BR",
+    "operates_in_brazil": null,
+    "website": null,
+    "operational_status": "inactive",
+    "description": "Microempresa de Vila Velha (ES), registrada como empresário individual, que, segundo documentos da ANPD, ofereceu em seu site listas de contatos de WhatsApp para disparo de mensagens, inclusive uma listagem de contatos de eleitores de Ubatuba (SP) oferecida a candidatos nas eleições municipais de 2020. Segundo a ANPD, o site foi desativado em março de 2022, e o CNPJ consta como inapto na Receita Federal desde fevereiro de 2021.",
+    "products": [
+      {
+        "name": "Listas de contatos de WhatsApp",
+        "description": "Oferta, no site telekall.com, de contatos de WhatsApp para disparo de mensagens com fins eleitorais ou comerciais, segundo a ANPD (atividade documentada entre 2020 e o início de 2022).",
+        "evidence_ids": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    ],
+    "categories": [
+      "mailing_lists"
+    ],
+    "personal_data_types": [
+      "phone"
+    ],
+    "primary_identifiers": [
+      "phone"
+    ],
+    "data_sources": [
+      "not_disclosed"
+    ],
+    "delivery_modes": [
+      "list_rental"
+    ],
+    "classification": "excluded",
+    "rationale": "A atividade de oferta de listas de contatos de WhatsApp está documentada pela ANPD (ev1, ev2), mas a oferta não está mais ativa: o relatório de instrução da ANPD registra que o site foi desativado em 07/03/2022 (ev2), o CNPJ está inapto desde 09/02/2021 (ev3) e o domínio não respondeu em 2026-12-03. Sem oferta atual que abranja pessoas no Brasil, o registro fica fora do catálogo principal.",
+    "pending_checks": [],
+    "next_action": null,
+    "exclusion_reason": "Oferta encerrada: site desativado segundo a ANPD (março de 2022), CNPJ inapto desde fevereiro de 2021 e domínio sem resposta em 2026-12-03. Reavaliar se a marca voltar a ofertar listas.",
+    "privacy": {
+      "policy_url": null,
+      "policy_evidence_id": null,
+      "contact_status": "not_found",
+      "channels": [],
+      "identity_verification_requirements": null,
+      "notes": "Não há site ativo nem política de privacidade localizada. Segundo a ANPD, a empresa não havia indicado encarregado (art. 41 da LGPD)."
+    },
+    "evidence": [
+      {
+        "id": "ev1",
+        "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-aplica-a-primeira-multa-por-descumprimento-a-lgpd",
+        "title": "ANPD aplica a primeira multa por descumprimento à LGPD",
+        "source_type": "government",
+        "excerpt": "A fiscalização foi iniciada a partir de denúncia de que a empresa Telekall Infoservice estaria ofertando uma listagem de contatos de WhatsApp de eleitores para fins de disseminação de material de campanha eleitoral.",
+        "locator": null,
+        "note": "Notícia oficial da ANPD publicada em 07/07/2023; a frase seguinte diz que os fatos são relativos à eleição municipal de 2020 em Ubatuba/SP.",
+        "supports": [
+          "identity",
+          "natural_persons",
+          "third_party_delivery",
+          "products",
+          "categories",
+          "notes"
+        ],
+        "accessed_at": "2026-12-03"
+      },
+      {
+        "id": "ev2",
+        "url": "https://www.gov.br/anpd/pt-br/assuntos/fiscalizacao/saiba-como_fiscalizamos/arquivos/cgf20231autodeinfraotelekall-process-00261000489_2022_62.pdf/@@download/file",
+        "title": "ANPD, processo SEI 00261.000489/2022-62 (Auto de Infração Telekall), autos em PDF",
+        "source_type": "government",
+        "excerpt": "no qual foi constatada a oferta de contatos de WhatsApp, o que indica que a empresa continuava a ofertar os serviços no mercado em 05/01/2022. O sítio eletrônico, porém, foi desativado, como se observa no documento 3223051, de 07/03/2022.",
+        "locator": "Relatório 1/2023 de Instrução (SEI 4232669), item 6.8",
+        "note": "PDF de 4 MB; trecho conferido por extração de texto (pdftotext), pois fetch_text.py não lê PDF. O item 6.8 cita a consulta ao site https://telekall.com/. A Nota Técnica 20 (item 4.4) fala em 'apuração de comercialização de base de dados'. Os autos trazem o CNPJ 12.193.228/0001-24.",
+        "supports": [
+          "operational_status",
+          "exclusion",
+          "products",
+          "third_party_delivery",
+          "cnpj"
+        ],
+        "accessed_at": "2026-12-03"
+      },
+      {
+        "id": "ev3",
+        "url": "https://brasilapi.com.br/api/cnpj/v1/12193228000124",
+        "title": "BrasilAPI, consulta CNPJ 12.193.228/0001-24",
+        "source_type": "registry",
+        "excerpt": "\"descricao_situacao_cadastral\":\"INAPTA\"",
+        "locator": null,
+        "note": "Nome fantasia TELEKALL INFOSERVICE; data da situação cadastral 2021-02-09; natureza jurídica empresário (individual); Vila Velha/ES; CNAE principal 'Serviços de comunicação multimídia - SCM'. A razão social é o nome civil do empresário e não foi registrada.",
+        "supports": [
+          "identity",
+          "cnpj",
+          "operational_status",
+          "exclusion"
+        ],
+        "accessed_at": "2026-12-03"
+      }
+    ],
+    "discovery_sources": [
+      "research_press",
+      "official_registry",
+      "search_engine"
+    ],
+    "first_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-03",
+    "notes": "Fato com fonte oficial: em 06/07/2023 a Coordenação-Geral de Fiscalização da ANPD publicou no DOU a conclusão do processo administrativo sancionador 00261.000489/2022-62 contra a Telekall Infoservice, com multas simples por infração ao art. 7º da LGPD e ao art. 5º do Regulamento de Fiscalização e advertência por infração ao art. 41 (falta de encarregado), totalizando R$ 14.400,00 (ev1). Foi a primeira sanção da ANPD a um agente privado. A origem dos dados das listas não foi esclarecida nos autos (a ANPD perguntou e não obteve resposta), por isso data_sources é not_disclosed. legal_name ficou nulo porque a razão social é o nome civil de um empresário individual. O domínio telekall.com não respondeu em 2026-12-03 (falha de conexão via proxy) e a última captura do Wayback Machine (10/04/2025) não tem conteúdo legível. Os autos contêm dados pessoais de terceiros (nomes, e-mails, telefones), que não foram registrados."
+  },
+  {
+    "country": "BR",
+    "operates_in_brazil": true,
+    "parent_company": null,
+    "operational_status": "active",
+    "next_action": null,
+    "pending_checks": [],
+    "first_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-03",
+    "legal_name": "TOTVS S.A.",
+    "cnpj": "53113791000122",
+    "aliases": [],
+    "products": [],
+    "categories": [],
+    "personal_data_types": [],
+    "primary_identifiers": [],
+    "data_sources": [],
+    "delivery_modes": [],
+    "evidence": [
+      {
+        "id": "ev1",
+        "url": "https://www.totvs.com/protecao-e-privacidade-de-dados/",
+        "title": "TOTVS, Proteção e Privacidade de Dados",
+        "source_type": "privacy_policy",
+        "excerpt": "Como operadoras de dados, as empresas do Grupo TOTVS têm o compromisso de implementar medidas rígidas de segurança para proteger os dados pessoais e cumprir as diretrizes contratuais definidas pelos controladores (clientes TOTVS)",
+        "locator": null,
+        "note": "A mesma página afirma que, como desenvolvedoras de software, as empresas não se enquadram como agente de tratamento.",
+        "supports": [
+          "exclusion",
+          "privacy_policy"
+        ],
+        "accessed_at": "2026-12-03"
+      },
+      {
+        "id": "ev2",
+        "url": "https://www.totvs.com",
+        "title": "TOTVS, página inicial",
+        "source_type": "official_website",
+        "excerpt": "CNPJ: 53.113.791/0001-22",
+        "locator": null,
+        "note": "Menu de produtos: ERP, RH, CRM de Vendas, Marketing Digital, Crédito, Pay etc.; sem produto de consulta de dados de terceiros.",
+        "supports": [
+          "identity",
+          "cnpj",
+          "brazil_operations"
+        ],
+        "accessed_at": "2026-12-03"
+      },
+      {
+        "id": "ev3",
+        "url": "https://brasilapi.com.br/api/cnpj/v1/53113791000122",
+        "title": "BrasilAPI, consulta CNPJ 53.113.791/0001-22",
+        "source_type": "registry",
+        "excerpt": "\"razao_social\":\"TOTVS S.A.\"",
+        "locator": null,
+        "note": "Situação cadastral ATIVA em 2026-12-03.",
+        "supports": [
+          "identity",
+          "legal_name",
+          "cnpj",
+          "operational_status"
+        ],
+        "accessed_at": "2026-12-03"
+      }
+    ],
+    "notes": "Citada como 'faltando' em projeto de referência; a unidade RD Station (marketing) e o produto de crédito não foram avaliados individualmente e, se oferecerem dados de terceiros, exigem registro próprio por entidade responsável.",
+    "website": "https://www.totvs.com",
+    "description": "Desenvolvedora brasileira de software de gestão (ERP, RH, CRM, crédito, entre outros). Pelas declarações públicas, atua como operadora dos dados que clientes armazenam nos produtos, sem oferta de bases de dados de terceiros sobre pessoas.",
+    "rationale": "A página de privacidade do grupo descreve as empresas como operadoras dos dados dos clientes e como fornecedoras de software (ev1); o site lista produtos de software e serviços (ev2); a busca por oferta de consulta de CPF ou base de pessoas não encontrou nada. Identidade em ev2 e ev3.",
+    "id": "totvs",
+    "name": "TOTVS",
+    "classification": "excluded",
+    "discovery_sources": [
+      "reference_project"
+    ],
+    "exclusion_reason": "Fornecedora de software: trata dados pessoais apenas como operadora, por conta dos clientes controladores; não foi encontrada oferta de dados de terceiros sobre pessoas físicas.",
+    "privacy": {
+      "policy_url": "https://www.totvs.com/protecao-e-privacidade-de-dados/",
+      "policy_evidence_id": "ev1",
+      "contact_status": "pending",
+      "channels": [],
+      "identity_verification_requirements": null,
+      "notes": "Registro excluído; canal de titulares não pesquisado."
+    }
+  }
+]

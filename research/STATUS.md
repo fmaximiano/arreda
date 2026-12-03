@@ -29,3 +29,7 @@ Arquivo de retomada: atualizado ao fim de cada etapa. Leia também `research/REC
 
 ## Próximas etapas
 4 consolidação; 5 verificação independente; 6 entregáveis; 7 fechamento.
+
+## Estado em 2026-12-03
+
+Etapas 1 a 6 concluídas: 71 `confirmed`, 83 candidatos (48 `probable`, 35 `unverified`), 10 `excluded`. Falta apenas a revisão final do PR #1 e o merge, autorizado pelo usuário, depois da verificação independente. Ver `docs/RESEARCH_REPORT.md`.
