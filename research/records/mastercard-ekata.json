@@ -1,0 +1,64 @@
+{
+  "cnpj": null,
+  "legal_name": null,
+  "parent_company": "Mastercard",
+  "aliases": [
+    "Ekata Inc.",
+    "Mastercard Identity"
+  ],
+  "country": "US",
+  "operates_in_brazil": null,
+  "operational_status": "active",
+  "next_action": "Abrir em navegador o artigo da Mastercard sobre CPF, a documentação da API da Ekata (cobertura por país) e a política de privacidade de identidade da Mastercard; registrar trechos literais.",
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "website": "https://ekata.com",
+  "description": "Serviço de verificação de identidade digital e prevenção a fraudes que cruza nome, telefone, e-mail, endereço e IP em um grafo de identidade, oferecido a clientes corporativos (descrição inicial a confirmar em fonte primária).",
+  "products": [],
+  "categories": [
+    "fraud_prevention",
+    "data_aggregation"
+  ],
+  "personal_data_types": [
+    "name",
+    "email",
+    "phone",
+    "address",
+    "ip_address"
+  ],
+  "primary_identifiers": [
+    "email",
+    "phone",
+    "name",
+    "address",
+    "ip_address"
+  ],
+  "data_sources": [
+    "not_disclosed"
+  ],
+  "delivery_modes": [
+    "api"
+  ],
+  "classification": "unverified",
+  "rationale": null,
+  "pending_checks": [
+    "Todas as páginas de ekata.com e de mastercard.com testadas (artigo sobre verificação por CPF no Brasil, blogs, política) retornam 'Access Denied' (Akamai) a acesso automatizado; nenhum texto primário foi lido e nada foi contornado.",
+    "Não verificada cobertura de identidade no Brasil: um resultado de busca diz que melhorar a cobertura brasileira é prioridade da Ekata, mas sem página lida; confirmar cobertura por país na documentação.",
+    "Faltam identidade jurídica (Ekata Inc. ou entidade Mastercard), fontes externas, entrega a clientes, entidade/política para o Brasil e canal do titular."
+  ],
+  "evidence": [],
+  "notes": "Registro sem evidências por bloqueio total do acesso automatizado. Não confirmado se a oferta cobre pessoas no Brasil; operates_in_brazil mantido nulo.",
+  "id": "mastercard-ekata",
+  "name": "Ekata (Mastercard)",
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Política e páginas de privacidade bloqueadas (403) ao acesso automatizado; busca de canal não concluída."
+  }
+}

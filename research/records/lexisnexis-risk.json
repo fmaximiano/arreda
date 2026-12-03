@@ -1,0 +1,200 @@
+{
+  "cnpj": "04936868000159",
+  "legal_name": "LEXISNEXIS SERVICOS DE ANALISE DE RISCO LTDA.",
+  "parent_company": "RELX",
+  "aliases": [
+    "LexisNexis Risk Solutions",
+    "LexisNexis Brasil PEP Search",
+    "WorldCompliance",
+    "Emailage",
+    "ThreatMetrix"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "operational_status": "active",
+  "next_action": null,
+  "discovery_sources": [
+    "market",
+    "international_registry",
+    "search_engine"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "website": "https://lexisnexisrisk.com/pt-br",
+  "description": "Divisão de risco e identidade do grupo RELX (distinta da LexisNexis jurídica). Fornece a clientes corporativos, como instituições financeiras, ferramentas de triagem de pessoas politicamente expostas, sanções e mídia adversa, verificação de identidade e score de fraude, com dados obtidos de fontes públicas e não públicas.",
+  "products": [
+    {
+      "name": "LexisNexis Brasil PEP Search",
+      "description": "Busca configurável de pessoas expostas politicamente, familiares e associados, voltada às regras brasileiras, para instituições financeiras.",
+      "evidence_ids": [
+        "ev3"
+      ]
+    },
+    {
+      "name": "WorldCompliance Data",
+      "description": "Base de sanções, PEPs e familiares, e mídia adversa para triagem de pessoas, disponível na versão em português.",
+      "evidence_ids": [
+        "ev4"
+      ]
+    }
+  ],
+  "categories": [
+    "background_check",
+    "fraud_prevention"
+  ],
+  "personal_data_types": [
+    "name",
+    "pep_status",
+    "sanctions_lists",
+    "family_relations",
+    "online_behavior"
+  ],
+  "primary_identifiers": [
+    "name"
+  ],
+  "data_sources": [
+    "public_records",
+    "public_web",
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "api"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade: entidade brasileira em registro público (ev1). Brasil: produto lançado em São Paulo para regras brasileiras e página LGPD da empresa (ev2, ev3). Pessoas físicas e entrega a clientes: PEPs, familiares e associados fornecidos a instituições financeiras (ev3, ev4, ev5). Fontes externas: dados de fontes públicas e não públicas, listas de sanções e mídia (ev4, ev5). Canal: ev6 e ev7.",
+  "pending_checks": [
+    "O CNPJ foi encontrado em agregadores e conferido no registro público (razão social e município de Barueri/SP); nenhum documento da empresa lido cita o CNPJ nem liga a entidade ao produto. Confirmar vínculo em aviso de processamento ou termos.",
+    "A política e a página LGPD apontam para o Escritório de Proteção de Dados do grupo no Reino Unido; o e-mail aparece ofuscado na página e não foi registrado.",
+    "Aviso de processamento (Processing Notices) não lido; pode detalhar fontes e direitos para dados de registros públicos."
+  ],
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/04936868000159",
+      "title": "Consulta pontual de CNPJ (BrasilAPI)",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"LEXISNEXIS SERVICOS DE ANALISE DE RISCO LTDA.\"",
+      "locator": null,
+      "note": "Situação ATIVA, município de Barueri/SP. CNPJ obtido de agregadores, conferido no registro.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.prnewswire.com/news-releases/lexisnexis-risk-solutions-lanca-solucao-abrangente-de-screening-de-pessoas-expostas-politicamente-pep-para-o-brasil-845893615.html",
+      "title": "Comunicado: LexisNexis Brasil PEP Search (PR Newswire)",
+      "source_type": "press",
+      "excerpt": "O LexisNexis® Brasil PEP Search ajuda a identificar indivíduos, incluindo o titular do PEP, seus familiares e associados",
+      "locator": null,
+      "note": "Comunicado de 07/11/2023, São Paulo, publicado pela empresa; cita Banco Central, Susep e CVM.",
+      "supports": [
+        "brazil_operations",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://lexisnexisrisk.com/pt-br/lgpd",
+      "title": "Perguntas Frequentes - LGPD (LexisNexis Risk Solutions)",
+      "source_type": "official_website",
+      "excerpt": "Ao fornecer nossas soluções LexisNexis Identity Verification Solution, LexisNexis ID Fraud Score e LexisNexis Brazil PEP Search",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "brazil_operations",
+        "products",
+        "identity"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://lexisnexisrisk.com/pt-br/business-services/products/worldcompliance-data",
+      "title": "WorldCompliance Data (pt-br)",
+      "source_type": "official_website",
+      "excerpt": "Nosso banco de dados destaca perfis de Pessoas Politicamente Expostas (PEPs) e seus familiares, oferecendo visão clara sobre riscos associados a indivíduos influentes.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "products",
+        "categories",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://lexisnexisrisk.com/pt-br/lgpd",
+      "title": "Perguntas Frequentes - LGPD (LexisNexis Risk Solutions)",
+      "source_type": "official_website",
+      "excerpt": "Muitas dessas ferramentas dependem de dados pessoais que obtemos de fontes públicas e de outras fontes não disponíveis publicamente.",
+      "locator": null,
+      "note": "No mesmo parágrafo: a empresa fornece a clientes corporativos ferramentas de risco, AML, identidade, fraude e rastreamento para cobrança.",
+      "supports": [
+        "external_sources",
+        "third_party_delivery",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://lexisnexisrisk.com/pt-br/privacy-policy",
+      "title": "Política de Privacidade (pt-br)",
+      "source_type": "privacy_policy",
+      "excerpt": "Para solicitações de privacidade, clique aqui para enviar online.",
+      "locator": "Seção 13",
+      "note": null,
+      "supports": [
+        "privacy_policy",
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://lexisnexisrisk.com/pt-br/lgpd",
+      "title": "Perguntas Frequentes - LGPD (LexisNexis Risk Solutions)",
+      "source_type": "official_website",
+      "excerpt": "De acordo com nossa Política de Privacidade, se você deseja exercer algum de seus direitos de privacidade, entre em contato conosco.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "notes": "Não confundir com a LexisNexis jurídica (lexisnexis.com/pt-br), que não foi investigada. Pista de descoberta Nexis Data (enriquecimento) pertence à divisão jurídica/dados e não foi tratada aqui.",
+  "id": "lexisnexis-risk",
+  "name": "LexisNexis Risk Solutions (Brasil)",
+  "privacy": {
+    "policy_url": "https://lexisnexisrisk.com/pt-br/privacy-policy",
+    "policy_evidence_id": "ev6",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "form",
+        "value": "https://reedelsevierinc3.my.site.com/webform/s/",
+        "evidence_id": "ev6",
+        "purposes": [
+          "data_subject_rights"
+        ],
+        "scope": "LexisNexis Risk Solutions (grupo), titulares em geral; a política é global e não nomeia a entidade brasileira. Formulário não aberto nem enviado.",
+        "requires_identity_verification": null,
+        "requires_login": null,
+        "preferred": false,
+        "notes": "Portal externo linkado explicitamente pela política da empresa ('clique aqui para enviar online')."
+      }
+    ],
+    "identity_verification_requirements": "A política diz que a empresa pode solicitar confirmação de identidade.",
+    "notes": "Política global em versão pt-br; não menciona LGPD nem a entidade brasileira. A página LGPD (ev7) remete a ela para exercício de direitos. A política ressalva que o acesso a dados de registros públicos fornecidos a organizações segue políticas de consumidor e acesso a dados."
+  }
+}

@@ -18,7 +18,7 @@ Gerada a partir de `research/discovery.jsonl` (campo `candidate_id`). Cada lote 
 | L12 | Prospecção B2B (BR, 1) | ramper, prospectei, capturama, casa-dos-dados, cnpj-biz, empresaqui, driva, cortex | pendente |
 | L13 | Prospecção B2B (BR, 2) | prospecta, prospecto, kaptto, dataseek, wivo, fulgurite, nock, leadeasy, leadfinder | em andamento (sonnet) |
 | L14 | Identidade e antifraude (BR) | idwall, unico, certta, allowme, brscan, serpro, netrin | concluído |
-| L15 | Risco e identidade (estrangeiras) | lexisnexis-risk, transunion, mastercard-ekata, incode, sumsub, didit, oscilar | em andamento (sonnet) |
+| L15 | Risco e identidade (estrangeiras) | lexisnexis-risk, transunion, mastercard-ekata, incode, sumsub, didit, oscilar | concluído |
 | L16 | Background check | guep, hireright, first-advantage, checkr, hs-prevent, sherlocker | pendente |
 | L17 | Dados judiciais e compliance | escavador, jusbrasil, judit, tramitafind, alude, auto-crivo, advice-compliance | em andamento (sonnet) |
 | L18 | Audiência e DMP | tail, retargetly, opl-digital, social-miners, liveramp, acxiom, eyeota | concluído |

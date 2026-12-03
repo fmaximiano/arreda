@@ -1,0 +1,155 @@
+{
+  "cnpj": null,
+  "legal_name": "Sum and Substance Ltd.",
+  "parent_company": null,
+  "aliases": [
+    "Sumsub Brasil LTDA"
+  ],
+  "country": "GB",
+  "operates_in_brazil": true,
+  "operational_status": "active",
+  "next_action": null,
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "website": "https://sumsub.com",
+  "description": "Plataforma de verificação de identidade e compliance que, além de documento e selfie, oferece a clientes validação por bases de dados no Brasil (verificação de CPF com nome, nome da mãe, situação do CPF, endereço e telefone) e triagem AML.",
+  "products": [
+    {
+      "name": "Verificação de CPF por base de dados (Brasil)",
+      "description": "Enriquecimento e validação de CPF contra fontes governamentais e de crédito, com campos como nome, nome da mãe, situação do CPF, nascimento, gênero, endereço, e-mail e telefone.",
+      "evidence_ids": [
+        "ev1",
+        "ev2"
+      ]
+    }
+  ],
+  "categories": [
+    "fraud_prevention",
+    "data_enrichment"
+  ],
+  "personal_data_types": [
+    "cpf",
+    "name",
+    "mother_name",
+    "birth_date",
+    "gender",
+    "address",
+    "email",
+    "phone",
+    "biometrics",
+    "document_images"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "name",
+    "biometrics"
+  ],
+  "data_sources": [
+    "public_records",
+    "commercial_partners",
+    "client_contributed"
+  ],
+  "delivery_modes": [
+    "api",
+    "web_platform",
+    "reports"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade e entidade brasileira citada: política de dados do grupo (ev3). Brasil, pessoas físicas e fontes externas: documentação de validação por base de dados com CPF Brasil e fonte 'Government' (ev1, ev2). Entrega a clientes: relatórios de verificação (ev4). Brasil adicional: ev5.",
+  "pending_checks": [
+    "CNPJ e razão social completa da Sumsub Brasil LTDA não confirmados em fonte da empresa nem em registro.",
+    "A política de dados do grupo trata a Sumsub como operadora na maior parte dos casos; o canal para titulares cobre visitantes e clientes e remete usuários finais ao cliente. Canal para titulares verificados não confirmado.",
+    "A natureza das fontes 'bra_crd' (crédito) não é descrita na página."
+  ],
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://docs.sumsub.com/docs/supported-countries-for-database-validation",
+      "title": "Sumsub, países com validação por base de dados",
+      "source_type": "api_docs",
+      "excerpt": "Brazil CPF Verification (bra_gov_cpf_basic)",
+      "locator": null,
+      "note": "A tabela lista, para o Brasil, CPF, nome completo, nome da mãe, situação do CPF (regular, irregular, anulado, suspenso, cancelado, falecido), com origem rotulada 'Government', e entrega por API ou manual.",
+      "supports": [
+        "brazil_operations",
+        "natural_persons",
+        "external_sources",
+        "products",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://docs.sumsub.com/docs/supported-countries-for-database-validation",
+      "title": "Sumsub, países com validação por base de dados",
+      "source_type": "api_docs",
+      "excerpt": "Brazil CPF Verification (bra_crd_id)",
+      "locator": null,
+      "note": "Retorna, entre outros, nome, nome da mãe, nascimento, situação do CPF, gênero, endereço, e-mail e telefone, mais correspondência de selfie.",
+      "supports": [
+        "external_sources",
+        "personal_data_types",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://sumsub.com/privacy-notice-data-controller/",
+      "title": "Sumsub, Privacy Notice (data controller)",
+      "source_type": "privacy_policy",
+      "excerpt": "Brazil: Sumsub Brasil LTDA",
+      "locator": "Provision 12",
+      "note": "Lista de entidades do grupo; a operadora das atividades descritas é Sum and Substance Ltd. (Inglaterra, número 09688671).",
+      "supports": [
+        "identity",
+        "legal_name",
+        "brazil_operations",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://sumsub.com/privacy-notice-service/",
+      "title": "Sumsub, Privacy Notice (serviços)",
+      "source_type": "privacy_policy",
+      "excerpt": "Our role is to provide Clients with reports containing information about the identity verification process and results",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "third_party_delivery",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://sumsub.com/newsroom/sumsub-joins-abfintechs-brazilian-fintech-association/",
+      "title": "Sumsub se associa à ABFintechs",
+      "source_type": "official_website",
+      "excerpt": "Sumsub joins ABFintechs, Brazilian fintech association",
+      "locator": null,
+      "note": "Comunicado da própria empresa.",
+      "supports": [
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "notes": "O CNPJ da Sumsub Brasil não foi pesquisado por nome (a consulta autorizada é só por CNPJ conhecido).",
+  "id": "sumsub",
+  "name": "Sumsub",
+  "privacy": {
+    "policy_url": "https://sumsub.com/privacy-notice-data-controller/",
+    "policy_evidence_id": "ev3",
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "A política de dados do grupo (Sum and Substance Ltd.) indica e-mail ofuscado na página e formulário de suporte para direitos, mas pelo texto o papel principal é de operadora e o titular verificado deve pedir ao cliente; o escopo para o Brasil e para dados de bases não foi confirmado. Nenhum canal registrado."
+  }
+}

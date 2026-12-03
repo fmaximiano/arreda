@@ -1,0 +1,129 @@
+{
+  "cnpj": null,
+  "legal_name": "Oscilar, Inc.",
+  "parent_company": null,
+  "aliases": [],
+  "country": "US",
+  "operates_in_brazil": true,
+  "operational_status": "active",
+  "next_action": "Verificar com material público de produto se a Oscilar fornece dados de terceiros como serviço ou só integra contratos do cliente; procurar entidade brasileira.",
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "website": "https://oscilar.com",
+  "description": "Plataforma de decisão de risco (onboarding, fraude, crédito e AML) que integra dados de mais de 150 parceiros, incluindo birôs de crédito e, para o Brasil, a BigDataCorp, para uso por seus clientes. Pode atuar apenas orquestrando dados de terceiros contratados pelo cliente.",
+  "products": [
+    {
+      "name": "Marketplace de dados de risco",
+      "description": "Integrações com birôs de crédito, consolidadores de dados e listas AML para decisões de onboarding e crédito.",
+      "evidence_ids": [
+        "ev2",
+        "ev3"
+      ]
+    }
+  ],
+  "categories": [
+    "fraud_prevention",
+    "data_marketplace"
+  ],
+  "personal_data_types": [
+    "name",
+    "credit_score",
+    "credit_history",
+    "sanctions_lists",
+    "pep_status"
+  ],
+  "primary_identifiers": [
+    "name"
+  ],
+  "data_sources": [
+    "commercial_partners",
+    "client_contributed"
+  ],
+  "delivery_modes": [
+    "api",
+    "web_platform",
+    "integrations"
+  ],
+  "classification": "probable",
+  "rationale": null,
+  "pending_checks": [
+    "Não está claro se a Oscilar revende ou apenas orquestra dados de parceiros que o cliente contrata diretamente (ela diz que 'trabalha com seus dados e apps'); a política declara que não cobre dados tratados como operadora.",
+    "Atuação no Brasil comprovada por comunicado de associação à ABFintechs e item 'Brasil' no marketplace; sem entidade brasileira, CNPJ ou política com LGPD.",
+    "Documentação (docs.oscilar.com) protegida por senha; não lida."
+  ],
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://finsidersbrasil.com.br/conteudo-de-marca/oscilar-e-abfintechs-parceria-para-acelerar-a-transformacao-digital-do-setor-financeiro/",
+      "title": "Oscilar e ABFintechs (Finsiders Brasil, conteúdo de marca)",
+      "source_type": "press",
+      "excerpt": "A Oscilar é a nova integrante do quadro de mantenedoras da Associação Brasileira de Fintechs (ABFintechs).",
+      "locator": null,
+      "note": "Conteúdo de marca; cita uso em KYC/KYB, ATO, fraude e AML no Brasil.",
+      "supports": [
+        "brazil_operations",
+        "identity"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://oscilar.com/marketplace",
+      "title": "Oscilar Marketplace",
+      "source_type": "official_website",
+      "excerpt": "Integrate with 150+ data partners to see a true 360° view of your risk.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "products",
+        "external_sources",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://oscilar.com/marketplace",
+      "title": "Oscilar Marketplace",
+      "source_type": "official_website",
+      "excerpt": "Connect with credit bureaus, data consolidators, and specialized risk assessment platforms for deeper customer insights.",
+      "locator": null,
+      "note": "Na listagem, a BigDataCorp aparece com a descrição 'The largest datatech in Latin America' e marcação Brasil.",
+      "supports": [
+        "third_party_delivery",
+        "natural_persons",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://oscilar.com/legal/privacy-policy",
+      "title": "Oscilar, Privacy Statement",
+      "source_type": "privacy_policy",
+      "excerpt": "This Privacy Statement does not apply to information we process as a Data Processor.",
+      "locator": null,
+      "note": "A política se identifica como de Oscilar, Inc.",
+      "supports": [
+        "privacy_policy",
+        "identity",
+        "legal_name"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "notes": null,
+  "id": "oscilar",
+  "name": "Oscilar",
+  "privacy": {
+    "policy_url": "https://oscilar.com/legal/privacy-policy",
+    "policy_evidence_id": "ev4",
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "A política cobre visitantes e clientes do site e exclui dados tratados como operadora; o e-mail aparece ofuscado na página e não foi registrado. Não há canal verificado para titulares cujos dados passam pela plataforma."
+  }
+}
