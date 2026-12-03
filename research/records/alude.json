@@ -1,0 +1,278 @@
+{
+  "id": "alude",
+  "name": "Alude",
+  "legal_name": "ALUDE TECNOLOGIA LTDA",
+  "cnpj": "32098856000138",
+  "aliases": [],
+  "website": "https://www.alude.com.br",
+  "description": "Plataforma para imobiliárias e corretores. Entre as funções, a análise de ficha entrega ao cliente, a partir de um CPF ou CNPJ, relatório com score e dívidas de birô de crédito, protestos, processos judiciais em tribunais, estimativa de renda, empresas das quais foi sócio, endereços e telefones, para avaliar candidatos a inquilino e fiadores. A plataforma também oferece uma função de captação que mostra contatos de proprietários que anunciam imóveis.",
+  "products": [
+    {
+      "name": "Análise de ficha",
+      "description": "Relatório sob consulta por CPF ou CNPJ com score, dívidas e cheques devolvidos de birô de crédito, protestos em cartórios, processos judiciais, estimativa de renda, empresas em que foi sócio e telefones, para análise de inquilinos e fiadores.",
+      "evidence_ids": [
+        "ev1",
+        "ev2"
+      ]
+    },
+    {
+      "name": "Captação de imóveis",
+      "description": "Robô que varre a internet atrás de anúncios de proprietários e mostra os contatos achados ao corretor, para ligação.",
+      "evidence_ids": [
+        "ev3"
+      ]
+    }
+  ],
+  "categories": [
+    "background_check",
+    "credit_intelligence",
+    "lead_generation"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "credit_score",
+    "debts",
+    "lawsuits",
+    "income",
+    "corporate_roles",
+    "address",
+    "phone"
+  ],
+  "primary_identifiers": [
+    "cpf"
+  ],
+  "data_sources": [
+    "public_records",
+    "commercial_partners",
+    "public_web"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "reports"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade pelos Termos (ev4) e registro público (ev5). Brasil, pessoas físicas e entrega a terceiros: o cliente digita um CPF e recebe relatório sobre candidato a inquilino ou fiador (ev1, ev2). Fontes externas: birô de crédito, cartórios e tribunais (ev2) e os Termos declaram coleta de bases públicas e de empresas de proteção ao crédito (ev6).",
+  "pending_checks": [],
+  "next_action": null,
+  "discovery_sources": [
+    "market"
+  ],
+  "notes": "Escopo: a análise de ficha entrega dados de terceiros (candidato a inquilino/fiador) ao cliente da plataforma, por isso entra no escopo; a gestão de aluguel e a assinatura eletrônica ficam fora. Os Termos (PDF, versão 02.10.2025, lidos com pdftotext) dizem que a coleta de dados de bases públicas e de empresas de proteção ao crédito é disponibilizada ao corretor apenas para análise de perfil de crédito do potencial cliente, e também que a Alude coleta dados de proprietários tornados públicos em anúncios de plataformas de terceiros, para personalizar publicidade e recomendar oportunidades ao corretor. Os trechos dos PDFs não puderam ser conferidos pelo fetch_text.py (só HTML). O PDF nomeia o encarregado; o nome foi omitido. A página principal linka 'Dados e LGPD' para uma URL interna não aberta.",
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.alude.com.br/screenings",
+      "title": "Alude - Análise de ficha",
+      "source_type": "official_website",
+      "excerpt": "Você digita um CPF ou CNPJ e instantaneamente recebe um relatório completo para analisar seu cliente.",
+      "note": "A página diz: 'Verifique antecedentes de inquilinos' e 'Avalie os fiadores da locação ... sejam eles pessoas ou empresas'; cita mais de 500.000 fichas analisadas e mais de 20.000 imobiliárias usuárias.",
+      "supports": [
+        "third_party_delivery",
+        "natural_persons",
+        "brazil_operations",
+        "products",
+        "categories",
+        "primary_identifiers",
+        "delivery_modes"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.alude.com.br/screenings",
+      "title": "Alude - Análise de ficha",
+      "source_type": "official_website",
+      "excerpt": "Dados de restrição e negativação diretamente de birô de crédito.",
+      "note": "Mesma página: 'Protestos em mais de 2 mil cartórios', 'Checamos em mais de 115 tribunais' e 'Estimativa de renda com inteligência artificial, empresas que foi sócio, telefones e muito mais!'.",
+      "supports": [
+        "external_sources",
+        "personal_data_types",
+        "data_sources",
+        "categories"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.alude.com.br/screenings",
+      "title": "Alude - Captação de imóveis",
+      "source_type": "official_website",
+      "excerpt": "Nosso robô varre a internet procurando anúncios de proprietários na sua região e te mostra os contatos achados na hora",
+      "note": "Item 'Captação de imóveis' da mesma página.",
+      "supports": [
+        "products",
+        "categories",
+        "data_sources",
+        "external_sources"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.alude.com.br/termos-de-uso-de-politica-de-privacidade-e-de-tratamento-de-dados-pessoais.pdf",
+      "title": "Termos de Uso, Política de Privacidade e Tratamento de Dados Pessoais - Alude",
+      "source_type": "privacy_policy",
+      "excerpt": "Este documento é celebrado entre a ALUDE TECNOLOGIA LTDA, CNPJ nº 32.098.856/0001-38",
+      "locator": "Cláusula 1.1 (PDF, versão de 02.10.2025)",
+      "note": "PDF obtido por redirecionamento para media.alude.com.br e lido com pdftotext; linkado na home da Alude. Documento único de termos e política.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "privacy_policy",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "PDF convertido com pdftotext"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/32098856000138",
+      "title": "BrasilAPI - CNPJ 32.098.856/0001-38",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"ALUDE TECNOLOGIA LTDA\"",
+      "note": "Situação cadastral ATIVA; São Paulo/SP.",
+      "supports": [
+        "cnpj",
+        "legal_name",
+        "identity",
+        "operational_status"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.alude.com.br/termos-de-uso-de-politica-de-privacidade-e-de-tratamento-de-dados-pessoais.pdf",
+      "title": "Termos de Uso, Política de Privacidade e Tratamento de Dados Pessoais - Alude",
+      "source_type": "privacy_policy",
+      "excerpt": "coleta de dados pessoais cujo acesso é público feita de bases de dados públicos disponibilizados pelo Poder Público ou de base de dados de empresas de proteção ao crédito é disponibilizada ao Corretor apenas para fins de análise de perfil de crédito do seu potencial cliente",
+      "locator": "Cláusula 4.3",
+      "note": "A cláusula diz que os cookies e a coleta alcançam também titulares que não são usuários do sistema.",
+      "supports": [
+        "external_sources",
+        "third_party_delivery",
+        "natural_persons",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "PDF convertido com pdftotext"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.alude.com.br/termos-de-uso-de-politica-de-privacidade-e-de-tratamento-de-dados-pessoais.pdf",
+      "title": "Termos de Uso, Política de Privacidade e Tratamento de Dados Pessoais - Alude",
+      "source_type": "privacy_policy",
+      "excerpt": "A ALUDE mantém o e-mail dadospessoais@alude.com.br como canal de contato exclusivo de proteção de dados pessoais",
+      "locator": "Cláusula 4.11",
+      "note": "Texto completo: para que o Usuário e/ou o Titular dos Dados possa tirar dúvidas, fazer solicitações de informações sobre seus dados e/ou a sua exclusão da base de dados da ALUDE. Abrange titulares que não são usuários.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "PDF convertido com pdftotext"
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://www.alude.com.br/termos-de-uso-de-politica-de-privacidade-e-de-tratamento-de-dados-pessoais.pdf",
+      "title": "Termos de Uso, Política de Privacidade e Tratamento de Dados Pessoais - Alude",
+      "source_type": "privacy_policy",
+      "excerpt": "dpo-lgpd@alude.com.br",
+      "locator": "Cláusula 4.12, Encarregado (DPO)",
+      "note": "Nome e cargo do encarregado omitidos.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "PDF convertido com pdftotext"
+      }
+    }
+  ],
+  "privacy": {
+    "policy_url": "https://www.alude.com.br/termos-de-uso-de-politica-de-privacidade-e-de-tratamento-de-dados-pessoais.pdf",
+    "policy_evidence_id": "ev4",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "dadospessoais@alude.com.br",
+        "evidence_id": "ev7",
+        "purposes": [
+          "data_subject_rights",
+          "access",
+          "deletion"
+        ],
+        "scope": "Canal 'exclusivo de proteção de dados pessoais' para usuários e titulares de dados, inclusive não usuários, para dúvidas, informações sobre seus dados e exclusão da base da Alude.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": true,
+        "notes": "A cláusula o descreve como canal exclusivo; não declara exigência de identificação."
+      },
+      {
+        "type": "email",
+        "value": "dpo-lgpd@alude.com.br",
+        "evidence_id": "ev8",
+        "purposes": [
+          "dpo_contact"
+        ],
+        "scope": "Encarregado de dados da Alude, canal entre controlador, titulares e ANPD.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": null
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": null
+  },
+  "country": "BR",
+  "operates_in_brazil": true,
+  "parent_company": null,
+  "operational_status": "active",
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03"
+}

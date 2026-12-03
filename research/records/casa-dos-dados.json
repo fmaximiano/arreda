@@ -1,0 +1,226 @@
+{
+  "parent_company": null,
+  "aliases": [],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "operational_status": "active",
+  "pending_checks": [],
+  "next_action": null,
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Caso de site de consulta CNPJ: republica o quadro societário público e o oferece a terceiros por assinatura, exportação e API. Os termos proíbem usos ilícitos e remetem à LGPD o tratamento de nomes de sócios pessoas físicas. Documentação da API em docs.casadosdados.com.br não foi detalhada.",
+  "id": "casa-dos-dados",
+  "name": "Casa dos Dados",
+  "legal_name": "CASA DOS DADOS TECNOLOGIA LTDA",
+  "cnpj": "29806217000175",
+  "website": "https://casadosdados.com.br/",
+  "description": "Plataforma de consulta de CNPJ que republica dados abertos da Receita Federal, com busca por nome de sócio, e vende assinaturas com pesquisa avançada, exportação em planilha e API.",
+  "products": [
+    {
+      "name": "Consulta pública de CNPJ, razão social ou sócio",
+      "description": "Pesquisa gratuita e limitada a 20 resultados por página por CNPJ, razão social ou sócio.",
+      "evidence_ids": [
+        "ev4"
+      ]
+    },
+    {
+      "name": "Plataforma (planos de assinatura, exportação e API)",
+      "description": "Planos mensais com pesquisa avançada, exportação de resultados em planilha, integração via API e webhooks; filtros incluem nome de sócios.",
+      "evidence_ids": [
+        "ev2",
+        "ev3"
+      ]
+    }
+  ],
+  "categories": [
+    "data_aggregation",
+    "lead_generation"
+  ],
+  "personal_data_types": [
+    "name",
+    "corporate_roles"
+  ],
+  "primary_identifiers": [
+    "name"
+  ],
+  "data_sources": [
+    "public_records",
+    "open_government_data"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "api",
+    "batch_file"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade e CNPJ pelos termos (ev1) e registro (ev7). Pessoas físicas: busca e geração de planilhas por nome de sócios (ev2, ev4). Fonte: Receita Federal (ev5). Entrega a terceiros: planos pagos com exportação em planilha e API (ev2, ev3). Os dados de sócios são o quadro societário público do CNPJ republicado; não há indício, nas fontes lidas, de contatos pessoais de sócios.",
+  "privacy": {
+    "policy_url": "https://portal.casadosdados.com.br/termos-de-uso",
+    "policy_evidence_id": "ev1",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "contato@casadosdados.com.br",
+        "evidence_id": "ev6",
+        "purposes": [
+          "general_privacy",
+          "deletion"
+        ],
+        "scope": "E-mail geral de contato. Os termos o indicam para exclusão de dados de cadastro de usuários da plataforma; a página de contato oferece à parte a remoção de 'dados da sua empresa'. Nada diz que atende sócios pessoas físicas que não são clientes.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Não é canal exclusivo de privacidade; não há política de privacidade separada nem encarregado identificado nas páginas lidas."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": "Os termos de uso fazem as vezes de política (seção 4, Privacidade e Proteção de Dados), voltada a dados cadastrais de usuários."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://portal.casadosdados.com.br/termos-de-uso",
+      "title": "Termos de Uso da Casa dos Dados",
+      "source_type": "terms_of_use",
+      "excerpt": "Razão Social: Casa dos Dados Tecnologia LTDA",
+      "locator": "1. Informações Legais",
+      "note": "CNPJ 29.806.217/0001-75 na linha seguinte; foro Guarulhos/SP.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "brazil_operations",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://portal.casadosdados.com.br/termos-de-uso",
+      "title": "Termos de Uso da Casa dos Dados",
+      "source_type": "terms_of_use",
+      "excerpt": "Geração de planilhas com base em filtros como nome empresarial, nome fantasia, endereço e nome de sócios",
+      "locator": "3. Quem Pode Utilizar",
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "products",
+        "third_party_delivery",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://portal.casadosdados.com.br/planos",
+      "title": "Planos Mensais de Consulta de CNPJ",
+      "source_type": "official_website",
+      "excerpt": "Pesquisa Avançada de CNPJ Exportar resultado em Planilha Integração via API",
+      "locator": null,
+      "note": "Planos de R$ 29,90 a planos maiores por mês; texto em linhas separadas na página.",
+      "supports": [
+        "third_party_delivery",
+        "delivery_modes",
+        "products"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://casadosdados.com.br/solucao/cnpj",
+      "title": "Pesquisa por CNPJ, Razão Social ou Sócio",
+      "source_type": "official_website",
+      "excerpt": "Pesquise empresas por CNPJ, Razão Social ou Sócio e encontre informações cadastrais",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "products",
+        "primary_identifiers"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://portal.casadosdados.com.br/termos-de-uso",
+      "title": "Termos de Uso da Casa dos Dados",
+      "source_type": "terms_of_use",
+      "excerpt": "Todos os dados disponibilizados pela Casa dos Dados são de domínio público e obtidos por meio da Receita Federal, conforme previsto na Lei de Acesso à Informação.",
+      "locator": "6. Fontes de Dados",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://casadosdados.com.br/suporte/contato",
+      "title": "Entre em Contato, Casa dos Dados",
+      "source_type": "official_website",
+      "excerpt": "Para entrar em contato, por favor envie um e-mail para contato@casadosdados.com.br",
+      "locator": null,
+      "note": "Os termos (seção 4) dizem: 'Para solicitar a exclusão de seus dados, envie um e-mail para' o mesmo endereço.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/29806217000175",
+      "title": "BrasilAPI, consulta de CNPJ 29.806.217/0001-75",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"CASA DOS DADOS TECNOLOGIA LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA.",
+      "supports": [
+        "cnpj",
+        "legal_name",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "parent_company": null,
+  "aliases": [
+    "Capturama"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "operational_status": "active",
+  "pending_checks": [
+    "Origem dos dados de decisores e sócios não declarada nas páginas públicas lidas (política cobre só o site institucional; FAQ e termos genéricos).",
+    "Termos e contrato de assinatura não detalham tratamento dos dados de decisores.",
+    "Canal de privacidade sem e-mail ou formulário literal nas páginas: a política remete a 'canal oficial' sem endereço."
+  ],
+  "next_action": "Buscar documentação de origem dos dados (FAQ de dados, contrato) e canal de privacidade com endereço publicado; reavaliar.",
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "A API de Leads parece devolver leads já presentes na conta do cliente (carga e sincronização para CRM), não uma consulta à base geral.",
+  "id": "capturama",
+  "name": "Capturama B2B",
+  "legal_name": "DIASCOL TECNOLOGIAS LTDA",
+  "cnpj": "51004640000100",
+  "website": "https://www.b2b.capturama.com.br/capturama-b2b",
+  "description": "Plataforma de prospecção B2B que permite montar listas de empresas por CNAE, região e porte, encontrar decisores e sócios e ativar a abordagem por WhatsApp, e-mail e CRM, com API de leads.",
+  "products": [
+    {
+      "name": "Capturama B2B",
+      "description": "Listas de empresas, busca de decisores, sócios e contatos, enriquecimento de CNPJs e ativação por WhatsApp, e-mail e CRM.",
+      "evidence_ids": [
+        "ev2",
+        "ev3"
+      ]
+    },
+    {
+      "name": "API de Leads",
+      "description": "API REST com token que devolve os leads da conta do cliente, com campos de identificação e contato.",
+      "evidence_ids": [
+        "ev4"
+      ]
+    }
+  ],
+  "categories": [
+    "lead_generation",
+    "data_enrichment"
+  ],
+  "personal_data_types": [
+    "name",
+    "corporate_roles",
+    "professional_contact",
+    "email",
+    "phone"
+  ],
+  "primary_identifiers": [
+    "other"
+  ],
+  "data_sources": [
+    "not_disclosed"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "api",
+    "integrations"
+  ],
+  "classification": "probable",
+  "rationale": "Identidade e Brasil pela política (ev1). Pessoas físicas: a página do produto promete 'decisores, sócios e contatos' (ev2, ev3). Entrega a clientes pela plataforma e pela API (ev4). Falta fonte primária sobre a origem dos dados de pessoas (external_sources).",
+  "privacy": {
+    "policy_url": "https://www.b2b.capturama.com.br/politica-de-privacidade",
+    "policy_evidence_id": "ev1",
+    "contact_status": "not_found",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "A política cobre apenas o site institucional e remete a um 'canal oficial informado no site' sem e-mail ou formulário no texto; só consta telefone comercial da empresa. Não trata de sócios e decisores da base nem de titulares que não são clientes."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.b2b.capturama.com.br/politica-de-privacidade",
+      "title": "Política de privacidade do Capturama B2B",
+      "source_type": "privacy_policy",
+      "excerpt": "Capturama B2B é uma solução da Capturama, operada por Diascol Tecnologias LTDA · CNPJ 51.004.640/0001-00.",
+      "locator": "Identidade",
+      "note": "Sede em Cascavel/PR.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "brazil_operations",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.b2b.capturama.com.br/capturama-b2b",
+      "title": "Capturama B2B, plataforma de prospecção",
+      "source_type": "official_website",
+      "excerpt": "Monte listas de empresas no Brasil por CNAE, cidade, estado, porte e perfil comercial. Encontre decisores e contatos e leve as melhores contas para sua operação de vendas.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "products",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.b2b.capturama.com.br/capturama-b2b",
+      "title": "Capturama B2B, plataforma de prospecção",
+      "source_type": "official_website",
+      "excerpt": "Quando disponível, conecte a empresa ao melhor ponto de entrada para reduzir abordagem genérica.",
+      "locator": "Encontrar decisores, sócios e contatos",
+      "note": "Os rótulos do bloco são 'decisores B2B' e 'sócios de empresas'; WhatsApp, e-mail e CRM são os canais de ativação.",
+      "supports": [
+        "natural_persons",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.b2b.capturama.com.br/docs/api-leads",
+      "title": "Documentação da API de Leads, Capturama",
+      "source_type": "api_docs",
+      "excerpt": "O contrato público inclui campos de identificação, contato, status, datas, prospecção e remoção.",
+      "locator": null,
+      "note": "Endpoints GET /public/v1/leads com token Bearer; não testados.",
+      "supports": [
+        "delivery_modes",
+        "products",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/51004640000100",
+      "title": "BrasilAPI, consulta de CNPJ 51.004.640/0001-00",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"DIASCOL TECNOLOGIAS LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA.",
+      "supports": [
+        "cnpj",
+        "legal_name",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ]
+}

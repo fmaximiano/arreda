@@ -1,0 +1,278 @@
+{
+  "id": "retargetly",
+  "name": "Retargetly",
+  "legal_name": "Retargetly Brasil Sistemas Ltda.",
+  "cnpj": "13378973000100",
+  "parent_company": "Epsilon (Publicis Groupe)",
+  "aliases": [],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.epsilon.com/latam",
+  "operational_status": "active",
+  "description": "Empresa de tecnologia publicitária fundada em Buenos Aires, adquirida em 2022 pela Epsilon (Publicis Groupe) e transformada em seu braço na América Latina, com operação no Brasil pela Retargetly Brasil Sistemas Ltda. Segundo sua política de privacidade de serviços (atualizada em janeiro de 2026), opera uma DMP e oferece segmentação de audiências padrão ou personalizadas formadas por dados de aplicativos instalados, geolocalização, painel de pesquisa, dados offline, afinidade, intenção de compra e demografia. Recebe dados de sites e apps de clientes e parceiros (cookies, pixels, SDKs), de fornecedores de dados e de fontes públicas comercialmente acessíveis; sincroniza IDs de cookie com exchanges, publishers e parceiros; entrega a clientes selecionados exportações granulares (IDs de cookie, de dispositivo e de segmento) e fornece dados a DSPs, DMPs e redes sociais. Os titulares são identificados por ID de cookie, ID de dispositivo e ID de publicidade móvel (dados identificáveis recebidos de clientes, como e-mail, são convertidos em hash), não por CPF. O site retargetly.com redireciona para a página da Epsilon na América Latina, e a política diz que as operações das duas empresas estão integradas.",
+  "products": [
+    {
+      "name": "Data Management Platform (DMP)",
+      "description": "Plataforma em que clientes conectam fontes de dados próprias, criam clusters, extraem insights e ativam audiências em campanhas digitais.",
+      "evidence_ids": [
+        "ev2"
+      ]
+    },
+    {
+      "name": "Segmentação de dados (audiências padrão e personalizadas)",
+      "description": "Audiências formadas por dados probabilísticos ou determinísticos de aplicativos instalados, geolocalização, painel de pesquisa, dados offline, afinidade, intenção de compra e demografia, entregues a clientes e ativadas em DSPs, DMPs e redes sociais.",
+      "evidence_ids": [
+        "ev2",
+        "ev4",
+        "ev5"
+      ]
+    },
+    {
+      "name": "IDx (grafo de identidade) e onboarding de dados offline",
+      "description": "Grafo de identidade da Retargetly, integrado ao CORE ID da Epsilon, e capacidade de onboarding de dados offline para ligar dados online e offline.",
+      "evidence_ids": [
+        "ev6"
+      ]
+    }
+  ],
+  "categories": [
+    "advertising",
+    "consumer_profiling",
+    "data_marketplace"
+  ],
+  "personal_data_types": [
+    "cookie_id",
+    "device_id",
+    "advertising_id",
+    "ip_address",
+    "geolocation",
+    "online_behavior",
+    "interests",
+    "demographics",
+    "age",
+    "gender",
+    "purchase_history"
+  ],
+  "primary_identifiers": [
+    "cookie_id",
+    "device_id",
+    "advertising_id",
+    "hashed_email"
+  ],
+  "data_sources": [
+    "online_tracking",
+    "client_contributed",
+    "commercial_partners",
+    "surveys_panels",
+    "public_web"
+  ],
+  "delivery_modes": [
+    "audience_segments",
+    "batch_file",
+    "web_platform",
+    "integrations"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade: a política de serviços define 'Retargetly' como conjunto de entidades que inclui a Retargetly Brasil Sistemas Ltda., CNPJ 13.378.973/0001-00, controladora dos dados (ev1), ativa na Receita (ev8). Brasil: entidade brasileira, política que cita a LGPD (ev1) e operação principal no Brasil declarada pela controladora (ev6). Pessoas físicas: IDs de cookie, de dispositivo e de publicidade móvel, geolocalização e dados demográficos (ev2, ev3). Fontes externas: dados de sites e apps de clientes e parceiros, fornecedores de dados e fontes públicas (ev3). Entrega a terceiros: segmentos de audiência, exportações granulares de IDs de cookie, dispositivo e segmento para clientes e fornecimento a DSPs, DMPs e redes sociais (ev4, ev5). Não é estatística agregada: a própria política distingue os relatórios agregados das exportações individualizadas.",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://legal.epsilon.com/retargetly/privacy-policy-services",
+    "policy_evidence_id": "ev1",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "form",
+        "value": "https://legal.epsilon.com/dsr",
+        "evidence_id": "ev7",
+        "purposes": [
+          "data_subject_rights",
+          "access",
+          "deletion",
+          "correction",
+          "opt_out"
+        ],
+        "scope": "Retargetly (Dirichlet LLC, Bethink SRL e Retargetly Brasil Sistemas Ltda.), titulares cujos dados são tratados nos serviços de publicidade na América Latina, incluindo o Brasil. A política da Retargetly indica este formulário da Epsilon tanto para os direitos do titular (seção 12) quanto para deixar de receber anúncios personalizados (seção 10.1).",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "A política diz que a Retargetly pode pedir prova de identidade para atender aos direitos. É o mesmo formulário registrado para a Epsilon (research/records/epsilon.json), aqui indicado explicitamente pela política da Retargetly."
+      }
+    ],
+    "identity_verification_requirements": "A política informa que a Retargetly pode solicitar prova de identidade, como medida de segurança e prevenção a fraudes, para atender aos direitos.",
+    "notes": "O e-mail do encarregado aparece na política apenas como link ('this email address'), não no texto, e por isso não foi registrado como canal. Há versão em português da política (https://legal.epsilon.com/retargetly/privacy-policy-services-pt), mas o texto servido perde os caracteres acentuados; os trechos foram copiados da versão em inglês. Para opt-out por navegador, a política orienta também apagar cookies e, em dispositivos móveis, usar os controles de privacidade do sistema."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://legal.epsilon.com/retargetly/privacy-policy-services",
+      "title": "Retargetly Privacy Policy for Services LATAM (atualizada em janeiro de 2026)",
+      "source_type": "privacy_policy",
+      "excerpt": "Retargetly Brasil Sistemas Ltda., a private legal entity established in accordance with the laws of the Federative Republic of Brazil, registered with CNPJ/MF under No. 13,378,973/0001-00",
+      "locator": "Seção 15, Definitions",
+      "note": "A mesma definição inclui Dirichlet LLC (Delaware) e Bethink SRL (Argentina) e diz que a Retargetly 'acts as the controller of the Personal Data processed as described in this Privacy Policy'. As leis de proteção de dados aplicáveis listadas começam pela LGPD.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "brazil_operations",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://legal.epsilon.com/retargetly/privacy-policy-services",
+      "title": "Retargetly Privacy Policy for Services LATAM (atualizada em janeiro de 2026)",
+      "source_type": "privacy_policy",
+      "excerpt": "Data Segmentation: Identification of standard or custom target audiences, formed by probabilistic and/or deterministic data from categories such as (i) installed applications; (ii) geolocation; (iii) research panel; (iv) offline, affinity, purchase intent, and demographic data.",
+      "locator": "Seção 2, What does Retargetly do?",
+      "note": "O item anterior descreve a DMP: clientes conectam dados próprios, criam clusters e os ativam como audiência em campanhas digitais.",
+      "supports": [
+        "natural_persons",
+        "products",
+        "categories",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://legal.epsilon.com/retargetly/privacy-policy-services",
+      "title": "Retargetly Privacy Policy for Services LATAM (atualizada em janeiro de 2026)",
+      "source_type": "privacy_policy",
+      "excerpt": "Retargetly also contracts with a number of suppliers and data partners (e.g., data providers, software vendors, communication channels, advertising agencies and similar categories of partners) to receive personal data in order to deliver our Services",
+      "locator": "Seção 3, Where do we collect data?",
+      "note": "A seção também diz que a Retargetly trata dados de sites e apps de clientes e parceiros por cookies e pixels e coleta dados de 'commercially accessible public sources'. A seção 4 lista IDs de cookie, IDs de dispositivo, IDs de publicidade, IP, latitude/longitude, apps usados e idade, gênero e cidade.",
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "personal_data_types",
+        "primary_identifiers"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://legal.epsilon.com/retargetly/privacy-policy-services",
+      "title": "Retargetly Privacy Policy for Services LATAM (atualizada em janeiro de 2026)",
+      "source_type": "privacy_policy",
+      "excerpt": "some selected clients may receive complete exports of our data at a granular level (cookie IDs, device IDs, segment IDs). We also provide data to third-party platforms that provide technology for digital advertising buying, such as demand platforms, data management platforms, and social networks",
+      "locator": "Seção 7, Are there other data recipients?",
+      "note": "A frase anterior diz que análises a clientes são entregues como dados agregados; esta distingue as exportações individualizadas por ID.",
+      "supports": [
+        "third_party_delivery",
+        "delivery_modes",
+        "primary_identifiers"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://legal.epsilon.com/retargetly/privacy-policy-services",
+      "title": "Retargetly Privacy Policy for Services LATAM (atualizada em janeiro de 2026)",
+      "source_type": "privacy_policy",
+      "excerpt": "We perform cookie synchronizations with advertising exchanges, publishers, and other partners, meaning that we receive and share cookie IDs or other pseudonymized identifiers among them.",
+      "locator": "Seção 6, How do we process the data?",
+      "note": "A frase seguinte: 'This allows us to connect audience categories with synced platforms for audience activation.' A seção também diz que todo dado identificável recebido é convertido em hash e que e-mails ou outros identificadores podem ser enviados a redes sociais para correspondência.",
+      "supports": [
+        "third_party_delivery",
+        "primary_identifiers",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.epsilon.com/us/about-us/pressroom/epsilon-launches-in-latin-america-with-the-acquisition-of-retargetly",
+      "title": "Epsilon Launches in Latin America with the Acquisition of Retargetly (comunicado, 2022-11-03)",
+      "source_type": "official_website",
+      "excerpt": "Retargetly is headquartered in Buenos Aires with main operations in Mexico, Brazil, Chile and Colombia",
+      "locator": null,
+      "note": "O comunicado também diz: 'Retargetly will be the Latin America arm of Epsilon, continuing to work with all brands and agencies across the region', que o grafo IDx integrará o CORE ID da Epsilon e que 'the company's offline data onboarding capabilities allow it to bridge the gap between online and offline'. A Epsilon se apresenta como parte do Publicis Groupe.",
+      "supports": [
+        "brazil_operations",
+        "parent_company",
+        "products"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://legal.epsilon.com/retargetly/privacy-policy-services",
+      "title": "Retargetly Privacy Policy for Services LATAM (atualizada em janeiro de 2026)",
+      "source_type": "privacy_policy",
+      "excerpt": "If you wish to exercise any of the above rights, or any other rights that you may have, please access legal.epsilon.com/dsr or contact our Data Protection Officer (DPO) directly at this email address.",
+      "locator": "Seção 12, Data subject rights",
+      "note": "A seção 10.1 indica o mesmo endereço para quem não quer que seus dados sejam usados em anúncios personalizados. 'this email address' é um link mailto, cujo endereço não aparece no texto.",
+      "supports": [
+        "privacy_channel",
+        "identity_verification"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/13378973000100",
+      "title": "BrasilAPI, consulta de CNPJ 13.378.973/0001-00",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\": \"RETARGETLY BRASIL SISTEMAS LTDA\", \"descricao_situacao_cadastral\": \"ATIVA\"",
+      "locator": null,
+      "note": "Trecho montado com campos literais do JSON. Início de atividade em 2011-03-15 (antes da troca de nome; resultado de busca aponta nome anterior Higicleaner Comercial Ltda., não conferido em fonte primária), São Paulo/SP, CNAE principal 'Pesquisas de mercado e de opinião pública'.",
+      "supports": [
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Os dois campos existem no JSON da BrasilAPI (chaves não adjacentes; o trecho do registro junta os dois)."
+      }
+    }
+  ],
+  "discovery_sources": [
+    "market",
+    "privacy_policy_trail"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Grupo: a Retargetly é descrita na política como parte da Epsilon, com operações integradas, e a Epsilon tem registro próprio (research/records/epsilon.json), que cita a Retargetly como produto. Mantido registro separado porque a política nomeia a Retargetly Brasil Sistemas Ltda. como controladora no Brasil; cabe à consolidação decidir se une os registros. O site retargetly.com redireciona (301) para https://epsilon.com/latam e www.retargetly.com responde 404. O nome anterior Higicleaner Comercial Ltda. (alteração publicada pela Jucesp em 2019, segundo resultado de busca) não foi conferido em fonte primária e por isso não está em aliases."
+}

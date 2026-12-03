@@ -1,0 +1,324 @@
+{
+  "id": "judit",
+  "name": "JUDIT",
+  "legal_name": "JUDIT TECNOLOGIA DA INFORMACAO SA",
+  "cnpj": "50535760000171",
+  "aliases": [
+    "JUDIT Plataforma",
+    "JUDIT API Jurídica",
+    "Judit.io",
+    "JUDIT Miner"
+  ],
+  "website": "https://judit.io",
+  "description": "Empresa brasileira de dados e inteligência jurídica. Entrega a clientes empresariais, por API e plataforma web, consulta de processos judiciais por CPF, CNPJ, OAB, nome ou número CNJ em tribunais, monitoramento de novos processos e publicações, consulta em lote, relatórios sob demanda e dados cadastrais de pessoas físicas por CPF (nome, situação cadastral, endereços, contatos), com usos declarados em compliance, KYC, background check e due diligence.",
+  "products": [
+    {
+      "name": "API Jurídica",
+      "description": "API que retorna os processos associados a uma pessoa ou empresa por CPF, CNPJ, OAB, nome ou CNJ, com monitoramento de movimentações e consulta de dados cadastrais de pessoas e empresas.",
+      "evidence_ids": [
+        "ev1"
+      ]
+    },
+    {
+      "name": "JUDIT Plataforma",
+      "description": "Plataforma web de consulta e monitoramento de processos, com listas de CPFs e CNPJs em lote e dados cadastrais integrados (CPF, CNPJ, Receita Federal).",
+      "evidence_ids": [
+        "ev2",
+        "ev3"
+      ]
+    }
+  ],
+  "categories": [
+    "background_check",
+    "data_aggregation",
+    "people_search"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "address",
+    "phone",
+    "email",
+    "lawsuits",
+    "corporate_roles"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "name",
+    "other"
+  ],
+  "data_sources": [
+    "public_records",
+    "open_government_data"
+  ],
+  "delivery_modes": [
+    "api",
+    "web_platform",
+    "batch_file",
+    "reports"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade pelos Termos e política (ev5, ev6) e registro público (ev7). Brasil e pessoas físicas: consulta por CPF e nome (ev1, ev3). Fontes externas: a política declara coletar de tribunais, diários oficiais e órgãos públicos e a plataforma consulta a Receita Federal (ev3, ev8). Entrega a terceiros: API e plataforma vendidas a clientes (ev1, ev2).",
+  "pending_checks": [],
+  "next_action": null,
+  "discovery_sources": [
+    "market",
+    "search_engine",
+    "privacy_policy_trail"
+  ],
+  "notes": "Escopo: avaliada a oferta de consulta, API e monitoramento a terceiros. O blog da empresa descreve o retorno de dados cadastrais de pessoa física como 'nome ou razão social, situação cadastral, endereços, contatos, sócios, administradores e relacionamentos', dependendo da fonte; 'phone', 'email' e 'address' vêm dessa descrição genérica (ev3). 'primary_identifiers' inclui 'other' para OAB e número CNJ. A JUDIT aparece como fornecedora de dados judiciais por CPF para a plataforma antifraude CAF (estudo de caso no blog da empresa, pista de descoberta). A política diz que a JUDIT atua como controladora em atividades de coleta e disponibilização de informações de fontes oficiais e como operadora em tratamentos feitos por instrução de clientes. O nome do encarregado, publicado na página de titulares, foi omitido.",
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://produto.judit.io/api",
+      "title": "JUDIT - API Jurídica",
+      "source_type": "official_website",
+      "excerpt": "Consulte processos por CPF, CNPJ, OAB ou nome. Monitore movimentações em tempo real. Acesse mandados, execuções penais e documentos anexos. Tudo por uma API, direto no seu sistema.",
+      "note": "Página linkada pela home da JUDIT. Cita usos em 'Compliance, KYC, background check e due diligence' e 'Consulta de dados cadastrais de pessoas e empresas'.",
+      "supports": [
+        "third_party_delivery",
+        "natural_persons",
+        "brazil_operations",
+        "products",
+        "categories",
+        "delivery_modes",
+        "primary_identifiers"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://judit.io/plataforma",
+      "title": "JUDIT - Plataforma",
+      "source_type": "official_website",
+      "excerpt": "Envie uma lista de CPFs, CNPJs ou números de processo de uma vez. Relatório consolidado sem processar um por um.",
+      "note": "A página diz que a plataforma é ideal para advogados, escritórios e compliance validarem informações de clientes, partes ou fornecedores, e descreve consulta histórica por CPF, CNPJ, nome ou OAB.",
+      "supports": [
+        "third_party_delivery",
+        "natural_persons",
+        "delivery_modes",
+        "products"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://judit.io/blog/judit-produtos-clientes-empresa/dados-cadastrais-judit-plataforma/",
+      "title": "JUDIT - Dados cadastrais na JUDIT Plataforma",
+      "source_type": "official_website",
+      "excerpt": "A nova funcionalidade da JUDIT Plataforma permite consultar dados cadastrais de pessoas físicas por CPF e de empresas por CNPJ.",
+      "note": "Texto do blog institucional. O retorno 'pode incluir nome ou razão social, situação cadastral, endereços, contatos, sócios, administradores e relacionamentos', com opção de consulta atualizada na Receita Federal; usos em cadastro, compliance e análise de fornecedores.",
+      "supports": [
+        "natural_persons",
+        "external_sources",
+        "personal_data_types",
+        "third_party_delivery",
+        "products"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://judit.io/termos-de-uso/",
+      "title": "Termos de Uso da JUDIT",
+      "source_type": "terms_of_use",
+      "excerpt": "desenvolve e disponibiliza soluções de tecnologia, dados e inteligência jurídica, incluindo plataformas digitais, APIs, ferramentas de consulta e monitoramento, relatórios",
+      "note": "Trecho do primeiro parágrafo dos Termos, que traz também a razão social e o CNPJ.",
+      "supports": [
+        "products",
+        "delivery_modes",
+        "third_party_delivery"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://judit.io/termos-de-uso/",
+      "title": "Termos de Uso da JUDIT",
+      "source_type": "terms_of_use",
+      "excerpt": "A JUDIT TECNOLOGIA DA INFORMAÇÃO S.A., inscrita no CNPJ nº 50.535.760/0001-71 (“JUDIT”)",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "brazil_operations"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://judit.io/politicas-de-privacidade/",
+      "title": "Política de Privacidade da JUDIT",
+      "source_type": "privacy_policy",
+      "excerpt": "pessoas naturais cujos dados constem de processos judiciais, registros públicos, bases oficiais ou outras fontes utilizadas pela JUDIT, ainda que nunca tenham utilizado ou contratado nossos serviços.",
+      "note": "Política em português, aplicável também a quem não é cliente.",
+      "supports": [
+        "privacy_policy",
+        "natural_persons",
+        "identity"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/50535760000171",
+      "title": "BrasilAPI - CNPJ 50.535.760/0001-71",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"JUDIT TECNOLOGIA DA INFORMACAO SA\"",
+      "note": "Situação cadastral ATIVA; Mogi Mirim/SP.",
+      "supports": [
+        "cnpj",
+        "legal_name",
+        "identity",
+        "operational_status"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://judit.io/politicas-de-privacidade/",
+      "title": "Política de Privacidade da JUDIT",
+      "source_type": "privacy_policy",
+      "excerpt": "de tribunais, diários oficiais, órgãos públicos, bases governamentais e outras fontes oficiais ou publicamente acessíveis;",
+      "locator": "Seção de origem dos dados",
+      "note": "A política lista também dados de processos (nomes, identificadores, partes, movimentações, decisões, informações cadastrais).",
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev9",
+      "url": "https://judit.io/titularidade-de-dados/",
+      "title": "JUDIT - Privacidade e direitos dos titulares",
+      "source_type": "official_website",
+      "excerpt": "Você não precisa ser cliente ou usuário da JUDIT para exercer seus direitos relacionados à proteção de dados pessoais.",
+      "locator": "Página 'Privacidade e Direitos dos Titulares' (atualizada em 16/09/2026)",
+      "note": "Página linkada no rodapé da home. Traz formulário de solicitação com tipos (acesso, correção, anonimização, bloqueio ou eliminação, oposição etc.) e campos CPF relacionado, número CNJ e produto (API, Plataforma, Miner). Diz que o pedido não é automático e que a verificação adicional de identidade pode ser pedida.",
+      "supports": [
+        "privacy_channel",
+        "identity_verification"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev10",
+      "url": "https://judit.io/titularidade-de-dados/",
+      "title": "JUDIT - Privacidade e direitos dos titulares",
+      "source_type": "official_website",
+      "excerpt": "Contato: dpo@judit.io",
+      "locator": "Responsável por este canal, Encarregado",
+      "note": "Nome do encarregado omitido. O e-mail também aparece nos Termos de Uso (cláusula 12) e na política.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    }
+  ],
+  "privacy": {
+    "policy_url": "https://judit.io/politicas-de-privacidade/",
+    "policy_evidence_id": "ev6",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "form",
+        "value": "https://judit.io/titularidade-de-dados/",
+        "evidence_id": "ev9",
+        "purposes": [
+          "data_subject_rights",
+          "access",
+          "correction",
+          "deletion",
+          "opt_out"
+        ],
+        "scope": "Titulares de dados tratados pela JUDIT TECNOLOGIA DA INFORMAÇÃO S.A., inclusive quem nunca foi cliente; canal específico de titulares, com campos para CPF, número CNJ e produto. Dados de processos de fonte oficial podem exigir correção no órgão de origem, mas a JUDIT avalia medidas nos próprios sistemas (desidentificação, restrição de acesso, eliminação).",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": true,
+        "notes": "A página afirma que não é necessário enviar documento antecipadamente em todos os casos; a JUDIT pede o que for necessário. O atendimento é gratuito. A página aponta a ANPD em caso de insatisfação."
+      },
+      {
+        "type": "email",
+        "value": "dpo@judit.io",
+        "evidence_id": "ev10",
+        "purposes": [
+          "dpo_contact",
+          "data_subject_rights"
+        ],
+        "scope": "Encarregado da JUDIT, para dúvidas e solicitações de proteção de dados; os Termos também o indicam para questões de dados pessoais.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "A página de titulares indica o formulário como canal adequado para exercer direitos; o e-mail é listado como contato do encarregado."
+      }
+    ],
+    "identity_verification_requirements": "Poderão ser pedidas informações adicionais para confirmar identidade ou representação; procurador envia comprovação de poderes (ev9).",
+    "notes": null
+  },
+  "country": "BR",
+  "operates_in_brazil": true,
+  "parent_company": null,
+  "operational_status": "active",
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03"
+}

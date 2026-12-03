@@ -1,0 +1,43 @@
+{
+  "id": "telekall",
+  "name": "Telekall Infoservice",
+  "legal_name": null,
+  "cnpj": "12193228000124",
+  "parent_company": null,
+  "aliases": ["Telekall", "Telekall Infoservices"],
+  "country": "BR",
+  "operates_in_brazil": null,
+  "website": null,
+  "operational_status": "inactive",
+  "description": "Microempresa de Vila Velha (ES), registrada como empresário individual, que, segundo documentos da ANPD, ofereceu em seu site listas de contatos de WhatsApp para disparo de mensagens, inclusive uma listagem de contatos de eleitores de Ubatuba (SP) oferecida a candidatos nas eleições municipais de 2020. Segundo a ANPD, o site foi desativado em março de 2022, e o CNPJ consta como inapto na Receita Federal desde fevereiro de 2021.",
+  "products": [
+    {"name": "Listas de contatos de WhatsApp", "description": "Oferta, no site telekall.com, de contatos de WhatsApp para disparo de mensagens com fins eleitorais ou comerciais, segundo a ANPD (atividade documentada entre 2020 e o início de 2022).", "evidence_ids": ["ev1", "ev2"]}
+  ],
+  "categories": ["mailing_lists"],
+  "personal_data_types": ["phone"],
+  "primary_identifiers": ["phone"],
+  "data_sources": ["not_disclosed"],
+  "delivery_modes": ["list_rental"],
+  "classification": "excluded",
+  "rationale": "A atividade de oferta de listas de contatos de WhatsApp está documentada pela ANPD (ev1, ev2), mas a oferta não está mais ativa: o relatório de instrução da ANPD registra que o site foi desativado em 07/03/2022 (ev2), o CNPJ está inapto desde 09/02/2021 (ev3) e o domínio não respondeu em 2026-12-03. Sem oferta atual que abranja pessoas no Brasil, o registro fica fora do catálogo principal.",
+  "pending_checks": [],
+  "next_action": null,
+  "exclusion_reason": "Oferta encerrada: site desativado segundo a ANPD (março de 2022), CNPJ inapto desde fevereiro de 2021 e domínio sem resposta em 2026-12-03. Reavaliar se a marca voltar a ofertar listas.",
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "not_found",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Não há site ativo nem política de privacidade localizada. Segundo a ANPD, a empresa não havia indicado encarregado (art. 41 da LGPD)."
+  },
+  "evidence": [
+    {"id": "ev1", "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-aplica-a-primeira-multa-por-descumprimento-a-lgpd", "title": "ANPD aplica a primeira multa por descumprimento à LGPD", "source_type": "government", "excerpt": "A fiscalização foi iniciada a partir de denúncia de que a empresa Telekall Infoservice estaria ofertando uma listagem de contatos de WhatsApp de eleitores para fins de disseminação de material de campanha eleitoral.", "locator": null, "note": "Notícia oficial da ANPD publicada em 07/07/2023; a frase seguinte diz que os fatos são relativos à eleição municipal de 2020 em Ubatuba/SP.", "supports": ["identity", "natural_persons", "third_party_delivery", "products", "categories", "notes"], "accessed_at": "2026-12-03"},
+    {"id": "ev2", "url": "https://www.gov.br/anpd/pt-br/assuntos/fiscalizacao/saiba-como_fiscalizamos/arquivos/cgf20231autodeinfraotelekall-process-00261000489_2022_62.pdf/@@download/file", "title": "ANPD, processo SEI 00261.000489/2022-62 (Auto de Infração Telekall), autos em PDF", "source_type": "government", "excerpt": "no qual foi constatada a oferta de contatos de WhatsApp, o que indica que a empresa continuava a ofertar os serviços no mercado em 05/01/2022. O sítio eletrônico, porém, foi desativado, como se observa no documento 3223051, de 07/03/2022.", "locator": "Relatório 1/2023 de Instrução (SEI 4232669), item 6.8", "note": "PDF de 4 MB; trecho conferido por extração de texto (pdftotext), pois fetch_text.py não lê PDF. O item 6.8 cita a consulta ao site https://telekall.com/. A Nota Técnica 20 (item 4.4) fala em 'apuração de comercialização de base de dados'. Os autos trazem o CNPJ 12.193.228/0001-24.", "supports": ["operational_status", "exclusion", "products", "third_party_delivery", "cnpj"], "accessed_at": "2026-12-03"},
+    {"id": "ev3", "url": "https://brasilapi.com.br/api/cnpj/v1/12193228000124", "title": "BrasilAPI, consulta CNPJ 12.193.228/0001-24", "source_type": "registry", "excerpt": "\"descricao_situacao_cadastral\":\"INAPTA\"", "locator": null, "note": "Nome fantasia TELEKALL INFOSERVICE; data da situação cadastral 2021-02-09; natureza jurídica empresário (individual); Vila Velha/ES; CNAE principal 'Serviços de comunicação multimídia - SCM'. A razão social é o nome civil do empresário e não foi registrada.", "supports": ["identity", "cnpj", "operational_status", "exclusion"], "accessed_at": "2026-12-03"}
+  ],
+  "discovery_sources": ["research_press", "official_registry", "search_engine"],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Fato com fonte oficial: em 06/07/2023 a Coordenação-Geral de Fiscalização da ANPD publicou no DOU a conclusão do processo administrativo sancionador 00261.000489/2022-62 contra a Telekall Infoservice, com multas simples por infração ao art. 7º da LGPD e ao art. 5º do Regulamento de Fiscalização e advertência por infração ao art. 41 (falta de encarregado), totalizando R$ 14.400,00 (ev1). Foi a primeira sanção da ANPD a um agente privado. A origem dos dados das listas não foi esclarecida nos autos (a ANPD perguntou e não obteve resposta), por isso data_sources é not_disclosed. legal_name ficou nulo porque a razão social é o nome civil de um empresário individual. O domínio telekall.com não respondeu em 2026-12-03 (falha de conexão via proxy) e a última captura do Wayback Machine (10/04/2025) não tem conteúdo legível. Os autos contêm dados pessoais de terceiros (nomes, e-mails, telefones), que não foram registrados."
+}

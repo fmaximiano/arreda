@@ -1,0 +1,52 @@
+{
+  "id": "hunter",
+  "name": "Hunter Inteligência Jurídica",
+  "legal_name": null,
+  "cnpj": null,
+  "parent_company": "Grupo Discovery",
+  "aliases": ["Hunter", "hunterjud"],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://hunterjud.com.br/",
+  "operational_status": "active",
+  "description": "Plataforma web pré-paga, sediada em Toledo (PR), que vende a advogados, escritórios, áreas de cobrança, imobiliárias e empresas consultas por CPF, CNPJ, nome ou placa sobre pessoas e empresas: endereços e telefones, parentes, veículos, imóveis e matrículas, participações societárias, vínculos patrimoniais, ações judiciais, análise de crédito e negativação, além de dossiês gerados com IA. Os dados vêm de fontes públicas e bases licenciadas.",
+  "products": [
+    {"name": "Consultas de investigação patrimonial e localização", "description": "Consultas avulsas por CPF, CNPJ, nome ou placa: telefones e endereços, identificação de CPF pelo nome, parentes, bens para penhora, consulta veicular, vínculos patrimoniais, participações societárias, indícios de ocultação, ações judiciais, análise de crédito e negativação.", "evidence_ids": ["ev1", "ev2", "ev3", "ev4"]},
+    {"name": "Agente IA de patrimônio e Dossiê estratégico com IA", "description": "Leitura automática e priorização dos achados das consultas, com indicação de próximo passo na execução.", "evidence_ids": ["ev1", "ev6"]}
+  ],
+  "categories": ["debt_collection", "people_search", "background_check", "credit_intelligence", "data_aggregation"],
+  "personal_data_types": ["name", "cpf", "phone", "address", "family_relations", "vehicles", "real_estate", "assets", "corporate_roles", "lawsuits", "credit_score", "debts"],
+  "primary_identifiers": ["cpf", "name", "vehicle_plate"],
+  "data_sources": ["public_records", "commercial_partners"],
+  "delivery_modes": ["web_platform", "reports"],
+  "classification": "probable",
+  "rationale": "Brasil, pessoas físicas, fontes externas e entrega a terceiros estão demonstrados em fonte primária: consultas sobre pessoas por CPF, nome ou placa vendidas a advogados e empresas (ev1, ev2, ev3, ev4), dados de terceiros consultados obtidos em fontes públicas e bases licenciadas (ev5, ev6). Falta identificar a pessoa jurídica: o site cita apenas o 'Grupo Discovery', com sede em Toledo/PR (ev7), sem razão social nem CNPJ.",
+  "pending_checks": [
+    "identity: razão social e CNPJ da entidade que opera a Hunter (o site cita apenas 'Grupo Discovery', Toledo/PR) não localizados em documento da empresa nem em registro público."
+  ],
+  "next_action": "Procurar razão social/CNPJ na página /privacidade (bloqueada para o script, 403) e /termos em navegador, ou no rodapé do sistema (sistema.hunterjud.com); conferir na BrasilAPI.",
+  "privacy": {
+    "policy_url": "https://hunterjud.com.br/",
+    "policy_evidence_id": "ev7",
+    "contact_status": "official",
+    "channels": [
+      {"type": "email", "value": "contato@hunterjud.com.br", "evidence_id": "ev8", "purposes": ["dpo_contact", "data_subject_rights", "access", "correction", "deletion"], "scope": "Dados pessoais tratados pela Hunter Inteligência Jurídica no site e na plataforma; a política declara tratar 'dados de terceiros consultados'.", "requires_identity_verification": null, "requires_login": false, "preferred": false, "notes": "Indicado na seção 10 'Encarregado de dados (DPO)' da política; a seção 8 diz que pedidos de titulares são atendidos pelo canal do encarregado. O mesmo e-mail é o contato geral do rodapé."}
+    ],
+    "identity_verification_requirements": null,
+    "notes": "A política de privacidade aparece embutida na página inicial (modal); a URL https://hunterjud.com.br/privacidade retornou 403 ao script."
+  },
+  "evidence": [
+    {"id": "ev1", "url": "https://hunterjud.com.br/", "title": "Hunter Inteligência Jurídica, página inicial", "source_type": "official_website", "excerpt": "A Hunter cruza dezenas de fontes e revela endereços para citação, bens para penhora, vínculos ocultos e possíveis laranjas.", "locator": "Topo da página", "note": null, "supports": ["external_sources", "products", "categories", "natural_persons"], "accessed_at": "2026-12-03"},
+    {"id": "ev2", "url": "https://hunterjud.com.br/", "title": "Hunter Inteligência Jurídica, página inicial", "source_type": "official_website", "excerpt": "Dezenas de consultas que se somam na mesma investigação, a partir de um CPF, CNPJ, nome ou placa.", "locator": "Lista de consultas", "note": "A lista inclui endereços de pessoas e empresas, telefones, veículos por CPF ou CNPJ, imóveis e matrículas, parentes e relações, ações judiciais, análise de crédito e negativação de CPF.", "supports": ["primary_identifiers", "personal_data_types", "products"], "accessed_at": "2026-12-03"},
+    {"id": "ev3", "url": "https://hunterjud.com.br/", "title": "Hunter Inteligência Jurídica, página inicial", "source_type": "official_website", "excerpt": "Advogados de execução, escritórios, áreas de cobrança e empresas: se o seu resultado depende de localizar devedores, bens e vínculos antes de agir, a Hunter foi feita para você.", "locator": "Seção 'Para quem serve'", "note": "O site afirma ter mais de 35 mil advogados atendidos em todo o Brasil.", "supports": ["third_party_delivery", "brazil_operations", "categories"], "accessed_at": "2026-12-03"},
+    {"id": "ev4", "url": "https://hunterjud.com.br/", "title": "Hunter Inteligência Jurídica, página inicial", "source_type": "official_website", "excerpt": "Telefones e endereçosOnde citar e como contatar, pessoa ou empresa R$ 5,98 Pessoas via nomeIdentifique o CPF certo quando só há o nome", "locator": "Seção 'Preço por consulta'", "note": "A tabela inclui ainda 'ParentesQuem pode estar guardando o patrimônio' (R$ 15,98).", "supports": ["natural_persons", "third_party_delivery", "personal_data_types", "products"], "accessed_at": "2026-12-03"},
+    {"id": "ev5", "url": "https://hunterjud.com.br/", "title": "Hunter Inteligência Jurídica, Política de Privacidade (embutida na página inicial)", "source_type": "privacy_policy", "excerpt": "Dados de terceiros consultados: informações obtidas em fontes públicas e bases licenciadas, tratadas exclusivamente para a finalidade indicada por você na consulta.", "locator": "Política de Privacidade, seção 2", "note": null, "supports": ["external_sources", "data_sources", "natural_persons"], "accessed_at": "2026-12-03"},
+    {"id": "ev6", "url": "https://hunterjud.com.br/", "title": "Hunter Inteligência Jurídica, Termos de uso (embutidos na página inicial)", "source_type": "terms_of_use", "excerpt": "Estes termos regulam o uso da plataforma Hunter Inteligência Jurídica, que disponibiliza consultas de investigação patrimonial, localização de pessoas e empresas, vínculos societários, análise de crédito e dossiês com apoio de inteligência artificial, a partir de fontes públicas e bases licenciadas.", "locator": "Termos de uso, seção 1", "note": "A seção 6 diz que as informações 'são obtidas de fontes públicas e de terceiros'.", "supports": ["third_party_delivery", "external_sources", "products", "delivery_modes"], "accessed_at": "2026-12-03"},
+    {"id": "ev7", "url": "https://hunterjud.com.br/", "title": "Hunter Inteligência Jurídica, Política de Privacidade (embutida na página inicial)", "source_type": "privacy_policy", "excerpt": "A Hunter Inteligência Jurídica é uma plataforma do Grupo Discovery, com sede em Toledo, Paraná. Somos a controladora dos dados pessoais tratados neste site e na plataforma", "locator": "Política de Privacidade, seção 1", "note": null, "supports": ["identity", "parent_company", "brazil_operations", "privacy_policy"], "accessed_at": "2026-12-03"},
+    {"id": "ev8", "url": "https://hunterjud.com.br/", "title": "Hunter Inteligência Jurídica, Política de Privacidade (embutida na página inicial)", "source_type": "privacy_policy", "excerpt": "Dúvidas e solicitações sobre dados pessoais: contato@hunterjud.com.br, Rua Dom Pedro II, 2668, Sala 503, Centro, Toledo, PR, 85902-010.", "locator": "Política de Privacidade, seção 10, Encarregado de dados (DPO)", "note": "A seção 8 diz: 'Pedidos são atendidos pelo canal do encarregado de dados.'", "supports": ["privacy_channel"], "accessed_at": "2026-12-03"}
+  ],
+  "discovery_sources": ["search_engine"],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "A pista (InvestNews) cita 'a Hunter' ao lado da Neoway como ferramenta privada de cruzamento de informações patrimoniais; a correspondência com hunterjud.com.br foi feita por busca e pela descrição da oferta, não por link da reportagem. O site afirma ser 'Parceira oficial da OAB/PR e da CAAPR' (alegação da empresa, não verificada)."
+}

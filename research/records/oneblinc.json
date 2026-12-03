@@ -1,0 +1,85 @@
+{
+  "id": "oneblinc",
+  "name": "OneBlinc",
+  "legal_name": null,
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": [
+    "BlincAdvance"
+  ],
+  "country": "US",
+  "operates_in_brazil": null,
+  "website": "https://oneblinc.com",
+  "operational_status": "active",
+  "description": "Fintech de crédito pessoal e adiantamento salarial baseada nos EUA. Segundo imprensa, anunciou chegada ao Brasil como análise de crédito; a oferta no Brasil não foi verificada.",
+  "products": [
+    {
+      "name": "BlincAdvance (EUA)",
+      "description": "Adiantamento de até US$ 250 ao consumidor, com desconto automático do pagamento; oferta do site global voltada ao mercado dos EUA.",
+      "evidence_ids": [
+        "ev1",
+        "ev2"
+      ]
+    }
+  ],
+  "categories": [
+    "credit_intelligence"
+  ],
+  "personal_data_types": [],
+  "primary_identifiers": [],
+  "data_sources": [],
+  "delivery_modes": [],
+  "classification": "unverified",
+  "rationale": "O site global e a imprensa de 2022 mostram uma credora que usa dados alternativos para a própria decisão de crédito nos EUA (ev1, ev2), o que não é fornecimento de dados a terceiros. A pista (notícia do Monitor Mercantil sobre a chegada ao Brasil e base de dezenas de milhões de CPFs) não pôde ser lida: o site devolveu HTTP 403 ao acesso automatizado. Sem site brasileiro, CNPJ nem descrição do produto no Brasil.",
+  "pending_checks": [
+    "Ler a notícia do Monitor Mercantil (bloqueada com 403) em navegador: o que a OneBlinc oferece no Brasil, a quem, e se a base de CPFs é dela ou de parceiro.",
+    "Localizar site brasileiro, razão social e CNPJ da operação no Brasil (oneblinc.com.br pertence a outra empresa).",
+    "Verificar se há consulta, score ou dados fornecidos a instituições (aí confirmed/probable) ou se é só crédito próprio (aí excluded)."
+  ],
+  "next_action": "Abrir a notícia da pista em navegador e buscar a operação brasileira; se for apenas credora ou ferramenta com dados do cliente, excluir.",
+  "discovery_sources": [
+    "search_engine"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Registro mantido como unverified por falta de leitura da pista, não por indício de atividade. Atenção a homônimo: oneblinc.com.br abre site de antecipação de créditos judiciais (LCbank), que não foi atribuído à OneBlinc.",
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://oneblinc.com",
+      "title": "OneBlinc (site oficial, EUA)",
+      "source_type": "official_website",
+      "excerpt": "Advance up to $250 every other week with flexible repayment options.",
+      "locator": null,
+      "note": "O site global mostra oferta de crédito/adiantamento salarial ao consumidor nos EUA (BlincAdvance). O domínio oneblinc.com.br abre um site de outra empresa (créditos judiciais) e não foi usado.",
+      "supports": [
+        "identity",
+        "products",
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://finsidersbrasil.com.br/reportagem-exclusiva-fintechs/oneblinc-o-challenger-bank-que-recebeu-us-10-mi-do-cvc-do-bradesco/",
+      "title": "Finsiders Brasil - OneBlinc, o challenger bank",
+      "source_type": "press",
+      "excerpt": "Desde o início da operação, a OneBlinc já liberou mais de R$ 700 milhões em crédito pessoal, com intenção de dobrar o volume originado em crédito nos próximos 12 meses.",
+      "locator": null,
+      "note": "Reportagem de 2022 sobre fintech de crédito pessoal voltada ao mercado dos EUA, fundada por executivo brasileiro. Credora que usa dados alternativos na própria decisão de crédito.",
+      "supports": [
+        "products",
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "A política do site global (EUA) não foi avaliada; não há operação brasileira confirmada."
+  }
+}

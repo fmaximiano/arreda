@@ -1,0 +1,125 @@
+{
+  "id": "teads",
+  "name": "Teads",
+  "legal_name": "Teads Inc.",
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": [
+    "Teads Holding",
+    "Teads Sao Paulo"
+  ],
+  "country": "US",
+  "operates_in_brazil": true,
+  "website": "https://www.teads.com",
+  "operational_status": "active",
+  "description": "Plataforma de publicidade em vídeo e outstream que exibe campanhas de anunciantes em sites, aplicativos e CTV de publishers parceiros, com escritório em São Paulo. Coleta por tags, SDK e pixels dados pseudonimizados (ID de cookie, ID de dispositivo, IP) em sites de parceiros e de anunciantes e recebe dados de parceiros de dados; oferece a clientes serviços de grafo omnichannel para mensuração, remarketing e retargeting. A política declara que não compartilha perfis de usuários com parceiros que coletam dados por sua tecnologia. Os titulares são identificados por ID de cookie e de dispositivo, não por CPF.",
+  "products": [
+    {
+      "name": "Plataforma de anúncios Teads e grafo omnichannel",
+      "description": "Exibição de campanhas em inventário de publishers parceiros e serviços de grafo omnichannel para mensuração, remarketing e retargeting a clientes.",
+      "evidence_ids": [
+        "ev1",
+        "ev2"
+      ]
+    }
+  ],
+  "categories": [
+    "advertising"
+  ],
+  "personal_data_types": [
+    "cookie_id",
+    "device_id",
+    "ip_address",
+    "online_behavior"
+  ],
+  "primary_identifiers": [
+    "cookie_id",
+    "device_id"
+  ],
+  "data_sources": [
+    "online_tracking",
+    "commercial_partners"
+  ],
+  "delivery_modes": [],
+  "classification": "excluded",
+  "rationale": "Rede de anúncios que serve campanhas em inventário de publishers parceiros (ev1) e declara que não compartilha seus perfis de usuários com terceiros que coletam dados por sua tecnologia, apenas dados pontuais como bid request (ev3). Nenhuma fonte lida mostra que a Teads forneça a terceiros dados, segmentos ou audiências individualizáveis; o serviço de grafo omnichannel é usado para remarketing e retargeting dentro de campanhas (ev2). A atuação no Brasil é demonstrada pelo escritório em São Paulo (ev4).",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://privacy-policy.teads.com/",
+    "policy_evidence_id": "ev1",
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "A política de usuários é global (GDPR, UK GDPR e leis estaduais dos EUA), sem menção ao Brasil ou à LGPD. Há formulário de direitos (Teads User Rights Form), botão de opt-out de anúncios personalizados (user-privacy.teads.tv) e e-mails privacy@teads.com e dpo@teads.com, mas não está claro que atendam titulares brasileiros. Por ser registro excluído, não se registraram canais."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://privacy-policy.teads.com/",
+      "title": "User Privacy Policy | Teads",
+      "source_type": "privacy_policy",
+      "excerpt": "Advertisers or their intermediaries (e.g., media agencies) display their advertising campaigns through Teads technology on the websites, mobile apps or Connected TV apps of our publisher partners.",
+      "locator": "2. Who we are, what we do",
+      "note": null,
+      "supports": [
+        "privacy_policy",
+        "natural_persons",
+        "products",
+        "categories",
+        "exclusion"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://privacy-policy.teads.com/",
+      "title": "User Privacy Policy | Teads",
+      "source_type": "privacy_policy",
+      "excerpt": "Teads also provides Omnichannel graph services to its clients which allows for campaign reach measurement and planning, performance, cross-device remarketing and retargeting.",
+      "locator": "2. Who we are, what we do",
+      "note": "A mesma seção diz que a Teads processa cookies, IDs de dispositivo e IPs e os vincula a um domicílio. Fica em aberto se o grafo é fornecido como dado ou só usado dentro das campanhas.",
+      "supports": [
+        "products",
+        "primary_identifiers",
+        "exclusion"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://privacy-policy.teads.com/",
+      "title": "User Privacy Policy | Teads",
+      "source_type": "privacy_policy",
+      "excerpt": "In such cases, Teads does not share its user profiles with these third parties; however, we share certain data points (such as bid request data)",
+      "locator": "Trusted Partners",
+      "note": "A coleta ocorre em sites e apps de publishers, em sites de anunciantes e a partir de parceiros de dados (data partners).",
+      "supports": [
+        "exclusion",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.teads.com/teads-offices/",
+      "title": "Escritórios | Teads",
+      "source_type": "official_website",
+      "excerpt": "Teads Sao Paulo Av. das Nações Unidas, 12901, Torre Norte, São Paulo, SP, 04578-910, 12th floor, Room 12-113 (Wework), Brazil",
+      "locator": "Brazil",
+      "note": "A política identifica Teads Inc. e suas subsidiárias como as entidades abrangidas; a entidade brasileira não foi identificada.",
+      "supports": [
+        "brazil_operations",
+        "identity"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "international_registry"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Registrada no registro de data brokers da Califórnia (pista de descoberta). A política admite que, sob leis estaduais dos EUA, compartilhamentos para publicidade direcionada podem ser 'venda'; isso não demonstra entrega de dados a terceiros no Brasil. Reavaliar se surgir oferta de audiências, grafo de identidade ou segmentos fornecidos a terceiros. Entidade brasileira e CNPJ não localizados.",
+  "exclusion_reason": "Rede de anúncios que serve anúncios em sites e apps de parceiros sem fornecer dados individualizáveis a terceiros: a política declara que a Teads não compartilha seus perfis de usuários com parceiros que coletam dados pela sua tecnologia."
+}

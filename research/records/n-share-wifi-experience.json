@@ -1,0 +1,112 @@
+{
+  "id": "n-share-wifi-experience",
+  "name": "N Share WiFi Experience",
+  "legal_name": null,
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": [
+    "N-Share",
+    "N-SHARE WiFi Marketing",
+    "WideIntelligence"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.n-share.com.br",
+  "operational_status": "inactive",
+  "description": "Empresa de Porto Alegre que operou plataforma de Wi-Fi com captação de dados de usuários conectados para estabelecimentos clientes (Wi-Fi marketing). Segundo o site oficial, a operação de Wi-Fi marketing durou de 2013 a 2020; hoje a empresa atua com desenvolvimento de negócios e capacitação.",
+  "products": [
+    {
+      "name": "Plataforma de Wi-Fi marketing (WideIntelligence)",
+      "description": "Wi-Fi para lojas e eventos em que o usuário cumpre uma ação (check-in, cadastro, pesquisa) para se conectar; dados e relatórios de comportamento ficam com o estabelecimento cliente. Oferta encerrada em 2020 segundo o site oficial.",
+      "evidence_ids": [
+        "ev1",
+        "ev3",
+        "ev4"
+      ]
+    }
+  ],
+  "categories": [
+    "advertising"
+  ],
+  "personal_data_types": [],
+  "primary_identifiers": [],
+  "data_sources": [],
+  "delivery_modes": [],
+  "classification": "excluded",
+  "rationale": "Pista vinda de catálogo B2B desatualizado. O site oficial (ev1, ev2) afirma que a plataforma de Wi-Fi funcionou de 2013 a 2020 e que a empresa mudou de atividade; a reportagem antiga (ev3) descreve dados captados para o cliente da rede, não fornecimento de perfis a terceiros externos à relação. Sem oferta atual de dados de pessoas, fica fora do escopo.",
+  "pending_checks": [],
+  "next_action": null,
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Registro de encerramento; não se afirma nada sobre a legalidade de práticas passadas. CNPJ e razão social não aparecem em documento da empresa consultado, por isso ficam nulos. Existe o e-mail genérico de contato no site, não registrado como canal de titular. A lista dos dados que a plataforma captou antes de 2020 não foi verificada.",
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.n-share.com.br",
+      "title": "N-SHARE (site oficial)",
+      "source_type": "official_website",
+      "excerpt": "De 2013 a 2020, construímos uma plataforma inteligente de Wi-Fi que conectou milhões de usuários a marcas como Renner, Coca-Cola, iPlace, Santander e Facebook.",
+      "locator": null,
+      "note": "A página diz que a operação de Wi-Fi marketing foi de 2013 a 2020 e que a empresa hoje atua em desenvolvimento de negócios e capacitação.",
+      "supports": [
+        "identity",
+        "operational_status",
+        "exclusion"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.n-share.com.br",
+      "title": "N-SHARE (site oficial)",
+      "source_type": "official_website",
+      "excerpt": "Cofundador da N-SHARE WiFi Marketing, que operou até 2020, e parceiro de várias startups ao longo da jornada",
+      "locator": null,
+      "note": "Texto de apresentação de um dos fundadores, no mesmo site; o nome da pessoa não é registrado.",
+      "supports": [
+        "operational_status",
+        "exclusion"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.baguete.com.br/noticias/n-share-quer-crescer-no-varejo",
+      "title": "Baguete - N-Share quer crescer no varejo",
+      "source_type": "press",
+      "excerpt": "A empresa oferece possibilidades de wi-fi marketing que exigem diferentes ações do consumidor para fornecer conexão, como fazer check-in na página do Facebook do local",
+      "locator": null,
+      "note": "Reportagem antiga (aprox. 2015) sobre a oferta de Wi-Fi para lojas; descreve captação de dados para o próprio estabelecimento cliente.",
+      "supports": [
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.b2bstack.com.br/product/n-share-wifi-experience",
+      "title": "B2B Stack - N Share Wifi Experience",
+      "source_type": "third_party_catalog",
+      "excerpt": "Nossa plataforma WideIntelligence permite que empresas levem experiências com conteúdo de qualidade e ganhem insights baseados em geolocalização.",
+      "locator": null,
+      "note": "Verbete de catálogo desatualizado (pista de descoberta); o site oficial informa que a operação de Wi-Fi terminou em 2020.",
+      "supports": [
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "not_found",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Site atual (n-share.com.br) não traz política de privacidade nem canal de titulares; só um contato comercial genérico. Operação de Wi-Fi encerrada em 2020."
+  },
+  "exclusion_reason": "Oferta encerrada: o site oficial informa que a operação de Wi-Fi marketing durou de 2013 a 2020 e que a empresa atua hoje em desenvolvimento de negócios e capacitação. Além disso, as fontes antigas descrevem captação de dados do público para o próprio estabelecimento cliente, sem venda de audiência ou perfis a anunciantes."
+}

@@ -1,0 +1,79 @@
+{
+  "country": "BR",
+  "operates_in_brazil": true,
+  "operational_status": "unknown",
+  "parent_company": null,
+  "aliases": [
+    "LeadFinder Smart CRM",
+    "SmartCRM IA"
+  ],
+  "legal_name": null,
+  "cnpj": null,
+  "next_action": "Abrir smartcrmia.com/solucoes/smartbase em navegador, ler o produto e a política.",
+  "pending_checks": [
+    "Ler em navegador as páginas smartcrmia.com (SmartBASE, SmartCRM), que renderizam por JavaScript e vieram sem texto extraível.",
+    "Verificar se o SmartBASE entrega sócios ou decisores com contato a partir de base própria; se for apenas CRM/automação sobre contatos do cliente, classificar como excluded.",
+    "Confirmar o vínculo entre leadfinder.com.br e smartcrmia.com, CNPJ e política de privacidade."
+  ],
+  "first_verified_at": null,
+  "last_verified_at": null,
+  "notes": "leadfinder.com.br redireciona para smartcrmia.com (título \"SmartCRM | Marketing, Vendas e Atendimento por Créditos\"; meta description do SmartBASE: \"Construa sua base de leads com empresas, landing pages, e-mail, SMS...\"). Buscas indicam sede em Dois Vizinhos (PR), fundação em 2018, não confirmadas em documento da empresa. \"Leads Finder Pro\" (SoftwarePro) é produto diferente.",
+  "id": "leadfinder",
+  "name": "LeadFinder",
+  "website": "https://leadfinder.com.br",
+  "description": "Plataforma de CRM, automação de marketing e prospecção que, segundo catálogo de software, inclui um componente de BigData voltado ao mercado B2B brasileiro; o escopo de dados de pessoas físicas ou apenas de empresas não está confirmado.",
+  "products": [
+    {
+      "name": "LeadFinder (CRM, SmartBASE e SmartCHAT)",
+      "description": "CRM com automação e produtos de prospecção por créditos; a página do catálogo cita BigData B2B brasileiro.",
+      "evidence_ids": [
+        "ev1"
+      ]
+    }
+  ],
+  "categories": [
+    "lead_generation"
+  ],
+  "personal_data_types": [
+    "name",
+    "professional_contact"
+  ],
+  "primary_identifiers": [
+    "other"
+  ],
+  "data_sources": [
+    "not_disclosed"
+  ],
+  "delivery_modes": [
+    "web_platform"
+  ],
+  "classification": "unverified",
+  "rationale": null,
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Política não localizada; smartcrmia.com/privacidade retornou 404."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.b2bstack.com.br/product/leadfinder",
+      "title": "LeadFinder (B2B Stack)",
+      "source_type": "third_party_catalog",
+      "excerpt": "A plataforma conta com solução CRM, automação de marketing, BigData voltado ao mercado B2B Brasileiro, pré-vendas, vendas e outsourcing.",
+      "locator": null,
+      "note": "Catálogo de terceiros; fundação em 2018; sem site oficial informado. Não diz se o BigData entrega dados de pessoas ao cliente.",
+      "supports": [
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ]
+}

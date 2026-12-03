@@ -1,0 +1,214 @@
+{
+  "country": "BR",
+  "operates_in_brazil": true,
+  "parent_company": null,
+  "operational_status": "active",
+  "next_action": null,
+  "pending_checks": [],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "legal_name": "LIGLU DESENVOLVIMENTO DE SISTEMAS LTDA",
+  "cnpj": "10903481000107",
+  "aliases": [
+    "CPFHub.io"
+  ],
+  "products": [
+    {
+      "name": "Consulta de CPF (simples, tempo real e lote)",
+      "description": "Nome, gênero e nascimento por CPF; situação cadastral e ano de óbito em tempo real; lotes de até 10.000 CPFs.",
+      "evidence_ids": [
+        "ev1",
+        "ev2",
+        "ev3"
+      ]
+    }
+  ],
+  "categories": [
+    "data_enrichment",
+    "fraud_prevention"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "birth_date",
+    "gender",
+    "death_records"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "birth_date"
+  ],
+  "data_sources": [
+    "commercial_partners",
+    "public_records"
+  ],
+  "delivery_modes": [
+    "api",
+    "batch_file",
+    "web_platform"
+  ],
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.cpfhub.io/",
+      "title": "CPFHub.io, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Dados de pessoa física pelo CPF, na hora, na Receita ou em lote.",
+      "locator": null,
+      "note": "A página também lista consulta em tempo real com situação cadastral, ano do óbito e comprovante, e lote de até 10.000 CPFs.",
+      "supports": [
+        "products",
+        "natural_persons",
+        "third_party_delivery",
+        "delivery_modes",
+        "personal_data_types",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.cpfhub.io/termos-de-uso",
+      "title": "CPFHub.io, Termos de Uso",
+      "source_type": "terms_of_use",
+      "excerpt": "Oferecemos consulta e validação de dados cadastrais por CPF, pela API, pelo painel e pelo servidor MCP.",
+      "locator": null,
+      "note": "Serviço B2B; marketing, prospecção e listas de contatos são declarados fora do escopo. Há programa de parceiros e revenda (créditos em atacado, white label).",
+      "supports": [
+        "products",
+        "third_party_delivery",
+        "natural_persons",
+        "delivery_modes",
+        "brazil_operations",
+        "primary_identifiers"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.cpfhub.io/privacidade",
+      "title": "CPFHub.io, Política de Privacidade, seção 4",
+      "source_type": "privacy_policy",
+      "excerpt": "Provedores privados licenciados: empresas especializadas que nos licenciam dados cadastrais por contrato",
+      "locator": null,
+      "note": "Seção 4.2 lista também fontes públicas oficiais (situação cadastral na Receita Federal) e resultados verificados de consultas. Nomes dos provedores não divulgados.",
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.cpfhub.io/privacidade",
+      "title": "CPFHub.io, Política de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "operada pela LIGLU DESENVOLVIMENTO DE SISTEMAS LTDA., inscrita no CNPJ sob o nº 10.903.481/0001-07, com sede no estado de Santa Catarina",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "privacy_policy",
+        "identity",
+        "cnpj",
+        "legal_name",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.cpfhub.io/compliance",
+      "title": "CPFHub.io, Compliance e Governança de Dados",
+      "source_type": "privacy_policy",
+      "excerpt": "pode ser contatado pelo e-mail dpo@cpfhub.io. Titulares, inclusive pessoas cujo CPF foi consultado, podem usar esse canal para exercer seus direitos. Respondemos em até 15 dias.",
+      "locator": null,
+      "note": "Página nomeia o encarregado; o nome não foi registrado.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/10903481000107",
+      "title": "BrasilAPI, consulta CNPJ 10.903.481/0001-07",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"LIGLU DESENVOLVIMENTO DE SISTEMAS LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA em 2026-12-03.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
+    }
+  ],
+  "notes": "A empresa declara não operar como data broker nem vender listas (política e página de compliance); o enquadramento no catálogo decorre da oferta de consulta de dados de PF obtidos de fontes externas a clientes, não de autodeclaração. Pista inicial vinha de TabNews e apis.io. Empresa fundada em 2024 segundo a página Sobre.",
+  "id": "cpfhub",
+  "name": "CPFHub",
+  "website": "https://www.cpfhub.io",
+  "description": "Plataforma de Santa Catarina que oferece a empresas, por API, painel, lote e servidor MCP, consulta de dados cadastrais por CPF: nome, gênero e data de nascimento em base própria de validação e, em tempo real na Receita Federal, situação cadastral e ano de óbito. Segundo a política, a base é formada por dados licenciados de provedores privados e por fontes públicas oficiais, para validação de identidade e prevenção a fraudes.",
+  "classification": "confirmed",
+  "rationale": "Identidade: razão social e CNPJ na política e nos termos (ev4) e em registro público (ev6). Brasil: sede em Santa Catarina e clientes brasileiros (ev4, ev2). Pessoas físicas: consulta por CPF devolve nome, gênero e nascimento (ev1, ev2). Fontes externas: provedores privados licenciados e fontes públicas oficiais (ev3). Entrega a terceiros: serviço B2B vendido por créditos a empresas (ev2, ev1).",
+  "privacy": {
+    "policy_url": "https://www.cpfhub.io/privacidade",
+    "policy_evidence_id": "ev4",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "dpo@cpfhub.io",
+        "evidence_id": "ev5",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact"
+        ],
+        "scope": "Titulares, inclusive pessoas cujo CPF foi consultado por clientes da CPFHub.io (LIGLU).",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Prazo declarado de 15 dias."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": "A política (v5.0) distingue a CPFHub.io como controladora da base de validação e operadora nas consultas dos clientes."
+  },
+  "discovery_sources": [
+    "market",
+    "search_engine"
+  ]
+}

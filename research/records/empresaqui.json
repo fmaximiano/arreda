@@ -1,0 +1,252 @@
+{
+  "parent_company": null,
+  "aliases": [
+    "Empresaqui"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "operational_status": "active",
+  "pending_checks": [],
+  "next_action": null,
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Site de consulta CNPJ com oferta paga a terceiros (exportação, API). Os contatos de empresa (telefone, e-mail) podem ser corporativos; a fonte não demonstra se os contatos associados a sócios são pessoais. O blog de higienização de dados (pista de busca) não foi lido. A política diz que a empresa trata dados de fontes públicas e de terceiros, sem listar parceiros.",
+  "id": "empresaqui",
+  "name": "EmpresAqui",
+  "legal_name": "EMPRESAQUI TECNOLOGIA DA INFORMACAO LTDA",
+  "cnpj": "21792257000101",
+  "website": "https://www.empresaqui.com.br/",
+  "description": "Plataforma B2B de pesquisa e prospecção com dados de empresas brasileiras, incluindo sócios, contatos e conexões societárias, vendida em planos com exportação de listas, API e CRM.",
+  "products": [
+    {
+      "name": "Consulta de empresas (CNPJ)",
+      "description": "Consulta por CNPJ, nome ou sócio com dados cadastrais, sócios e contatos.",
+      "evidence_ids": [
+        "ev2",
+        "ev3"
+      ]
+    },
+    {
+      "name": "Plano Exportação e Plus",
+      "description": "Pesquisa por sócios e vínculos, exportação em Excel, CSV e PDF, API, integrações e CRM.",
+      "evidence_ids": [
+        "ev3",
+        "ev4"
+      ]
+    }
+  ],
+  "categories": [
+    "lead_generation",
+    "data_aggregation"
+  ],
+  "personal_data_types": [
+    "name",
+    "corporate_roles",
+    "professional_contact",
+    "email",
+    "phone"
+  ],
+  "primary_identifiers": [
+    "name"
+  ],
+  "data_sources": [
+    "public_records",
+    "open_government_data"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "batch_file",
+    "api",
+    "integrations"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade e CNPJ pela política (ev1) e registro (ev8). Pessoas físicas: pesquisa por sócios, 'nomes, dados dos sócios e conexões societárias' (ev2, ev3) e política que lista sócios, administradores e profissionais de contato como titulares (ev5). Fonte: dados do Governo Federal/Receita (ev6). Entrega a terceiros: exportação em Excel, CSV e PDF e API em planos (ev4).",
+  "privacy": {
+    "policy_url": "https://www.empresaqui.com.br/politica.php",
+    "policy_evidence_id": "ev1",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "juridico@empresaqui.com",
+        "evidence_id": "ev7",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact"
+        ],
+        "scope": "Canal oficial de privacidade e do encarregado; a política define titular como o usuário e demais pessoas naturais identificáveis, sem exigir conta.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "O endereço é publicado como 'juridico@empresaqui.com' (sem '.br'), conforme o texto da política; não corrigido."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": null
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.empresaqui.com.br/politica.php",
+      "title": "Política de Privacidade da EmpresAqui",
+      "source_type": "privacy_policy",
+      "excerpt": "a EMPRESAQUI TECNOLOGIA DA INFORMACAO LTDA., empresa de direito privado inscrita no CNPJ: 21.792.257/0001-01, localizada à Rua Construtor Sebastiao Soares de Souza, 96, sala 807",
+      "locator": "Introdução",
+      "note": "Sede em Vila Velha/ES.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "brazil_operations",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.empresaqui.com.br/consulta-cnpj",
+      "title": "Consulta de CNPJ, EmpresAqui",
+      "source_type": "official_website",
+      "excerpt": "Consulte um CNPJ para encontrar dados cadastrais e empresariais como razão social, nome fantasia, situação cadastral, CNAE, endereço, sócios, contatos e outras informações úteis para análise e prospecção B2B.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "products",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.empresaqui.com.br/",
+      "title": "EmpresAqui, prospecção e inteligência B2B",
+      "source_type": "official_website",
+      "excerpt": "Pesquisa por sócios e análise de vínculos",
+      "locator": "Planos",
+      "note": "Na seção de filtros: 'Sócios: Nomes, dados dos sócios e conexões societárias'.",
+      "supports": [
+        "natural_persons",
+        "products",
+        "primary_identifiers"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.empresaqui.com.br/",
+      "title": "EmpresAqui, prospecção e inteligência B2B",
+      "source_type": "official_website",
+      "excerpt": "Exportações em Excel, CSV, PDF e outros formatos",
+      "locator": "Plano Exportação e Plus",
+      "note": "Mesma página: 'CRM Plus: API, integrações, importação'.",
+      "supports": [
+        "third_party_delivery",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.empresaqui.com.br/politica.php",
+      "title": "Política de Privacidade da EmpresAqui",
+      "source_type": "privacy_policy",
+      "excerpt": "Essas informações podem incluir dados pessoais de pessoas naturais ligadas a pessoas jurídicas, como sócios, administradores, representantes, procuradores, profissionais de contato, usuários cadastrados e outros titulares identificados ou identificáveis.",
+      "locator": "3. Dados pessoais tratados",
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.empresaqui.com.br/consulta-cnpj",
+      "title": "Consulta de CNPJ, EmpresAqui",
+      "source_type": "official_website",
+      "excerpt": "Fonte: Mapa de Empresas · Governo Federal · dados exibidos em julho/2026.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.empresaqui.com.br/politica.php",
+      "title": "Política de Privacidade da EmpresAqui",
+      "source_type": "privacy_policy",
+      "excerpt": "Esses direitos podem ser exercidos por requisição expressa do titular ou de seu representante legal, enviada ao canal oficial de privacidade da EMPRESAQUI: juridico@empresaqui.com.",
+      "locator": "8. Direitos do usuário",
+      "note": "A mesma política indica o mesmo endereço como contato do encarregado (DPO).",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/21792257000101",
+      "title": "BrasilAPI, consulta de CNPJ 21.792.257/0001-01",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"EMPRESAQUI TECNOLOGIA DA INFORMACAO LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA, ES.",
+      "supports": [
+        "cnpj",
+        "legal_name",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
+    }
+  ],
+  "discovery_sources": [
+    "market",
+    "reference_project",
+    "search_engine"
+  ]
+}

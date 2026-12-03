@@ -1,0 +1,368 @@
+{
+  "id": "escavador",
+  "name": "Escavador",
+  "legal_name": "POTELO SISTEMAS DE INFORMACAO LTDA",
+  "cnpj": "10880435000121",
+  "aliases": [
+    "Escavador Business",
+    "EscavAI",
+    "Potelo"
+  ],
+  "website": "https://www.escavador.com",
+  "description": "Plataforma brasileira que indexa processos judiciais, Diários Oficiais, currículos Lattes e dados do INPI. Em sua oferta Escavador Business, clientes empresariais consultam processos por CPF, CNPJ, OAB ou nome (plataforma, relatórios e dossiê do envolvido), automatizam o background check e integram os dados por API, com monitoramento de processos e de menções em Diários Oficiais. Mantém também conteúdo público de consulta aberta e perfis de pessoas; este registro avalia a oferta de consulta, API e monitoramento a terceiros.",
+  "products": [
+    {
+      "name": "Escavador Business - Plataforma (Background Check)",
+      "description": "Consulta de processos por CPF e CNPJ, relatórios processuais sob demanda e dossiê consolidado do envolvido, para onboarding, KYC/KYE/KYP e análise de risco.",
+      "evidence_ids": [
+        "ev1"
+      ]
+    },
+    {
+      "name": "API Escavador",
+      "description": "API de consulta de processos por CPF, CNPJ, OAB, nome ou número CNJ, com monitoramento de andamentos, de publicações em Diários Oficiais e distribuição de novos processos.",
+      "evidence_ids": [
+        "ev2",
+        "ev3"
+      ]
+    }
+  ],
+  "categories": [
+    "background_check",
+    "data_aggregation",
+    "people_search"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "lawsuits",
+    "education",
+    "occupation",
+    "other"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "name",
+    "other"
+  ],
+  "data_sources": [
+    "public_records",
+    "open_government_data"
+  ],
+  "delivery_modes": [
+    "api",
+    "web_platform",
+    "reports",
+    "batch_file"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade pela política e Termos (ev6) e pelo registro público (ev7). Brasil, pessoas físicas e fontes externas: a política declara indexar dados pessoais de Diários Oficiais e Tribunais (ev4, ev5). Entrega a terceiros: plataforma Business permite consultar o histórico processual de terceiros por CPF (ev1) e a API entrega consultas e monitoramento por CPF/nome (ev2, ev3).",
+  "pending_checks": [],
+  "next_action": null,
+  "discovery_sources": [
+    "market",
+    "search_engine"
+  ],
+  "notes": "Escopo: avaliada apenas a oferta de consulta/API/monitoramento a terceiros (Escavador Business e API); o site público de consulta e os perfis de pessoas são o mesmo acervo indexado, mas não foram avaliados como produto separado. 'primary_identifiers' inclui 'other' para OAB e número de processo (API). Dados de Lattes e INPI também são indexados (política, seção de fontes); 'education' e 'occupation' derivam do Lattes e não foram confirmados em produto de consulta a terceiros. A política declara que dados sensíveis presentes nos acervos públicos são tratados de forma incidental. Canais: o pedido de remoção/desindexação é feito pela ferramenta na página do processo ou diário (Central de Ajuda diz que não processa remoção por e-mail, chat ou redes), pedidos de outros direitos pelo formulário de titulares, e o e-mail do encarregado é para esclarecimentos e supervisão. Quando o cliente corporativo é controlador (uso via API/Business), a política manda dirigir o pedido ao cliente. O nome do encarregado, citado na política, foi omitido.",
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.escavador.com/business/plataforma",
+      "title": "Escavador Business - Plataforma",
+      "source_type": "official_website",
+      "excerpt": "Acesse o histórico processual detalhado de terceiros.",
+      "note": "Item 'Consulta de processos por CPF e CNPJ' da plataforma, ao lado de 'Relatórios processuais' sob demanda e 'Dossiê do envolvido' com visão consolidada dos dados do CPF ou CNPJ. A página cita background check para KYC, KYE e KYP e como segmentos ideais compliance, instituições financeiras e imobiliárias.",
+      "supports": [
+        "third_party_delivery",
+        "natural_persons",
+        "brazil_operations",
+        "products",
+        "categories",
+        "delivery_modes",
+        "external_sources"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.escavador.com/business/api",
+      "title": "Escavador Business - API",
+      "source_type": "official_website",
+      "excerpt": "Consulte processos por CPF, CNPJ, OAB, Nome ou número do processo.",
+      "note": "A página aponta o uso da API por lawtechs, escritórios, compliance e riscos e instituições financeiras; para compliance, consulta processual por CPF ou CNPJ para background check. Há consulta em lote.",
+      "supports": [
+        "third_party_delivery",
+        "natural_persons",
+        "primary_identifiers",
+        "products",
+        "delivery_modes",
+        "categories"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.escavador.com/business/api",
+      "title": "Escavador Business - API",
+      "source_type": "official_website",
+      "excerpt": "Acompanhe e receba alertas sempre que nome, OAB, CPF ou CNPJ forem mencionados.",
+      "note": "Monitoramento de publicações em Diários Oficiais por nome, OAB, CPF ou CNPJ.",
+      "supports": [
+        "third_party_delivery",
+        "natural_persons",
+        "products",
+        "primary_identifiers"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.escavador.com/politica-de-privacidade",
+      "title": "Política de Privacidade do Escavador",
+      "source_type": "privacy_policy",
+      "excerpt": "Pessoas naturais cujos dados constam em registros públicos (como Diários Oficiais e Tribunais), os quais são indexados e organizados pelo Escavador para fins de consulta pública.",
+      "locator": "Seção 1 (Introdução), 'Titulares de dados pessoais de acesso público'",
+      "note": "Versão 'setembro/2026'.",
+      "supports": [
+        "natural_persons",
+        "external_sources",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.escavador.com/politica-de-privacidade",
+      "title": "Política de Privacidade do Escavador",
+      "source_type": "privacy_policy",
+      "excerpt": "O Escavador coleta os dados pessoais cujo acesso é público e/ou tornados manifestamente públicos pelos titulares disponíveis em fontes oficiais como:",
+      "locator": "Dados pessoais de fontes públicas",
+      "note": "Lista: Plataforma Lattes/CNPq, Diários Oficiais (União, Estados e Municípios), sistemas de consulta pública dos Tribunais de Justiça e INPI.",
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.escavador.com/termos-de-uso",
+      "title": "Termos e Condições de Uso do Escavador",
+      "source_type": "terms_of_use",
+      "excerpt": "operados pela POTELO SISTEMAS DE INFORMAÇÃO LTDA. (“Escavador”), inscrita no CNPJ sob o nº 10.880.435/0001-21.",
+      "note": "Os Termos abrangem site, aplicativos e API. A política de privacidade traz a mesma razão social e CNPJ.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "brazil_operations"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/10880435000121",
+      "title": "BrasilAPI - CNPJ 10.880.435/0001-21",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"POTELO SISTEMAS DE INFORMACAO LTDA\"",
+      "note": "Situação cadastral ATIVA; Salvador/BA.",
+      "supports": [
+        "cnpj",
+        "legal_name",
+        "identity",
+        "operational_status"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://www.escavador.com/politica-de-privacidade",
+      "title": "Política de Privacidade do Escavador",
+      "source_type": "privacy_policy",
+      "excerpt": "Política de Privacidade do Escavador",
+      "locator": "Política em português, aplicável a visitantes, usuários e titulares de dados de acesso público",
+      "note": "Documento da empresa em português, versão setembro/2026.",
+      "supports": [
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev9",
+      "url": "https://www.escavador.com/politica-de-privacidade",
+      "title": "Política de Privacidade do Escavador",
+      "source_type": "privacy_policy",
+      "excerpt": "Clique nos três pontinhos no canto superior direito, localize e clique no botão \"Remover informação\".",
+      "locator": "6.7.1 Solicitação de Exclusão pelo Titular",
+      "note": "A política linka a 'Ferramenta de Remoção Automatizada' ao artigo da Central de Ajuda https://suporte.escavador.com/hc/pt-br/articles/42999515633819-Como-solicitar-a-remo%C3%A7%C3%A3o-de-informa%C3%A7%C3%B5es-no-Escavador. Esse artigo diz que o pedido não é processado por e-mail, redes sociais ou chat, apenas pelo formulário oficial, e que há exigência de Declaração de Titularidade assinada pelo GOV.BR. Em caso de diários oficiais, a medida é a desindexação nominal do requerente; o documento original é mantido.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev10",
+      "url": "https://www.escavador.com/politica-de-privacidade",
+      "title": "Política de Privacidade do Escavador",
+      "source_type": "privacy_policy",
+      "excerpt": "Formulário de Solicitação Para Titulares de Dados, anexando a documentação comprobatória exigida.",
+      "locator": "9.1 Exercício de Outros Direitos",
+      "note": "A política linka o formulário em https://www.escavador.com/solicitacao-dados-pessoais; a página é renderizada no navegador e o conteúdo do formulário não foi lido. Atende acesso, retificação, portabilidade, oposição e outras demandas administrativas.",
+      "supports": [
+        "privacy_channel",
+        "identity_verification"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev11",
+      "url": "https://www.escavador.com/politica-de-privacidade",
+      "title": "Política de Privacidade do Escavador",
+      "source_type": "privacy_policy",
+      "excerpt": "Encarregada de Proteção de Dados: dpo@escavador.com",
+      "locator": "9. Seus direitos como titular",
+      "note": "O e-mail é para esclarecimentos e supervisão de demandas não resolvidas pelos canais anteriores; a política avisa que pedidos operacionais de remoção enviados ao DPO são redirecionados aos formulários, reiniciando o prazo.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev12",
+      "url": "https://www.escavador.com/politica-de-privacidade",
+      "title": "Política de Privacidade do Escavador",
+      "source_type": "privacy_policy",
+      "excerpt": "A comprovação de sua identidade é um requisito indispensável para o processamento de qualquer solicitação relacionada aos seus direitos como titular de dados.",
+      "locator": "9.1 Requisitos Obrigatórios da Solicitação",
+      "note": "A política também diz que, para tratamento feito por clientes corporativos via API ou Escavador Business, o pedido deve ser dirigido ao cliente (controlador).",
+      "supports": [
+        "identity_verification"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    }
+  ],
+  "privacy": {
+    "policy_url": "https://www.escavador.com/politica-de-privacidade",
+    "policy_evidence_id": "ev8",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "other",
+        "value": "https://suporte.escavador.com/hc/pt-br/articles/42999515633819-Como-solicitar-a-remo%C3%A7%C3%A3o-de-informa%C3%A7%C3%B5es-no-Escavador",
+        "evidence_id": "ev9",
+        "purposes": [
+          "deletion",
+          "opt_out"
+        ],
+        "scope": "Remoção ou desindexação do nome do titular em processos e diários do Escavador (ferramenta 'Remover informação' na página do conteúdo, descrita na Central de Ajuda). Canal específico de titulares, distinto do suporte; atende pessoas sem conta.",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": true,
+        "notes": "A política indica este canal como o destinado a remoção/desindexação, e diz que pedidos de remoção por e-mail ao DPO são redirecionados. Não foi verificado se o formulário exige login."
+      },
+      {
+        "type": "form",
+        "value": "https://www.escavador.com/solicitacao-dados-pessoais",
+        "evidence_id": "ev10",
+        "purposes": [
+          "data_subject_rights",
+          "access",
+          "correction"
+        ],
+        "scope": "Pedidos de acesso, retificação, portabilidade, oposição e outras demandas de titulares de dados tratados pelo Escavador; quando o tratamento é de cliente corporativo, o pedido deve ser dirigido a ele.",
+        "requires_identity_verification": true,
+        "requires_login": null,
+        "preferred": false,
+        "notes": "Formulário da própria empresa, linkado pela política; conteúdo não lido (página renderizada no navegador)."
+      },
+      {
+        "type": "email",
+        "value": "dpo@escavador.com",
+        "evidence_id": "ev11",
+        "purposes": [
+          "dpo_contact"
+        ],
+        "scope": "Encarregada: esclarecimentos sobre a política e supervisão de demandas não solucionadas; não é o canal de remoção.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "A política orienta usar os formulários para pedidos operacionais."
+      }
+    ],
+    "identity_verification_requirements": "A política exige comprovar ser o titular ou representante legal (ev12); o pedido de remoção exige Declaração de Titularidade assinada pelo GOV.BR (artigo da Central de Ajuda).",
+    "notes": null
+  },
+  "country": "BR",
+  "operates_in_brazil": true,
+  "parent_company": null,
+  "operational_status": "active",
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03"
+}

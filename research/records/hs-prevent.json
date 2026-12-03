@@ -1,0 +1,137 @@
+{
+  "id": "hs-prevent",
+  "name": "HS Prevent",
+  "legal_name": null,
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": [
+    "HS"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.hsprevent.com.br",
+  "operational_status": "active",
+  "description": "Empresa brasileira de prevenção a fraudes que opera como BPO antifraude para clientes dos setores financeiro, telefonia, varejo, educação e seguros. Oferece onboarding digital (documentoscopia, biometria, prova de vida), mesa de análise de documentos, e serviços de inteligência com investigação social sobre idoneidade e comportamento de pessoas. O site diz que verifica documentos, vínculos, dados cadastrais e histórico de comportamento, mas não detalha as bases consultadas nem se há relatório sobre pessoas fora do fluxo de cadastro dos clientes.",
+  "products": [
+    {
+      "name": "Onboarding Digital",
+      "description": "Validação de documentos e identidade de clientes dos contratantes (documentoscopia, OCR, face match, prova de vida).",
+      "evidence_ids": [
+        "ev1"
+      ]
+    },
+    {
+      "name": "Investigação Social (Inteligência e Contrainteligência)",
+      "description": "Avaliação da idoneidade e do comportamento de pessoas e mapeamento de perfis de risco, para clientes corporativos.",
+      "evidence_ids": [
+        "ev2"
+      ]
+    }
+  ],
+  "categories": [
+    "fraud_prevention",
+    "background_check"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "rg",
+    "document_images",
+    "biometrics",
+    "other"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "biometrics"
+  ],
+  "data_sources": [
+    "client_contributed",
+    "not_disclosed"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "reports"
+  ],
+  "classification": "probable",
+  "rationale": null,
+  "pending_checks": [
+    "Fontes externas: o site afirma verificar 'vínculos, dados cadastrais, histórico de comportamento', mas nenhuma página da HS Prevent descreve quais bases ou birôs ela consulta; a menção a 'dezenas de bureaus' está em artigo de blog genérico.",
+    "Identidade: razão social e CNPJ não aparecem no site lido nem em política; não há política de privacidade nem página de direitos do titular localizadas, apenas página de certificações e LGPD.",
+    "Natureza da oferta sobre pessoas: a maior parte é análise de documentos enviados no cadastro dos clientes; confirmar se a Investigação Social entrega relatório sobre candidatos ou pessoas pesquisadas."
+  ],
+  "next_action": "Buscar razão social/CNPJ e política de privacidade, e documentação das bases do onboarding e da Investigação Social; sem fontes externas, avaliar exclusão por tratar apenas da base do cliente.",
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Não foi encontrada política de privacidade nem canal de encarregado no site. A página 'Certificações e LGPD' fala em conformidade com a LGPD, sem canal para titulares. Nenhum canal foi registrado."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.hsprevent.com.br/solucoes/onboarding-digital",
+      "title": "Onboarding Digital - HS Prevent",
+      "source_type": "official_website",
+      "excerpt": "Assim, verificamos documentos, vínculos, dados cadastrais, histórico de comportamento e muito mais, sempre de forma alinhada às regulamentações de cada setor.",
+      "locator": null,
+      "note": "Site em português com clientes e regulamentações brasileiras; cita RG e CNH em outras páginas.",
+      "supports": [
+        "identity",
+        "brazil_operations",
+        "products",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.hsprevent.com.br/servicos/inteligencia-e-contrainteligencia",
+      "title": "Inteligência e Contrainteligência - HS Prevent",
+      "source_type": "official_website",
+      "excerpt": "Avaliação detalhada da idoneidade e do comportamento, identificando potenciais agentes contraventores e mapeando perfis de risco para antecipar ameaças.",
+      "locator": "Investigação Social",
+      "note": null,
+      "supports": [
+        "products",
+        "natural_persons",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.hsprevent.com.br/post/onboarding-digital-antifraude-evite-fraudes-na-porta-de-entrada",
+      "title": "Onboarding digital antifraude: evite fraudes na porta de entrada",
+      "source_type": "official_website",
+      "excerpt": "Quando o usuário insere o CPF, o sistema consulta dezenas de bureaus públicos e privados via API.",
+      "locator": null,
+      "note": "Artigo de blog de 14/02/2026 que descreve onboarding antifraude em geral; não afirma que seja a rotina da HS Prevent, por isso não sustenta sozinho fontes externas nem entrega a terceiros.",
+      "supports": [
+        "external_sources",
+        "primary_identifiers"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.hsprevent.com.br/quem-somos/certificacoes-e-lgpd",
+      "title": "Certificações e LGPD - HS Prevent",
+      "source_type": "official_website",
+      "excerpt": "Nossos processos seguem rigorosos padrões de governança para garantir a proteção de dados, prevenir fraudes e assegurar a tranquilidade dos clientes.",
+      "locator": null,
+      "note": "Página de certificações; não é política de privacidade nem canal.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "'other' em personal_data_types: 'vínculos' e histórico de comportamento citados na página de onboarding, sem detalhe. Registro conservador por falta de política e de descrição das fontes."
+}

@@ -1,0 +1,60 @@
+{
+  "id": "pgmais",
+  "name": "PGMais",
+  "legal_name": null,
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": [
+    "ContactScore"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://pgmais.com.br/",
+  "operational_status": "active",
+  "description": "Empresa brasileira de tecnologia para cobrança digital que, segundo a pista de descoberta e resultados de busca, oferece o ContactScore (pontuação de responsividade de contatos) e serviços de tratamento e enriquecimento de bases de contato para carteiras de cobrança. O site respondeu com erro 520 a todas as leituras automatizadas; o texto das páginas não pôde ser lido.",
+  "products": [
+    {
+      "name": "ContactScore e tratamento de dados (Contact)",
+      "description": "Pontuação e enriquecimento de contatos de carteiras de cobrança (segundo a pista de descoberta e resultados de busca; sem trecho literal verificado).",
+      "evidence_ids": []
+    }
+  ],
+  "categories": [
+    "debt_collection",
+    "data_enrichment"
+  ],
+  "personal_data_types": [
+    "phone",
+    "name"
+  ],
+  "primary_identifiers": [],
+  "data_sources": [
+    "not_disclosed"
+  ],
+  "delivery_modes": [
+    "other"
+  ],
+  "classification": "unverified",
+  "rationale": null,
+  "pending_checks": [
+    "identity: razão social e CNPJ não verificados; o site pgmais.com.br respondeu com erro 520 (Cloudflare) a todas as leituras por fetch_text.py (home, política, canal LGPD, produto, case), embora o sitemap.xml abra.",
+    "external_sources e third_party_delivery: não confirmado se o ContactScore e o enriquecimento usam bases próprias ou de parceiros ou apenas a carteira do credor. Em resposta pública no Reclame AQUI, a empresa se declara operadora de dados das instituições contratantes (informação de resultado de busca, não lida na fonte).",
+    "privacy_channel: o sitemap lista /canal-de-comunicacao-lgpd/ e /politica-de-privacidade/, mas as páginas não foram lidas."
+  ],
+  "next_action": "Reler as páginas /solucoes/contact/, /cases/pgmais-maximiza-eficiencia-contato-humano-na-cobranca-digital/, /politica-de-privacidade/ e /canal-de-comunicacao-lgpd/ quando o site responder (ou em navegador, rendered_page_review) e decidir entre probable, confirmed e excluded (plataforma que só processa a carteira do credor).",
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "As páginas de política e canal LGPD aparecem no sitemap público, mas retornam erro 520 e não puderam ser lidas; nenhum canal foi registrado."
+  },
+  "evidence": [],
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Escopo: plataformas de cobrança que só processam a carteira do credor ficam fora, salvo se ofertarem dados de terceiros. Resultados de busca indicam produtos de higienização/enriquecimento de contatos e o ContactScore, mas sem leitura da fonte não há como saber se há bases externas. O 520 pode ser bloqueio de origem ou do agente automatizado; não houve tentativa de contornar. Nenhuma evidência literal foi coletada."
+}

@@ -1,0 +1,235 @@
+{
+  "cnpj": null,
+  "legal_name": "HubSpot, Inc.",
+  "parent_company": "HubSpot, Inc.",
+  "aliases": [
+    "Clearbit (HubSpot)",
+    "Breeze Intelligence"
+  ],
+  "country": "US",
+  "operates_in_brazil": true,
+  "operational_status": "merged",
+  "next_action": null,
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "id": "clearbit",
+  "name": "Clearbit",
+  "website": "https://clearbit.com",
+  "description": "Marca de dados B2B incorporada à HubSpot, Inc.: conjunto de dados de empresas, contatos e inteligência de IP para enriquecer registros de clientes, composto por informações públicas sobre profissionais (nome, cargo, e-mail comercial, histórico profissional) e dados licenciados. O site clearbit.com segue no ar e a política é publicada em nome da HubSpot, Inc. sob a marca Clearbit.",
+  "products": [
+    {
+      "name": "Dados de leads, contatos e contas (enriquecimento)",
+      "description": "Enriquecimento de registros por e-mail com dados de contato e empresa, para equipes de marketing e vendas.",
+      "evidence_ids": [
+        "ev2",
+        "ev3",
+        "ev4"
+      ]
+    }
+  ],
+  "categories": [
+    "data_enrichment",
+    "lead_generation"
+  ],
+  "personal_data_types": [
+    "professional_contact",
+    "name",
+    "email",
+    "phone",
+    "occupation",
+    "employment",
+    "corporate_roles",
+    "social_media",
+    "ip_address"
+  ],
+  "primary_identifiers": [
+    "email",
+    "name"
+  ],
+  "data_sources": [
+    "public_web",
+    "commercial_partners",
+    "client_contributed"
+  ],
+  "delivery_modes": [
+    "api",
+    "integrations",
+    "web_platform"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade e sucessão: política em nome de HubSpot, Inc. sob a marca Clearbit (ev1) e aviso de que a Clearbit entrou na HubSpot (ev5). Brasil: a política cita residentes do Brasil entre as jurisdições com avisos adicionais (ev6) e o site declara cobertura em todos os países (ev5). Pessoas físicas e fontes externas: informações públicas sobre pessoal de empresas e licenciamento de terceiros (ev2, ev3). Entrega: Business Profile Information fornecido a clientes (ev4). Canal: formulário do titular (ev7).",
+  "pending_checks": [
+    "A política menciona Brasil, mas a seção de jurisdições não traz subseção específica para o Brasil; confirmar na verificação independente se a menção basta e se há LGPD/ANPD em outras páginas (HubSpot).",
+    "Confirmar o que resta da oferta Clearbit na HubSpot (Breeze Intelligence) em página de produto da HubSpot; esta pesquisa só verificou clearbit.com."
+  ],
+  "privacy": {
+    "policy_url": "https://clearbit.com/privacy-policy",
+    "policy_evidence_id": "ev1",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "form",
+        "value": "https://preferences.hubspot.com/?locale=en",
+        "evidence_id": "ev7",
+        "purposes": [
+          "data_subject_rights",
+          "deletion",
+          "opt_out",
+          "access"
+        ],
+        "scope": "Pessoas cujos dados constam do banco de dados da Clearbit (HubSpot, Inc.); não exige ser cliente.",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Formulário linkado pela política ('please complete this form'); a política diz que pode pedir verificação de identidade (nome e e-mail). É o mesmo portal de preferências de marketing da HubSpot, usado também para esse fim. Formulário não aberto nem enviado."
+      }
+    ],
+    "identity_verification_requirements": "Para direitos de leis estaduais dos EUA, a política exige informar no formulário ao menos nome e e-mail para verificação de identidade.",
+    "notes": "A política cita privacy@hubspot.com para reclamações de titulares da UE/Reino Unido/Suíça e de conformidade; não foi registrado como canal brasileiro."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://clearbit.com/privacy-policy",
+      "title": "Política de Privacidade da Clearbit",
+      "source_type": "privacy_policy",
+      "excerpt": "HubSpot, Inc., under its Clearbit brand (in this Privacy Policy, “Clearbit,” “we”), provides, a B2B Marketing Intelligence tool, that gives provides go-to-market teams with a comprehensive B2B dataset across company, contact, and IP address intelligence.",
+      "locator": "Introdução",
+      "note": null,
+      "supports": [
+        "identity",
+        "legal_name",
+        "parent_company",
+        "operational_status",
+        "privacy_policy",
+        "products"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://clearbit.com/privacy-policy",
+      "title": "Política de Privacidade da Clearbit",
+      "source_type": "privacy_policy",
+      "excerpt": "We or our service providers may collect publicly available information about businesses and the personnel who work or were previously employed with them.",
+      "locator": "Publicly Available Information",
+      "note": "A lista inclui nome, cargo, empresa, informações de contato comercial, e-mail, histórico de emprego e redes sociais.",
+      "supports": [
+        "natural_persons",
+        "external_sources",
+        "data_sources",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://clearbit.com/privacy-policy",
+      "title": "Política de Privacidade da Clearbit",
+      "source_type": "privacy_policy",
+      "excerpt": "We also obtain information from third-party providers, partners and integrators who gather data from a variety of sources including data co-ops or publicly available sources.",
+      "locator": "Third parties",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://clearbit.com/privacy-policy",
+      "title": "Política de Privacidade da Clearbit",
+      "source_type": "privacy_policy",
+      "excerpt": "We may use Business Profile Information to provide enriched data to our customers and partners for their business-to-business marketing and sales purposes",
+      "locator": "Uso das informações",
+      "note": null,
+      "supports": [
+        "third_party_delivery",
+        "categories",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://clearbit.com",
+      "title": "Clearbit, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Clearbit has joined HubSpot!",
+      "locator": null,
+      "note": "A mesma página diz: 'Global coverage across every country, in any language.' (cobertura global, sem menção específica ao Brasil).",
+      "supports": [
+        "operational_status",
+        "parent_company",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://clearbit.com/privacy-policy",
+      "title": "Política de Privacidade da Clearbit",
+      "source_type": "privacy_policy",
+      "excerpt": "This Privacy Policy includes additional notices that may apply to you if you live in certain jurisdictions, such as residents of the European Economic Area, United Kingdom, Brazil, or California.",
+      "locator": "Introdução",
+      "note": null,
+      "supports": [
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://clearbit.com/privacy-policy",
+      "title": "Política de Privacidade da Clearbit",
+      "source_type": "privacy_policy",
+      "excerpt": "if you wish to exercise your rights, including the right to be removed from our Database, please complete this form.",
+      "locator": "Your Data Rights",
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    }
+  ],
+  "notes": "Marca incorporada à HubSpot (aviso 'Clearbit has joined HubSpot!'); a oferta de dados continua sob a marca no site clearbit.com."
+}

@@ -1,0 +1,355 @@
+{
+  "id": "ph3a",
+  "name": "PH3A",
+  "legal_name": "PH3A Comércio e Serviços de Tecnologia da Informação Ltda.",
+  "cnpj": "08699602000190",
+  "parent_company": null,
+  "aliases": [
+    "PH3A Tecnologia",
+    "PH3A Tecnologia de Dados",
+    "DataBusca",
+    "DataTag",
+    "DataFraud",
+    "DataDossiê"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.ph3a.com.br/",
+  "operational_status": "active",
+  "description": "Empresa de São Paulo (SP) que mantém um banco de dados (big data) com mais de 220 milhões de registros de pessoas e 50 milhões de empresas, construído a partir de fontes públicas, e o fornece a empresas. O DataBusca permite consultar, localizar, identificar e enriquecer pessoas físicas por tela, API em tempo real ou enriquecimento de base, com dados cadastrais, contatos, perfil demográfico, renda presumida, score de crédito, situação de cobrança, ocupação e vínculos, rede de relacionamentos familiares, posse de bens, processos, listas restritivas e sinais de comportamento digital. O DataTag cruza a audiência de sites clientes com essa base, por meio de uma tag instalada no site, para identificar visitantes anônimos e transformá-los em leads. A empresa também oferece análise antifraude (DataFraud) e dossiês de risco e compliance (DataDossiê).",
+  "products": [
+    {
+      "name": "DataBusca",
+      "description": "Busca, localização e enriquecimento de dados de pessoas físicas e jurídicas, por consulta em tela, API em tempo real ou enriquecimento de base, com mais de 300 atributos por registro.",
+      "evidence_ids": [
+        "ev1",
+        "ev2",
+        "ev3"
+      ]
+    },
+    {
+      "name": "DataTag",
+      "description": "Tag instalada no site do cliente que faz o paralelo da audiência com o big data da PH3A para identificar visitantes anônimos e alimentar campanhas de prospecção.",
+      "evidence_ids": [
+        "ev4"
+      ]
+    },
+    {
+      "name": "DataFraud e DataDossiê",
+      "description": "Análise e prevenção de fraude e dossiês de risco, reputação e compliance.",
+      "evidence_ids": [
+        "ev5"
+      ]
+    }
+  ],
+  "categories": [
+    "people_search",
+    "data_aggregation",
+    "data_enrichment",
+    "credit_intelligence",
+    "debt_collection",
+    "lead_generation",
+    "consumer_profiling",
+    "fraud_prevention",
+    "background_check"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "phone",
+    "email",
+    "address",
+    "gender",
+    "age",
+    "demographics",
+    "education",
+    "income",
+    "credit_score",
+    "debts",
+    "occupation",
+    "employment",
+    "corporate_roles",
+    "social_benefits",
+    "family_relations",
+    "assets",
+    "lawsuits",
+    "sanctions_lists",
+    "online_behavior",
+    "interests",
+    "professional_contact"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "other"
+  ],
+  "data_sources": [
+    "public_records",
+    "open_government_data",
+    "not_disclosed"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "api",
+    "batch_file",
+    "integrations"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade: razão social na política de privacidade (ev6), com CNPJ e endereço confirmados em registro público (ev9). Brasil: base com 'mais de 220 milhões de registros de pessoas' em todo o Brasil (ev2). Pessoas físicas: DataBusca para consultar e localizar pessoas físicas, com atributos como renda, score, vínculos e contatos (ev1, ev2, ev3). Fontes externas: a política declara coleta de dados públicos por ferramentas, por API com órgãos públicos e aquisição junto ao Poder Público (ev6); a FAQ diz que o big data é construído a partir de fontes públicas (ev3). Entrega a terceiros: consulta e enriquecimento para empresas (ev2, ev3), compartilhamento com clientes mediante declaração de finalidade (ev7) e identificação de visitantes no DataTag (ev4).",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://www.ph3a.com.br/home/privacypolicy",
+    "policy_evidence_id": "ev6",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "form",
+        "value": "https://www.ph3a.com.br/home/privacyportal",
+        "evidence_id": "ev8",
+        "purposes": [
+          "data_subject_rights",
+          "access",
+          "correction",
+          "deletion",
+          "opt_out"
+        ],
+        "scope": "Titulares de dados tratados pela PH3A; o formulário aceita perfis 'Colaborador', 'Cliente', 'Fornecedor', 'Prospect / Lead' e 'Outro'.",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Formulário 'Requisição de Direitos do Titular de Dados - LGPD' no Portal de Privacidade, aberto sem login na data do acesso; pede nome, e-mail, CPF do titular e anexo obrigatório do documento de identidade."
+      },
+      {
+        "type": "email",
+        "value": "privacidade@ph3a.com.br",
+        "evidence_id": "ev10",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact"
+        ],
+        "scope": "Encarregado da PH3A, função exercida por consultoria externa indicada na política.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "A política diz que a identidade do solicitante poderá ser verificada antes da resposta."
+      }
+    ],
+    "identity_verification_requirements": "O formulário exige CPF do titular e anexo do documento de identidade; a política diz que a identidade poderá ser verificada antes da resposta.",
+    "notes": null
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.ph3a.com.br/produto/databusca",
+      "title": "PH3A, DataBusca",
+      "source_type": "official_website",
+      "excerpt": "O DataBusca é a melhor solução de busca e enriquecimento de dados de pessoas físicas e jurídicas do Brasil.",
+      "locator": null,
+      "note": "A página lista, para pessoa física, perfil demográfico (gênero, faixa de idade, estado civil, filhos, escolaridade), renda e crédito, ocupação e vínculos, contatos, sinais digitais e comportamento, posse de bens, dívidas, processos, listas restritivas e mandado de prisão, além de 'Pesquisa por rede de relacionamentos familiares, sociedades e bens'.",
+      "supports": [
+        "natural_persons",
+        "brazil_operations",
+        "products",
+        "categories",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.ph3a.com.br/produto/databusca",
+      "title": "PH3A, DataBusca",
+      "source_type": "official_website",
+      "excerpt": "É a solução da PH3A para consultar, localizar, identificar, enriquecer e analisar pessoas (PF) e empresas (PJ) em todo o Brasil, a partir de um dos maiores e mais completos Big Datas do país. A grande fonte de dados possui mais de 220 milhões de registros de pessoas e 50 milhões de empresas",
+      "locator": "Perguntas frequentes, 'O que é o DataBusca da PH3A e para que ele serve?'",
+      "note": null,
+      "supports": [
+        "brazil_operations",
+        "natural_persons",
+        "third_party_delivery",
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.ph3a.com.br/produto/databusca",
+      "title": "PH3A, DataBusca",
+      "source_type": "official_website",
+      "excerpt": "A consulta em tela não exige integração; a API entra quando você precisa de tempo real em fluxos como onboarding e validações.",
+      "locator": "Perguntas frequentes, 'Preciso integrar via API ou posso começar de forma simples?'",
+      "note": "Na mesma FAQ: 'O Big Data é construído a partir de fontes públicas' e, sobre o enriquecimento, 'para PF: dados cadastrais, contato (telefones, e-mails, endereços), renda presumida, score, sinais de cobrança e vínculos'. A página também oferece 'Enriquecimento da sua base de clientes com dados da PH3A'.",
+      "supports": [
+        "delivery_modes",
+        "third_party_delivery",
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.ph3a.com.br/produto/datatag",
+      "title": "PH3A, DataTag",
+      "source_type": "official_website",
+      "excerpt": "A ferramenta funciona com a instalação de uma tag no código do site da empresa. Essa tag passa a fazer um paralelo da audiência do site com o Big Data da PH3A, um dos maiores e mais completos do Brasil. Assim, o DataTag identifica visitantes anônimos em tempo real",
+      "locator": "Perguntas frequentes, 'Como trabalha o DataTag e como ele consegue identificar visitantes anônimos?'",
+      "note": "A página diz que o DataTag 'identifica até 50% dos visitantes anônimos' e transforma visitantes em leads priorizados.",
+      "supports": [
+        "products",
+        "categories",
+        "primary_identifiers",
+        "third_party_delivery",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.ph3a.com.br",
+      "title": "PH3A, página inicial",
+      "source_type": "official_website",
+      "excerpt": "O DATABUSCA encontra quem você procura, enriquece e atualiza a sua base de contatos!",
+      "locator": null,
+      "note": "O menu lista DataBusca, DataTag, DataFraud ('Sistema de Análise e Prevenção de Fraude'), DataDossiê ('Inteligência de Risco, Reputação e Compliance'), DataRC6 e DataCuboBI.",
+      "supports": [
+        "identity",
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.ph3a.com.br/home/privacypolicy",
+      "title": "PH3A, Política de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "Coletamos também dados públicos com nossas ferramentas tecnológicas, bem através de API com órgão públicos ou aquisição de dados públicos direito com o Poder Público.",
+      "locator": "Seção sobre dados coletados",
+      "note": "A política identifica a PH3A COMÉRCIO E SERVIÇOS DE TECNOLOGIA DA INFORMAÇÃO LTDA. e diz que 'todos os nossos banco de dados, produtos, negócios e experiências' são 'destinados a pessoas localizadas no Brasil'.",
+      "supports": [
+        "privacy_policy",
+        "identity",
+        "legal_name",
+        "external_sources",
+        "data_sources",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.ph3a.com.br/home/privacypolicy",
+      "title": "PH3A, Política de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "O compartilhamento com clientes somente ocorre mediante prévia declaração de finalidade de uso, que deve atender às diretrizes da Lei Geral de Proteção de Dados, bem como mediante o estabelecimento de compromisso com a confidencialidade e a proteção de dados.",
+      "locator": "Seção sobre compartilhamento",
+      "note": null,
+      "supports": [
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://www.ph3a.com.br/home/privacyportal",
+      "title": "PH3A, Portal de Privacidade",
+      "source_type": "official_website",
+      "excerpt": "Caso deseja requerer junto à PH3A algum destes direitos, basta preencher o formulário abaixo.",
+      "locator": "Formulário 'Requisição de Direitos do Titular de Dados - LGPD'",
+      "note": "O formulário pede CPF do titular e 'Por favor anexar o documento de identidade do titular'.",
+      "supports": [
+        "privacy_channel",
+        "identity_verification"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev9",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/08699602000190",
+      "title": "BrasilAPI, consulta CNPJ 08.699.602/0001-90",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"PH3A COMERCIO E SERVICOS DE TECNOLOGIA DA INFORMACAO LTDA\"",
+      "locator": null,
+      "note": "Nome fantasia PH3A TECNOLOGIA; situação ATIVA; endereço na Rua dos Três Irmãos, 201, São Paulo (SP), o mesmo publicado no site. CNPJ localizado por busca na web e conferido nesta consulta.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
+    },
+    {
+      "id": "ev10",
+      "url": "https://www.ph3a.com.br/home/privacypolicy",
+      "title": "PH3A, Política de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "(ii) E-mail: privacidade@ph3a.com.br (iii) Política de privacidade (iv) Formulário de requisições dos titulares",
+      "locator": "Seção 10, 'Direitos do titular'",
+      "note": "A seção 13 repete o e-mail como contato do Encarregado.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Segundo a página 'Sobre', os fundadores criaram a Informarketing em 1995, vendida em 2007 ao grupo Experian, e fundaram a PH3A em 2013. 'other' em primary_identifiers: o DataTag identifica visitantes de sites por meio de uma tag instalada no site do cliente, que cruza a audiência com a base da PH3A; a página não diz qual identificador técnico (cookie, IP, dispositivo) é usado na correspondência. Na política, a PH3A se declara operadora na plataforma DataCoB e co-controladora no enriquecimento de bases de clientes."
+}

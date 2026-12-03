@@ -1,0 +1,130 @@
+{
+  "id": "auto-crivo",
+  "name": "Auto Crivo",
+  "legal_name": "AUTO CRIVO SOLUCOES LTDA",
+  "cnpj": "21072762000173",
+  "aliases": [
+    "Auto Periciado"
+  ],
+  "website": "https://www.autocrivo.com.br",
+  "description": "Empresa catarinense que oferece a lojistas, despachantes, concessionárias e financeiras consulta veicular pela placa, emissão de documentos de transferência, sistema RENAVE, vistoria veicular e uma análise de crédito e cadastral em que o cliente consulta o CPF ou CNPJ do comprador antes de fechar a venda ou liberar crédito.",
+  "products": [
+    {
+      "name": "Análise de crédito e cadastral",
+      "description": "Consulta de CPF ou CNPJ do cliente da loja, com consulta cadastral e validação, análise de crédito do comprador e apoio na aprovação da venda; resultado em alertas 'Nada Consta, Alerta ou Restrição'.",
+      "evidence_ids": [
+        "ev1"
+      ]
+    }
+  ],
+  "categories": [
+    "credit_intelligence",
+    "background_check"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "credit_history"
+  ],
+  "primary_identifiers": [
+    "cpf"
+  ],
+  "data_sources": [
+    "not_disclosed"
+  ],
+  "delivery_modes": [
+    "web_platform"
+  ],
+  "classification": "probable",
+  "rationale": "Identidade (ev2, ev3), Brasil e entrega a terceiros comprovadas: a loja consulta o CPF de pessoa física e recebe análise de crédito e cadastral (ev1). Falta a origem dos dados dessa análise.",
+  "pending_checks": [
+    "Quais bases externas alimentam a análise de crédito e cadastral (birô, órgãos oficiais ou revenda de outro fornecedor); o site e a política não dizem. A política só cita DETRAN, SENATRAN e SERPRO para o fluxo veicular.",
+    "Dados pessoais efetivamente retornados na consulta por CPF."
+  ],
+  "next_action": "Procurar documentação do produto, FAQ da página ou termos de uso do sistema para identificar a origem dos dados da consulta por CPF.",
+  "discovery_sources": [
+    "market"
+  ],
+  "notes": "A política declara 'Não vendemos dados pessoais' e que o compartilhamento é limitado a órgãos oficiais, fornecedores e ordens legais; isso se refere aos dados da própria relação com clientes, enquanto o produto de análise de crédito entrega dados de terceiros ao lojista. A página principal afirma 'Só entra o que podemos auditar e validar' sobre a qualidade das informações. Pode ser revenda de dados de um birô parceiro; não há prova na fonte. O endereço do DPO está protegido por script antispam no texto extraído e foi decodificado do atributo data-cfemail do HTML da própria página, sem dedução (mesmo endereço do atendimento geral).",
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.autocrivo.com.br/",
+      "title": "Auto Crivo - Consulta veicular, RENAVE e vistoria para lojas",
+      "source_type": "official_website",
+      "excerpt": "Consulte o CPF ou CNPJ do cliente antes de fechar o negócio ou liberar crédito, com mais segurança na decisão da loja.",
+      "note": "Item 'Análise de crédito e cadastral', com 'Consulta cadastral e validação', 'Análise de crédito do comprador' e 'Apoio na aprovação da venda'. A página cita lojistas, despachantes, concessionárias e financeiras como público.",
+      "supports": [
+        "third_party_delivery",
+        "natural_persons",
+        "brazil_operations",
+        "products",
+        "categories",
+        "primary_identifiers"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.autocrivo.com.br/politica-de-privacidade.html",
+      "title": "Auto Crivo - Política de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "Atualizado em julho de 2026 · Auto Crivo Soluções Ltda — CNPJ 21.072.762/0001-73",
+      "note": "A política descreve a Auto Crivo como parceira de lojas de veículos e financeiras, com consulta veicular, análise de crédito e cadastral, documentos digitais e RENAVE.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "privacy_policy",
+        "brazil_operations"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/21072762000173",
+      "title": "BrasilAPI - CNPJ 21.072.762/0001-73",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"AUTO CRIVO SOLUCOES LTDA\"",
+      "note": "Situação cadastral ATIVA; Blumenau/SC. Nomes de sócios omitidos.",
+      "supports": [
+        "cnpj",
+        "legal_name",
+        "identity",
+        "operational_status"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.autocrivo.com.br/politica-de-privacidade.html",
+      "title": "Auto Crivo - Política de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "Para exercer esses direitos, entre em contato com nosso DPO pelo e-mail",
+      "locator": "Seção 10, Seus direitos",
+      "note": "O endereço aparece protegido por antispam no texto extraído e foi decodificado do HTML da página (atendimento@autocrivo.com.br). A seção 2 também o indica como DPO para 'exercício de direitos'. O texto cita que podem pedir informações para confirmar a identidade.",
+      "supports": [
+        "privacy_channel",
+        "identity_verification"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "privacy": {
+    "policy_url": "https://www.autocrivo.com.br/politica-de-privacidade.html",
+    "policy_evidence_id": "ev2",
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": "A política diz que poderá solicitar informações para confirmar a identidade do solicitante (ev4).",
+    "notes": "A política indica o e-mail do DPO para exercício de direitos, mas o endereço está oculto por antispam no texto e não aparece literalmente no trecho da evidência; por isso o canal não foi registrado como oficial. Endereço decodificado do HTML: atendimento@autocrivo.com.br. A política cobre clientes e visitantes e não esclarece se atende pessoas consultadas no produto de crédito, que não são clientes."
+  },
+  "country": "BR",
+  "operates_in_brazil": true,
+  "parent_company": null,
+  "operational_status": "active",
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03"
+}

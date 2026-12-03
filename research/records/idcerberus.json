@@ -1,0 +1,193 @@
+{
+  "country": "BR",
+  "operates_in_brazil": true,
+  "parent_company": null,
+  "operational_status": "active",
+  "next_action": null,
+  "pending_checks": [],
+  "discovery_sources": [
+    "market",
+    "search_engine"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "id": "idcerberus",
+  "name": "idCerberus",
+  "legal_name": "REACT IT SOLUCOES EM TECNOLOGIA LTDA",
+  "cnpj": "30108283000150",
+  "aliases": [
+    "IDCerberus",
+    "REACT-IT SOLUÇÕES EM TECNOLOGIA LTDA.",
+    "React IT Solutions"
+  ],
+  "website": "https://idcerberus.com",
+  "description": "Plataforma de Brasília (DF) de KYC, KYB, AML e background check para fintechs, vendida por API e SDK. A família 'Enriquecimento cadastral' da API consulta, a partir do CPF, dados cadastrais e situação na Receita Federal, óbito, endereços, histórico de telefones e e-mails, e pessoas relacionadas com o tipo de relacionamento, além de consultas de MEI, PIS, Cartão SUS e local de votação no TSE.",
+  "products": [
+    {
+      "name": "API de enriquecimento cadastral de pessoa física",
+      "description": "Serviços por CPF: dados cadastrais, endereços, histórico de telefones e e-mails, pessoas relacionadas, MEI e situação na Receita Federal.",
+      "evidence_ids": [
+        "ev1"
+      ]
+    },
+    {
+      "name": "Plataforma de KYC, KYB e AML",
+      "description": "Validação de identidade, documentos, background check e onboarding digital.",
+      "evidence_ids": [
+        "ev2"
+      ]
+    }
+  ],
+  "categories": [
+    "data_enrichment",
+    "people_search",
+    "background_check",
+    "fraud_prevention"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "birth_date",
+    "mother_name",
+    "death_records",
+    "address",
+    "phone",
+    "email",
+    "family_relations",
+    "corporate_roles"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "phone",
+    "email"
+  ],
+  "data_sources": [
+    "public_records",
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "api",
+    "web_platform"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade: razão social e CNPJ nos termos e política (ev3) e no registro público (ev5). Brasil: sede em Brasília e oferta a fintechs reguladas no Brasil (ev2, ev3). Pessoas físicas e entrega a terceiros: API por CPF que devolve endereços, telefones, e-mails e pessoas relacionadas a clientes integrados (ev1). Fontes externas: o site declara validação cruzada em bases públicas e privadas (ev2) e a documentação informa a origem da informação nos serviços de Receita Federal (ev1).",
+  "privacy": {
+    "policy_url": "https://idcerberus.com/termos-de-uso-e-politica-de-privacidade/",
+    "policy_evidence_id": "ev3",
+    "contact_status": "not_found",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Os termos e a política cobrem os usuários da plataforma e não trazem e-mail, formulário ou encarregado para pedidos de titulares; nada específico para pessoas consultadas por clientes. Busca limitada às páginas institucional, termos e documentação."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://api-docs.idcerberus.com/guides/pessoas/enriquecimento-cadastral/",
+      "title": "idCerberus API, Enriquecimento cadastral",
+      "source_type": "api_docs",
+      "excerpt": "Use estes serviços para validar dados de CPF, complementar cadastros e confirmar associações entre uma pessoa e seus dados de contato.",
+      "locator": null,
+      "note": "A tabela de serviços inclui histórico de telefones e e-mails por CPF, endereços e pessoas relacionadas ('Retorna pessoas relacionadas ao CPF e o tipo de relacionamento identificado'). Nenhuma consulta foi executada.",
+      "supports": [
+        "natural_persons",
+        "third_party_delivery",
+        "external_sources",
+        "products",
+        "personal_data_types",
+        "primary_identifiers",
+        "delivery_modes",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://idcerberus.com",
+      "title": "idCerberus, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Plataforma de KYC, KYB e AML usada por PSPs, BaaS e Instituições de Pagamento que operam volume crítico.",
+      "locator": null,
+      "note": "A página também diz '...validação cruzada em bases públicas e privadas. Cobertura nacional, 26 estados + DF.'",
+      "supports": [
+        "products",
+        "brazil_operations",
+        "third_party_delivery",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://idcerberus.com/termos-de-uso-e-politica-de-privacidade/",
+      "title": "idCerberus, Termos de Uso e Privacidade",
+      "source_type": "terms_of_use",
+      "excerpt": "O IDCerberus é uma plataforma oferecida por REACT-IT SOLUÇÕES EM TECNOLOGIA LTDA., pessoa jurídica de direito privado, desenvolvedora de software, inscrita no CNPJ sob o nº 30.108.283/0001-50",
+      "locator": null,
+      "note": "Sede em Brasília/DF.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "privacy_policy",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://idcerberus.com/",
+      "title": "idCerberus, página inicial (fontes)",
+      "source_type": "official_website",
+      "excerpt": "Identificamos fraudes de identidade que usam máscaras, fotografias, vídeos e deep fake através de análise por inteligência artificial e validação cruzada em bases públicas e privadas.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "external_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/30108283000150",
+      "title": "BrasilAPI, consulta CNPJ 30.108.283/0001-50",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"REACT IT SOLUCOES EM TECNOLOGIA LTDA\"",
+      "locator": null,
+      "note": "Nome fantasia REACT IT SOLUTIONS; situação ATIVA; Brasília (DF).",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
+    }
+  ],
+  "notes": "O site tem ferramentas gratuitas que apenas validam o formato de CPF e CNPJ; elas não foram consideradas evidência de intermediação."
+}

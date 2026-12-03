@@ -1,0 +1,133 @@
+{
+  "id": "checkr",
+  "name": "Checkr",
+  "legal_name": null,
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": [
+    "Checkr, Inc."
+  ],
+  "country": "US",
+  "operates_in_brazil": null,
+  "website": "https://checkr.com",
+  "operational_status": "active",
+  "description": "Plataforma norte-americana de background check para empregadores. Pelo produto de verificações internacionais, clientes consultam candidatos em mais de 200 países e territórios (antecedentes criminais, listas restritivas, educação e histórico de crédito), e o site lista o Brasil entre os países com consulta de crédito. Não há entidade, site ou política de privacidade para o Brasil, e o catálogo de software Capterra Brasil indica disponibilidade apenas no Canadá e nos Estados Unidos.",
+  "products": [
+    {
+      "name": "International background checks",
+      "description": "Verificações de candidatos fora dos EUA, em mais de 200 países, incluindo busca criminal, listas restritivas, verificação de educação e checagem de crédito em países listados (entre eles o Brasil).",
+      "evidence_ids": [
+        "ev1",
+        "ev2"
+      ]
+    }
+  ],
+  "categories": [
+    "background_check"
+  ],
+  "personal_data_types": [
+    "name",
+    "lawsuits",
+    "credit_history",
+    "debts",
+    "sanctions_lists",
+    "education",
+    "other"
+  ],
+  "primary_identifiers": [
+    "name"
+  ],
+  "data_sources": [
+    "public_records",
+    "commercial_partners",
+    "client_contributed"
+  ],
+  "delivery_modes": [
+    "api",
+    "web_platform",
+    "reports"
+  ],
+  "classification": "probable",
+  "rationale": null,
+  "pending_checks": [
+    "Atuação sobre pessoas no Brasil: a página afirma checagem de crédito 'disponível' no Brasil, mas não há entidade brasileira, política com LGPD, canal para titulares no Brasil nem confirmação de que clientes brasileiros possam contratar.",
+    "Os produtos citados são vendidos a empregadores, em geral norte-americanos, para verificar candidatos no exterior; falta prova de que a oferta alcance pessoas no Brasil de forma efetiva e atual.",
+    "Política de privacidade lida (ev4) é voltada aos EUA, UE/EEA/Reino Unido e Canadá; sem versão para o Brasil."
+  ],
+  "next_action": "Procurar documentação de país (cobertura do Brasil, fontes locais) ou política com LGPD; sem prova, mover para excluded por ausência de oferta ao Brasil.",
+  "privacy": {
+    "policy_url": "https://checkr.com/legal/privacy-policy",
+    "policy_evidence_id": "ev4",
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "A política geral remete titulares a um portal de suporte e a hello@checkr.com para candidatos dos EUA, com políticas próprias para UE/EEA/Reino Unido e Canadá. Não há política nem canal específicos para o Brasil, e nada foi atribuído a esta oferta."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://checkr.com/international-background-checks",
+      "title": "International background checks - Checkr",
+      "source_type": "official_website",
+      "excerpt": "Scale your global hiring by conducting background checks in 200+ countries on one easy-to-use platform.",
+      "locator": null,
+      "note": "Página da Checkr, Inc. (EUA); a lista de países por produto está nesta página.",
+      "supports": [
+        "identity",
+        "products",
+        "external_sources",
+        "third_party_delivery",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://checkr.com/international-background-checks",
+      "title": "International background checks - Checkr",
+      "source_type": "official_website",
+      "excerpt": "Available in United Kingdom, Canada, The Netherlands, Mexico, and Brazil.",
+      "locator": "International credit history",
+      "note": "Trecho sobre a checagem de histórico de crédito (pagamentos, dívidas e indicadores de falência) em país de residência do candidato. É a única menção ao Brasil encontrada no site.",
+      "supports": [
+        "brazil_operations",
+        "natural_persons",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.capterra.com.br/software/177814/checkr",
+      "title": "Checkr - Capterra Brasil",
+      "source_type": "third_party_catalog",
+      "excerpt": "Canadá, Estados Unidos",
+      "locator": "Países disponíveis",
+      "note": "Listagem de terceiro: o catálogo Capterra Brasil indica países disponíveis Canadá e Estados Unidos, o que sugere ausência de oferta local.",
+      "supports": [
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://checkr.com/legal/privacy-policy",
+      "title": "Checkr Privacy Policy",
+      "source_type": "privacy_policy",
+      "excerpt": "As a global company, Checkr performs Services for Customers and Candidates all over the world.",
+      "locator": "10.1 Information Transfers outside Your Home Country",
+      "note": "Política com seções para os EUA, UE/EEA/Reino Unido e Canadá; o Brasil não aparece.",
+      "supports": [
+        "privacy_policy",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "search_engine"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Descoberta por listagem no Capterra Brasil. 'other' em personal_data_types: antecedentes criminais citados na oferta de busca criminal internacional. Nenhum CNPJ ou entidade brasileira localizado."
+}

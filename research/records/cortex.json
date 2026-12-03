@@ -1,0 +1,177 @@
+{
+  "parent_company": null,
+  "aliases": [
+    "Cortex Growth",
+    "Cortex Inteligência de Vendas B2B"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "operational_status": "active",
+  "pending_checks": [
+    "Origem dos dados de decisores e contatos não declarada em fonte primária; o aviso de privacidade trata de titulares que usam o site e não da base de contatos.",
+    "Confirmar em documentação de produto ou contrato se os dados de contato vêm de base própria, parceiros ou fontes públicas."
+  ],
+  "next_action": "Procurar documentação de dados do Cortex Growth/Research (fontes, política de dados de contatos) e confirmar se o canal dpo@ atende titulares da base.",
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "A pista veio do diretório B2B Stack (cortex-vendas); cortex.com.br é outra empresa (hardware industrial) e foi descartada. O diretório B2B Stack não foi usada como prova. Documento de privacidade correto em /aviso-de-privacidade.",
+  "id": "cortex",
+  "name": "Cortex Intelligence",
+  "legal_name": "CORTEX INTELLIGENCE TECNOLOGIA LTDA",
+  "cnpj": "06068735000214",
+  "website": "https://www.cortex-intelligence.com/",
+  "description": "Empresa de inteligência de dados cuja solução Cortex Growth oferece a clientes inteligência de vendas B2B: dossiês de contas com buying committee (cargos, áreas, LinkedIn, e-mails e celulares), enriquecimento de CRM e prospecção outbound.",
+  "products": [
+    {
+      "name": "Cortex Growth (Planner, Research, Outbound)",
+      "description": "Dossiês de contas com comitê de compras e contatos de decisores, plugin de dados de contatos e envio de contas e contatos enriquecidos ao CRM.",
+      "evidence_ids": [
+        "ev2",
+        "ev3"
+      ]
+    }
+  ],
+  "categories": [
+    "lead_generation",
+    "data_enrichment",
+    "market_intelligence"
+  ],
+  "personal_data_types": [
+    "name",
+    "corporate_roles",
+    "professional_contact",
+    "email",
+    "phone",
+    "social_media"
+  ],
+  "primary_identifiers": [
+    "name"
+  ],
+  "data_sources": [
+    "not_disclosed"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "integrations",
+    "other"
+  ],
+  "classification": "probable",
+  "rationale": "Identidade e Brasil pelo aviso de privacidade (ev1) e registro (ev6). Pessoas físicas e entrega a clientes: o Cortex Growth entrega buying committee com cargos, LinkedIn, e-mails e celulares e envia contatos enriquecidos ao CRM (ev2, ev3). Falta fonte primária sobre a origem desses dados de contatos (external_sources): o aviso de privacidade cobre site e serviços relacionados e só menciona 'dados tornados públicos' de forma genérica (ev4).",
+  "privacy": {
+    "policy_url": "https://www.cortex-intelligence.com/aviso-de-privacidade",
+    "policy_evidence_id": "ev1",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "dpo@cortex-intelligence.com",
+        "evidence_id": "ev5",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact"
+        ],
+        "scope": "Aviso de privacidade que cobre o site e serviços relacionados; não declara se atende titulares da base de contatos que não interagiram com o site.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Endereço publicado na seção 9.4 do aviso."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": "O mesmo texto aparece em /policita-de-privacidade (URL com erro de digitação linkada pelos termos)."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.cortex-intelligence.com/aviso-de-privacidade",
+      "title": "Aviso de Privacidade da Cortex",
+      "source_type": "privacy_policy",
+      "excerpt": "Cortex Intelligence Tecnologia Ltda., sociedade limitada, domiciliada na cidade e Estado de São Paulo, na Avenida Paulo VI, nº 621, Sumaré, CEP 01262-010, inscrita no CNPJ/MF sob o nº 06.068.735/0002-14",
+      "locator": "3.2",
+      "note": "O CNPJ informado é de filial; o registro mostra a matriz com a mesma razão social (0001-33).",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "brazil_operations",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.cortex-intelligence.com/growth",
+      "title": "Cortex Growth",
+      "source_type": "official_website",
+      "excerpt": "buying committee integrado (cargos, áreas, LinkedIn, e-mails e celulares disponíveis do comitê de compras)",
+      "locator": "Planner / Research",
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "personal_data_types",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.cortex-intelligence.com/growth",
+      "title": "Cortex Growth",
+      "source_type": "official_website",
+      "excerpt": "Conecta a inteligência da Cortex diretamente ao seu CRM para ativar as operações de prospecção outbound. A ferramenta automatiza o envio de contas e contatos enriquecidos para o funil",
+      "locator": "Outbound",
+      "note": null,
+      "supports": [
+        "third_party_delivery",
+        "delivery_modes",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.cortex-intelligence.com/aviso-de-privacidade",
+      "title": "Aviso de Privacidade da Cortex",
+      "source_type": "privacy_policy",
+      "excerpt": "Dados tornados públicos: sempre respeitando a legislação aplicável, dados pessoais cujo acesso é público ou que foram tornados manifestamente públicos pelo seu titular",
+      "locator": "4.1.3",
+      "note": "Cláusula genérica, sem ligar à base de contatos do produto.",
+      "supports": [
+        "data_sources",
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.cortex-intelligence.com/aviso-de-privacidade",
+      "title": "Aviso de Privacidade da Cortex",
+      "source_type": "privacy_policy",
+      "excerpt": "você deverá entrar em contato com a Cortex por meio do seguinte e-mail: dpo@cortex-intelligence.com.",
+      "locator": "9.4",
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/06068735000214",
+      "title": "BrasilAPI, consulta de CNPJ 06.068.735/0002-14",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"CORTEX INTELLIGENCE TECNOLOGIA LTDA\"",
+      "locator": null,
+      "note": "Situação ATIVA (filial).",
+      "supports": [
+        "cnpj",
+        "legal_name",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ]
+}

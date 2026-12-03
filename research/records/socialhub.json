@@ -1,0 +1,40 @@
+{
+  "id": "socialhub",
+  "name": "SocialHub",
+  "legal_name": null,
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": [],
+  "country": "BR",
+  "operates_in_brazil": null,
+  "website": null,
+  "operational_status": "unknown",
+  "description": null,
+  "products": [],
+  "categories": [],
+  "personal_data_types": [],
+  "primary_identifiers": [],
+  "data_sources": [],
+  "delivery_modes": [],
+  "classification": "unverified",
+  "rationale": null,
+  "pending_checks": [
+    "Identificação da entidade (razão social e CNPJ), atuação no Brasil, oferta a pessoas físicas, fontes e entrega a terceiros: ainda não investigados com fonte primária."
+  ],
+  "next_action": "Investigar a partir da pista de descoberta: Contato de sócios por CNPJ (lead_generation)",
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Canal de titulares ainda não pesquisado."
+  },
+  "evidence": [],
+  "discovery_sources": [
+    "investigation_lead"
+  ],
+  "first_verified_at": null,
+  "last_verified_at": null,
+  "notes": "Registro mínimo criado na consolidação a partir de pista de descoberta; sem evidência. O país 'BR' é valor padrão do campo, não informação verificada."
+}

@@ -1,0 +1,154 @@
+{
+  "id": "tim-ads",
+  "name": "TIM Ads (TIM S.A.)",
+  "legal_name": "TIM S A",
+  "cnpj": "02421421000111",
+  "parent_company": null,
+  "aliases": [
+    "TIM Ads",
+    "TIM Precision",
+    "TIM Vision",
+    "TIM Activation"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://timads.digital/",
+  "operational_status": "active",
+  "description": "Plataforma de publicidade digital da operadora TIM, que oferece a anunciantes a segmentação de públicos formados por clientes da operadora que autorizaram o uso de seus dados para fins publicitários. O site lista mais de 1.300 atributos (incluindo geolocalização em tempo real, score de crédito, dados demográficos e interesses) para compor audiências e mais de 60 personas, ativa campanhas nos canais da TIM e fora deles e oferece mensuração 1:1 e pesquisas. Em novembro de 2026 a TIM anunciou que o UOL passou a revender as soluções de mídia e segmentação do TIM Ads a seus próprios anunciantes.",
+  "products": [
+    {
+      "name": "TIM Precision",
+      "description": "Composição de audiências com mais de 1.300 atributos da base de clientes da TIM (geolocalização, interesses, dados demográficos, score de crédito, entre outros), em clusters e personas.",
+      "evidence_ids": [
+        "ev1",
+        "ev3"
+      ]
+    },
+    {
+      "name": "TIM Vision",
+      "description": "Mensuração 1:1 e insights sobre a audiência das campanhas, entregues ao anunciante.",
+      "evidence_ids": [
+        "ev2"
+      ]
+    },
+    {
+      "name": "TIM Activation",
+      "description": "Ativação das campanhas em canais da TIM e fora deles (visibilidade, leads, drive to store, tráfego, instalação de app e pesquisas).",
+      "evidence_ids": [
+        "ev1"
+      ]
+    }
+  ],
+  "categories": [
+    "advertising",
+    "consumer_profiling"
+  ],
+  "personal_data_types": [
+    "geolocation",
+    "credit_score",
+    "demographics",
+    "interests",
+    "online_behavior"
+  ],
+  "primary_identifiers": [
+    "phone"
+  ],
+  "data_sources": [
+    "telecom_operators",
+    "own_platform_users"
+  ],
+  "delivery_modes": [
+    "audience_segments",
+    "reports"
+  ],
+  "classification": "probable",
+  "rationale": null,
+  "pending_checks": [
+    "Entrega a terceiros não comprovada: não está claro se o anunciante recebe dado individualizado ou apenas relatórios agregados (mensuração 1:1 interna à TIM). Canal de titulares não lido (403).",
+    "Ler a política de privacidade da TIM S.A. e a Central de Privacidade (tim.com.br respondeu 403 do Incapsula ao acesso automatizado) para identificar o canal de titulares e sua abrangência.",
+    "Confirmar se o TIM Ads é operado pela própria TIM S.A. ou por controlada, e se o anunciante recebe algum dado individualizado (além de relatórios) pelo TIM Vision.",
+    "Verificar quais identificadores indexam a base: primary_identifiers registra o telefone por ser a base de linhas móveis da operadora, sem que a documentação lida o declare."
+  ],
+  "next_action": "Ler política e materiais comerciais do TIM Ads em navegador e verificar se há segmentos individualizados ou dados entregues ao anunciante.",
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "A política de privacidade e a Central de Privacidade da TIM (tim.com.br) bloquearam o acesso automatizado (HTTP 403, Incapsula) e não foram contornadas. A política do site timads.digital (politica-de-privacidade.pdf) trata de visitantes e leads do próprio site, cita genericamente 'EMPRESA' e o e-mail adm@timads.digital, sem indicar que atende pedidos de clientes da TIM cujos dados alimentam as audiências; por isso não foi registrada como canal oficial."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://timads.digital/",
+      "title": "TIM Ads: plataforma de publicidade digital da TIM",
+      "source_type": "official_website",
+      "excerpt": "Utilizamos +1300 data points TIM para identificar com precisão pessoas, locais e momentos ideais.",
+      "locator": null,
+      "note": "A mesma página lista como data points 'Score de crédito', 'Geolocalização real time', 'Dados demográficos' e 'Interesses', e mais de 60 personas (consumidores de baixa renda, desbancarizados, aposentados, motoristas, entre outras).",
+      "supports": [
+        "identity",
+        "brazil_operations",
+        "natural_persons",
+        "external_sources",
+        "third_party_delivery",
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://timads.digital/",
+      "title": "TIM Ads: plataforma de publicidade digital da TIM",
+      "source_type": "official_website",
+      "excerpt": "Mensuração 1:1 e insights sobre sua audiência.",
+      "locator": null,
+      "note": "Solução TIM Vision, descrita para anunciantes.",
+      "supports": [
+        "third_party_delivery",
+        "products",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://teletime.com.br/09/11/2026/uol-tim-adds/",
+      "title": "Teletime: TIM e UOL fazem parceria para plataforma de publicidade TIM Ads (09/11/2026)",
+      "source_type": "press",
+      "excerpt": "Atualmente, o TIM Ads reúne mais de 34 milhões de usuários ativos que autorizaram o uso de seus dados para fins publicitários.",
+      "locator": null,
+      "note": "A mesma reportagem diz que o UOL passa a oferecer a seus anunciantes as soluções de mídia e segmentação do TIM Ads, 'utilizem os canais de comunicação e os dados da operadora'. Fonte secundária: a empresa confirma 1,3 mil pontos de dados no próprio site (ev1).",
+      "supports": [
+        "natural_persons",
+        "external_sources",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/02421421000111",
+      "title": "BrasilAPI: consulta CNPJ 02.421.421/0001-11",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"TIM S A\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA. O vínculo entre o TIM Ads e esta pessoa jurídica é inferido de o site se descrever como a plataforma de publicidade 'da TIM' e da imprensa; nenhum documento do site traz a razão social.",
+      "supports": [
+        "legal_name",
+        "cnpj",
+        "identity",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Unidade de negócio: o TIM Ads não foi identificado como pessoa jurídica própria; a entidade registrada é a operadora, com o TIM Ads em aliases e produtos. Os números de base (34 milhões, 1.300 pontos de dados) são declarações da empresa, não auditadas. O PDF comercial do site (timads.digital/files/tim.pdf, 2024) fala em '+34 MM de usuários acionáveis e ativos com opt-in' e em canais on network e off network. Não foi localizada apuração de autoridade sobre o TIM Ads. O identificador 'phone' é inferido de a base ser de usuários de linhas da TIM (ev3); o site não documenta o identificador. Rebaixado de confirmed para probable na verificação independente (etapa 5): critério de enquadramento não demonstrado por fonte primária."
+}

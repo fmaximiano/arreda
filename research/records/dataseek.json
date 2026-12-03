@@ -1,0 +1,368 @@
+{
+  "country": "BR",
+  "operates_in_brazil": true,
+  "operational_status": "active",
+  "parent_company": null,
+  "aliases": [
+    "DataSeek",
+    "Plataforma DataWeb",
+    "Big DataSeek"
+  ],
+  "legal_name": "RIF DADOS DO BRASIL LTDA",
+  "cnpj": "29843839000173",
+  "next_action": null,
+  "pending_checks": [
+    "Conferir no navegador o e-mail do encarregado na página /lgpd/ (oculto no texto bruto) e, se confirmado, trocar o canal para o tipo e-mail."
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Descoberta como \"Plataforma DataWeb\" (catálogo B2B Stack, p. 2); o B2B Stack não informa o site, e a política da DataSeek identifica web.dataseek.com.br como DataWeb. O escopo é bem mais amplo que prospecção B2B: a página diz que a base serve a instituições financeiras, birôs de crédito e seguradoras, e anuncia \"95.501.872 consumidores ativos\" e API de CPF. A página LGPD afirma que a base não é usada para publicidade dirigida a pessoas naturais, mas a página de DataList menciona \"Listas B2B e B2C\". Nenhuma consulta de CPF ou teste de API foi feito.",
+  "id": "dataseek",
+  "name": "Dataseek",
+  "website": "https://dataseek.com.br",
+  "description": "Empresa de big data que mantém base cadastral de pessoas e empresas do Brasil e a entrega a empresas contratantes por plataforma web (DataWeb), API e arquivos, para geração de leads B2B, enriquecimento, consulta cadastral, prevenção a fraude e análise de risco. Os dados de pessoas naturais incluem identificação, contato e dados socioeconômicos.",
+  "products": [
+    {
+      "name": "DataLeads",
+      "description": "Leads B2B com filtros por CNAE, cargo, departamento e hierarquia e contato de decisores, via SaaS ou integração.",
+      "evidence_ids": [
+        "ev9"
+      ]
+    },
+    {
+      "name": "DataSearch (plataforma DataWeb)",
+      "description": "Consulta cadastral online por CPF, CNPJ, e-mail, domínio, nome e telefone.",
+      "evidence_ids": [
+        "ev3",
+        "ev8"
+      ]
+    },
+    {
+      "name": "DataAPI",
+      "description": "API de dados com mais de 600 fontes, incluindo consulta de CNPJ e consulta básica de CPF.",
+      "evidence_ids": [
+        "ev7"
+      ]
+    },
+    {
+      "name": "DataPlus e DataList",
+      "description": "Enriquecimento de bases de clientes e segmentação de listas B2B e B2C com mais de 50 filtros, com exportação em Excel e integrações.",
+      "evidence_ids": [
+        "ev4",
+        "ev6"
+      ]
+    }
+  ],
+  "categories": [
+    "people_search",
+    "data_aggregation",
+    "data_enrichment",
+    "lead_generation",
+    "mailing_lists",
+    "fraud_prevention",
+    "credit_intelligence"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "birth_date",
+    "mother_name",
+    "email",
+    "phone",
+    "address",
+    "income",
+    "occupation",
+    "education",
+    "employment",
+    "corporate_roles",
+    "professional_contact"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "name",
+    "email",
+    "phone"
+  ],
+  "data_sources": [
+    "public_records",
+    "open_government_data",
+    "public_web",
+    "commercial_partners",
+    "positive_credit_registry"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "api",
+    "batch_file",
+    "integrations"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade e Brasil pela página LGPD e pelo registro (ev1, ev2); a política liga DataWeb à mesma entidade (ev3). Pessoas físicas: base cadastral de pessoas naturais com identificação, contato e dados socioeconômicos (ev4) e consulta de CPF (ev7). Fontes externas: mais de 600 fontes públicas e fornecedores (ev5, ev10). Entrega a terceiros: base fornecida a empresas contratantes (ev6) por SaaS e API (ev7 a ev9).",
+  "privacy": {
+    "policy_url": "https://dataseek.com.br/politica-de-privacidade/",
+    "policy_evidence_id": "ev4",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "other",
+        "value": "E-mail do encarregado (DPO) publicado na seção \"Canal do Titular\" de https://dataseek.com.br/lgpd/ (endereço oculto por proteção anti-spam na página)",
+        "evidence_id": "ev11",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact",
+          "access",
+          "correction",
+          "deletion",
+          "opt_out"
+        ],
+        "scope": "Titulares dos dados da base cadastral que a DataSeek mantém como controladora; a página diz que o atendimento é gratuito e não exige relação comercial.",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Endereço não legível no texto bruto (Cloudflare). Conferir no navegador antes de promover. A página tem botão \"Falar com o DPO\" e âncora #solicitacoes. Nada foi enviado."
+      }
+    ],
+    "identity_verification_requirements": "Anexar documento de identificação para comprovar a titularidade (ev12).",
+    "notes": "A política (seção 1) cita também um e-mail geral e telefone de contato, não usados como canal de titular."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://dataseek.com.br/lgpd/",
+      "title": "LGPD, Portal de Transparência (DataSeek)",
+      "source_type": "privacy_policy",
+      "excerpt": "RIF DADOS DO BRASIL LTDA (DataSeek) — CNPJ 29.843.839/0001-73.",
+      "locator": "Quem é o controlador",
+      "note": null,
+      "supports": [
+        "identity",
+        "cnpj",
+        "legal_name",
+        "brazil_operations",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/29843839000173",
+      "title": "BrasilAPI, consulta de CNPJ 29.843.839/0001-73",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"RIF DADOS DO BRASIL LTDA\"",
+      "locator": null,
+      "note": "Resposta JSON com situação cadastral ATIVA, município São Paulo/SP.",
+      "supports": [
+        "cnpj",
+        "legal_name",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://dataseek.com.br/politica-de-privacidade/",
+      "title": "Política de Privacidade da DataSeek",
+      "source_type": "privacy_policy",
+      "excerpt": "da plataforma DataWeb (web.dataseek.com.br)",
+      "locator": "Seção 1",
+      "note": "Liga a plataforma DataWeb, listada no catálogo B2B Stack, à entidade RIF Dados do Brasil Ltda. (DataSeek).",
+      "supports": [
+        "identity",
+        "products"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://dataseek.com.br/politica-de-privacidade/",
+      "title": "Política de Privacidade da DataSeek",
+      "source_type": "privacy_policy",
+      "excerpt": "Em relação às pessoas naturais, a DataSeek mantém base cadastral própria, compilada a partir dessas fontes, que pode conter dados de identificação (nome, data de nascimento, filiação, nacionalidade e números de documentos)",
+      "locator": "Seção 4.3",
+      "note": "A frase continua com contato (endereço, telefone, e-mail) e dados socioeconômicos (renda, ocupação, instrução).",
+      "supports": [
+        "natural_persons",
+        "personal_data_types",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://dataseek.com.br/lgpd/",
+      "title": "LGPD, Portal de Transparência (DataSeek)",
+      "source_type": "privacy_policy",
+      "excerpt": "As informações provêm de registros públicos e oficiais, publicações governamentais, coletas em ambientes públicos e fornecedores contratados — mais de 600 fontes.",
+      "locator": "Origem",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://dataseek.com.br/lgpd/",
+      "title": "LGPD, Portal de Transparência (DataSeek)",
+      "source_type": "privacy_policy",
+      "excerpt": "Com empresas contratantes dos nossos serviços — instituições financeiras, birôs de crédito, seguradoras, empresas de telecomunicações e demais organizações que utilizam as informações",
+      "locator": "Compartilhamento",
+      "note": "Finalidades declaradas na mesma página: enriquecimento e validação cadastral, prevenção a fraude, proteção ao crédito e inteligência de mercado.",
+      "supports": [
+        "third_party_delivery",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://dataseek.com.br/api-big-data/",
+      "title": "API Big Data (DataSeek)",
+      "source_type": "api_docs",
+      "excerpt": "Consulte o CPF de mais de 100 milhões de consumidores. *Base legal LGPD",
+      "locator": null,
+      "note": "A mesma página lista \"API avançada de consulta CNPJ\" e \"API básica de consulta CPF\". Nada foi consultado.",
+      "supports": [
+        "products",
+        "primary_identifiers",
+        "delivery_modes",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://dataseek.com.br/consultas-api-dados-datasearch/",
+      "title": "DataSearch (DataSeek)",
+      "source_type": "official_website",
+      "excerpt": "Utilize CPF, CNPJ, E-mail, Domínio, Nome e Telefone.",
+      "locator": null,
+      "note": "Plataforma web de consulta cadastral online com retorno em tempo real.",
+      "supports": [
+        "products",
+        "primary_identifiers"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev9",
+      "url": "https://dataseek.com.br/gere-leads-b2b-qualificados/",
+      "title": "DataLeads (DataSeek)",
+      "source_type": "official_website",
+      "excerpt": "Acesse leads B2B atualizados para suas equipes de prospecção.",
+      "locator": null,
+      "note": "A página lista \"Contato direto com decisores\", \"Filtros por departamento e hierarquia\" e \"28M+ empresas, 3M+ contatos B2B\".",
+      "supports": [
+        "products",
+        "categories",
+        "natural_persons",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev10",
+      "url": "https://dataseek.com.br/fontes-de-dados/",
+      "title": "Origem e Fontes de Dados (DataSeek)",
+      "source_type": "privacy_policy",
+      "excerpt": "Empresas gerenciadoras do Cadastro Positivo",
+      "locator": "Dados de Terceiros",
+      "note": "Mesma página lista Receita Federal (CPF, CNPJ, QSA), Google Maps, empresas parceiras e fornecedores licenciados.",
+      "supports": [
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev11",
+      "url": "https://dataseek.com.br/lgpd/",
+      "title": "LGPD, Portal de Transparência (DataSeek)",
+      "source_type": "privacy_policy",
+      "excerpt": "Fale com nosso Encarregado pelo Tratamento de Dados (DPO) para dúvidas, solicitações de acesso, correção ou exclusão de dados pessoais.",
+      "locator": "Canal do Titular",
+      "note": "O e-mail do encarregado aparece na página como link de e-mail protegido contra spam (texto exibido \"[email protected]\"), por isso o endereço não está literal no texto e o canal foi registrado como \"other\". O mesmo texto diz: \"O atendimento é gratuito e não exige que você tenha relação comercial com a DataSeek.\"",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev12",
+      "url": "https://dataseek.com.br/lgpd/",
+      "title": "LGPD, Portal de Transparência (DataSeek)",
+      "source_type": "privacy_policy",
+      "excerpt": "O acesso é liberado após a confirmação dos seus dados e o envio de documento de identidade que comprove a titularidade.",
+      "locator": "Perguntas frequentes",
+      "note": null,
+      "supports": [
+        "identity_verification"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "id": "eyeota",
+  "name": "Eyeota",
+  "legal_name": "Eyeota Pte Ltd",
+  "cnpj": null,
+  "parent_company": "Dun & Bradstreet",
+  "aliases": [
+    "Eyeota (Dun & Bradstreet)",
+    "Eyeota Audience Marketplace"
+  ],
+  "country": "SG",
+  "operates_in_brazil": null,
+  "website": "https://www.eyeota.com",
+  "operational_status": "active",
+  "description": "Empresa de Singapura, adquirida pela Dun & Bradstreet em 2021, que opera um marketplace global de audiências para publicidade. Segundo a política, reúne dados pseudonimizados de publishers, aplicativos, data brokers e empresas de pesquisa e os distribui a clientes e plataformas de anúncio como segmentos de interesse, demografia e intenção de compra. Os titulares são identificados por ID de cookie, ID de publicidade móvel e e-mail com hash, não por CPF; a política afirma que não coleta nome, e-mail ou endereço em texto simples. A página inicial informa 80.000+ segmentos e 180 países, e um depoimento de parceiro cita o Brasil entre os países ativados. Não foram localizadas entidade brasileira, política específica para o Brasil nem segmentos identificados como do Brasil; a política em português é só tradução.",
+  "products": [
+    {
+      "name": "Audience Marketplace",
+      "description": "Marketplace global de segmentos de audiência (interesse, demografia, intenção de compra) compostos por dados pseudonimizados, ativados em mais de 50 plataformas DSP, SSP, varejo e social.",
+      "evidence_ids": [
+        "ev4",
+        "ev5"
+      ]
+    }
+  ],
+  "categories": [
+    "advertising",
+    "consumer_profiling",
+    "data_marketplace"
+  ],
+  "personal_data_types": [
+    "cookie_id",
+    "advertising_id",
+    "email",
+    "ip_address",
+    "geolocation",
+    "interests",
+    "demographics",
+    "age",
+    "gender",
+    "income",
+    "online_behavior"
+  ],
+  "primary_identifiers": [
+    "cookie_id",
+    "advertising_id",
+    "hashed_email"
+  ],
+  "data_sources": [
+    "online_tracking",
+    "commercial_partners",
+    "surveys_panels"
+  ],
+  "delivery_modes": [
+    "audience_segments",
+    "integrations"
+  ],
+  "classification": "probable",
+  "rationale": "Identidade: Eyeota Pte Ltd, Singapura (ev1). Pessoas físicas e fontes externas: perfis pseudonimizados vinculados a cookie, ID de publicidade e e-mail com hash, obtidos de publishers, apps, data brokers e pesquisas (ev2, ev3). Entrega a terceiros: clientes compram, vendem e distribuem os dados por parceiros de plataforma (ev4). Pendente a atuação no Brasil: a única menção é um depoimento de um parceiro de dados na página inicial, sem entidade brasileira, política brasileira ou oferta de segmentos de pessoas no Brasil (ev5); a política em português é só tradução do texto global.",
+  "pending_checks": [
+    "Demonstrar por fonte primária atuação no Brasil: entidade brasileira, segmentos de audiência do Brasil ou política específica; hoje só há um depoimento de parceiro (ev5).",
+    "Confirmar se o catálogo da Audience Marketplace lista segmentos de pessoas no Brasil (não localizado nas páginas públicas).",
+    "O Privacy Center não indica se o formulário e o e-mail atendem titulares no Brasil nem cita a LGPD."
+  ],
+  "next_action": "Buscar fonte primária de oferta de audiências do Brasil (catálogo de dados, parceiros de dados brasileiros, política atualizada); se não houver, avaliar exclusão por ausência de atuação no Brasil.",
+  "privacy": {
+    "policy_url": "https://www.eyeota.com/eyeota-marketplace-privacy-policy",
+    "policy_evidence_id": "ev1",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "form",
+        "value": "https://www.eyeota.com/data-subject-request",
+        "evidence_id": "ev8",
+        "purposes": [
+          "data_subject_rights",
+          "access",
+          "deletion"
+        ],
+        "scope": "Eyeota Pte Ltd, formulário global de solicitação de titular (acesso, cópia, exclusão e outros direitos 'under applicable law'), aceito de qualquer pessoa sem conta, linkado pelo Privacy Center. Não menciona o Brasil nem a LGPD.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Prazo informado de 30 dias. Como a empresa indexa por cookie, ID de publicidade e e-mail com hash, a busca provavelmente exige o identificador do navegador ou o e-mail."
+      },
+      {
+        "type": "email",
+        "value": "privacy@eyeota.com",
+        "evidence_id": "ev7",
+        "purposes": [
+          "dpo_contact",
+          "general_privacy"
+        ],
+        "scope": "Contato do encarregado (Data Protection Officer) global da Eyeota Pte Ltd, informado no Privacy Center. A mesma página remete ao formulário para pedidos sobre dados mantidos.",
+        "requires_identity_verification": null,
+        "requires_login": null,
+        "preferred": false,
+        "notes": "Canal global, sem menção ao Brasil."
+      },
+      {
+        "type": "other",
+        "value": "https://www.eyeota.com/how-to-opt-out",
+        "evidence_id": "ev9",
+        "purposes": [
+          "opt_out"
+        ],
+        "scope": "Opt-out de segmentação e venda/compartilhamento de dados da plataforma por navegador, mediante cookie de exclusão.",
+        "requires_identity_verification": false,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Opt-out publicitário, não é pedido de titular; precisa ser refeito em cada navegador ou dispositivo."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": "Canais globais publicados pela empresa para qualquer titular; abrangência para o Brasil não confirmada e a política não trata do Brasil; a política não trata do Brasil e não se confirma atendimento específico a titulares brasileiros. A política em português (PDF, maio de 2025) é tradução do texto global em português de Portugal, sem menção à LGPD."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.eyeota.com/eyeota-marketplace-privacy-policy",
+      "title": "Eyeota Marketplace and Audience Platform Privacy Policy",
+      "source_type": "privacy_policy",
+      "excerpt": "The Platform is operated by Eyeota Pte Ltd, a Singapore registered company with company number 201223893Z and with the registered address of",
+      "locator": "Quem opera a plataforma",
+      "note": "Política global em inglês; a versão em português é um PDF traduzido (maio de 2025) que não menciona a LGPD nem o Brasil.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.eyeota.com/eyeota-marketplace-privacy-policy",
+      "title": "Eyeota Marketplace and Audience Platform Privacy Policy",
+      "source_type": "privacy_policy",
+      "excerpt": "Platform Data is collected from a variety of online and offline sources, such as via website publishers, mobile applications, data brokers and market research companies.",
+      "locator": "What does Eyeota's Platform do?",
+      "note": "Fontes externas: publishers, aplicativos, data brokers e empresas de pesquisa de mercado.",
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.eyeota.com/eyeota-marketplace-privacy-policy",
+      "title": "Eyeota Marketplace and Audience Platform Privacy Policy",
+      "source_type": "privacy_policy",
+      "excerpt": "pseudonymous information such as a cookie ID on your browser, mobile advertising IDs, or addressable media identifiers; (b) obfuscated personal information such as hashed email addresses where direct identifiers are removed",
+      "locator": "What information does Eyeota Platform hold?",
+      "note": "A mesma política diz que a plataforma 'is not designed to collect any identifiable Personal Data such as full name, email address, physical address' e que dados que identifiquem diretamente o indivíduo são contratualmente proibidos.",
+      "supports": [
+        "primary_identifiers",
+        "personal_data_types",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.eyeota.com/eyeota-marketplace-privacy-policy",
+      "title": "Eyeota Marketplace and Audience Platform Privacy Policy",
+      "source_type": "privacy_policy",
+      "excerpt": "Eyeota's Platform allows Eyeota's clients to buy, sell & distribute Platform Data via our Platform Data Partners listed here for the specific purposes of:",
+      "locator": "What is the purpose of Eyeota's Platform?",
+      "note": "A política também descreve segmentos de interesse, demográficos (idade, gênero, faixa de renda) e de intenção de compra.",
+      "supports": [
+        "third_party_delivery",
+        "products",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.eyeota.com/",
+      "title": "Eyeota | Audience Data Marketplace",
+      "source_type": "official_website",
+      "excerpt": "We started our activation journey with Eyeota back in 2015, kicking-off in the US, UK and Germany before then expanded into APAC and France a few years ago. Recently we were able to add Italy, Spain, Canada, Mexico and Brazil",
+      "locator": "Depoimento de cliente/parceiro (YouGov)",
+      "note": "Única menção ao Brasil encontrada nas páginas da empresa: depoimento de um provedor de dados parceiro, sem entidade brasileira, política brasileira nem catálogo de segmentos por país. Não é prova suficiente de oferta atual a pessoas no Brasil.",
+      "supports": [
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.eyeota.com/about-eyeota",
+      "title": "About Eyeota",
+      "source_type": "official_website",
+      "excerpt": "before eventually was acquired by Dun & Bradstreet in 2021.",
+      "locator": "Our History",
+      "note": null,
+      "supports": [
+        "parent_company"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.eyeota.com/privacy-center-contact-us",
+      "title": "Privacy Center: Contact Us | Eyeota",
+      "source_type": "privacy_policy",
+      "excerpt": "Email contact: privacy@eyeota.com",
+      "locator": "Data Protection Officer",
+      "note": "A mesma página remete ao formulário de solicitação de titular ('Data Subject Request Form'). Contato global, sem menção ao Brasil.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev8",
+      "url": "https://www.eyeota.com/data-subject-request",
+      "title": "Data Subject Request | Eyeota",
+      "source_type": "privacy_policy",
+      "excerpt": "This is the form for submitting a request to see what data Eyeota may have about you, to obtain a copy of that data, to ask that Eyeota delete your data, and to exercise other rights under applicable law.",
+      "locator": "Data Subject Request",
+      "note": "Linkada pelo Privacy Center da empresa. A página diz que a solicitação leva até 30 dias e que o formulário permite pedir que o e-mail com hash não seja usado para criar ID pseudônimo. Não cita o Brasil.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev9",
+      "url": "https://www.eyeota.com/how-to-opt-out",
+      "title": "How to Opt-Out | Eyeota",
+      "source_type": "privacy_policy",
+      "excerpt": "When you select to Opt Out via a browser, we will attempt to place a non-unique cookie on your browser which tells our systems to stop targeting ads to that browser",
+      "locator": "Opt-Out Information",
+      "note": "Opt-out por navegador (cookie); trocar de navegador ou dispositivo exige repetir.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "international_registry",
+    "search_engine"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "A página inicial exibe banner de Global Privacy Control e rodapé referente à Dun & Bradstreet (política de cookies da D&B). Sinal Brasil da descoberta (política traduzida) é fraco, como confirmado. O PDF em português foi lido com pdftotext (https://www.eyeota.com/hubfs/Translated%20Privacy%20Policies/Eyeota%20-%20Privacy%20Policy%20May%208%202025_Portuguese.pdf)."
+}

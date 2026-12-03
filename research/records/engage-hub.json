@@ -1,0 +1,102 @@
+{
+  "id": "engage-hub",
+  "name": "Engage Hub",
+  "legal_name": "Engage Hub Ltd",
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": [
+    "Engage Hub Ltd"
+  ],
+  "country": "GB",
+  "operates_in_brazil": true,
+  "website": "https://engagehub.com/",
+  "operational_status": "active",
+  "description": "Empresa britânica de plataforma de comunicação e engajamento de clientes (atendimento, jornadas, mensagens). Segundo a imprensa, forneceu à TIM a solução de geolocalização usada na plataforma de publicidade TIM Ads, operada pela operadora com dados da própria base.",
+  "products": [
+    {
+      "name": "Plataforma de engajamento e atendimento por IA",
+      "description": "Software que automatiza comunicações personalizadas e atendimento em canais digitais para as empresas clientes, sobre os dados dos clientes delas.",
+      "evidence_ids": [
+        "ev1"
+      ]
+    },
+    {
+      "name": "Solução de geolocalização para o TIM Ads",
+      "description": "Projeto de publicidade com geolocalização em tempo real contratado pela TIM em 2021; a notícia não descreve fornecimento de dados de pessoas a terceiros.",
+      "evidence_ids": [
+        "ev3"
+      ]
+    }
+  ],
+  "categories": [
+    "advertising"
+  ],
+  "personal_data_types": [],
+  "primary_identifiers": [],
+  "data_sources": [],
+  "delivery_modes": [],
+  "classification": "excluded",
+  "rationale": "O site oficial (ev1) descreve software de comunicação e atendimento; a política (ev2) trata de visitantes do site. A imprensa (ev3) mostra a empresa como fornecedora de solução de geolocalização para a TIM, cuja base é da operadora. Não há fonte de dados externa à relação com o titular nem fornecimento de dados, perfis ou segmentos a terceiros pela Engage Hub.",
+  "pending_checks": [],
+  "next_action": null,
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "A TIM (operadora) tem o papel de agregadora de dados em TIM Ads; vale tratá-la como pista em outra investigação de operadoras. A Engage Hub não foi investigada em produtos de dados porque o site não descreve nenhum. CNPJ brasileiro não localizado; legal_name é o do controlador britânico segundo a política.",
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://engagehub.com/",
+      "title": "Engage Hub (site oficial)",
+      "source_type": "official_website",
+      "excerpt": "Automate personalised, contextual communications at scale, across every digital channel, with Engage Hub’s AI platform.",
+      "locator": null,
+      "note": "Plataforma de comunicação e atendimento ao cliente; os clientes usam o software com os seus próprios dados de clientes.",
+      "supports": [
+        "identity",
+        "products",
+        "exclusion"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://engagehub.com/privacy-policy/",
+      "title": "Engage Hub - Privacy Policy",
+      "source_type": "privacy_policy",
+      "excerpt": "the data controller is Engage Hub Ltd of 86-90 Paul Street, London,EC2A 4NE.",
+      "locator": null,
+      "note": "Política do Reino Unido, voltada a visitantes do site e a contatos de marketing da empresa. Não menciona Brasil nem LGPD.",
+      "supports": [
+        "identity",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://teletime.com.br/14/06/2021/tim-escolhe-engage-hub-para-segmentacao-geografica-no-tim-ads/",
+      "title": "Teletime - TIM escolhe Engage Hub para segmentação geográfica no TIM Ads",
+      "source_type": "press",
+      "excerpt": "A TIM anunciou uma parceria com a empresa de soluções de engajamento Engage Hub para projetos de publicidade com geolocalização em tempo real na plataforma TIM Ads.",
+      "locator": null,
+      "note": "O acordo faz parte da estratégia da TIM de monetizar dados da própria base; o notícia atribui à Engage Hub a solução de geolocalização, não uma base de dados de pessoas.",
+      "supports": [
+        "brazil_operations",
+        "exclusion"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "privacy": {
+    "policy_url": "https://engagehub.com/privacy-policy/",
+    "policy_evidence_id": "ev2",
+    "contact_status": "not_found",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Política britânica (GDPR) sem escopo Brasil/LGPD; canal de titulares não avaliado a fundo porque a empresa foi excluída do escopo."
+  },
+  "exclusion_reason": "Ferramenta de engajamento/atendimento sem base própria de pessoas: o site descreve uma plataforma que o cliente usa com os seus próprios dados, e a única atuação no Brasil identificada (TIM Ads) é a de fornecedora de tecnologia para a operadora, que é quem monetiza a base de clientes dela."
+}

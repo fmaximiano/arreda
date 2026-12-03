@@ -1,0 +1,57 @@
+{
+  "country": "BR",
+  "operates_in_brazil": true,
+  "parent_company": null,
+  "operational_status": "unknown",
+  "next_action": "Revisar o site por navegação manual em conexão direta e registrar documentação, pacotes, termos, política e canal do titular.",
+  "pending_checks": [
+    "Ler documentação da API, pacotes e termos (acesso 403 ao site oficial).",
+    "Razão social e CNPJ em documento da empresa.",
+    "Confirmar se retorna telefones, e-mails e endereços de PF e a origem declarada (a pista de descoberta sugere pacotes com esses dados).",
+    "Política de privacidade e canal do titular."
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "legal_name": null,
+  "cnpj": null,
+  "aliases": [],
+  "products": [],
+  "categories": [],
+  "personal_data_types": [],
+  "primary_identifiers": [],
+  "data_sources": [],
+  "delivery_modes": [],
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.b2bstack.com.br/product/cpf-cnpj",
+      "title": "B2B Stack, CPF.CNPJ",
+      "source_type": "third_party_catalog",
+      "excerpt": "Assim, a API funciona consultando sínteses cadastrais de CPF e CNPJ.",
+      "locator": null,
+      "note": "Fonte secundária; o mesmo texto atribui a empresa ao grupo Alas Technology, não confirmado em fonte primária.",
+      "supports": [
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "notes": "Registro de pista. Parceria com grupo econômico citada apenas por comparador de terceiros (hipótese não confirmada).",
+  "id": "cpf-cnpj",
+  "name": "CPF.CNPJ",
+  "website": "https://www.cpfcnpj.com.br",
+  "description": "API paga de consulta de CPF e CNPJ apontada em comparadores de software; o site oficial bloqueou o acesso automatizado e a oferta de dados de pessoas físicas não foi lida em fonte primária.",
+  "classification": "unverified",
+  "rationale": "Site oficial e documentação retornaram HTTP 403 ao acesso automatizado (não contornado). Só há fonte secundária (comparador B2B Stack), que descreve consultas de sínteses cadastrais de CPF e CNPJ mas não prova dados retornados, fontes nem identidade.",
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Site bloqueado (403) ao acesso automatizado; política e canal não lidos."
+  },
+  "discovery_sources": [
+    "market"
+  ]
+}

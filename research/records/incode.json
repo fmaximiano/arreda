@@ -1,0 +1,219 @@
+{
+  "cnpj": null,
+  "legal_name": "Incode Technologies, Inc.",
+  "parent_company": null,
+  "aliases": [
+    "Incode Technologies"
+  ],
+  "country": "US",
+  "operates_in_brazil": true,
+  "operational_status": "active",
+  "next_action": null,
+  "discovery_sources": [
+    "market",
+    "investigation_lead"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "website": "https://incode.com",
+  "description": "Plataforma de verificação de identidade e prevenção a fraudes que, além de comparar documento e selfie, consulta bases governamentais brasileiras a partir do CPF (eKYC) e oferece consulta de renda e emprego por CPF a clientes como bancos e plataformas.",
+  "products": [
+    {
+      "name": "eKYC Brasil (BR GOVT 1, BR_TAX_PHONE_REGISTER)",
+      "description": "Confere dados informados (CPF, nome, nascimento, endereço, telefone) com registros governamentais brasileiros.",
+      "evidence_ids": [
+        "ev1"
+      ]
+    },
+    {
+      "name": "BR Income Verification",
+      "description": "Retorna dados de emprego e renda estimada para um CPF válido.",
+      "evidence_ids": [
+        "ev2"
+      ]
+    }
+  ],
+  "categories": [
+    "fraud_prevention",
+    "data_enrichment"
+  ],
+  "personal_data_types": [
+    "cpf",
+    "name",
+    "birth_date",
+    "address",
+    "phone",
+    "income",
+    "employment",
+    "biometrics",
+    "document_images"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "name",
+    "biometrics"
+  ],
+  "data_sources": [
+    "open_government_data",
+    "public_records",
+    "commercial_partners",
+    "client_contributed"
+  ],
+  "delivery_modes": [
+    "api"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade: política da Incode Technologies, Inc. (ev3). Brasil, pessoas físicas, fontes externas e entrega a clientes: documentação pública de API do eKYC Brasil com consulta a registros governamentais por CPF e endpoint de renda (ev1, ev2, ev4). Canal: webform linkado na política (ev5, ev6).",
+  "pending_checks": [
+    "Entidade brasileira, CNPJ e política específica para o Brasil não localizados; a política global só cita direitos de residentes na América Latina.",
+    "Origem dos dados de renda e da fonte BR GOVT 1 (órgão ou parceiro) não detalhada na documentação."
+  ],
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://developer.incode.com/general-reference/ekyc-reference-brazil.md",
+      "title": "Incode, eKYC Brasil (documentação)",
+      "source_type": "api_docs",
+      "excerpt": "Brazil eKYC verification matches submitted individual data against Brazilian government sources of truth.",
+      "locator": null,
+      "note": "A tabela da página lista as fontes BR GOVT 1 (registros do governo vinculados ao CPF) e BR_TAX_PHONE_REGISTER (cadastro tributário e de telefones móveis); campos retornados incluem nome, nascimento, estado, endereço.",
+      "supports": [
+        "brazil_operations",
+        "natural_persons",
+        "external_sources",
+        "products",
+        "personal_data_types",
+        "primary_identifiers"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://developer.incode.com/general-reference/ekyc-reference-brazil.md",
+      "title": "Incode, eKYC Brasil (documentação)",
+      "source_type": "api_docs",
+      "excerpt": "Retrieves employment and estimated income data for a valid CPF.",
+      "locator": null,
+      "note": "Endpoint de API para clientes: entrega dados de emprego e renda de terceiros pelo CPF.",
+      "supports": [
+        "products",
+        "third_party_delivery",
+        "personal_data_types",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://incode.com/privacy-policy",
+      "title": "Incode, Privacy Notice",
+      "source_type": "privacy_policy",
+      "excerpt": "Incode Technologies, Inc., including its subsidiaries and affiliates",
+      "locator": "Introdução",
+      "note": null,
+      "supports": [
+        "identity",
+        "legal_name"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://incode.com/privacy-policy",
+      "title": "Incode, Privacy Notice",
+      "source_type": "privacy_policy",
+      "excerpt": "Government agencies/databases or third-party data providers, such as when we compare your personal data with records held by government entities",
+      "locator": "Seção de fontes",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://incode.com/privacy-policy",
+      "title": "Incode, Privacy Notice",
+      "source_type": "privacy_policy",
+      "excerpt": "If you reside in Latin America, including Brazil, Colombia, Mexico, and other Latin American countries, you may have additional rights under applicable privacy laws.",
+      "locator": "Seção 9.4",
+      "note": null,
+      "supports": [
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://incode.com/privacy-policy",
+      "title": "Incode, Privacy Notice",
+      "source_type": "privacy_policy",
+      "excerpt": "To submit a Privacy Rights Request, you or your authorized agent may use Incode’s Privacy Inquiry Webform to make your request.",
+      "locator": "Seção 9.4",
+      "note": "O link do texto aponta para https://privacy.incode.com/.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    }
+  ],
+  "notes": "Parte da oferta (comparação de selfie e documento do próprio titular) estaria fora de escopo isoladamente; a inclusão decorre das consultas a bases governamentais e de renda por CPF.",
+  "id": "incode",
+  "name": "Incode",
+  "privacy": {
+    "policy_url": "https://incode.com/privacy-policy",
+    "policy_evidence_id": "ev5",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "portal",
+        "value": "https://privacy.incode.com/",
+        "evidence_id": "ev6",
+        "purposes": [
+          "data_subject_rights",
+          "access",
+          "correction",
+          "deletion"
+        ],
+        "scope": "Incode Technologies, Inc. como controladora; residentes na América Latina, inclusive Brasil, citados na seção 9.4. Quando age como operadora, a política remete ao cliente. Formulário não aberto.",
+        "requires_identity_verification": null,
+        "requires_login": null,
+        "preferred": false,
+        "notes": "Webform linkado pela política (texto 'Incode’s Privacy Inquiry Webform'); a política exige identificação do titular, descrição dos fatos e endereço."
+      }
+    ],
+    "identity_verification_requirements": "A política pede identificação do titular, descrição dos fatos, endereço e documentos de apoio.",
+    "notes": "Política global em inglês; a incerteza de papel (controladora ou operadora) depende do serviço."
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "country": "BR",
+  "operates_in_brazil": true,
+  "parent_company": null,
+  "operational_status": "active",
+  "next_action": null,
+  "pending_checks": [],
+  "discovery_sources": [
+    "market",
+    "search_engine"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "id": "konsulte",
+  "name": "Konsulte",
+  "legal_name": "KONSULTE DADOS LTDA",
+  "cnpj": "63845925000153",
+  "aliases": [
+    "Konsulte Dados"
+  ],
+  "website": "https://www.konsulte.com.br",
+  "description": "Plataforma de São Paulo (SP) que vende a empresas com CNPJ relatórios por CPF: dados cadastrais (nome, nascimento, nome da mãe, endereço), situação na Receita Federal, histórico de empregos, processos judiciais e risco financeiro (score, pendências, protestos, renda presumida), usados em contratação, locação e crédito. A política declara que os bancos de dados vêm de fornecedores privados, bases públicas e privadas e convênios com órgãos públicos. A empresa também tem auto-consulta para a própria pessoa física.",
+  "products": [
+    {
+      "name": "Raio-X CPF e Raio-X Completo CPF",
+      "description": "Relatórios por CPF com dados cadastrais, histórico de empregos, processos e, no Completo, risco financeiro.",
+      "evidence_ids": [
+        "ev1"
+      ]
+    },
+    {
+      "name": "Processos Judiciais (CPF) e Risco Financeiro 360 (CPF)",
+      "description": "Consultas avulsas de processos e de score, pendências e renda presumida.",
+      "evidence_ids": [
+        "ev1"
+      ]
+    }
+  ],
+  "categories": [
+    "background_check",
+    "credit_intelligence",
+    "data_aggregation",
+    "people_search"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "birth_date",
+    "mother_name",
+    "address",
+    "employment",
+    "lawsuits",
+    "credit_score",
+    "debts",
+    "income"
+  ],
+  "primary_identifiers": [
+    "cpf"
+  ],
+  "data_sources": [
+    "public_records",
+    "commercial_partners",
+    "client_contributed"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "reports"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade: razão social e CNPJ na política e nos termos (ev3, ev4) e no registro público (ev5). Brasil: sede em São Paulo e oferta a empresas brasileiras (ev1, ev4). Pessoas físicas e entrega a terceiros: relatórios por CPF vendidos a empresas (ev1). Fontes externas: a política declara fornecedores privados, bases públicas e privadas e convênios (ev2).",
+  "privacy": {
+    "policy_url": "https://www.konsulte.com.br/politica-de-privacidade",
+    "policy_evidence_id": "ev2",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "dpo@konsulte.com.br",
+        "evidence_id": "ev6",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact"
+        ],
+        "scope": "Titulares de dados tratados pela Konsulte Dados Ltda.; a política se aplica a todas as marcas e serviços da empresa.",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Prazo declarado de 15 dias úteis; assunto sugerido 'Exercício de Direitos LGPD'."
+      }
+    ],
+    "identity_verification_requirements": "A política pede nome completo e CPF para identificação.",
+    "notes": null
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.konsulte.com.br/consulta-cpf",
+      "title": "Konsulte, Consulta CPF para empresas",
+      "source_type": "official_website",
+      "excerpt": "Consulte o CPF de candidatos, inquilinos, clientes e parceiros e receba um relatório com situação na Receita Federal, processos judiciais, histórico de empregos e risco de crédito.",
+      "locator": null,
+      "note": "Exemplos de relatório usam dados fictícios; nada foi consultado.",
+      "supports": [
+        "natural_persons",
+        "third_party_delivery",
+        "products",
+        "personal_data_types",
+        "primary_identifiers",
+        "delivery_modes",
+        "categories",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.konsulte.com.br/politica-de-privacidade",
+      "title": "Konsulte, Política de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "Os bancos de dados da Konsulte Dados Ltda. são compostos por dados provenientes de diferentes fontes: fornecedores privados, bases de dados públicas e privadas, convênios com órgãos públicos, e recebimento de informações de Clientes.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "privacy_policy",
+        "external_sources",
+        "data_sources",
+        "identity"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.konsulte.com.br/politica-de-privacidade",
+      "title": "Konsulte, Política de Privacidade (atividade)",
+      "source_type": "privacy_policy",
+      "excerpt": "A Konsulte Dados Ltda. é uma empresa de banco de dados que reúne e presta informações sobre pessoas e empresas",
+      "locator": null,
+      "note": "A introdução da política traz o CNPJ 63.845.925/0001-53.",
+      "supports": [
+        "third_party_delivery",
+        "natural_persons",
+        "legal_name",
+        "cnpj"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.konsulte.com.br/termos-de-uso",
+      "title": "Konsulte, Termos de Uso",
+      "source_type": "terms_of_use",
+      "excerpt": "inscrita no CNPJ sob o nº 63.845.925/0001-53, com sede à Rua Pais Leme, 215, Conjunto 1713, Pinheiros, São Paulo - SP",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/63845925000153",
+      "title": "BrasilAPI, consulta CNPJ 63.845.925/0001-53",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"KONSULTE DADOS LTDA\"",
+      "locator": null,
+      "note": "Situação ATIVA; São Paulo (SP); início de atividade em 2025-11-27.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.konsulte.com.br/politica-de-privacidade",
+      "title": "Konsulte, Política de Privacidade (direitos)",
+      "source_type": "privacy_policy",
+      "excerpt": "Envie um e-mail para dpo@konsulte.com.br com o assunto \"Exercício de Direitos LGPD\"",
+      "locator": "Seção 16",
+      "note": null,
+      "supports": [
+        "privacy_channel",
+        "identity_verification"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    }
+  ],
+  "notes": "Empresa recente (atividade iniciada em 2025-11-27). A página de consulta CPF cita Serasa como fonte de dados de crédito, sem detalhar o contrato."
+}

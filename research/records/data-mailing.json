@@ -1,0 +1,375 @@
+{
+  "id": "data-mailing",
+  "name": "Data Mailing",
+  "legal_name": "Unidata Serviços Processamento de Dados Ltda.",
+  "cnpj": "06976525000143",
+  "parent_company": null,
+  "aliases": [
+    "Datamailing",
+    "BigData Mailing",
+    "Data Mailing Marketing Service Solution"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.datamailing.com.br/",
+  "operational_status": "active",
+  "description": "Empresa de Belo Horizonte (MG), com filial em São Paulo, que mantém base de dados própria formada a partir de fontes públicas, parceiros licenciados e dados fornecidos pelos titulares, e atende exclusivamente pessoas jurídicas. Fornece a clientes segmentos para prospecção B2B (empresas e decisores mapeados), tratamento e enriquecimento de bases, validação de e-mail e telefone e consultas de CPF (situação na Receita, maioridade, óbito, dados cadastrais), PEP, listas restritivas e beneficiários de programas sociais para crédito, cobrança, antifraude e compliance, inclusive via API e SFTP.",
+  "products": [
+    {
+      "name": "Prospecção comercial (Hub de Dados)",
+      "description": "Públicos B2B construídos a partir do perfil de cliente ideal, com empresas e decisores mapeados; a política diz que a empresa seleciona e compartilha segmentos de sua base com os clientes.",
+      "evidence_ids": [
+        "ev5",
+        "ev10"
+      ]
+    },
+    {
+      "name": "Risco, validação e compliance",
+      "description": "Consultas de CPF (situação na Receita Federal, maioridade, óbito, dados cadastrais), validação de telefone, e-mail e endereço, PEP e relacionados, sanções, processos judiciais e bloqueio de beneficiários de programas sociais, integráveis via API.",
+      "evidence_ids": [
+        "ev3",
+        "ev6"
+      ]
+    },
+    {
+      "name": "Tratamento e enriquecimento de bases (CRM e marketing)",
+      "description": "Higienização, padronização, atualização cadastral e acréscimo de atributos em bases de clientes.",
+      "evidence_ids": [
+        "ev2",
+        "ev4"
+      ]
+    }
+  ],
+  "categories": [
+    "data_enrichment",
+    "lead_generation",
+    "mailing_lists",
+    "fraud_prevention",
+    "credit_intelligence",
+    "data_aggregation"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "email",
+    "phone",
+    "address",
+    "geolocation",
+    "occupation",
+    "corporate_roles",
+    "professional_contact",
+    "death_records",
+    "age",
+    "pep_status",
+    "sanctions_lists",
+    "social_benefits",
+    "lawsuits",
+    "credit_score"
+  ],
+  "primary_identifiers": [
+    "cpf"
+  ],
+  "data_sources": [
+    "public_records",
+    "open_government_data",
+    "commercial_partners",
+    "client_contributed"
+  ],
+  "delivery_modes": [
+    "api",
+    "batch_file",
+    "list_rental"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade: razão social, CNPJ e sede na política (ev1), confirmados em registro público (ev11). Brasil e pessoas físicas: dados cadastrais e de contato, de sócios e decisores e indicadores de óbito e PEP (ev3); consultas por CPF (ev6). Fontes externas: base própria formada por fontes públicas, parceiros licenciados e dados dos titulares (ev4, ev12). Entrega a terceiros: compartilhamento de segmentos da base com clientes (ev5) e clientes pessoas jurídicas como destinatários (ev7).",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://www.datamailing.com.br/#politica-de-privacidade",
+    "policy_evidence_id": "ev8",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "privacidade@datamailing.com.br",
+        "evidence_id": "ev8",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact",
+          "opt_out",
+          "deletion",
+          "access"
+        ],
+        "scope": "Titulares de dados tratados pela Unidata Serviços Processamento de Dados Ltda. (Data Mailing), inclusive os da base própria.",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Canal do encarregado indicado na política e na seção Opt-out; pede foto do RG com foto e número do CPF."
+      },
+      {
+        "type": "form",
+        "value": "https://www.datamailing.com.br/#consulte-seus-dados",
+        "evidence_id": "ev9",
+        "purposes": [
+          "data_subject_rights",
+          "access",
+          "correction",
+          "deletion"
+        ],
+        "scope": "Qualquer pessoa física titular de dados, para consultar se está nos bancos de dados da Data Mailing e pedir inclusão, alteração ou exclusão.",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Formulário 'Consulte seus Dados' na página inicial; pede nome, CPF, e-mail, telefone e foto do RG com CPF. Nada foi preenchido ou enviado."
+      }
+    ],
+    "identity_verification_requirements": "Cópia do documento de identidade (RG) com foto e CPF, segundo a política e o formulário.",
+    "notes": "A política diz que o pedido de oposição ou exclusão mantém apenas os dados mínimos para uma lista de supressão, para evitar que os dados voltem à base a partir de outras fontes."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.datamailing.com.br/#politica-de-privacidade",
+      "title": "Data Mailing, Política de Privacidade v3.0",
+      "source_type": "privacy_policy",
+      "excerpt": "Identificação. Unidata Serviços Processamento de Dados Ltda., CNPJ nº 06.976.525/0001-43, com sede na Av. Cristóvão Colombo, 519, sala 1201, Savassi, Belo Horizonte/MG",
+      "locator": "Abertura da política",
+      "note": "A política também cita filial em São Paulo/SP.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.datamailing.com.br/#politica-de-privacidade",
+      "title": "Data Mailing, Política de Privacidade v3.0",
+      "source_type": "privacy_policy",
+      "excerpt": "Nossas atividades. A Data Mailing atua exclusivamente para pessoas jurídicas, nas frentes de marketing e CRM, antifraude, crédito e recuperação de crédito, prevenção à lavagem de dinheiro e ao financiamento do terrorismo, confirmação de identidade e compliance",
+      "locator": "'Nossas atividades e dados que tratamos'",
+      "note": null,
+      "supports": [
+        "third_party_delivery",
+        "categories",
+        "products"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.datamailing.com.br/#politica-de-privacidade",
+      "title": "Data Mailing, Política de Privacidade v3.0",
+      "source_type": "privacy_policy",
+      "excerpt": "Dados que tratamos. Dados cadastrais e de contato; dados profissionais e societários de sócios e decisores de empresas; dados geográficos; e, nas frentes de compliance, antifraude e crédito, indicadores de óbito, de pessoa politicamente exposta",
+      "locator": "'Nossas atividades e dados que tratamos'",
+      "note": "O trecho continua: listas restritivas e de sanções, beneficiário de programas sociais, processos judiciais públicos e scores de risco.",
+      "supports": [
+        "natural_persons",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.datamailing.com.br/#lgpd",
+      "title": "Data Mailing, LGPD",
+      "source_type": "official_website",
+      "excerpt": "A Data Mailing é controladora de sua base própria, formada a partir de fontes públicas, parceiros licenciados e dados fornecidos pelos titulares, e atua como operadora nos serviços executados sobre bases de seus clientes.",
+      "locator": "'Data Mailing e conformidade'",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.datamailing.com.br/#politica-de-privacidade",
+      "title": "Data Mailing, Política de Privacidade v3.0",
+      "source_type": "privacy_policy",
+      "excerpt": "Isso inclui a seleção e o compartilhamento de segmentos com seus clientes, ainda que os critérios de segmentação sejam escolhidos pelo cliente.",
+      "locator": "Seção 4, 'A Data Mailing como controladora'",
+      "note": "A frase anterior diz que, em relação à base própria, a Data Mailing é controladora. A seção seguinte diz que o cliente que recebe os dados passa a ser controlador independente.",
+      "supports": [
+        "third_party_delivery",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.datamailing.com.br/",
+      "title": "Data Mailing, página inicial (Bets e apostas online)",
+      "source_type": "official_website",
+      "excerpt": "Status do CPF na RFB, maioridade, óbito e dados cadastrais.",
+      "locator": "'Identidade e CPF'",
+      "note": "A página cita consultas integradas ao onboarding via API e transmissão via SFTP.",
+      "supports": [
+        "natural_persons",
+        "primary_identifiers",
+        "products",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.datamailing.com.br/#politica-de-privacidade",
+      "title": "Data Mailing, Política de Privacidade v3.0",
+      "source_type": "privacy_policy",
+      "excerpt": "Clientes: pessoas jurídicas legalmente estabelecidas, sob contrato, para as finalidades contratadas e observadas as condições da seção 4;",
+      "locator": "Seção 5, 'Com quem os dados podem ser compartilhados?'",
+      "note": "A política também diz: 'A Data Mailing atua somente no mercado B2B: presta serviços exclusivamente a pessoas jurídicas e não comercializa dados com pessoas físicas' (o cliente é PJ; os dados incluem pessoas físicas).",
+      "supports": [
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://www.datamailing.com.br/#politica-de-privacidade",
+      "title": "Data Mailing, Política de Privacidade v3.0",
+      "source_type": "privacy_policy",
+      "excerpt": "Como exercer seus direitos. Pelo formulário Consulte seus Dados em nosso site ou pelo e-mail privacidade@datamailing.com.br.",
+      "locator": "Seção 6",
+      "note": "A seção 7 repete o mesmo e-mail como canal dos encarregados.",
+      "supports": [
+        "privacy_policy",
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev9",
+      "url": "https://www.datamailing.com.br/#consulte-seus-dados",
+      "title": "Data Mailing, Consulte seus Dados",
+      "source_type": "official_website",
+      "excerpt": "Nesta página qualquer pessoa (Titular dos Dados) pode consultar se seus dados estão em nossos Bancos de Dados, além de solicitar a Inclusão, Alteração, Exclusão, ou exercer qualquer um de seus Direitos elencados na LGPD.",
+      "locator": "Seção 'Consulte seus Dados'",
+      "note": "O formulário pede nome, CPF, e-mail, telefone e foto do RG com CPF.",
+      "supports": [
+        "privacy_channel",
+        "identity_verification",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev10",
+      "url": "https://www.datamailing.com.br/",
+      "title": "Data Mailing, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Do CNPJ ao decisor, em todo o território nacional, com 360º de informação para crédito, risco, marketing e compliance.",
+      "locator": "'Cobertura nacional'",
+      "note": "A página informa '+56 mi decisores mapeados nas empresas'.",
+      "supports": [
+        "brazil_operations",
+        "natural_persons",
+        "products"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev11",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/06976525000143",
+      "title": "BrasilAPI, consulta CNPJ 06.976.525/0001-43",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"UNIDATA SERVICOS PROCESSAMENTO DE DADOS LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA; nome fantasia DATA MAILING MARKETING SERVICE SOLUTION LTDA; Belo Horizonte/MG; início de atividade em 2004.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
+    },
+    {
+      "id": "ev12",
+      "url": "https://www.datamailing.com.br/#politica-de-privacidade",
+      "title": "Data Mailing, Política de Privacidade v3.0",
+      "source_type": "privacy_policy",
+      "excerpt": "fornecedores e parceiros licenciados, contratualmente obrigados a comprovar a origem lícita e a base legal de coleta e compartilhamento dos dados",
+      "locator": "Seção 1, 'Origem dos dados'",
+      "note": "A lista também cita fontes públicas e dados abertos (como o CNPJ), dados manifestamente públicos e dados fornecidos pelo titular.",
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    }
+  ],
+  "discovery_sources": [
+    "market",
+    "reference_project"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Mailing B2B ou B2C: as páginas lidas descrevem prospecção apenas B2B (empresas e decisores) e dizem que a empresa não vende dados a pessoas físicas; não foi encontrada oferta de listas de consumidores. Os dados de pessoas físicas aparecem como sócios e decisores de empresas e nas consultas de CPF, óbito, PEP e programas sociais para antifraude e compliance. O site é uma página única; política, formulário e opt-out são seções com âncoras da mesma página (há também PDF da política v3.0, vigente a partir de 28/09/2026, em docs/Politica_de_Privacidade_Data_Mailing_v3.0.pdf). 'list_rental' foi marcado com base no compartilhamento de segmentos com clientes (ev5)."
+}

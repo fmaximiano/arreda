@@ -1,0 +1,104 @@
+{
+  "id": "leads2b",
+  "name": "Leads2b",
+  "legal_name": null,
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": [],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://leads2b.com/",
+  "operational_status": "unknown",
+  "description": "Plataforma brasileira de prospecção B2B (geração de listas por CNPJ, cadências de e-mail, score e CRM) que, segundo catálogos de terceiros, dá acesso a dados de empresas, contatos e tomadores de decisão. O site oficial não pôde ser lido nesta rodada.",
+  "products": [
+    {
+      "name": "Plataforma Leads2b",
+      "description": "Plataforma de geração de listas de empresas por CNPJ, com contatos, cadências de e-mail, score e CRM (segundo fontes de terceiros).",
+      "evidence_ids": [
+        "ev1",
+        "ev2",
+        "ev3"
+      ]
+    }
+  ],
+  "categories": [
+    "lead_generation"
+  ],
+  "personal_data_types": [
+    "professional_contact"
+  ],
+  "primary_identifiers": [],
+  "data_sources": [
+    "not_disclosed"
+  ],
+  "delivery_modes": [
+    "web_platform"
+  ],
+  "classification": "probable",
+  "rationale": "Catálogos de terceiros indicam oferta de dados de empresas, contatos e tomadores de decisão no Brasil (ev1, ev2, ev3), mas não há fonte primária: o site oficial recusou o acesso.",
+  "pending_checks": [
+    "Identidade: razão social e CNPJ em documento da empresa (rodapé, termos ou política).",
+    "Pessoas físicas: página de produto oficial que mostre dados nominais de sócios ou decisores (nome, e-mail, telefone, LinkedIn); sem isso pode ser só ferramenta de CRM sobre dados de PJ.",
+    "Fontes externas e entrega a terceiros com fonte primária.",
+    "Site leads2b.com encerra a conexão do fetch_text e www.leads2b.com devolve erro 520 (2026-12-02 e 2026-12-03); política de privacidade e canal do encarregado não lidos."
+  ],
+  "next_action": "Revisar leads2b.com, a página de produto e a política de privacidade em navegador (revisão renderizada) e procurar evidência de dados nominais de decisores ou sócios.",
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Site oficial inacessível ao fetch_text (conexão encerrada / HTTP 520); nenhuma política ou canal foi lido. Busca na web não localizou a política em outro domínio."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.b2bstack.com.br/product/leads2b",
+      "title": "Leads2b, página de produto no catálogo B2B Stack",
+      "source_type": "third_party_catalog",
+      "excerpt": "Com Leads2b, você tem acesso aos dados mais atualizados de empresas, contatos e leads em todo o Brasil, permitindo-lhe segmentar, personalizar e otimizar suas campanhas de marketing.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "brazil_operations",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.b2bstack.com.br/product/leads2b",
+      "title": "Leads2b, página de produto no catálogo B2B Stack",
+      "source_type": "third_party_catalog",
+      "excerpt": "O sistema analisa dados do mercado e fornece informações valiosas sobre as empresas, incluindo seus tomadores de decisão, interesses e desafios.",
+      "locator": null,
+      "note": "Descrição em catálogo de terceiros; não comprova sozinha a oferta de dados nominais.",
+      "supports": [
+        "natural_persons",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.socialhub.pro/alternativa-leads2b/",
+      "title": "Comparativo 2026, Alternativa ao Leads2b (SocialHub)",
+      "source_type": "third_party_catalog",
+      "excerpt": "O Leads2b é uma plataforma Go-to-Market completa — geração de listas por CNPJ, cadências de e-mail, score e CRM — feita para times de SDR operarem no dia a dia.",
+      "locator": null,
+      "note": "Material de marketing de concorrente. Na mesma página o concorrente afirma que, como o Leads2b, parte da base pública da Receita Federal.",
+      "supports": [
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "initial_list"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": null
+}

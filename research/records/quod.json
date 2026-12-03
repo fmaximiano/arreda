@@ -1,0 +1,268 @@
+{
+  "id": "quod",
+  "name": "Quod",
+  "legal_name": "Gestora de Inteligência de Crédito S.A.",
+  "cnpj": "28042871000197",
+  "parent_company": null,
+  "aliases": [
+    "Gestora de Inteligência de Crédito"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.quod.com.br",
+  "operational_status": "active",
+  "description": "Birô de crédito e gestor de banco de dados do Cadastro Positivo que recebe de credores dados de adimplemento e inadimplência, mantém cadastro de inadimplentes, calcula o Quod Score e fornece análises de risco de crédito a empresas consulentes; também anuncia portfólio de antifraude e cobrança.",
+  "products": [
+    {
+      "name": "Cadastro Positivo, cadastro de inadimplentes e Quod Score",
+      "description": "Gestão de banco de dados de adimplemento (Lei 12.414/2011) e de pendências financeiras informadas por credores, com score de crédito e análise de risco fornecidos a consulentes.",
+      "evidence_ids": [
+        "ev3",
+        "ev4",
+        "ev5",
+        "ev6"
+      ]
+    }
+  ],
+  "categories": [
+    "credit_intelligence"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "birth_date",
+    "address",
+    "email",
+    "phone",
+    "mother_name",
+    "death_records",
+    "lawsuits",
+    "credit_score",
+    "credit_history",
+    "debts",
+    "payment_history"
+  ],
+  "primary_identifiers": [
+    "cpf"
+  ],
+  "data_sources": [
+    "positive_credit_registry",
+    "client_contributed",
+    "public_records",
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "web_platform"
+  ],
+  "classification": "confirmed",
+  "rationale": "Gestora de Inteligência de Crédito S.A. identificada nos termos e no registro (ev1, ev2); atua no Cadastro Positivo sobre consumidores no Brasil (ev3), recebe dados de credores (fontes) e de fontes públicas e validadoras (ev4) e fornece análises de risco de crédito a consulentes (ev5, ev6).",
+  "pending_checks": [
+    "Páginas de produto (análise de crédito, antifraude, cobrança) são renderizadas por JavaScript; detalhar produtos, modos de entrega e eventual atividade antifraude com base de dados em fonte legível.",
+    "Confirmar o registro de GBD na lista oficial do Banco Central (página renderizada por JavaScript)."
+  ],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://www.quod.com.br/politica-de-privacidade",
+    "policy_evidence_id": "ev4",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "portal",
+        "value": "https://consumidor.quod.com.br/",
+        "evidence_id": "ev7",
+        "purposes": [
+          "access",
+          "correction",
+          "deletion"
+        ],
+        "scope": "Titulares (consumidores) com dados no banco de dados da Quod: relatório de dados, contestação do histórico de crédito e eliminação de conta.",
+        "requires_identity_verification": true,
+        "requires_login": true,
+        "preferred": false,
+        "notes": "A política cita o domínio sem protocolo (consumidor.quod.com.br). Acesso por login e senha; o cadastro coleta documento com foto e selfie para identificação, segundo a política."
+      },
+      {
+        "type": "other",
+        "value": "3003-7863 / 0800-400-7863 (Central de Atendimento Quod)",
+        "evidence_id": "ev8",
+        "purposes": [
+          "data_subject_rights",
+          "correction",
+          "deletion"
+        ],
+        "scope": "Contestação e eliminação de dados cadastrais e de fontes públicas, revogação de consentimento.",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Telefone da Central de Atendimento designado pela política para pedidos de titulares; exige envio de documentação."
+      }
+    ],
+    "identity_verification_requirements": "Envio de documentação para contestação/eliminação pela Central; o portal exige cadastro com documento com foto e selfie.",
+    "notes": "A política nomeia o encarregado e indica um e-mail de contato, mas o endereço aparece ofuscado pela proteção de e-mail do Cloudflare no texto da página ('[email protected]'); por isso o e-mail não foi registrado. Dados de histórico informados por credores devem ser contestados também junto à fonte, segundo a política."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.quod.com.br/termos-de-uso",
+      "title": "Termos de Uso - Quod",
+      "source_type": "terms_of_use",
+      "excerpt": "Regular o acesso e a utilização das Plataformas disponibilizadas pela GESTORA DE INTELIGÊNCIA DE CRÉDITO S.A. (“Quod”) aos seus clientes, aos consumidores e ao público em geral (“Usuário(s)”).",
+      "locator": "Objetivo",
+      "note": "A mesma página traz 'CNPJ: 28.042.871/0001-97' e endereço em Alameda Araguaia, 2104, Barueri-SP.",
+      "supports": [
+        "identity",
+        "legal_name"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/28042871000197",
+      "title": "BrasilAPI, consulta de CNPJ 28.042.871/0001-97",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"GESTORA DE INTELIGENCIA DE CREDITO S.A.\"",
+      "locator": null,
+      "note": "Resposta JSON com situação cadastral ATIVA.",
+      "supports": [
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.quod.com.br/termos-de-uso",
+      "title": "Termos de Uso - Quod",
+      "source_type": "terms_of_use",
+      "excerpt": "Esta atividade é regulada pela Lei nº. 12.414/2011 (Lei do Cadastro Positivo), que autoriza a abertura de cadastro de consumidores ou pessoas jurídicas em banco de dados de adimplemento, sem a necessidade de obtenção de prévia autorização.",
+      "locator": "Item 3, Cadastro Positivo e Consulta de Pendências Financeiras",
+      "note": null,
+      "supports": [
+        "brazil_operations",
+        "natural_persons",
+        "products"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.quod.com.br/politica-de-privacidade",
+      "title": "Política de Privacidade - Quod",
+      "source_type": "privacy_policy",
+      "excerpt": "No âmbito do Cadastro Positivo, são agentes que concedem crédito, realizam vendas a prazo ou outras transações comerciais e empresariais que lhes impliquem risco financeiro, as quais fornecem à Quod dados de adimplemento ou inadimplemento",
+      "locator": "Definições (Fontes)",
+      "note": "A política também lista dados obtidos 'A partir de Fontes públicas e Empresas validadoras de dados cadastrais' (óbito, regularidade do CPF, medidas judiciais, portais de transparência).",
+      "supports": [
+        "privacy_policy",
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.quod.com.br/politica-de-privacidade",
+      "title": "Política de Privacidade - Quod",
+      "source_type": "privacy_policy",
+      "excerpt": "Pessoas físicas ou jurídicas que contratam ou acessam os Serviços Quod para avaliar os seus próprios comportamentos financeiros ou de terceiros, de acordo com a metodologia utilizada pela Quod.",
+      "locator": "Definições (Consulentes)",
+      "note": null,
+      "supports": [
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.quod.com.br/politica-de-privacidade",
+      "title": "Política de Privacidade - Quod",
+      "source_type": "privacy_policy",
+      "excerpt": "proteção do crédito, em especial para subsidiar análise de risco de crédito por consulentes, gestão do cadastro de inadimplentes e envio de notificações",
+      "locator": "Item 4, Finalidades do tratamento realizado",
+      "note": "O item 8 informa que 'O Quod Score é calculado com base nos dados positivos, dados negativos e dados cadastrais.'",
+      "supports": [
+        "third_party_delivery",
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.quod.com.br/politica-de-privacidade",
+      "title": "Política de Privacidade - Quod",
+      "source_type": "privacy_policy",
+      "excerpt": "Para tanto, a Quod disponibiliza relatório dos dados pessoais mantidos em seu banco de dados por meio de link de acesso disponível no site Institucional da Quod (www.quod.com.br) e no Portal do Consumidor (consumidor.quod.com.br).",
+      "locator": "Item 8, Existência de tratamento e Acesso aos Dados",
+      "note": "O item 9 informa que correções e eliminações no portal são feitas 'a partir do acesso com login e senha'.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://www.quod.com.br/politica-de-privacidade",
+      "title": "Política de Privacidade - Quod",
+      "source_type": "privacy_policy",
+      "excerpt": "Números de telefone: 3003-QUOD (3003-7863) e 0800-400-7863 - para ouvidoria, acessar a opção 8;",
+      "locator": "Item 12, Solicitações, reclamações e dúvidas",
+      "note": "O item 9 indica a Central de Atendimento para contestação e eliminação de dados cadastrais 'mediante envio de documentação' e para supressão de dados de fontes públicas.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    }
+  ],
+  "discovery_sources": [
+    "initial_list",
+    "market",
+    "research_press",
+    "reference_project"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Controladores/acionistas (grandes bancos, segundo imprensa de 2018) não verificados em fonte primária; parent_company deixado nulo. A Quod publica demonstrações financeiras e relatório técnico-operacional em PDF (quod.com.br/dist/files/), não lidos porque o extrator não processa PDF."
+}

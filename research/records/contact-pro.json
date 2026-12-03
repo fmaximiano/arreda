@@ -1,0 +1,344 @@
+{
+  "id": "contact-pro",
+  "name": "Contact Pró",
+  "legal_name": "Contact Pro Tecnologia da Informação e Publicidade Ltda.",
+  "cnpj": "37241944000160",
+  "parent_company": "Zein Group",
+  "aliases": [
+    "Contact Pro",
+    "Contactpro"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.contactpro.com.br/",
+  "operational_status": "active",
+  "description": "Empresa de Florianópolis (SC) que monta e vende, sob demanda, mailings de pessoas físicas e de empresas para prospecção, vendas, cobrança e pesquisa. Os dados de pessoas físicas incluem nome, CPF, data de nascimento, nome da mãe, endereço, telefones e e-mails, com filtros como aposentados, servidores públicos, profissão e renda presumidas, proprietários de veículos e imóveis. Segundo a empresa, os dados são captados por robôs em fontes públicas e abertas da internet, cruzados e entregues ao cliente em planilha; também oferece enriquecimento e higienização de bases.",
+  "products": [
+    {
+      "name": "Captação e fornecimento de dados (mailing segmentado sob demanda)",
+      "description": "Listas de pessoas físicas ou jurídicas montadas por webscraping conforme o briefing do cliente e entregues em planilha (xls ou csv), com dados padrão (nome, CPF, nascimento, nome da mãe, endereço, telefones, e-mails) e filtros especiais e premium.",
+      "evidence_ids": [
+        "ev1",
+        "ev2",
+        "ev3",
+        "ev4",
+        "ev6"
+      ]
+    },
+    {
+      "name": "Enriquecimento e higienização de dados",
+      "description": "Uso dos dados pesquisados pela empresa para enriquecer e higienizar bancos de dados de clientes.",
+      "evidence_ids": [
+        "ev8"
+      ]
+    }
+  ],
+  "categories": [
+    "mailing_lists",
+    "lead_generation",
+    "data_enrichment",
+    "data_aggregation"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "birth_date",
+    "mother_name",
+    "address",
+    "phone",
+    "email",
+    "occupation",
+    "employment",
+    "income",
+    "family_relations",
+    "vehicles",
+    "real_estate",
+    "social_benefits",
+    "corporate_roles",
+    "consumption"
+  ],
+  "primary_identifiers": [],
+  "data_sources": [
+    "public_records",
+    "open_government_data",
+    "public_web",
+    "social_media"
+  ],
+  "delivery_modes": [
+    "batch_file",
+    "list_rental"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade: razão social e CNPJ no rodapé do site (ev5), confirmados em registro público (ev10). Brasil e pessoas físicas: mailings de pessoas físicas com nome, CPF, endereço, telefones e e-mails (ev1, ev2) e comunicado a trabalhadores cujos dados de CAT do INSS foram coletados (ev9). Fontes externas: robôs que capturam dados em fontes públicas da web e fontes abertas, inclusive redes sociais (ev4, ev7, ev9). Entrega a terceiros: arquivo enviado ao cliente solicitante (ev3) e compartilhamento com cada cliente conforme a contratação (ev8).",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://www.contactpro.com.br/lgpd/politica-de-privacidade/",
+    "policy_evidence_id": "ev7",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "lgpd@contactpro.com.br",
+        "evidence_id": "ev11",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact",
+          "general_privacy"
+        ],
+        "scope": "Titulares de dados tratados pela Contact Pro Tecnologia da Informação e Publicidade Ltda.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "A política de privacidade (seção 4) indica o mesmo e-mail para contato com o encarregado, além do formulário da página LGPD."
+      },
+      {
+        "type": "form",
+        "value": "https://www.contactpro.com.br/lgpd/",
+        "evidence_id": "ev11",
+        "purposes": [
+          "data_subject_rights",
+          "access",
+          "correction",
+          "deletion",
+          "opt_out"
+        ],
+        "scope": "Titulares de dados tratados pela Contact Pró.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Formulário 'Requerimento LGPD' na página LGPD; pede CPF, data de nascimento, nome completo, e-mail e tipo de requerimento (confirmação, acesso, correção, eliminação, oposição, bloqueio etc.). Nada foi preenchido ou enviado."
+      }
+    ],
+    "identity_verification_requirements": "O formulário pede CPF, data de nascimento, nome completo e e-mail (ev11); não há exigência declarada de documento.",
+    "notes": "A política diz que o direito à portabilidade não se aplica porque os dados 'fazem parte dos segredos industrial e comercial da empresa'."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.contactpro.com.br/servicos/captacao-de-mailings/",
+      "title": "Contact Pró, Mailings segmentados sob demanda",
+      "source_type": "official_website",
+      "excerpt": "Bases de pessoas e empresas construídas conforme seu público, região e filtros para prospecção, vendas, cobrança e pesquisa.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.contactpro.com.br/servicos/captacao-de-mailings/",
+      "title": "Contact Pró, Mailings segmentados sob demanda",
+      "source_type": "official_website",
+      "excerpt": "Dados completos de pessoas físicas: DADOS PADRÃO Nome completo CPF Data de nascimento Nome da mãe Endereço completo atualizado Telefones (fixo e/ou celular) válidos E-mails ativos",
+      "locator": "'Dados que só a gente consegue oferecer'",
+      "note": "Os filtros especiais incluem aposentados ou pensionistas, funcionários públicos, titulares de conta corrente e de serviços de energia, água ou telefonia, filhos, estado civil, escolaridade, profissão (CBO presumido) e renda presumida.",
+      "supports": [
+        "natural_persons",
+        "personal_data_types",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.contactpro.com.br/servicos/captacao-de-mailings/",
+      "title": "Contact Pró, Mailings segmentados sob demanda",
+      "source_type": "official_website",
+      "excerpt": "Captamos dados de pessoas físicas ou jurídicas, de acordo com a demanda solicitada pelo nosso cliente, depois montamos um arquivo no formato de planilha (xls ou csv, por exemplo), e, por fim, enviamos ao solicitante.",
+      "locator": "Perguntas frequentes, 'O que é exatamente esse serviço?'",
+      "note": "A resposta começa dizendo que o serviço é 'tecnicamente conhecido como webscraping (raspagem de dados da internet)'.",
+      "supports": [
+        "third_party_delivery",
+        "delivery_modes",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.contactpro.com.br/servicos/captacao-de-mailings/",
+      "title": "Contact Pró, Mailings segmentados sob demanda",
+      "source_type": "official_website",
+      "excerpt": "Nossa tecnologia permite desenvolver robôs (crawlers) que acessam diversas fontes públicas na web toda, realizando a captura de dados.",
+      "locator": "Perguntas frequentes, 'Como e de onde são captados os dados?'",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.contactpro.com.br/servicos/captacao-de-mailings/",
+      "title": "Contact Pró, Mailings segmentados sob demanda",
+      "source_type": "official_website",
+      "excerpt": "CONTACT PRO TECNOLOGIA DA INFORMAÇÃO E PUBLICIDADE LTDA CNPJ: 37.241.944/0001-60, uma empresa Zein Group.",
+      "locator": "Rodapé",
+      "note": null,
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "parent_company"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.contactpro.com.br/servicos/captacao-de-mailings/",
+      "title": "Contact Pró, Mailings segmentados sob demanda",
+      "source_type": "official_website",
+      "excerpt": "Cargos específicos, funcionários de empresas específicas, cadastrados como clientes de serviços de TV por assinatura e/ou internet, cadastrados como clientes de empresas concorrentes, titulares de cartão de crédito, proprietários de veículos e proprietários de imóveis.",
+      "locator": "'Filtros premium', pessoas físicas",
+      "note": null,
+      "supports": [
+        "personal_data_types",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.contactpro.com.br/lgpd/politica-de-privacidade/",
+      "title": "Política de Privacidade e Proteção de Dados Pessoais da Contact Pró",
+      "source_type": "privacy_policy",
+      "excerpt": "Todos os dados acima são coletados em fontes públicas (sites e plataformas governamentais de consulta aberta) e em fontes abertas (em que os dados são disponibilizados pelo próprio titular ou mediante sua autorização, como sites de empresas e de órgãos de classe, redes sociais com perfis públicos",
+      "locator": "Seção 5",
+      "note": "A política continua: softwares próprios de busca, extração e cruzamento das informações, com robótica.",
+      "supports": [
+        "privacy_policy",
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://www.contactpro.com.br/lgpd/politica-de-privacidade/",
+      "title": "Política de Privacidade e Proteção de Dados Pessoais da Contact Pró",
+      "source_type": "privacy_policy",
+      "excerpt": "Exclusivamente com cada cliente são compartilhados parte dos dados, conforme a contratação.",
+      "locator": "Seção 5, quadro de compartilhamentos",
+      "note": "Na mesma seção: os dados pesquisados servem a propósitos 'relacionados à promoção das atividades dos clientes ou o enriquecimento e higienização de seus bancos de dados'.",
+      "supports": [
+        "third_party_delivery",
+        "products"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev9",
+      "url": "https://www.contactpro.com.br/lgpd/cat/",
+      "title": "Central LGPD, comunicado sobre dados públicos de CAT",
+      "source_type": "official_website",
+      "excerpt": "Os dados de CAT foram coletados pela Contact Pró e organizados para a finalidade de apoio e promoção às atividades de terceiros",
+      "locator": null,
+      "note": "O comunicado diz que, em pesquisas no site do INSS, foram encontrados nome, CPF, data de nascimento, sexo, telefone, endereço, e-mail e dados de acidentes de trabalho (2017 a maio de 2025) de trabalhadores, usados para pesquisa de perfis de vítimas e marketing de conteúdo jurídico.",
+      "supports": [
+        "external_sources",
+        "natural_persons",
+        "brazil_operations",
+        "data_sources",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev10",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/37241944000160",
+      "title": "BrasilAPI, consulta CNPJ 37.241.944/0001-60",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"CONTACT PRO TECNOLOGIA DA INFORMACAO E PUBLICIDADE LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA; nome fantasia CONTACT PRO; Florianópolis/SC.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
+    },
+    {
+      "id": "ev11",
+      "url": "https://www.contactpro.com.br/lgpd/",
+      "title": "Contact Pró, LGPD",
+      "source_type": "official_website",
+      "excerpt": "O canal de atendimento para solicitações dos titulares dos dados ou para atendimento a outras questões relacionadas à proteção de dados é: lgpd@contactpro.com.br. Mas você também pode optar por preencher o formulário abaixo.",
+      "locator": "Perguntas frequentes, 'Qual é o canal de comunicação para as questões relativas à LGPD?'",
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "O site não diz por qual dado uma pessoa é localizada na base (a oferta é por segmentação), por isso primary_identifiers ficou vazio; o formulário de titular pede CPF, data de nascimento, nome e e-mail. 'social_benefits' refere-se ao filtro de aposentados ou pensionistas (ev2); 'consumption' aos filtros de clientes de TV por assinatura, internet e empresas concorrentes e de titulares de cartão de crédito (ev6). A página de mailing informa que o serviço está 'temporariamente suspenso para advogados e escritórios de advocacia do estado da Bahia', sem explicar o motivo. Zein Group aparece no rodapé apenas como 'uma empresa Zein Group'; a entidade controladora não foi identificada em registro. A política se apresenta como operadora de dados para os clientes, mas o comunicado sobre CAT descreve coleta própria de dados para promoção de atividades de terceiros."
+}

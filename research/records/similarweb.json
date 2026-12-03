@@ -1,0 +1,106 @@
+{
+  "id": "similarweb",
+  "name": "Similarweb",
+  "legal_name": "Similarweb Ltd.",
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": [
+    "Similarweb Inc.",
+    "Similarweb Brasil"
+  ],
+  "country": "IL",
+  "operates_in_brazil": true,
+  "website": "https://www.similarweb.com",
+  "operational_status": "active",
+  "description": "Empresa israelense de inteligência de mercado digital, com escritórios em São Paulo e Florianópolis. Vende análises de tráfego, audiência e comportamento digital a partir de painéis de usuários com consentimento e de parceiros de dados, em plataforma, API e arquivos de dados (Data as a Service). Segundo a empresa, os dados fornecidos são agregados e anonimizados, não individualizáveis. Os titulares dos painéis e das extensões de navegador não são identificados por CPF.",
+  "products": [
+    {
+      "name": "Data as a Service e parcerias de dados",
+      "description": "Conjuntos de dados de tráfego, tendências de busca e desempenho de mercado licenciados a empresas, descritos pela empresa como agregados e anonimizados.",
+      "evidence_ids": [
+        "ev1"
+      ]
+    }
+  ],
+  "categories": [
+    "market_intelligence"
+  ],
+  "personal_data_types": [
+    "online_behavior"
+  ],
+  "primary_identifiers": [],
+  "data_sources": [
+    "surveys_panels",
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "api",
+    "batch_file",
+    "web_platform"
+  ],
+  "classification": "excluded",
+  "rationale": "Fora do escopo por ser estatística agregada anônima: a página de parcerias de dados da empresa declara que todos os dados são agregados, anonimizados e coletados de painéis com consentimento e parceiros (ev1), e a política de privacidade mostra que os dados pessoais tratados são de clientes, usuários e visitantes do próprio site (ev3). Escritórios em São Paulo e Florianópolis (ev2) sustentam a presença no Brasil, mas nenhuma fonte lida indica fornecimento de dados, segmentos ou perfis individualizáveis a terceiros.",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://www.similarweb.com/corp/legal/privacy-policy/",
+    "policy_evidence_id": "ev3",
+    "contact_status": "not_found",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "A política de privacidade em inglês indica dpo@similarweb.com e privacy@similarweb.com para pedidos de clientes e visitantes do site; não foi localizado canal para pessoas cujos dados compõem painéis ou extensões, nem menção ao Brasil ou à LGPD. Por ser registro excluído, não se registrou canal."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.similarweb.com/corp/daas/data-partnerships/",
+      "title": "Data Partnerships | Similarweb",
+      "source_type": "official_website",
+      "excerpt": "Yes, privacy is at the core of our data methodology. All data is aggregated, anonymized, and collected through fully compliant, privacy-first sources, including opt-in user panels and trusted data partners.",
+      "locator": "Perguntas frequentes",
+      "note": "A mesma página oferece Data as a Service, API, Data Hub e Data Feeds.",
+      "supports": [
+        "exclusion",
+        "products",
+        "data_sources",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.similarweb.com/corp/daas/data-partnerships/",
+      "title": "Data Partnerships | Similarweb",
+      "source_type": "official_website",
+      "excerpt": "Rua Jaceru, 225 - Vila Gertrudes, São Paulo, Brazil, 04705-000",
+      "locator": "Rodapé, escritórios",
+      "note": "O rodapé lista também escritório em Florianópolis/SC.",
+      "supports": [
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.similarweb.com/corp/legal/privacy-policy/",
+      "title": "Privacy Policy | Similarweb",
+      "source_type": "privacy_policy",
+      "excerpt": "Similarweb Ltd., together with its group companies listed below (“Similarweb,” “we,” “our,” or “us”) provides innovative market intelligence services to our customers and users (“you”).",
+      "locator": null,
+      "note": "A política trata de dados de clientes, usuários e visitantes do site e diz que a seção californiana não se aplica a 'dados agregados' ou 'desidentificados'.",
+      "supports": [
+        "privacy_policy",
+        "identity",
+        "legal_name"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "international_registry"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Registrada no registro de data brokers da Califórnia (pista de descoberta), mas a oferta lida é agregada. A página de metodologia (https://support.similarweb.com/hc/articles/360001631538) respondeu 403 ao acesso automatizado e não foi contornada; a política da extensão de navegador, que alimenta o painel, não foi lida. Reavaliar se surgir produto com dados em nível de usuário ou segmentos por ID. A política admite 'vender' ou 'compartilhar' identificadores de visitantes do próprio site com redes de anúncios (uso de marketing da empresa, não produto).",
+  "exclusion_reason": "Produto de inteligência de mercado com dados de painéis e parceiros fornecidos apenas de forma agregada e anonimizada, sem entrega de dados individualizáveis a terceiros; os dados pessoais tratados pela política são de clientes e visitantes do site."
+}

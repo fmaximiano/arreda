@@ -1,0 +1,253 @@
+{
+  "id": "advice-compliance",
+  "name": "Advice Compliance",
+  "legal_name": "Advice Informática Ltda.",
+  "cnpj": null,
+  "aliases": [
+    "Advice",
+    "Advice Tech",
+    "VISIA",
+    "RISC",
+    "CHECK PEP",
+    "CLIP LAUNDERING",
+    "KNOW N1",
+    "MÉTIS"
+  ],
+  "website": "https://advicecompliance.com.br",
+  "description": "Empresa brasileira de tecnologia para compliance. Entrega a instituições financeiras e outras organizações plataformas web e APIs de pesquisa reputacional sobre pessoas físicas e jurídicas (VISIA/RISC, com relatórios de due diligence e background check), base de PEPs e relacionados com mais de 900 mil CPFs (CHECK PEP), base de mídia adversa com mais de 870 mil nomes com documento (CLIP LAUNDERING), listas restritivas e cadastro KYC com enriquecimento de dados.",
+  "products": [
+    {
+      "name": "VISIA / RISC - Pesquisa reputacional",
+      "description": "Plataforma web e API de pesquisa de dados reputacionais sobre pessoas físicas e jurídicas em centenas de fontes (listas PEP e sanções, bureau de crédito, órgãos reguladores, fontes socioambientais), com relatório de due diligence, busca de CPF por nome e emissão em lote.",
+      "evidence_ids": [
+        "ev1"
+      ]
+    },
+    {
+      "name": "CHECK PEP e CLIP LAUNDERING",
+      "description": "Pesquisa de PEPs e relacionados (base identificada por documento) e consulta de mídia adversa, negativa e desabonadora sobre nomes cadastrados, com integração por API.",
+      "evidence_ids": [
+        "ev2",
+        "ev3"
+      ]
+    },
+    {
+      "name": "KNOW N1 - Cadastro KYC",
+      "description": "Onboarding de clientes, parceiros e fornecedores com enriquecimento de dados cadastrais a partir de fontes públicas e pagas (Receita Federal, Serasa, contatos e sócios) e pesquisas periódicas em listas, processos judiciais e mídia.",
+      "evidence_ids": [
+        "ev4"
+      ]
+    }
+  ],
+  "categories": [
+    "background_check",
+    "data_aggregation",
+    "data_enrichment"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "pep_status",
+    "sanctions_lists",
+    "lawsuits",
+    "debts",
+    "corporate_roles",
+    "occupation",
+    "phone",
+    "other"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "name"
+  ],
+  "data_sources": [
+    "public_records",
+    "open_government_data",
+    "commercial_partners",
+    "public_web"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "api",
+    "reports",
+    "batch_file"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade pela política de proteção de dados (ev5). Brasil e pessoas físicas: pesquisa reputacional sobre pessoas físicas com busca de CPF por nome (ev1) e base de PEPs com mais de 900 mil CPFs (ev2). Fontes externas: centenas de fontes, mais de 100 fontes diárias de mídia, bureau de crédito e Serasa (ev1, ev3, ev4). Entrega a terceiros: SaaS e APIs a instituições clientes (ev1, ev2, ev3).",
+  "pending_checks": [
+    "CNPJ não encontrado em documento da empresa nem confirmado em registro; razão social vem da política de proteção de dados.",
+    "Canal para titulares pesquisados (que não são clientes, funcionários ou fornecedores): a política só assegura direitos de titulares funcionários, fornecedores e parceiros, e diz que, como operadora, repassa pedidos ao cliente."
+  ],
+  "next_action": "Consultar o CNPJ em registro público (Advice Informática Ltda.) e verificar se a empresa trata os dados das bases próprias (PEP, mídia adversa) como controladora.",
+  "discovery_sources": [
+    "market"
+  ],
+  "notes": "Escopo: avaliada a oferta de pesquisa reputacional, PEP e mídia adversa a terceiros; Canal de Denúncia, Ouvidoria, e-Financeira e monitoramento transacional (PLD-FT) não foram avaliados como oferta de dados de pessoas. A política diz que, como operadora, a Advice só compartilha dados mediante aprovação do cliente e encaminha em até 48h pedidos de titulares ao cliente controlador. O site chama a base de CHECK PEP de 'identificada por documento'. A página DPO nomeia a pessoa responsável; o nome foi omitido. 'other' em personal_data_types refere-se a mídia adversa/reputação (matérias de imprensa sobre a pessoa).",
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://advicecompliance.com.br/risc-pesquisa-de-dados/",
+      "title": "Advice - RISC / VISIA pesquisa reputacional",
+      "source_type": "official_website",
+      "excerpt": "Plataforma de serviços web para pesquisa de dados REPUTACIONAIS sobre pessoas físicas e jurídicas, capaz de centralizar as informações para tomada de decisão.",
+      "note": "A página lista Busca de CPF baseada em nome com identificação de homônimos, pesquisa sobre crédito (dívidas, cheques sem fundos e protestos), relatórios em lote, interface via web e/ou APIs, SaaS, e usos em bancos, seguradoras, saúde, telecom e outros. Cita 'mais de meio milhão de relatórios entregues a clientes'.",
+      "supports": [
+        "third_party_delivery",
+        "natural_persons",
+        "external_sources",
+        "products",
+        "categories",
+        "delivery_modes",
+        "brazil_operations",
+        "personal_data_types",
+        "primary_identifiers"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://advicecompliance.com.br/clip-laundering-check-pep-identificacao-de-riscos-reputacionais/",
+      "title": "Advice - Check PEP e Clip Laundering",
+      "source_type": "official_website",
+      "excerpt": "+ de 900 mil CPFs na base de dados",
+      "note": "CHECK PEP: busca de PEPs e relacionados nos poderes Executivo, Legislativo e Judiciário; base identificada por documento, com integração por API. Atende às normativas do Banco Central e da Susep.",
+      "supports": [
+        "third_party_delivery",
+        "natural_persons",
+        "products",
+        "delivery_modes",
+        "personal_data_types",
+        "primary_identifiers",
+        "brazil_operations"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://advicecompliance.com.br/clip-laundering-check-pep-identificacao-de-riscos-reputacionais/",
+      "title": "Advice - Check PEP e Clip Laundering",
+      "source_type": "official_website",
+      "excerpt": "Equipe de jornalistas especializada na captação, tratamento e mineração de dados dos nomes cadastrados;",
+      "note": "CLIP LAUNDERING: 'mais de 870 mil nomes com documento cadastrados na base de dados de mídia adversa', 'mais de 100 fontes diárias para captação de informação' e checagem em listas restritivas globais (OFAC, ONU, União Europeia).",
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "natural_persons",
+        "categories"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://advicecompliance.com.br/know-n1-smart-due-diligence/",
+      "title": "Advice - KNOW N1",
+      "source_type": "official_website",
+      "excerpt": "Enriquecimento de dados, através de robô de pesquisa em fontes públicas e pagas para enriquecimento de informações dos clientes: Receita Federal, Serasa, Contatos e Sócios",
+      "note": "Também prevê 'Pesquisas em listas, processos judiciais e citações em mídia' com periodicidade e alertas.",
+      "supports": [
+        "external_sources",
+        "third_party_delivery",
+        "products",
+        "personal_data_types",
+        "data_sources"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://advicecompliance.com.br/politica-de-protecao-de-dados/",
+      "title": "Advice - Política de Proteção de Dados",
+      "source_type": "privacy_policy",
+      "excerpt": "Na Advice Informática Ltda., doravante denominada simplesmente “ADVICE”",
+      "locator": "Introdução",
+      "note": "Política em português linkada no rodapé e na página DPO; voltada a dados de clientes, fornecedores, parceiros e funcionários e ao papel de operadora.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "privacy_policy",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://advicecompliance.com.br/politica-de-protecao-de-dados/",
+      "title": "Advice - Política de Proteção de Dados",
+      "source_type": "privacy_policy",
+      "excerpt": "A ADVICE, na condição de OPERADOR, apoiará seu Cliente nas respostas às requisições para exercício de direitos dos Titulares",
+      "locator": "Direitos dos titulares",
+      "note": "O texto segue com o prazo de 48h para submeter ao cliente qualquer requisição recebida. Outro item assegura direitos do art. 18 a titulares funcionários, fornecedores ou parceiros, quando a Advice é controladora.",
+      "supports": [
+        "privacy_channel",
+        "identity_verification"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://advicecompliance.com.br/dpo/",
+      "title": "Advice - DPO",
+      "source_type": "official_website",
+      "excerpt": "profissional encarregado de cuidar das questões referentes à proteção dos dados e segurança das informações e atuar como canal de comunicação entre Instituições, os Titulares de dados e a Autoridade Nacional de Proteção de Dados",
+      "note": "A página publica o e-mail dpo@advicetech.com.br do encarregado; o e-mail não é citado no trecho por constar em linha separada. Nome do responsável omitido.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    }
+  ],
+  "privacy": {
+    "policy_url": "https://advicecompliance.com.br/politica-de-protecao-de-dados/",
+    "policy_evidence_id": "ev5",
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Há página de DPO com e-mail do encarregado (dpo@advicetech.com.br) e a política diz que, como operadora, a Advice repassa pedidos ao cliente controlador em 48h; os direitos do art. 18 só são assegurados expressamente a funcionários, fornecedores e parceiros. Não está claro que o canal atende pessoas pesquisadas nas bases de PEP e mídia adversa, por isso o canal ficou pendente. O endereço não aparece literalmente no excerpt de nenhuma evidência."
+  },
+  "country": "BR",
+  "operates_in_brazil": true,
+  "parent_company": null,
+  "operational_status": "active",
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03"
+}

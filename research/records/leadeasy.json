@@ -1,0 +1,76 @@
+{
+  "country": "BR",
+  "operates_in_brazil": true,
+  "operational_status": "unknown",
+  "parent_company": null,
+  "aliases": [],
+  "legal_name": null,
+  "cnpj": null,
+  "next_action": "Abrir a ficha da extensão na loja do Chrome em navegador (o texto bruto veio sem descrição) para achar site e desenvolvedor.",
+  "pending_checks": [
+    "Localizar o site oficial da Leadeasy brasileira (leadeasy.io é uma entidade homônima norueguesa, não associada); nenhum domínio brasileiro respondeu.",
+    "Verificar se a oferta inclui sócios ou decisores com nome e contato, ou só dados de PJ (nesse caso excluded).",
+    "Verificar CNPJ, política de privacidade e canal do titular."
+  ],
+  "first_verified_at": null,
+  "last_verified_at": null,
+  "notes": "Homonímia: leadeasy.io (título \"LeadEasy - AI-drevet B2B Salgsautomasjon for Norge\", site em norueguês, conteúdo renderizado por JavaScript) é produto voltado à Noruega e não foi consolidado com a Leadeasy do catálogo brasileiro. leadeasy.com.br, www.leadeasy.com.br, app.leadeasy.com.br e leadeasy.app não puderam ser acessados (conexão recusada ou bloqueada pelo proxy; não contornado). Uma busca indicou que a extensão do Chrome registra endereço em Videira (SC), não confirmado.",
+  "id": "leadeasy",
+  "name": "Leadeasy",
+  "website": null,
+  "description": "Plataforma online de prospecção B2B que, segundo catálogo de software, usa IA para identificar leads a partir de CNPJ; o escopo de dados (pessoas físicas ou apenas empresas) não está confirmado em fonte primária.",
+  "products": [
+    {
+      "name": "Leadeasy",
+      "description": "Plataforma de prospecção B2B com IA a partir de CNPJ, com extensão de navegador para pesquisar empresas e contatos, segundo o catálogo B2B Stack e a loja de extensões.",
+      "evidence_ids": [
+        "ev1"
+      ]
+    }
+  ],
+  "categories": [
+    "lead_generation"
+  ],
+  "personal_data_types": [
+    "name",
+    "professional_contact"
+  ],
+  "primary_identifiers": [
+    "other"
+  ],
+  "data_sources": [
+    "not_disclosed"
+  ],
+  "delivery_modes": [
+    "web_platform"
+  ],
+  "classification": "unverified",
+  "rationale": null,
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Site oficial não localizado; política não lida."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.b2bstack.com.br/product/leadeasy",
+      "title": "Leadeasy (B2B Stack)",
+      "source_type": "third_party_catalog",
+      "excerpt": "A plataforma utiliza inteligência artificial para identificar novos leads através de CNPJ.",
+      "locator": null,
+      "note": "Catálogo de terceiros; fundação em 2021; sem site oficial informado. A página não diz se entrega sócios ou decisores com contato.",
+      "supports": [
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ]
+}

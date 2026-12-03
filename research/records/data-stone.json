@@ -1,0 +1,191 @@
+{
+  "country": "BR",
+  "operates_in_brazil": true,
+  "parent_company": null,
+  "operational_status": "active",
+  "next_action": "Ler a página Trust Center/política de segurança e a política completa de privacidade em busca de origem dos dados B2C e de canal para titulares listados.",
+  "pending_checks": [
+    "Confirmar em fonte primária a origem declarada dos dados de pessoas físicas (a página do produto não lista fontes; o blog da empresa cita bases públicas e privadas de forma genérica).",
+    "Confirmar abrangência do formulário de direitos do titular para pessoas que constam das listas B2C (a página LGPD descreve a política para clientes e visitantes)."
+  ],
+  "discovery_sources": [
+    "market",
+    "search_engine"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "id": "data-stone",
+  "name": "Data Stone",
+  "legal_name": "DATA STONE SISTEMAS DE INFORMATICA LTDA",
+  "cnpj": "29128179000149",
+  "aliases": [
+    "Stone Station",
+    "Stone Station B2B",
+    "Stone Station B2C",
+    "Data Reveal",
+    "DatAService"
+  ],
+  "website": "https://www.datastone.com.br",
+  "description": "Plataforma brasileira de inteligência de dados de São Paulo (SP) que vende a empresas acesso a listas e consultas de prospecção. O produto Stone Station B2C permite criar listas segmentadas de pessoas físicas (identificação, localização, perfil socioeconômico, e-mail, telefone e WhatsApp, situação cadastral, perfil para consignado) e localizar devedores; o Stone Station B2B cobre empresas e decisores; o Data Reveal identifica visitantes de sites. Os dados vêm de mais de 30 fontes, segundo a empresa. A marca Stone Station é produto da mesma entidade (Data Stone).",
+  "products": [
+    {
+      "name": "Stone Station B2C",
+      "description": "Listas segmentadas de pessoas físicas com filtros, validação de e-mail, telefone e WhatsApp, localização de devedores e segmentação para crédito consignado.",
+      "evidence_ids": [
+        "ev1",
+        "ev2"
+      ]
+    },
+    {
+      "name": "Stone Station B2B",
+      "description": "Prospecção de empresas e decisores com filtros e validação de contatos.",
+      "evidence_ids": [
+        "ev1"
+      ]
+    }
+  ],
+  "categories": [
+    "lead_generation",
+    "data_enrichment",
+    "mailing_lists",
+    "debt_collection",
+    "people_search"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "birth_date",
+    "age",
+    "gender",
+    "address",
+    "email",
+    "phone",
+    "income",
+    "occupation",
+    "employment",
+    "corporate_roles",
+    "death_records"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "name",
+    "email",
+    "phone"
+  ],
+  "data_sources": [
+    "public_records",
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "batch_file",
+    "list_rental"
+  ],
+  "classification": "probable",
+  "rationale": null,
+  "privacy": {
+    "policy_url": "https://www.datastone.com.br/lgpd",
+    "policy_evidence_id": "ev4",
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": "A página diz que o pedido de direitos exige documento de identificação.",
+    "notes": "A página LGPD publica formulário ('Exercer meus direitos') e canal do encarregado, sem e-mail literal. Mas define a política para clientes, visitantes, colaboradores e parceiros e não menciona expressamente pessoas que constam das listas B2C; abrangência duvidosa, por isso pending. O formulário não foi aberto."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.datastone.com.br",
+      "title": "Data Stone, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Crie listas segmentadas de pessoas físicas com alta entregabilidade. 100% compatível com LGPD.",
+      "locator": null,
+      "note": "A página se descreve como 'plataforma brasileira de inteligência de dados' e informa '+30 fontes' e endereço em São Paulo.",
+      "supports": [
+        "natural_persons",
+        "third_party_delivery",
+        "products",
+        "categories",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.datastone.com.br/stone-station-b2c",
+      "title": "Data Stone, Stone Station B2C",
+      "source_type": "official_website",
+      "excerpt": "Encontre inadimplentes que mudaram de endereço e telefone com dados atualizados em tempo real. Taxa de localização de 92%.",
+      "locator": null,
+      "note": "A página lista filtros: nome, idade, data de nascimento, sexo, endereço, renda presumida, estado civil, profissão, e-mail, telefone, WhatsApp, participação societária, status de óbito e margem consignável.",
+      "supports": [
+        "natural_persons",
+        "third_party_delivery",
+        "products",
+        "categories",
+        "personal_data_types",
+        "delivery_modes",
+        "primary_identifiers"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.datastone.com.br/blog/2026/03/22/puxar-dados-da-pessoa-pelo-cpf-de-forma-legal/",
+      "title": "Data Stone, blog: puxar dados pelo CPF",
+      "source_type": "official_website",
+      "excerpt": "Plataformas especializadas em inteligência comercial, como a Data Stone, atuam dentro das normas legais, cruzando diversas bases públicas e privadas para aumentar a confiabilidade dos resultados.",
+      "locator": null,
+      "note": "Fonte genérica; o artigo não detalha as bases do produto B2C.",
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.datastone.com.br/lgpd",
+      "title": "Data Stone, LGPD e Compliance",
+      "source_type": "privacy_policy",
+      "excerpt": "A Data Stone atua como controladora quando define as finalidades e meios de tratamento dos dados de seus clientes e visitantes.",
+      "locator": null,
+      "note": "A página identifica 'Data Stone Sistemas de Informática LTDA', CNPJ 29.128.179/0001-49.",
+      "supports": [
+        "privacy_policy",
+        "identity"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.datastone.com.br/lgpd",
+      "title": "Data Stone, LGPD e Compliance",
+      "source_type": "privacy_policy",
+      "excerpt": "Pedidos de direitos do titular (acesso, correção, exclusão) e demais assuntos com o encarregado são atendidos pelo formulário, com documento de identificação quando for pedido de direitos.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "privacy_channel",
+        "identity_verification"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/29128179000149",
+      "title": "BrasilAPI, consulta CNPJ 29.128.179/0001-49",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"DATA STONE SISTEMAS DE INFORMATICA LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA; município São Paulo (SP).",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "notes": "Consolidação: 'Data Stone' e 'Stone Station' são a mesma entidade; Stone Station é o nome do produto de prospecção, consulta e enriquecimento (menu do site da Data Stone). O critério external_sources está coberto só por fonte genérica; por isso probable. Não foram usadas funções de consulta nem criada conta."
+}

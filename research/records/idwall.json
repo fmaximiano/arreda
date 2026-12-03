@@ -1,0 +1,285 @@
+{
+  "id": "idwall",
+  "name": "idwall",
+  "legal_name": null,
+  "cnpj": null,
+  "parent_company": "Serasa S.A. (Serasa Experian)",
+  "aliases": [
+    "IDwall",
+    "MeuID"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://idwall.co/pt-BR/",
+  "operational_status": "active",
+  "description": "Empresa brasileira de verificação de identidade e prevenção a fraudes. Pela API e pela Plataforma idwall, empresas clientes consultam pessoas físicas e jurídicas por CPF ou CNPJ e recebem relatórios de background check montados com dados de fontes públicas e privadas (bases governamentais, tribunais, protestos, listas de sanções e birôs privados), além de verificações biométricas e documentais, entre elas a comparação da selfie com faces disponíveis em bancos de dados. Adquirida pela Serasa Experian em 2026, mantém site e política de privacidade próprios.",
+  "products": [
+    {
+      "name": "Background Check (BGC)",
+      "description": "Relatório sobre a pessoa consultada (nome, dados de documentos, sanções internacionais, processos judiciais, protestos, multas de trânsito, antecedentes), obtido em bases de instituições públicas e privadas e entregue ao cliente via API ou plataforma.",
+      "evidence_ids": [
+        "ev2",
+        "ev4",
+        "ev5"
+      ]
+    },
+    {
+      "name": "Facelink",
+      "description": "Verificação biométrica que compara a selfie enviada com a face disponível em bancos de dados associada ao CPF.",
+      "evidence_ids": [
+        "ev6"
+      ]
+    },
+    {
+      "name": "Plataforma idwall (OCR, FaceMatch, Liveness, Doclink, Documentoscopia, Marketplace)",
+      "description": "Plataforma de onboarding e verificação de identidade que reúne os produtos da idwall e soluções de terceiros do marketplace.",
+      "evidence_ids": [
+        "ev1",
+        "ev5"
+      ]
+    }
+  ],
+  "categories": [
+    "background_check",
+    "fraud_prevention"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "rg",
+    "birth_date",
+    "address",
+    "email",
+    "phone",
+    "corporate_roles",
+    "family_relations",
+    "lawsuits",
+    "debts",
+    "sanctions_lists",
+    "biometrics",
+    "document_images",
+    "other"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "name",
+    "birth_date",
+    "biometrics"
+  ],
+  "data_sources": [
+    "public_records",
+    "open_government_data",
+    "commercial_partners",
+    "client_contributed"
+  ],
+  "delivery_modes": [
+    "api",
+    "web_platform",
+    "sdk",
+    "reports"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade e Brasil pelo site e política própria (ev1, ev2); a política aplica-se aos titulares consultados pelos clientes (ev3) e descreve o Background Check com dados de bases públicas e privadas (ev2), inclusive birôs privados (ev4), e o compartilhamento dos resultados das consultas com os clientes (ev5). A documentação da API confirma relatórios por CPF com dados de fontes públicas e/ou privadas (ev7). Controle pela Serasa Experian documentado em ev9.",
+  "pending_checks": [
+    "CNPJ e razão social não aparecem no site nem na política; não confirmados em registro público.",
+    "Canal do encarregado: o e-mail está protegido por ofuscação de e-mail da Cloudflare e não aparece no texto bruto da página."
+  ],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://idwall.co/pt-BR/politica-de-privacidade",
+    "policy_evidence_id": "ev3",
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": "A política informa que a idwall solicita a confirmação da identidade do titular antes de compartilhar informações sobre o tratamento (ev8).",
+    "notes": "A política (versão de 03 de setembro de 2026) tem a seção 'Contato DPO' com um e-mail do encarregado, mas o endereço aparece no texto bruto como '[email protected]' (ofuscação da Cloudflare), e por isso não pode ser registrado com trecho literal (ev8). A política diz que a idwall só atende diretamente quando é controladora independente; quando é operadora, orienta o titular a procurar o cliente controlador. Conferir o endereço em leitura renderizada na verificação."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://idwall.co/pt-BR/",
+      "title": "idwall - página inicial",
+      "source_type": "official_website",
+      "excerpt": "Gestão de identidade digital integrada a todas as etapas do relacionamento com o usuário",
+      "locator": null,
+      "note": "Página inicial em português, com clientes brasileiros citados em depoimentos.",
+      "supports": [
+        "identity",
+        "brazil_operations",
+        "products"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://idwall.co/pt-BR/politica-de-privacidade",
+      "title": "Política de privacidade da idwall",
+      "source_type": "privacy_policy",
+      "excerpt": "É uma funcionalidade da idwall que fornece informações, como nome, dados de documentos, inscrição em listas de sanções internacionais, existência de processos judiciais, protestos de dívidas ou multas de trânsito",
+      "locator": "02. Definições, Background Check (\"BGC\")",
+      "note": "A definição continua: 'relativas às pessoas naturais ou jurídicas (\"Alvo de Consulta\"), por meio de uma pesquisa em bases de dados disponíveis para consulta online, mantidas por instituições públicas e privadas do Brasil e do exterior'.",
+      "supports": [
+        "natural_persons",
+        "external_sources",
+        "products",
+        "personal_data_types",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://idwall.co/pt-BR/politica-de-privacidade",
+      "title": "Política de privacidade da idwall",
+      "source_type": "privacy_policy",
+      "excerpt": "bem como os Titulares em geral que podem ser consultados pelos Clientes da idwall no contexto da prestação dos seus Serviços.",
+      "locator": "03. A quem se aplica esta política?",
+      "note": null,
+      "supports": [
+        "privacy_policy",
+        "natural_persons",
+        "identity"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://idwall.co/pt-BR/politica-de-privacidade",
+      "title": "Política de privacidade da idwall",
+      "source_type": "privacy_policy",
+      "excerpt": "São consideradas fontes privadas todas aquelas cujo acesso não é gratuito, sendo necessário realizar a contratação de sua utilização, tais como Birôs privados de dados.",
+      "locator": "07. Fonte públicas e privadas",
+      "note": "A seção 04 lista como coletados de 'dados públicos, publicamente acessíveis e/ou de fontes privadas': 'Nome, CPF, RG, Participação Societária, Endereço, Registro profissional, filiação, processos judiciais, e-mail, endereço, telefone, imagem facial etc.'",
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://idwall.co/pt-BR/politica-de-privacidade",
+      "title": "Política de privacidade da idwall",
+      "source_type": "privacy_policy",
+      "excerpt": "A idwall compartilha com os seus Clientes os resultados das consultas efetuadas nos Produtos contratados",
+      "locator": "05. Com quem os dados são compartilhados",
+      "note": "Clientes são definidos na política como pessoas jurídicas com contrato com a idwall.",
+      "supports": [
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://idwall.co/pt-BR/politica-de-privacidade",
+      "title": "Política de privacidade da idwall",
+      "source_type": "privacy_policy",
+      "excerpt": "a face disponível em bancos de dados e o número do documento de identificação CPF",
+      "locator": "02. Definições, Facelink",
+      "note": "Definição do Facelink: análise biométrica da compatibilidade entre a selfie do usuário, a face disponível em bancos de dados e o CPF.",
+      "supports": [
+        "products",
+        "personal_data_types",
+        "primary_identifiers",
+        "external_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://idwall.readme.io/docs/what-is-a-report",
+      "title": "idwall Docs - Entendendo um relatório",
+      "source_type": "api_docs",
+      "excerpt": "Pode-se definir um relatório como um conjunto de informações advindas de um processamento de dados provenientes de fontes públicas e/ou privadas que se baseiam nos dados que foram entregues pelo cliente que realizou a requisição do relatório.",
+      "locator": null,
+      "note": "O exemplo de requisição usa CPF, nome e data de nascimento; a página de Consultas exemplifica fontes como 'Protestos', 'Antecedentes Federal' e 'Processos SP'.",
+      "supports": [
+        "external_sources",
+        "third_party_delivery",
+        "primary_identifiers",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://idwall.co/pt-BR/politica-de-privacidade",
+      "title": "Política de privacidade da idwall",
+      "source_type": "privacy_policy",
+      "excerpt": "Você poderá entrar em contato para direcionar suas dúvidas e/ou solicitações sobre a idwall ao Encarregado de Dados",
+      "locator": "12. Contato DPO",
+      "note": "O e-mail que segue aparece ofuscado no texto bruto ('[email protected]'). Na seção 09 a política diz: 'Para isso iremos solicitar a confirmação da sua identidade antes de compartilhar com Você quaisquer informações.'",
+      "supports": [
+        "identity_verification",
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev9",
+      "url": "https://www.serasaexperian.com.br/sala-de-imprensa/prevencao-a-fraude/serasa-experian-reforca-lideranca-no-ecossistema-antifraude-com-aquisicao-da-idwall-e-avanca-em-identidade-digital",
+      "title": "Serasa Experian reforça liderança no ecossistema antifraude com aquisição da idwall e avança em identidade digital",
+      "source_type": "official_website",
+      "excerpt": "Como parte dessa estratégia, a companhia concluiu a aquisição da idwall, empresa especializada em gestão de identidade digital e autenticação.",
+      "locator": null,
+      "note": "Comunicado da Serasa Experian. O mesmo texto cita 'mais de 350 milhões de background checks realizados'.",
+      "supports": [
+        "parent_company",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    }
+  ],
+  "discovery_sources": [
+    "market",
+    "search_engine"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Relação societária: a idwall foi adquirida pela Serasa Experian (Serasa S.A.), segundo comunicado da própria Serasa (ev9); a imprensa noticiou aprovação do Cade sem restrições em maio de 2026. Após a aquisição, a idwall mantém site e política próprios (política de 03/09/2026, que menciona compartilhamento com empresas do grupo econômico). Cabe à consolidação decidir se segue como registro separado. 'other' em personal_data_types: registro profissional e multas de trânsito citados na política. MeuID é produto da idwall com política própria (não lida)."
+}

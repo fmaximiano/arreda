@@ -1,0 +1,48 @@
+{
+  "id": "localize",
+  "name": "Localize",
+  "legal_name": null,
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": ["Localize Investigação e Recuperação de Ativos", "Localize IA", "Localize Service"],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://localize.com.br/",
+  "operational_status": "active",
+  "description": "Empresa brasileira de investigação patrimonial e recuperação de ativos, fundada em 2007, que pesquisa bens, imóveis, escrituras, procurações e vínculos societários e familiares de devedores (pessoas físicas e jurídicas) em cartórios, registros públicos e redes sociais e entrega relatórios a bancos, gestoras, grandes empresas e escritórios de recuperação de crédito. O site atual oferece uma plataforma com assistente de IA para investigação patrimonial e serviços de pesquisa sob demanda.",
+  "products": [
+    {"name": "Investigação patrimonial sob demanda (Localize Service)", "description": "Relatório de bens de devedores com cruzamento de dados de cartórios, redes sociais, telefones e endereços, contratado por bancos, gestoras e grandes empresas, segundo a imprensa (2017).", "evidence_ids": ["ev1", "ev2", "ev3"]},
+    {"name": "Plataforma e Localize IA", "description": "Plataforma de investigação patrimonial com IA para advogados e escritórios de recuperação de crédito, descrita no site (renderizado por JavaScript, sem trecho verificável).", "evidence_ids": []}
+  ],
+  "categories": ["debt_collection", "background_check", "data_aggregation"],
+  "personal_data_types": ["name", "cpf", "phone", "address", "real_estate", "assets", "vehicles", "corporate_roles", "family_relations", "social_media"],
+  "primary_identifiers": ["cpf", "name"],
+  "data_sources": ["public_records", "social_media"],
+  "delivery_modes": ["reports", "web_platform"],
+  "classification": "probable",
+  "rationale": "A imprensa (ev1, ev2, ev3) descreve a atividade de investigação de bens de devedores pessoas físicas com dados de cartórios e redes sociais, entregue a bancos e grandes empresas. O site oficial (localize.com.br) só renderiza com JavaScript, sem trecho literal verificável, e a razão social/CNPJ não foi confirmada em documento da empresa ou registro público.",
+  "pending_checks": [
+    "identity: razão social e CNPJ não localizados em documento da empresa nem em registro público; a imprensa cita a marca Localize sem CNPJ.",
+    "external_sources e third_party_delivery: só há fonte secundária (imprensa de 2017) com trecho verificável; o site oficial e a política (https://localize.com.br/politicas) são renderizados por JavaScript e o texto não sai em fetch_text.py.",
+    "Confirmar que a Localize atual (localize.com.br, plataforma com IA) é a mesma entidade descrita pela imprensa em 2017.",
+    "privacy_channel: confirmar em leitura renderizada o e-mail do encarregado publicado na página de políticas."
+  ],
+  "next_action": "Revisar em navegador (rendered_page_review) as páginas /politicas, /sobre e /plataforma de localize.com.br para obter razão social, CNPJ, fontes dos dados e canal do titular; conferir CNPJ na BrasilAPI.",
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "A página https://localize.com.br/politicas existe no sitemap, mas é renderizada por JavaScript. O código público do site (bundle JS) contém um texto de política de privacidade que indica o e-mail DPO@localize.com.br para dúvidas sobre a política (última modificação declarada: 15/06/2026); não foi possível obter o trecho pelo texto da página, por isso o canal não foi registrado como oficial."
+  },
+  "evidence": [
+    {"id": "ev1", "url": "https://www.gazetadopovo.com.br/economia/empreender-pme/empresa-vasculha-a-vida-de-devedores-para-provar-que-eles-tem-dinheiro-5kmm2on7kxfscx8wlk05uh1hc", "title": "Gazeta do Povo (Infomoney): Empresa vasculha a vida de devedores para provar que eles têm dinheiro", "source_type": "press", "excerpt": "A Localize faturou R$ 5 milhões em 2016 investigando a vida de devedores para encontrar evidências de que eles têm dinheiro para pagar os débitos das empresas que possuem", "locator": "Linha fina", "note": "Matéria de 2017.", "supports": ["identity", "brazil_operations", "categories"], "accessed_at": "2026-12-03"},
+    {"id": "ev2", "url": "https://www.gazetadopovo.com.br/economia/empreender-pme/empresa-vasculha-a-vida-de-devedores-para-provar-que-eles-tem-dinheiro-5kmm2on7kxfscx8wlk05uh1hc", "title": "Gazeta do Povo (Infomoney): Empresa vasculha a vida de devedores para provar que eles têm dinheiro", "source_type": "press", "excerpt": "Na prática, a equipe vasculha fotos das famílias em redes sociais, como Facebook e Instagram, além de procurar telefones e endereços cadastrados de empresas dos investigados e busca documentos em cartório.", "locator": null, "note": "A mesma matéria diz que a empresa investiga 'a vida pessoal de empresários devedores' para achar bens como pessoa física.", "supports": ["natural_persons", "external_sources", "data_sources", "personal_data_types"], "accessed_at": "2026-12-03"},
+    {"id": "ev3", "url": "https://www.gazetadopovo.com.br/economia/empreender-pme/empresa-vasculha-a-vida-de-devedores-para-provar-que-eles-tem-dinheiro-5kmm2on7kxfscx8wlk05uh1hc", "title": "Gazeta do Povo (Infomoney): Empresa vasculha a vida de devedores para provar que eles têm dinheiro", "source_type": "press", "excerpt": "Por isso, a carteira da empresa é composta por mais de uma centena de clientes, que no geral são bancos, gestoras e grandes empresas.", "locator": null, "note": "A matéria também menciona relatório minucioso dos bens entregue ao cliente.", "supports": ["third_party_delivery", "delivery_modes"], "accessed_at": "2026-12-03"}
+  ],
+  "discovery_sources": ["market", "search_engine"],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Não confundir com o produto Assertiva Localize (registrado em research/records/assertiva.json); a pista do site cobrancaautomatizada.com.br (ligado à Assertiva) não menciona mais 'Localize' nem 'DataFour' no texto atual e, pelo contexto (200 mi de CPFs, parentes, endereços), referia-se ao produto da Assertiva. O site localize.com.br (meta description e JSON-LD) se apresenta como 'IA conversacional para investigação patrimonial de bens e ativos' voltada a advogados e escritórios de recuperação de crédito; o bundle JS descreve um agente que 'Coleta e cruza informações de CPF/CNPJ, identificando ativos, vínculos societários, familiares e empresariais'. Esses textos não puderam ser verificados com fetch_text.py. O bundle contém um relatório de demonstração com nomes e documentos reais, que não foi reproduzido."
+}

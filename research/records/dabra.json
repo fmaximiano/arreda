@@ -1,0 +1,243 @@
+{
+  "country": "BR",
+  "operates_in_brazil": true,
+  "parent_company": null,
+  "operational_status": "active",
+  "next_action": null,
+  "pending_checks": [],
+  "discovery_sources": [
+    "market",
+    "search_engine"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "id": "dabra",
+  "name": "Dabra",
+  "legal_name": "FONTEDATA TECNOLOGIA LTDA",
+  "cnpj": "67011070000116",
+  "aliases": [
+    "Dabradata",
+    "FonteData",
+    "Fontedata",
+    "DABRA TECNOLOGIA LTDA"
+  ],
+  "website": "https://dabradata.com",
+  "description": "Plataforma de São Paulo (SP) que oferece a empresas, por API REST, planilha em lote, dossiê e servidor MCP, consultas de CPF e CNPJ pagas por uso. A API de CPF retorna nome, filiação, situação cadastral, data de nascimento, indicador de óbito, telefones (inclusive WhatsApp), e-mails, endereços e renda estimada; o catálogo inclui ainda score e restrições de crédito, PEP e sanções. Segundo os termos, os dados vêm de fontes públicas oficiais e/ou de provedores terceirizados. O domínio fontedata.com redireciona para dabradata.com.",
+  "products": [
+    {
+      "name": "API REST de consultas CPF/CNPJ",
+      "description": "Consultas por CPF pagas por chamada (dados cadastrais básicos, telefones, e-mails, endereços, renda, score, PEP, sanções).",
+      "evidence_ids": [
+        "ev1"
+      ]
+    },
+    {
+      "name": "Enriquecimento em lote e Dossiê",
+      "description": "Planilha de CPFs ou CNPJs enriquecida com as consultas escolhidas; relatório pronto por CPF ou CNPJ.",
+      "evidence_ids": [
+        "ev2"
+      ]
+    }
+  ],
+  "categories": [
+    "data_aggregation",
+    "data_enrichment",
+    "people_search",
+    "background_check",
+    "credit_intelligence",
+    "fraud_prevention"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "mother_name",
+    "family_relations",
+    "birth_date",
+    "gender",
+    "death_records",
+    "phone",
+    "email",
+    "address",
+    "income",
+    "credit_score",
+    "credit_history",
+    "lawsuits",
+    "pep_status",
+    "sanctions_lists"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "phone",
+    "email"
+  ],
+  "data_sources": [
+    "public_records",
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "api",
+    "batch_file",
+    "reports",
+    "web_platform"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade: razão social e CNPJ em registro público (ev6) e nos termos e política da marca Dabra (ev4, ev5); o site fontedata.com redireciona para dabradata.com (ev1) e o CNPJ está registrado como FONTEDATA TECNOLOGIA LTDA com nome fantasia Dabra (ev6). Brasil: sede em São Paulo e preços em reais (ev1, ev4). Pessoas físicas: API por CPF que retorna dados pessoais (ev1). Fontes externas: termos e política declaram fontes públicas oficiais e provedores terceirizados (ev3, ev4). Entrega a terceiros: consultas vendidas a empresas por API, lote e dossiê (ev1, ev2, ev3).",
+  "privacy": {
+    "policy_url": "https://dabradata.com/en/privacy",
+    "policy_evidence_id": "ev4",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "contato@dabradata.com",
+        "evidence_id": "ev5",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact",
+          "access",
+          "correction",
+          "deletion"
+        ],
+        "scope": "Pessoas físicas cujos dados foram consultados por clientes da Dabra (a página LGPD tem seção própria para titulares consultados); a Dabra encaminha o pedido ao cliente controlador quando a consulta foi sob demanda.",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Prazo declarado de 15 dias."
+      }
+    ],
+    "identity_verification_requirements": "Confirmação de identidade, preferencialmente por assinatura eletrônica vinculada ao CPF (gov.br ou ICP-Brasil).",
+    "notes": "Política e página LGPD em português (as versões em inglês são traduções; vale a versão em português)."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://fontedata.com/en/api-cpf",
+      "title": "FonteData/Dabra, API de consulta de CPF",
+      "source_type": "official_website",
+      "excerpt": "Official data in real time: name, registry status, date of birth and more. Pay per query, no monthly fee",
+      "locator": null,
+      "note": "A URL fontedata.com redireciona para dabradata.com/en/api-cpf. A página lista nome, filiação, situação cadastral, nascimento, óbito, telefones com WhatsApp, e-mails, endereços e renda estimada, com preços em reais.",
+      "supports": [
+        "natural_persons",
+        "third_party_delivery",
+        "products",
+        "personal_data_types",
+        "primary_identifiers",
+        "delivery_modes",
+        "categories",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://dabradata.com/",
+      "title": "Dabra, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Suba uma planilha de CPFs ou CNPJs, escolha as consultas, baixe a mesma planilha enriquecida. Cobrado por linha, com prévia do custo antes de rodar.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "products",
+        "delivery_modes",
+        "third_party_delivery",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://dabradata.com/en/terms",
+      "title": "Dabra, Termos de Uso",
+      "source_type": "terms_of_use",
+      "excerpt": "Dados obtidos de fontes públicas oficiais brasileiras (Receita Federal, Juntas Comerciais, SINTEGRA etc.) e/ou de provedores de dados terceirizados",
+      "locator": null,
+      "note": "Os termos identificam DABRA TECNOLOGIA LTDA., CNPJ 67.011.070/0001-16, e descrevem consulta de CPF via API e portal mediante créditos pré-pagos.",
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://dabradata.com/en/privacy",
+      "title": "Dabra, Política de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "Os dados de terceiros consultados pelo Usuário (CNPJ, sócios, CPF etc.) são provenientes de fontes públicas oficiais e/ou de provedores de dados terceirizados",
+      "locator": null,
+      "note": "Controlador: DABRA TECNOLOGIA LTDA., CNPJ 67.011.070/0001-16, São Paulo/SP; nas consultas sob demanda a Dabra se declara operadora e o cliente, controlador.",
+      "supports": [
+        "privacy_policy",
+        "external_sources",
+        "identity",
+        "cnpj",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://dabradata.com/en/lgpd",
+      "title": "Dabra, LGPD, titulares de dados consultados",
+      "source_type": "privacy_policy",
+      "excerpt": "Pessoas físicas cujos dados tenham sido objeto de consulta por clientes da Dabra podem exercer os direitos previstos nos arts. 18 e 19 da LGPD pelo canal contato@dabradata.com.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "privacy_channel",
+        "identity_verification"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/67011070000116",
+      "title": "BrasilAPI, consulta CNPJ 67.011.070/0001-16",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"FONTEDATA TECNOLOGIA LTDA\"",
+      "locator": null,
+      "note": "Nome fantasia DABRA; situação ATIVA; São Paulo (SP); início de atividade em 2026-05-27.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
+    }
+  ],
+  "notes": "Consolidação: 'FonteData' (id fontedata) e 'Dabra' (Dabradata) são a mesma entidade: fontedata.com redireciona para dabradata.com e o CNPJ da Dabra consta no registro público como FONTEDATA TECNOLOGIA LTDA. Divergência: termos e política escrevem DABRA TECNOLOGIA LTDA., mesmo CNPJ; foi usada a razão social do registro. Empresa recente (atividade iniciada em 2026-05-27)."
+}

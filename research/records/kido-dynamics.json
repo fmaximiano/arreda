@@ -1,0 +1,141 @@
+{
+  "id": "kido-dynamics",
+  "name": "Kido Dynamics",
+  "legal_name": "Kido Dynamics SA",
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": [
+    "KIDO Dynamics"
+  ],
+  "country": "CH",
+  "operates_in_brazil": true,
+  "website": "https://www.kidodynamics.com/",
+  "operational_status": "active",
+  "description": "Empresa suíça de análise de mobilidade que transforma dados de operadoras de telefonia anonimizados em indicadores agregados de fluxo de pessoas, origem e destino, permanência e visitação, vendidos a varejo, mídia out of home, turismo e transportes. No Brasil, segundo a imprensa, desenvolveu com a Claro a plataforma Claro Geodata.",
+  "products": [
+    {
+      "name": "Plataforma Kido Dynamics (mobility insights)",
+      "description": "Indicadores agregados de mobilidade (trajetórias, estadias, visitas a pontos de interesse, audiência OOH) gerados a partir de dados anonimizados de operadoras.",
+      "evidence_ids": [
+        "ev1",
+        "ev2"
+      ]
+    },
+    {
+      "name": "Claro Geodata (parceria com a Claro)",
+      "description": "Plataforma web da Claro com contagens de pessoas por região e período, recortes demográficos e matrizes origem-destino, desenvolvida em parceria com a Kido Dynamics, segundo a imprensa.",
+      "evidence_ids": [
+        "ev3",
+        "ev4"
+      ]
+    }
+  ],
+  "categories": [
+    "market_intelligence"
+  ],
+  "personal_data_types": [
+    "geolocation",
+    "demographics"
+  ],
+  "primary_identifiers": [],
+  "data_sources": [
+    "telecom_operators"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "reports"
+  ],
+  "classification": "excluded",
+  "rationale": "A própria empresa descreve a oferta como insights de mobilidade produzidos a partir de dados de telecomunicações anonimizados (ev1), entregues como indicadores agregados de fluxo, estadias e audiência (ev2). No Brasil, a parceria conhecida é a Claro Geodata, que, segundo a imprensa, entrega contagens e recortes por sexo, idade e classe social 'tudo de maneira anonimizada' (ev3), consultados pelos clientes em plataforma web por região e período (ev4). Não foi encontrada entrega de dados, perfis ou segmentos individualizáveis a terceiros.",
+  "exclusion_reason": "Estatística agregada e anonimizada de mobilidade (contagens de pessoas por área e período), sem entrega de dados individualizáveis a terceiros, segundo a empresa (ev1, ev2) e a descrição da Claro Geodata (ev3, ev4).",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://www.kidodynamics.com/privacy-policy/",
+    "policy_evidence_id": "ev5",
+    "contact_status": "not_found",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "A política localizada cobre apenas usuários do site da Kido Dynamics SA (Lausanne); não trata dos dados de assinantes de operadoras nem do Brasil. O e-mail genérico de contato que aparece nela não foi registrado como canal de titular. No Brasil, os dados de origem são de assinantes da Claro, controladora dos dados de rede (ver registro claro)."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.kidodynamics.com/",
+      "title": "Kido Dynamics (página inicial)",
+      "source_type": "official_website",
+      "excerpt": "By applying Social Physics we turn the huge amounts of anonymised telco data into actionable foot and road traffic mobility insights",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "exclusion",
+        "identity",
+        "data_sources",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.kidodynamics.com/",
+      "title": "Kido Dynamics (página inicial)",
+      "source_type": "official_website",
+      "excerpt": "Data monetisation is key for telecom operators.",
+      "locator": null,
+      "note": "Depoimento de cliente na página, que também descreve 'stays & visits insights', segmentação sociodemográfica de visitantes de pontos de interesse e medição de audiência OOH.",
+      "supports": [
+        "products",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.mobiletime.com.br/noticias/22/11/2024/claro-geodata/",
+      "title": "Claro Geodata: plataforma analisa fluxo de pessoas através de dados da rede móvel (Mobile Time)",
+      "source_type": "press",
+      "excerpt": "Cruzando com informações cadastrais e do IBGE, é possível fazer recortes por sexo, idade e classe social – tudo de maneira anonimizada.",
+      "locator": null,
+      "note": "Reportagem de 22/11/2024.",
+      "supports": [
+        "exclusion",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.mobiletime.com.br/noticias/22/11/2024/claro-geodata/",
+      "title": "Claro Geodata: plataforma analisa fluxo de pessoas através de dados da rede móvel (Mobile Time)",
+      "source_type": "press",
+      "excerpt": "A Claro Geodata foi desenvolvida em parceria com uma startup suíça chamada Kido Dynamics.",
+      "locator": null,
+      "note": "A mesma reportagem informa que os clientes acessam a plataforma pela web e veem os dados da região e do período contratados, com atraso de cerca de 20 dias.",
+      "supports": [
+        "brazil_operations",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.kidodynamics.com/privacy-policy/",
+      "title": "Privacy Policy – Kido Dynamics",
+      "source_type": "privacy_policy",
+      "excerpt": "This Privacy Policy summarises the practices carried out by KIDO DYNAMICS SA",
+      "locator": null,
+      "note": "Política do site; endereço em Lausanne, Suíça.",
+      "supports": [
+        "privacy_policy",
+        "legal_name"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Atuação no Brasil sustentada apenas por imprensa (ev4); a página da Claro Geodata não cita a Kido. CNPJ brasileiro não localizado."
+}

@@ -1,0 +1,126 @@
+{
+  "country": "BR",
+  "operates_in_brazil": true,
+  "parent_company": null,
+  "operational_status": "active",
+  "next_action": "Buscar razão social/CNPJ do operador em documento da empresa ou registro público e reavaliar para confirmed.",
+  "pending_checks": [
+    "Identificar a entidade responsável (razão social e CNPJ): o site e os termos descrevem apenas operação 'independente' e um e-mail de contato.",
+    "Confirmar se há canal de titulares para sócios consultados.",
+    "Verificar a relação com a APILayer, sugerida na pista de descoberta, que não aparece nas fontes lidas."
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "legal_name": null,
+  "cnpj": null,
+  "aliases": [],
+  "products": [
+    {
+      "name": "CNPJ Registry: sócios e busca reversa por pessoa",
+      "description": "Endpoints de sócios de uma empresa e de busca de empresas por nome de sócio, a partir dos Dados Abertos do CNPJ.",
+      "evidence_ids": [
+        "ev1",
+        "ev2"
+      ]
+    }
+  ],
+  "categories": [
+    "data_aggregation",
+    "background_check"
+  ],
+  "personal_data_types": [
+    "name",
+    "corporate_roles"
+  ],
+  "primary_identifiers": [
+    "name"
+  ],
+  "data_sources": [
+    "open_government_data"
+  ],
+  "delivery_modes": [
+    "api"
+  ],
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://api.brazilayer.com/llms.txt",
+      "title": "Brazilayer, llms.txt (documentação resumida)",
+      "source_type": "api_docs",
+      "excerpt": "GET /v1/cnpj/socio/busca?nome=... ($0.02). Reverse lookup of every company where a person",
+      "locator": null,
+      "note": "O mesmo documento lista /v1/cnpj/empresa/{cnpj}/socios com cargo e CPF mascarado. Cobrança por chamada, sem cadastro.",
+      "supports": [
+        "products",
+        "natural_persons",
+        "third_party_delivery",
+        "delivery_modes",
+        "personal_data_types",
+        "primary_identifiers",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://api.brazilayer.com/termos",
+      "title": "Brazilayer, Termos de Uso",
+      "source_type": "terms_of_use",
+      "excerpt": "Dados Abertos do CNPJ (Receita Federal)",
+      "locator": null,
+      "note": "Fonte do conjunto CNPJ Registry: redistribuição. Os termos informam que CPFs de sócios são redistribuídos mascarados e que contatos de empresário individual e MEI não são entregues.",
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.brazilayer.com",
+      "title": "Brazilayer, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Reverse lookup: every company where a person is a partner",
+      "locator": null,
+      "note": "Dez conjuntos de dados públicos brasileiros em API; contato por e-mail genérico (não registrado).",
+      "supports": [
+        "products",
+        "natural_persons",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://api.brazilayer.com/termos",
+      "title": "Brazilayer, Termos de Uso (operação)",
+      "source_type": "terms_of_use",
+      "excerpt": "O serviço é operado de forma independente",
+      "locator": null,
+      "note": "Os termos não identificam razão social nem CNPJ do operador.",
+      "supports": [
+        "identity"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "notes": "A pista de descoberta apontava o ator 'Brazilian Company Database' no Apify (desenvolvido por 'Brazilayer', comunidade), que devolve dados de empresas (nome, CNPJ, endereço, telefone, e-mail) e omite contatos de empresário individual e MEI; esse produto é de dados de PJ. Não foi demonstrado que a plataforma intermedia dados de terceiros (data_marketplace): ela própria redistribui dados abertos.",
+  "website": "https://www.brazilayer.com",
+  "description": "API paga por chamada (protocolo x402) que redistribui dados públicos brasileiros. No registro de CNPJ da Receita Federal, entrega sócios com cargo e data de entrada (CPF mascarado, como publicado) e permite busca reversa por nome de pessoa para listar empresas em que figura como sócia.",
+  "rationale": null,
+  "id": "brazilayer",
+  "name": "Brazilayer",
+  "classification": "probable",
+  "discovery_sources": [
+    "market"
+  ],
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Termos tratam de dados pessoais (CPF mascarado, omissão de contato de MEI) mas não publicam canal específico para titulares; só e-mail geral de contato, não registrado."
+  }
+}

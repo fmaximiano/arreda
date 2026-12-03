@@ -1,0 +1,45 @@
+{
+  "parent_company": null,
+  "aliases": [],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "operational_status": "unknown",
+  "pending_checks": [
+    "Site bloqueou o acesso automatizado (HTTP 423, 'Detectamos uso de VPN, Proxy ou tecnologia de antivírus com túnel seguro'); sem leitura de páginas de produto, planos, API, termos ou política.",
+    "Identidade (razão social e CNPJ) não localizada em documento da empresa.",
+    "Verificar se há exportação, API ou plano pago com sócios (natural_persons e third_party_delivery), a origem dos dados e o canal do titular."
+  ],
+  "next_action": "Revisar cnpj.biz por navegação manual de pessoa, em conexão direta, ou por outro canal autorizado; registrar planos, termos, política e canal do titular.",
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Registro de pista. Hipótese de que se trata de site de consulta de CNPJ com QSA, como Casa dos Dados, não comprovada.",
+  "id": "cnpj-biz",
+  "name": "cnpj.biz",
+  "legal_name": null,
+  "cnpj": null,
+  "website": "https://cnpj.biz/",
+  "description": "Site de consulta de CNPJ apontado por um comparativo de ferramentas de prospecção como fonte de consulta e listas de CNPJ com quadro societário; oferta não verificada.",
+  "products": [],
+  "categories": [
+    "data_aggregation",
+    "lead_generation"
+  ],
+  "personal_data_types": [],
+  "primary_identifiers": [],
+  "data_sources": [],
+  "delivery_modes": [],
+  "classification": "unverified",
+  "rationale": "O acesso automatizado ao site foi recusado (HTTP 423, 'Acesso Bloqueado', por detecção de proxy/VPN) e não foi contornado; nenhuma página da empresa foi lida. A pista vem de um comparativo de terceiros (prospectavendas.com.br), que não comprova a oferta.",
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Não verificado por bloqueio de acesso; o bloqueio indica página cnpj.biz/contato para engano, não lida."
+  },
+  "evidence": [],
+  "discovery_sources": [
+    "market"
+  ]
+}

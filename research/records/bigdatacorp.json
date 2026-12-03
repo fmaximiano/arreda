@@ -1,0 +1,612 @@
+{
+  "id": "bigdatacorp",
+  "name": "BigDataCorp",
+  "legal_name": "Big Data Soluções em Tecnologia de Informática S.A.",
+  "cnpj": "08768627000107",
+  "parent_company": null,
+  "aliases": [
+    "BDC",
+    "Big Data Corp",
+    "BigID",
+    "BigLead",
+    "BigMarket",
+    "BigIA"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://bigdatacorp.com.br/",
+  "operational_status": "active",
+  "description": "Empresa do Rio de Janeiro que captura dados de fontes públicas da internet e de parceiros e os vende a empresas com CNPJ, por consulta paga via API, troca de arquivos ou portal. A Plataforma de Dados (API de Pessoas) devolve, a partir do CPF ou de chaves alternativas (nome com data de nascimento, e-mail), dados cadastrais, telefones, e-mails e endereços de pessoas físicas e de pessoas relacionadas a elas, além de PEP e sanções, processos judiciais e scores de crédito. Também oferece apps de prospecção (BigLead) e de validação de identidade (BigID).",
+  "products": [
+    {
+      "name": "Plataforma de Dados (API de Pessoas)",
+      "description": "API, troca de arquivos e portal que retornam datasets sobre pessoas físicas consultadas por CPF ou chaves alternativas: dados básicos (nome, CPF, data de nascimento, filiação), contatos (telefones, e-mails, endereços), contatos de pessoas relacionadas (parentes, sócios, coocupantes), KYC/PEP e sanções e processos judiciais.",
+      "evidence_ids": [
+        "ev1",
+        "ev2",
+        "ev13",
+        "ev14",
+        "ev17",
+        "ev18",
+        "ev20",
+        "ev21"
+      ]
+    },
+    {
+      "name": "Marketplace de dados (Crédito | Pessoas)",
+      "description": "Datasets de parceiros revendidos pela API: dados restritivos e scores de birôs de crédito (inclusive Quod), indicadores derivados do SCR do Banco Central (ScorePositivo), classificação de risco de fraude (B2E) e scores da Quantum Strategics por CPF.",
+      "evidence_ids": [
+        "ev22",
+        "ev23"
+      ]
+    },
+    {
+      "name": "BigLead",
+      "description": "App de prospecção comercial baseado em atributos sobre empresas e pessoas.",
+      "evidence_ids": [
+        "ev3"
+      ]
+    },
+    {
+      "name": "Score de Crédito Rotativo",
+      "description": "Modelo de crédito baseado em dados alternativos, oferecido como dataset de pessoas.",
+      "evidence_ids": [
+        "ev15"
+      ]
+    }
+  ],
+  "categories": [
+    "data_aggregation",
+    "data_enrichment",
+    "people_search",
+    "credit_intelligence",
+    "fraud_prevention",
+    "background_check",
+    "lead_generation"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "birth_date",
+    "mother_name",
+    "family_relations",
+    "email",
+    "phone",
+    "address",
+    "pep_status",
+    "sanctions_lists",
+    "credit_score",
+    "debts"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "name",
+    "birth_date",
+    "email"
+  ],
+  "data_sources": [
+    "public_web",
+    "public_records",
+    "commercial_partners",
+    "positive_credit_registry",
+    "client_contributed"
+  ],
+  "delivery_modes": [
+    "api",
+    "batch_file",
+    "web_platform"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade: razão social na política de privacidade (ev5) e CNPJ ativo em registro público (ev24), sede no Rio de Janeiro (ev4). Brasil e pessoas físicas: dados de mais de 250 milhões de pessoas, consulta por CPF (ev1, ev13, ev20, ev21). Fontes externas: coleta em sites públicos e governamentais (ev6, ev19) e dados de birôs e parceiros (ev22). Entrega a terceiros: compartilhamento com clientes (ev7), acesso restrito a empresas com CNPJ que assinam termo de uso (ev16), API, arquivos e tela (ev2).",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://bigdatacorp.com.br/politica-de-privacidade/",
+    "policy_evidence_id": "ev5",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "lgpd@bigdatacorp.com.br",
+        "evidence_id": "ev9",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact",
+          "general_privacy"
+        ],
+        "scope": "Titulares de dados tratados pela Big Data Soluções em Tecnologia de Informática S.A. como controladora, inclusive pessoas cujos dados foram coletados de fontes públicas (seção 1.6 e 7 da política).",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "A política lista três endereços do encarregado (lgpd@, dpo@ e dpo2@, este do substituto) logo após o trecho de ev8, que define a finalidade. Validação de identidade declarada para pedidos de eliminação (ev10)."
+      },
+      {
+        "type": "email",
+        "value": "dpo@bigdatacorp.com.br",
+        "evidence_id": "ev9",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact"
+        ],
+        "scope": "Titulares de dados tratados pela Big Data Soluções em Tecnologia de Informática S.A. como controladora.",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Mesmo bloco de endereços do encarregado (ev8, ev9)."
+      }
+    ],
+    "identity_verification_requirements": "A política exige um processo de validação de identidade para pedidos de eliminação, sem detalhar documentos (ev10).",
+    "notes": "A página 'Conheça seus direitos' descreve os direitos de confirmação, acesso, correção, eliminação e informação sobre compartilhamento (ev12), mas não traz formulário nem consulta online; o caminho indicado é a política de privacidade. A política avisa que, para dados coletados de fontes públicas, a empresa voltará a coletá-los se não forem removidos da fonte original (ev11). Para dados em que atua como operadora (chaves de consulta enviadas por clientes), a política remete o titular ao cliente controlador. comercial@ e vagas@ aparecem na política apenas para leads comerciais e candidatos a vagas e não foram registrados."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://bigdatacorp.com.br/",
+      "title": "BigDataCorp, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Tenha acesso aos dados cadastrais básicos, como nome, CPF e e-mail, além de um conjunto de informações exclusivas, como comportamento do consumidor.",
+      "locator": "Bloco 'Plataformas', card 'Pessoas'",
+      "note": null,
+      "supports": [
+        "identity",
+        "brazil_operations",
+        "natural_persons",
+        "products",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://bigdatacorp.com.br/",
+      "title": "BigDataCorp, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Consulte do seu jeito: troque arquivos, acesse uma tela, ou integre com a nossa API.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "delivery_modes",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://bigdatacorp.com.br/",
+      "title": "BigDataCorp, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Otimize sua prospecção comercial baseada nos milhares de atributos sobre empresas e pessoas.",
+      "locator": "Bloco 'Apps', card 'BigLead'",
+      "note": null,
+      "supports": [
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://bigdatacorp.com.br/",
+      "title": "BigDataCorp, página inicial",
+      "source_type": "official_website",
+      "excerpt": "Rio de Janeiro (sede) Av. das Américas, 700, bl. 02, sl. 129. Barra da Tijuca - Rio de Janeiro - RJ, Brasil.",
+      "locator": "Rodapé, 'Endereço'",
+      "note": "Endereço coincide com o do CNPJ consultado em ev24.",
+      "supports": [
+        "identity",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://bigdatacorp.com.br/politica-de-privacidade/",
+      "title": "Política de Privacidade, v1.1, 15/07/2025",
+      "source_type": "privacy_policy",
+      "excerpt": "A Big Data Soluções Em Tecnologia de Informática S.A., (“BigDataCorp”, “BDC” ou “nós”), cumprindo os requisitos legais a que está sujeita, apresenta esta Política de Privacidade de Dados",
+      "locator": "Abertura",
+      "note": null,
+      "supports": [
+        "identity",
+        "legal_name",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://bigdatacorp.com.br/politica-de-privacidade/",
+      "title": "Política de Privacidade, v1.1, 15/07/2025",
+      "source_type": "privacy_policy",
+      "excerpt": "Coletamos esses dados de fontes públicas, em particular de sites e páginas disponíveis de forma aberta na internet. Esses sites incluem sites governamentais (do Brasil e de outros países), sites de empresas, marketplaces",
+      "locator": "Seção 3, 'Fontes terceiras'",
+      "note": "A mesma seção diz que clientes compartilham dados pessoais como chaves de consulta nas chamadas de API.",
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://bigdatacorp.com.br/politica-de-privacidade/",
+      "title": "Política de Privacidade, v1.1, 15/07/2025",
+      "source_type": "privacy_policy",
+      "excerpt": "A BDC compartilha os dados públicos coletados e dados derivados que construímos em conjunto com os nossos clientes a partir dos dados disponibilizados publicamente",
+      "locator": "Seção 5, 'Clientes'",
+      "note": null,
+      "supports": [
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://bigdatacorp.com.br/politica-de-privacidade/",
+      "title": "Política de Privacidade, v1.1, 15/07/2025",
+      "source_type": "privacy_policy",
+      "excerpt": "Se você tiver qualquer dúvida sobre esta Política ou quiser exercer seus direitos previstos aqui e na LGPD, entre em contato com o nosso encarregado,",
+      "locator": "Seção 1.6",
+      "note": "O trecho continua com o nome do encarregado e do substituto (não registrados) e a lista de e-mails de ev9.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev9",
+      "url": "https://bigdatacorp.com.br/politica-de-privacidade/",
+      "title": "Política de Privacidade, v1.1, 15/07/2025",
+      "source_type": "privacy_policy",
+      "excerpt": "lgpd@bigdatacorp.com.br dpo@bigdatacorp.com.br dpo2@bigdatacorp.com.br 2. Quais dados pessoais são tratados?",
+      "locator": "Fim da seção 1.6",
+      "note": "Lista de endereços do encarregado indicada em ev8.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev10",
+      "url": "https://bigdatacorp.com.br/politica-de-privacidade/",
+      "title": "Política de Privacidade, v1.1, 15/07/2025",
+      "source_type": "privacy_policy",
+      "excerpt": "Para que seus dados pessoais sejam eliminados, será necessário realizar um processo de validação da sua identidade, para garantir que outra pessoa não esteja se passando por você nesse pedido.",
+      "locator": "Seção 7, 'Eliminação dos dados pessoais'",
+      "note": null,
+      "supports": [
+        "identity_verification"
+      ],
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev11",
+      "url": "https://bigdatacorp.com.br/politica-de-privacidade/",
+      "title": "Política de Privacidade, v1.1, 15/07/2025",
+      "source_type": "privacy_policy",
+      "excerpt": "Do contrário, em poucos dias iremos coletar novamente os seus dados pessoais dessas fontes, e ela irá retornar ao nosso sistema, independente do seu pedido.",
+      "locator": "Seção 7, 'Para pessoas que tiveram seus dados pessoais coletados de fontes de dados públicas'",
+      "note": null,
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev12",
+      "url": "https://bigdatacorp.com.br/conheca-seus-direitos/",
+      "title": "Conheça seus direitos",
+      "source_type": "official_website",
+      "excerpt": "Você pode solicitar à BigDataCorp que confirme se possui informações sobre você.",
+      "locator": "'Direito à verificação'",
+      "note": "Página informativa sem formulário; remete à política de privacidade.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev13",
+      "url": "https://bigdatacorp.com.br/plataforma/pessoas/",
+      "title": "Plataforma, Pessoas",
+      "source_type": "official_website",
+      "excerpt": "Acesse dezenas de milhares de informações sobre mais de 250 milhões de pessoas para simplificar a forma como você toma decisões, constrói modelos, prospecta clientes e cresce com os dados.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "brazil_operations",
+        "products"
+      ],
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev14",
+      "url": "https://bigdatacorp.com.br/plataforma/pessoas/",
+      "title": "Plataforma, Pessoas",
+      "source_type": "official_website",
+      "excerpt": "Acesse dados de PEPs e sanções para garantir conformidade regulatória.",
+      "locator": "Dataset 'KYC e Compliance'",
+      "note": null,
+      "supports": [
+        "personal_data_types",
+        "categories"
+      ],
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev15",
+      "url": "https://bigdatacorp.com.br/plataforma/pessoas/",
+      "title": "Plataforma, Pessoas",
+      "source_type": "official_website",
+      "excerpt": "Modelo de crédito completo baseado em dados alternativos, que potencializa sua análise de risco.",
+      "locator": "Dataset 'Score de Crédito Rotativo'",
+      "note": null,
+      "supports": [
+        "products",
+        "categories",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev16",
+      "url": "https://bigdatacorp.com.br/faq/",
+      "title": "FAQ",
+      "source_type": "official_website",
+      "excerpt": "Para acessar os dados da BigDataCorp, você precisa ter uma empresa com CNPJ válido, e assinar um termo de uso dos nossos serviços",
+      "locator": "'Qualquer um pode acessar os dados?'",
+      "note": null,
+      "supports": [
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev17",
+      "url": "https://docs.bigdatacorp.com.br/plataforma/docs/datasets-dispon%C3%ADveis",
+      "title": "Datasets disponíveis, Contatos | API de Pessoas",
+      "source_type": "api_docs",
+      "excerpt": "Apresenta os e-mails associados a indivíduos que mantêm algum tipo de vínculo com a pessoa consultada — como parentes, sócios ou coocupantes.",
+      "locator": "Dataset 'E-mails de Pessoas Relacionadas'",
+      "note": "O grupo também tem datasets de telefones e endereços de pessoas relacionadas.",
+      "supports": [
+        "natural_persons",
+        "personal_data_types",
+        "products"
+      ],
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev18",
+      "url": "https://docs.bigdatacorp.com.br/plataforma/docs/datasets-dispon%C3%ADveis",
+      "title": "Datasets disponíveis, Contatos | API de Pessoas",
+      "source_type": "api_docs",
+      "excerpt": "Fornece os telefones associados diretamente à pessoa consultada, juntamente com atributos que permitem avaliar sua validade, tipo, estabilidade e recorrência de observação",
+      "locator": "Dataset 'Telefones'",
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "personal_data_types",
+        "products"
+      ],
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev19",
+      "url": "https://docs.bigdatacorp.com.br/plataforma/docs/origem-da-informa%C3%A7%C3%A3o",
+      "title": "Origem da informação, Contatos | API de Pessoas",
+      "source_type": "api_docs",
+      "excerpt": "Os Dados de Contatos disponibilizados pela BigDataCorp, como e-mails, telefones, endereços e demais meios de contato, são obtidos a partir de conteúdos públicos acessíveis na internet",
+      "locator": null,
+      "note": "A página cita como fontes anúncios em marketplaces, perfis públicos, páginas institucionais, fóruns e processos judiciais.",
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev20",
+      "url": "https://docs.bigdatacorp.com.br/plataforma/docs/conceitos-chave",
+      "title": "Antes de começar, Dados Básicos | API de Pessoas",
+      "source_type": "api_docs",
+      "excerpt": "Quando a consulta é realizada por uma chave diferente do CPF — como nome + data de nascimento, e-mail, ou outros identificadores disponíveis — o dataset pode retornar múltiplos candidatos",
+      "locator": "'Consultas por chaves alternativas'",
+      "note": "A referência de parâmetros (https://docs.bigdatacorp.com.br/plataforma/reference/parametros-de-consulta) lista 'doc' (CPF/CNPJ) como chave principal, 'name' e 'nit' como alternativas e e-mail, telefone, data de nascimento e endereço como complementares.",
+      "supports": [
+        "primary_identifiers",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev21",
+      "url": "https://docs.bigdatacorp.com.br/plataforma/docs/datasets-dispon%C3%ADveis-1",
+      "title": "Datasets disponíveis, Dados Básicos | API de Pessoas",
+      "source_type": "api_docs",
+      "excerpt": "Fornece a versão mais atualizada e consolidada das informações cadastrais essenciais de uma pessoa, como nome, CPF, data de nascimento, filiação e outras.",
+      "locator": "Dataset 'Dados Básicos'",
+      "note": null,
+      "supports": [
+        "personal_data_types",
+        "products"
+      ],
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev22",
+      "url": "https://docs.bigdatacorp.com.br/plataforma/docs/origem-da-informa%C3%A7%C3%A3o-46",
+      "title": "Origem da informação, Crédito - Pessoas | API de Marketplace",
+      "source_type": "api_docs",
+      "excerpt": "As informações do grupo Crédito | Pessoas são provenientes de birôs de crédito, parceiros especializados em modelagem estatística e machine learning, e bases oficiais do sistema financeiro nacional.",
+      "locator": null,
+      "note": "A página nomeia B2E, Quantum Strategics, ScorePositivo (dados do SCR do Banco Central) e Quod como fontes.",
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "notes"
+      ],
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev23",
+      "url": "https://docs.bigdatacorp.com.br/plataforma/docs/datasets-dispon%C3%ADveis-47",
+      "title": "Datasets disponíveis, Crédito - Pessoas | API de Marketplace",
+      "source_type": "api_docs",
+      "excerpt": "Disponibiliza um score, calculado a partir de modelos desenvolvidos pela Quantum Strategics, que indica a probabilidade de inadimplência de uma pessoa física a partir do CPF.",
+      "locator": "Dataset 'Score de Crédito | Quantum'",
+      "note": "O mesmo grupo traz 'Dados Restritivos' de birô de crédito e da Quod.",
+      "supports": [
+        "products",
+        "personal_data_types",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev24",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/08768627000107",
+      "title": "BrasilAPI, consulta de CNPJ 08.768.627/0001-07",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"BIG DATA SOLUCOES EM TECNOLOGIA DE INFORMATICA S.A.\"",
+      "locator": null,
+      "note": "Resposta JSON com situação cadastral ATIVA, nome fantasia BIG DATA CORP, município Rio de Janeiro/RJ e CEP 22640-100 (o mesmo do rodapé do site).",
+      "supports": [
+        "cnpj",
+        "legal_name",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-02",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
+    }
+  ],
+  "discovery_sources": [
+    "initial_list",
+    "reference_project",
+    "market"
+  ],
+  "first_verified_at": "2026-12-02",
+  "last_verified_at": "2026-12-03",
+  "notes": "O site afirma que todas as informações são 'identificadas, não sensíveis e públicas' (página inicial) e de '100% de origem pública' (FAQ), mas a documentação do Marketplace de dados declara que o grupo Crédito | Pessoas vem de birôs de crédito e parceiros e não de fontes públicas (ev22). Os dois fatos estão registrados com fonte; a divergência fica para revisão. 'positive_credit_registry' em data_sources se apoia na menção, em ev22, a indicadores do SCR do Banco Central fornecidos pela ScorePositivo, e não a um cadastro positivo próprio da BigDataCorp. 'debts' se refere aos dados restritivos de birôs revendidos no marketplace. As páginas de documentação (docs.bigdatacorp.com.br) começam com um aviso 'Para agentes de IA' indicando um índice llms.txt; é só orientação de navegação, usada apenas para localizar páginas."
+}

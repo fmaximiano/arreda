@@ -1,0 +1,53 @@
+{
+  "id": "tail",
+  "name": "Tail (Tail Target)",
+  "legal_name": "Tail Target Tecnologia de Informação Ltda.",
+  "cnpj": "17163594000154",
+  "parent_company": "TOTVS S.A.",
+  "aliases": ["Tail Target", "Tail by TOTVS", "Tail Audience Marketplace", "TOTVS Audiences – Tail", "Tail CDP", "TOTVS Data – Tail", "Tail Shoppers", "TOTVS Index – Tail"],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.tail.digital",
+  "operational_status": "merged",
+  "description": "Startup brasileira fundada em 2012 que operou uma DMP (Data Management Platform): usava cookies para coletar dados de navegação de usuários, traçar perfis comportamentais e criar segmentos de público para o mercado publicitário. Foi adquirida pela TOTVS em 2020, e a pessoa jurídica Tail Target Tecnologia de Informação Ltda. foi baixada por incorporação em 2023. Segundo a página de legado da marca, o antigo Tail Audience Marketplace passou a se chamar TOTVS Audiences – Tail, um mercado de perfis de audiência desenvolvidos por publishers e provedores de dados do Brasil, usado por anunciantes para selecionar o público de campanhas; um post do blog da TOTVS (2024, atualizado em 2025) ainda o apresenta como solução para criar audiências de compradores do varejo, possíveis consumidores e audiências B2B. Os titulares eram identificados por cookie de navegador; a documentação localizada não indica localização por CPF. A situação atual da oferta e a entidade do Grupo TOTVS que a opera não foram confirmadas.",
+  "products": [
+    {"name": "TOTVS Audiences – Tail (antigo Tail Audience Marketplace)", "description": "Mercado virtual de perfis de audiência desenvolvidos por publishers e provedores de dados do Brasil, para anunciantes selecionarem o público de campanhas digitais (audiências de compradores do varejo, possíveis consumidores e B2B).", "evidence_ids": ["ev2", "ev4"]},
+    {"name": "DMP Tail (histórico)", "description": "Plataforma de gerenciamento de dados que usava cookies para coletar dados de navegação, traçar perfis comportamentais e segmentar públicos de interesse do mercado publicitário.", "evidence_ids": ["ev1"]}
+  ],
+  "categories": ["advertising", "consumer_profiling", "data_marketplace"],
+  "personal_data_types": ["cookie_id", "online_behavior", "interests"],
+  "primary_identifiers": ["cookie_id"],
+  "data_sources": ["online_tracking", "commercial_partners"],
+  "delivery_modes": ["audience_segments"],
+  "classification": "probable",
+  "rationale": "Identidade e incorporação: marca Tail, fundada em 2012 e adquirida pela TOTVS em 2020 (ev1, ev3); a Tail Target Tecnologia de Informação Ltda. consta como baixada por incorporação desde 2023-01-01 (ev5). Atividade: DMP baseada em cookies que traçava perfis comportamentais para segmentação publicitária (ev1) e marketplace de perfis de publishers e provedores do Brasil para anunciantes (ev2, ev4). Fica como provável porque a entidade descrita deixou de existir e não há página de produto atual da TOTVS que demonstre a oferta vigente nem a entidade responsável por ela.",
+  "pending_checks": [
+    "Confirmar se o TOTVS Audiences – Tail ainda é comercializado: não há página do produto no sitemap de páginas de totvs.com (consultado em 2026-12-03); tail.digital é página de legado e tailtarget.com responde com certificado TLS expirado.",
+    "Identificar a pessoa jurídica que incorporou a Tail Target (BrasilAPI informa só o motivo 'INCORPORACAO') e que hoje controla os dados de audiência; se for a TOTVS S.A., avaliar na consolidação um registro da TOTVS para essa oferta.",
+    "Confirmar, em documentação atual, se os perfis do marketplace são ativados por cookie/ID de dispositivo em plataformas de mídia de terceiros (fornecimento individualizável)."
+  ],
+  "next_action": "Buscar documentação atual do TOTVS Audiences (portal de produtos, TDN, termos do produto ou integração com DSPs) e a entidade incorporadora; se a oferta estiver encerrada, reclassificar como excluded com fonte.",
+  "privacy": {
+    "policy_url": "https://www.totvs.com/protecao-e-privacidade-de-dados/",
+    "policy_evidence_id": "ev6",
+    "contact_status": "official",
+    "channels": [
+      {"type": "email", "value": "dpo@totvs.com.br", "evidence_id": "ev7", "purposes": ["data_subject_rights", "dpo_contact"], "scope": "TOTVS S.A. e afiliadas quando atuam como controladoras de dados em produtos TOTVS. A página de privacidade da TOTVS lista o mesmo encarregado para 'Tail by TOTVS'.", "requires_identity_verification": null, "requires_login": false, "preferred": false, "notes": "Canal de pedido de titular do Grupo TOTVS, não específico da Tail. Não foi localizado mecanismo de opt-out publicitário (cookie) da Tail em funcionamento."}
+    ],
+    "identity_verification_requirements": null,
+    "notes": "Na página HTML de proteção e privacidade de dados da TOTVS, os e-mails aparecem ofuscados pelo Cloudflare ('[email protected]'); decodificado o atributo do link da linha 'Tail by TOTVS', o endereço é dpo@totvs.com.br, o mesmo publicado literalmente na Declaração de Privacidade para Produtos TOTVS (PDF, ev7), usada como evidência do canal."
+  },
+  "evidence": [
+    {"id": "ev1", "url": "https://www.tail.digital", "title": "Tail Digital (página de legado da Tail no site TOTVS)", "source_type": "official_website", "excerpt": "Como próximo passo, a companhia iniciou o uso de cookies para coleta de dados e, assim, traçar perfis comportamentais provenientes da navegação de usuários, tornando possível interpretar comportamentos a partir de um conjunto de algoritmos especializados", "locator": "Precursora em soluções de inteligência de dados", "note": "A mesma página diz que a Tail foi fundada em 2012 e introduziu no Brasil a DMP; o texto prossegue: 'e também a criação e segmentação do público que eram de interesse do mercado publicitário'.", "supports": ["identity", "brazil_operations", "natural_persons", "primary_identifiers", "personal_data_types", "data_sources", "products"], "accessed_at": "2026-12-03"},
+    {"id": "ev2", "url": "https://www.tail.digital", "title": "Tail Digital (página de legado da Tail no site TOTVS)", "source_type": "official_website", "excerpt": "o TOTVS Audiences – Tail, antigo Tail Audience Marketplace, garante mais assertividade na seleção do público para campanhas, a partir de um mercado virtual completo com perfis desenvolvidos pelos melhores publishers e provedores do Brasil.", "locator": "Dados: recurso valioso para as empresas", "note": null, "supports": ["external_sources", "third_party_delivery", "products", "categories", "delivery_modes"], "accessed_at": "2026-12-03"},
+    {"id": "ev3", "url": "https://www.tail.digital", "title": "Tail Digital (página de legado da Tail no site TOTVS)", "source_type": "official_website", "excerpt": "Em 2020, a startup foi adquirida pela TOTVS, integrando sua expertise em soluções de dados ao portfólio da maior empresa de tecnologia do país.", "locator": "Tail agora é TOTVS", "note": null, "supports": ["parent_company", "operational_status"], "accessed_at": "2026-12-03"},
+    {"id": "ev4", "url": "https://www.totvs.com/blog/inteligencia-dados/segmentacao-de-clientes/", "title": "Segmentação de clientes: o que é, tipos e como fazer na prática (Blog TOTVS)", "source_type": "official_website", "excerpt": "O TOTVS Audiences – Tail apoia a sua estratégia de mídia digital, permitindo que você encontre o público ideal para suas campanhas de marketing. Com segmentações precisas, sua empresa pode criar audiências personalizadas de compradores do varejo, possíveis consumidores e audiências B2B.", "locator": null, "note": "Post publicado em 2024-03-12 e modificado em 2025-01-13 (metadados da página). Texto de blog, sem detalhar fontes nem forma de ativação.", "supports": ["products", "operational_status"], "accessed_at": "2026-12-03"},
+    {"id": "ev5", "url": "https://brasilapi.com.br/api/cnpj/v1/17163594000154", "title": "BrasilAPI, consulta de CNPJ 17.163.594/0001-54", "source_type": "registry", "excerpt": "\"razao_social\": \"TAIL TARGET TECNOLOGIA DE INFORMACAO LTDA.\", \"descricao_situacao_cadastral\": \"BAIXADA\", \"data_situacao_cadastral\": \"2023-01-01\", \"descricao_motivo_situacao_cadastral\": \"INCORPORACAO\"", "locator": null, "note": "Trecho montado com campos literais do JSON (formatação de espaços normalizada). Início de atividade em 2012-10-24, em São Paulo, compatível com a fundação em 2012 declarada em ev1; a vinculação marca-CNPJ é por nome e data, não por documento da empresa.", "supports": ["legal_name", "cnpj", "operational_status"], "accessed_at": "2026-12-03"},
+    {"id": "ev6", "url": "https://www.totvs.com/protecao-e-privacidade-de-dados/", "title": "Proteção e Privacidade de Dados | TOTVS", "source_type": "privacy_policy", "excerpt": "As empresas adquiridas pelo Grupo TOTVS seguem um rigoroso programa de adequação aos processos corporativos.", "locator": "Contatos DPO", "note": "Logo abaixo, a seção 'Contatos DPO' lista 'Tail by TOTVS' junto de outras adquiridas, com e-mail ofuscado pelo Cloudflare no texto extraído (decodificado: dpo@totvs.com.br). URL acessada a partir de https://www.totvs.com/politica-de-privacidade/, que redireciona para esta.", "supports": ["privacy_policy"], "accessed_at": "2026-12-03"},
+    {"id": "ev7", "url": "https://midias-totvs.totvs.com/wp-content/uploads/2025/08/Declaracao-de-privacidade_AGO-2025.pdf", "title": "Declaração de Privacidade para Produtos TOTVS (ago. 2025)", "source_type": "privacy_policy", "excerpt": "Sempre que a TOTVS atuar como Controladora de Dados, os titulares dos Dados Pessoais poderão exercer seus direitos de proteção de dados entrando em contato com a TOTVS por meio do e-mail dpo@totvs.com.br.", "locator": "Seção 5, Controle dos dados pessoais", "note": "PDF lido com pdftotext (quebras de linha normalizadas); não verificável com fetch_text. Linkado pela página ev6. O documento identifica a TOTVS S.A., CNPJ 53.113.791/0001-22.", "supports": ["privacy_channel"], "accessed_at": "2026-12-03"}
+  ],
+  "discovery_sources": ["market", "research_press", "search_engine"],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "A pessoa jurídica descrita foi incorporada; o registro foi mantido para rastrear a marca e a oferta herdada pela TOTVS. O site tailtarget.com responde com certificado TLS expirado e o login do dashboard ainda aponta para dashboard.tailtarget.com (não acessado)."
+}

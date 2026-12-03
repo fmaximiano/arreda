@@ -1,0 +1,215 @@
+{
+  "id": "vivo-ads",
+  "name": "Vivo Ads (Telefônica Brasil)",
+  "legal_name": "TELEFONICA BRASIL S.A.",
+  "cnpj": "02558157000162",
+  "parent_company": null,
+  "aliases": [
+    "Vivo Ads",
+    "Telefônica/Vivo",
+    "Mídia Geolocalizada",
+    "Terra e Vivo Ads"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://vivoads.terra.com.br/",
+  "operational_status": "active",
+  "description": "Plataforma de publicidade móvel da operadora Vivo (Telefônica Brasil), vendida a anunciantes. Permite segmentar clientes da operadora por perfil demográfico e localização (cercas eletrônicas a partir da rede móvel), e ativar campanhas por SMS/RCS e outros canais sobre a base de usuários que deram consentimento. A oferta inclui ainda uma frente de retail media baseada em modelo de propensão sobre dados de consumo e geolocalização, e pesquisas do Terra que, no pacote M, compartilham com a marca os dados declarados.",
+  "products": [
+    {
+      "name": "Vivo Ads Geolocalização (geofencing, Mídia Geolocalizada)",
+      "description": "Campanhas disparadas para usuários da Vivo identificados em uma área definida pelo anunciante, por cercas eletrônicas de raio mínimo de 100 m, sem depender de GPS.",
+      "evidence_ids": [
+        "ev2"
+      ]
+    },
+    {
+      "name": "Gerenciador de anúncios Vivo Ads (segmentação por perfil e localização)",
+      "description": "Plataforma de autosserviço para anunciantes segmentarem usuários por faixa etária, gênero, sistema operacional e geolocalização.",
+      "evidence_ids": [
+        "ev1"
+      ]
+    },
+    {
+      "name": "Vivo Ads Retail Media",
+      "description": "Modelo de propensão e definição de audiências a partir de hábitos de consumo, geolocalização e comportamento mobile, para campanhas de marcas que levam o consumidor ao ponto de venda.",
+      "evidence_ids": [
+        "ev3"
+      ]
+    }
+  ],
+  "categories": [
+    "advertising",
+    "consumer_profiling"
+  ],
+  "personal_data_types": [
+    "geolocation",
+    "age",
+    "gender",
+    "consumption",
+    "demographics"
+  ],
+  "primary_identifiers": [
+    "phone"
+  ],
+  "data_sources": [
+    "telecom_operators",
+    "own_platform_users"
+  ],
+  "delivery_modes": [
+    "audience_segments"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade e atuação: produto da Telefônica Brasil S.A. (registro ev6), com plataforma e materiais comerciais ativos (ev1, ev2). Pessoas físicas: a segmentação e a ativação incidem sobre usuários de linhas móveis identificados pela operadora (ev1, ev2). Entrega a terceiros: a Vivo vende a anunciantes o acesso a audiências individualizadas por perfil e localização, ativadas linha a linha (geofencing, mensageria) e, no retail media, a audiências definidas por modelo de propensão sobre dados de consumo (ev2, ev3). Fontes externas, do ponto de vista do comprador: o anunciante não tem relação com esses usuários, e a audiência é construída com dados de rede e cadastro que ele não possui; a operadora trata os dados dos próprios clientes, o que isoladamente não bastaria, mas aqui eles são empacotados e ofertados a terceiros. Ressalva: a Vivo afirma que os dados não são repassados aos anunciantes (ev5), o que a coloca no limite do escopo (ativação de audiência, não entrega de dados); a classificação reflete a oferta de audiências individualizáveis, e a revisão deve ponderar essa ressalva.",
+  "pending_checks": [
+    "Ler a política de privacidade e a central de privacidade da Vivo (vivo.com.br bloqueou o acesso automatizado, resposta 403) para identificar o canal de titulares e a abrangência para não clientes.",
+    "Confirmar qual pessoa jurídica opera o Vivo Ads (Telefônica Brasil S.A. ou controlada) e a relação com o Terra.",
+    "Verificar o desfecho da ação civil pública do MPDFT e a política atual de consentimento (opt-in) do Vivo Ads."
+  ],
+  "next_action": null,
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Nenhuma página de privacidade da Vivo (vivo.com.br, telefonica.com.br) pôde ser lida: todas devolveram HTTP 403 ao acesso automatizado, e não se contornou o bloqueio. Os materiais do Vivo Ads (vivoads.terra.com.br e PDFs de formatos) não trazem canal de titulares. A mensageria exige texto de opt-out em cada mensagem (PDF de formato de mensageria), mas isso é descadastro de publicidade, não canal de direitos de titular."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://vivoads.terra.com.br/",
+      "title": "Vivo Ads: gerenciador de anúncios",
+      "source_type": "official_website",
+      "excerpt": "Utilizando nossas ferramentas para segmentar os usuários por perfil e localização, você encontra pessoas com mais tendência de se interessarem pelo seu produto ou serviço.",
+      "locator": null,
+      "note": "A mesma página oferece segmentação por 'faixa etária, gênero e sistema operacional de smartphones' e por geolocalização ('pessoas que moram, trabalham ou passam o final de semana em locais estratégicos').",
+      "supports": [
+        "identity",
+        "brazil_operations",
+        "natural_persons",
+        "third_party_delivery",
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.terra.com.br/especial/anuncie/_especs/formato-vivoads-geolocalizacao.pdf",
+      "title": "Vivo Ads: formato Geolocalização (2025)",
+      "source_type": "official_website",
+      "excerpt": "Identifica usuários da Vivo em área determinada, proporcionando assertividade nas campanhas, tanto de entrega de conteúdo e publicidade, quanto na experiência do usuário.",
+      "locator": "p. 3",
+      "note": "PDF lido com pdftotext. O mesmo documento cita 5.092 cercas eletrônicas de raio mínimo de 100 m e, em outro slide, que o anunciante envia latitude e longitude e a Vivo faz o 'match' com a base Vivo Ads dos clientes que deram opt-in. Publicado no site do Terra e Vivo Ads, mas rotulado internamente como 'USO INTERNO'.",
+      "supports": [
+        "natural_persons",
+        "external_sources",
+        "third_party_delivery",
+        "products",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "PDF convertido com pdftotext"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.terra.com.br/especial/anuncie/_especs/formato-vivoads-retail-media.pdf",
+      "title": "Vivo Ads: formato Retail Media (2025)",
+      "source_type": "official_website",
+      "excerpt": "Uso de machine learning para identificar consumidores com maior propensão à conversão",
+      "locator": null,
+      "note": "PDF lido com pdftotext. O mesmo documento diz usar 'o maior Data Lake da América Latina para entender hábitos de consumo, geolocalização e comportamento mobile' (texto em colunas, não copiável como trecho contínuo), cita 'coleta de dados anonimizados para traçar perfis de consumidores' e 'definição de audiências para campanhas personalizadas'.",
+      "supports": [
+        "external_sources",
+        "third_party_delivery",
+        "products",
+        "categories",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "PDF convertido com pdftotext"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://teletime.com.br/01/08/2019/mp-dft-acusa-vivo-de-vender-dados-de-usuarios/",
+      "title": "MP-DFT acusa Vivo de vender dados de usuários (Teletime, 2019)",
+      "source_type": "press",
+      "excerpt": "protocolou esta semana uma ação civil pública contra a Telefônica/Vivo.",
+      "locator": null,
+      "note": "O MP-DFT pede que a empresa deixe de comercializar o produto 'Mídia Geolocalizada' do Vivo Ads. A reportagem registra que a Vivo ainda não havia sido citada e diz cumprir a legislação.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://tecnoblog.net/noticias/mp-inquerito-vivo-dados-pessoais/",
+      "title": "MP investiga Vivo por possível uso indevido de dados pessoais de 73 milhões de clientes (Tecnoblog)",
+      "source_type": "press",
+      "excerpt": "as informações dos clientes não são, em hipótese alguma, compartilhadas com anunciantes",
+      "locator": null,
+      "note": "Posição da Vivo, em nota ao G1, citada pela reportagem sobre o inquérito do MPDFT.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/02558157000162",
+      "title": "BrasilAPI: consulta CNPJ 02.558.157/0001-62",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"TELEFONICA BRASIL S.A.\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA, São Paulo/SP. O vínculo entre o Vivo Ads e esta pessoa jurídica vem da imprensa (ev4) e do mídia kit, não de um documento que a nomeie.",
+      "supports": [
+        "legal_name",
+        "cnpj",
+        "operational_status",
+        "identity"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
+    }
+  ],
+  "discovery_sources": [
+    "market",
+    "research_press",
+    "search_engine"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Apuração (fato com fonte): em 2019 o MPDFT (Espec) ajuizou ação civil pública contra a Telefônica/Vivo pedindo que deixasse de comercializar o produto 'Mídia Geolocalizada' do Vivo Ads e entregasse relatório de impacto à proteção de dados (ev4); a empresa respondeu que usa dados cadastrais e de geolocalização de clientes que consentiram e que não os repassa aos anunciantes (ev4, ev5). Não foi localizada decisão de mérito nesta investigação. Unidade de negócio: o Vivo Ads não foi identificado como pessoa jurídica própria; a entidade registrada é a operadora, com o Vivo Ads em aliases e produtos. A parceria comercial com o portal Terra (site vivoads.terra.com.br e materiais 'Terra e Vivo Ads') existe, mas a pessoa jurídica do Terra não foi registrada. O PDF de pesquisas 'Terra Insights' (pacote M) prevê 'compartilhamento dos dados com a marca' de respondentes de pesquisa, o que não foi avaliado como oferta separada. Os materiais mostram a identificação por linha móvel (telefone); não há menção a CPF ou cookie na oferta lida."
+}

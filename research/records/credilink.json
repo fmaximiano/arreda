@@ -1,0 +1,356 @@
+{
+  "id": "credilink",
+  "name": "Credilink",
+  "legal_name": "Credilink Informações de Crédito Ltda.",
+  "cnpj": "02581711000122",
+  "parent_company": null,
+  "aliases": [
+    "Credilink Informações de Crédito",
+    "Confirme Online",
+    "Credilink Confirme",
+    "Enriquecimento Online",
+    "Credilink Enriquecimento",
+    "Deep Checking",
+    "Credilink Sonar",
+    "Credilink Integra",
+    "Consumidor Seguro"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.credilink.com.br/",
+  "operational_status": "active",
+  "description": "Empresa do Rio de Janeiro, fundada em 1998, que mantém uma base cadastral formada a partir de fontes públicas e de parceiros privados, principalmente do setor de telecomunicações. Vende a empresas e órgãos públicos consultas pela web ou por API (Credilink Confirme, antigo Confirme Online) que, a partir de CPF, CNPJ ou telefone, retornam telefones, indicação de WhatsApp, endereços, e-mails e registro de óbito de pessoas e, conforme o plano, perfil de crédito. Também oferece enriquecimento e higienização de bases em lote (Credilink Enriquecimento) e relatórios de background check por CPF ou CNPJ com processos judiciais, vínculo com pessoas politicamente expostas, sanções, restrições financeiras, doações eleitorais e recebimento de auxílios (Credilink Sonar). Mantém um serviço gratuito que avisa o titular inscrito quando seu CPF é consultado (Consumidor Seguro).",
+  "products": [
+    {
+      "name": "Credilink Confirme (antigo Confirme Online)",
+      "description": "Consulta por CPF, CNPJ ou telefone, paga por consulta, que retorna telefones fixos e celulares, indicação de WhatsApp, endereços, e-mails e registro de óbito, e perfil de crédito conforme o plano; usada em cobrança, crédito, imobiliárias, telefonia, marketing e por Ministério Público e segurança pública.",
+      "evidence_ids": [
+        "ev2",
+        "ev3"
+      ]
+    },
+    {
+      "name": "Credilink Enriquecimento (antigo Enriquecimento Online)",
+      "description": "Enriquecimento e higienização de bases em lote: o cliente envia arquivo com CPFs ou CNPJs e recebe telefones, endereços e e-mails mais recentes, com marcação de óbito; também gera bases novas a partir de critérios do cliente.",
+      "evidence_ids": [
+        "ev4"
+      ]
+    },
+    {
+      "name": "Credilink Sonar (antigo Deep Checking)",
+      "description": "Relatório de background check por CPF ou CNPJ com processos judiciais, vínculo com PEP, sanções, restrições financeiras, doações eleitorais e recebimento de auxílios.",
+      "evidence_ids": [
+        "ev5"
+      ]
+    },
+    {
+      "name": "Credilink Integra (antigo Webservice)",
+      "description": "Acesso às soluções de dados da Credilink por API REST, com cobrança por chamada.",
+      "evidence_ids": [
+        "ev6"
+      ]
+    }
+  ],
+  "categories": [
+    "people_search",
+    "data_aggregation",
+    "data_enrichment",
+    "credit_intelligence",
+    "debt_collection",
+    "background_check",
+    "fraud_prevention"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "phone",
+    "address",
+    "email",
+    "death_records",
+    "credit_score",
+    "lawsuits",
+    "pep_status",
+    "sanctions_lists",
+    "debts",
+    "social_benefits",
+    "corporate_roles"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "phone"
+  ],
+  "data_sources": [
+    "public_records",
+    "open_government_data",
+    "telecom_operators",
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "api",
+    "batch_file",
+    "reports"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade: razão social e CNPJ na página institucional e na política (ev1, ev7), confirmados em registro público (ev10). Brasil: sede no Rio de Janeiro e atendimento a empresas de todo o Brasil (ev1). Pessoas físicas: consulta por CPF que retorna telefones, endereços, e-mails e óbito da pessoa (ev2). Fontes externas: base que combina fontes públicas, como o Serpro, e parceiros privados de telecomunicações (ev3). Entrega a terceiros: bancos, varejistas, operadoras, cobrança, imobiliárias e órgãos públicos usam a base (ev1); consulta paga (ev2), lote (ev4), relatório (ev5) e API (ev6).",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://www.credilink.com.br/politicas-de-privacidade/",
+    "policy_evidence_id": "ev7",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "form",
+        "value": "https://requisicao.privialgpd.com.br/novo-usuario/eyJjb21wYW55SWQiOiAiODA2ZGJjOWUtMWZmYi00OTNhLTg2ZjAtN2YzNDAwNmI2YjZmIiwgImxvZ28iOiAiIn0=",
+        "evidence_id": "ev8",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact",
+          "access",
+          "correction",
+          "deletion",
+          "opt_out"
+        ],
+        "scope": "Titulares de dados tratados pela Credilink Informações de Crédito Ltda.; a política indica o formulário 'Fale com o DPO' para o exercício de direitos.",
+        "requires_identity_verification": null,
+        "requires_login": null,
+        "preferred": false,
+        "notes": "A página 'Fale com o DPO' (https://www.credilink.com.br/fale-com-o-dpo/) linka o formulário na plataforma externa Privia LGPD. O endereço do formulário contém 'novo-usuario', o que sugere cadastro na plataforma; não foi aberto nem testado. A política (ev7, seção 11) remete ao formulário da página 'Fale com o DPO'."
+      },
+      {
+        "type": "email",
+        "value": "dpo@credilink.com.br",
+        "evidence_id": "ev9",
+        "purposes": [
+          "dpo_contact"
+        ],
+        "scope": "Encarregado de dados da Credilink Informações de Crédito Ltda.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": null
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": "O e-mail geral credilink@credilink.com.br aparece no site como contato comercial e não foi registrado como canal de privacidade."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.credilink.com.br/sobre/",
+      "title": "Credilink, Quem somos",
+      "source_type": "official_website",
+      "excerpt": "Como plataforma de dados, a Credilink reúne informações de fontes públicas oficiais e de parceiros privados, principalmente do segmento de telecomunicações. Bancos, financeiras, varejistas, operadoras, escritórios de cobrança, imobiliárias, multinacionais e órgãos públicos usam essa base",
+      "locator": null,
+      "note": "A mesma página diz: 'A Credilink Informações de Crédito Ltda (CNPJ 02.581.711/0001-22) foi fundada em 22 de abril de 1998 e tem sede na Praça Pio X, no Centro do Rio de Janeiro. É associada à ANBI e à ABEMD e atende empresas de todo o Brasil.'",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "brazil_operations",
+        "external_sources",
+        "third_party_delivery",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.credilink.com.br/solucoes/credilink-confirme/",
+      "title": "Credilink Confirme, consulta de dados cadastrais por CPF e CNPJ",
+      "source_type": "official_website",
+      "excerpt": "O Credilink Confirme, antigo Confirme Online, é a consulta da Credilink para localizar e confirmar dados cadastrais de pessoas e empresas em todo o Brasil. A partir de um CPF, CNPJ ou telefone, ele mostra os contatos e endereços mais recentes, indica quais números têm WhatsApp",
+      "locator": "Seção 'O que é o Credilink Confirme?'",
+      "note": "A página lista o que a consulta mostra (telefones, WhatsApp, endereços e e-mails, óbito, perfil de crédito conforme o plano), cobrança por consulta e usos em cobrança, crédito, imobiliárias, telefonia, marketing, Ministério Público e segurança.",
+      "supports": [
+        "brazil_operations",
+        "natural_persons",
+        "third_party_delivery",
+        "products",
+        "personal_data_types",
+        "primary_identifiers",
+        "delivery_modes",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.credilink.com.br/solucoes/credilink-confirme/",
+      "title": "Credilink Confirme, consulta de dados cadastrais por CPF e CNPJ",
+      "source_type": "official_website",
+      "excerpt": "Ela combina fontes públicas, como o Serpro, com parceiros privados, principalmente do segmento de telecomunicações.",
+      "locator": "Seção 'De onde vêm os dados do Credilink Confirme?'",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.credilink.com.br/solucoes/credilink-enriquecimento/",
+      "title": "Credilink Enriquecimento, enriquecimento de dados cadastrais em lote",
+      "source_type": "official_website",
+      "excerpt": "Você envia um arquivo com CPFs ou CNPJs e recebe de volta os dados atualizados, no layout que o seu sistema já usa.",
+      "locator": "Seção 'O que é'",
+      "note": "A página diz que o serviço também gera 'bases novas a partir de critérios definidos pelo cliente' e que 'Para cada registro do arquivo entram os telefones, endereços e e-mails mais recentes disponíveis'.",
+      "supports": [
+        "products",
+        "delivery_modes",
+        "categories",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.credilink.com.br/solucoes/credilink-sonar/",
+      "title": "Credilink Sonar, background check de pessoas e empresas",
+      "source_type": "official_website",
+      "excerpt": "A partir de um CPF ou CNPJ, ele reúne em um relatório processos judiciais, vínculo com pessoas politicamente expostas, sanções, restrições financeiras, doações eleitorais e recebimento de auxílios",
+      "locator": "Seção 'O que é o Credilink Sonar?'",
+      "note": null,
+      "supports": [
+        "products",
+        "categories",
+        "personal_data_types",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.credilink.com.br/solucoes/credilink-integra/",
+      "title": "Credilink Integra, API de consulta CPF e CNPJ",
+      "source_type": "official_website",
+      "excerpt": "Ele liga os sistemas da empresa, como ERP, CRM e esteira de crédito, diretamente às soluções de dados da Credilink por API, para que cada consulta aconteça dentro do fluxo de trabalho, sem digitação.",
+      "locator": "Seção 'O que é o Credilink Integra?'",
+      "note": null,
+      "supports": [
+        "delivery_modes",
+        "products"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.credilink.com.br/politicas-de-privacidade/",
+      "title": "Credilink, Política de privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "A CREDILINK INFORMAÇÕES DE CRÉDITO LTDA, inscrita no CNPJ/MF sob o nº 02.581.711/0001-22, estabelecida na Praça Pio X, número 55, sala 802, Centro, no município do Rio de Janeiro",
+      "locator": "Introdução",
+      "note": "A seção 11 ('Canais de atendimento – Fale com o DPO') indica o formulário da página 'Fale com o DPO' para dúvidas e exercício de direitos.",
+      "supports": [
+        "privacy_policy",
+        "identity",
+        "legal_name",
+        "cnpj"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://www.credilink.com.br/fale-com-o-dpo/",
+      "title": "Credilink, Fale com o DPO",
+      "source_type": "official_website",
+      "excerpt": "O formulário abre em nova aba, na plataforma Privia LGPD, usada pela Credilink para receber solicitações de titulares.",
+      "locator": "Botão 'Fale com o DPO (abre em nova aba)'",
+      "note": "O botão aponta para requisicao.privialgpd.com.br.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev9",
+      "url": "https://www.credilink.com.br/fale-com-o-dpo/",
+      "title": "Credilink, Fale com o DPO",
+      "source_type": "official_website",
+      "excerpt": "Contato dpo@credilink.com.br Fale com o DPO (abre em nova aba)",
+      "locator": "Seção 'Contato'",
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev10",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/02581711000122",
+      "title": "BrasilAPI, consulta CNPJ 02.581.711/0001-22",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"CREDILINK INFORMACOES DE CREDITO LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA; município Rio de Janeiro (RJ).",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
+    }
+  ],
+  "discovery_sources": [
+    "market",
+    "official_registry",
+    "research_press"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Fato com fonte oficial não lida nesta rodada: a fila de descoberta registra contratos e processos de contratação da Polícia Federal (SR/PF/RO, contrato 01/2023; SR/PF/MT, dispensa 28/2024 e inexigibilidade 08321.000482/2023-81) para acesso ao sistema Confirme Online da Credilink; os PDFs não foram relidos aqui. A reportagem do Intercept Brasil citada na descoberta não pôde ser aberta (403). A página do Confirme lista 'Órgão público' e 'Agente de segurança pública' entre os segmentos do formulário comercial."
+}

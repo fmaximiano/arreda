@@ -1,0 +1,218 @@
+{
+  "id": "fg-mailing",
+  "name": "FG Mailing",
+  "legal_name": "CENTRAL DO MARKETING E COMUNICACAO LTDA",
+  "cnpj": "18288946000160",
+  "parent_company": null,
+  "aliases": [
+    "FG Mailing"
+  ],
+  "website": "https://marketing.fgmailing.com/",
+  "description": "Empresa de São Paulo (SP) que vende mailing list segmentado de pessoas físicas (nome, telefone, celular, endereço e e-mail, por região, profissão, classe social, estado civil, gênero e faixa etária) e de empresas (por CNAE, porte e data de fundação), entregue em planilha Excel, CD-ROM, etiquetas, listagem ou arquivo digital. Declara obter os dados de empresas de telefonia, agências de eventos e feiras e empresas segmentadas, com opt-in.",
+  "products": [
+    {
+      "name": "Mailing List segmentado (pessoas físicas)",
+      "description": "Lista de consumidores com dados de contato, segmentada por região, profissão, classe social, estado civil, gênero e faixa etária.",
+      "evidence_ids": [
+        "ev2"
+      ]
+    },
+    {
+      "name": "Lista de empresas",
+      "description": "Lista de pessoas jurídicas segmentada por região, CNAE, porte e data de fundação, com decisores de compra quando solicitado.",
+      "evidence_ids": [
+        "ev2"
+      ]
+    }
+  ],
+  "categories": [
+    "mailing_lists",
+    "lead_generation",
+    "consumer_profiling"
+  ],
+  "personal_data_types": [
+    "name",
+    "phone",
+    "email",
+    "address",
+    "occupation",
+    "gender",
+    "age",
+    "demographics"
+  ],
+  "primary_identifiers": [
+    "other"
+  ],
+  "data_sources": [
+    "telecom_operators",
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "batch_file",
+    "list_rental"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade: razão social e CNPJ no rodapé (ev1) e registro público (ev7). Brasil: oferta para todo o Brasil (ev2). Pessoas físicas: lista de consumidores com nome, telefone, endereço e e-mail (ev2). Fontes externas: telefonia, agências de eventos e empresas segmentadas (ev3). Entrega a terceiros: venda de mailing em planilha, etiquetas e arquivo digital (ev3, ev4).",
+  "pending_checks": [
+    "Confirmar se o e-mail do encarregado publicado na página de LGPD (domínio .com, diferente do domínio .com.br do site) é de fato da empresa e atende titulares."
+  ],
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "A página 'LGPD e Segurança de Dados' (ev5) publica um e-mail de encarregado em domínio diferente do usado em todo o resto do site (.com e não .com.br), com texto padronizado (certificações ISO 27001 e SOC 2 sem comprovação). Por essa dúvida de destinatário o canal não foi marcado como oficial. O link 'Política de Privacidade' do rodapé redireciona para um artigo genérico do glossário, que não é a política da empresa."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://marketing.fgmailing.com/mailing-list/",
+      "title": "FG Mailing, Mailing List Segmentado (rodapé)",
+      "source_type": "official_website",
+      "excerpt": "© 2026 FG Mailing. Todos os direitos reservados. Central do Marketing e Comunicação Ltda. CNPJ. 18.288.946/0001-60",
+      "locator": "Rodapé",
+      "note": null,
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://marketing.fgmailing.com/mailing-list/",
+      "title": "FG Mailing, Mailing List Segmentado",
+      "source_type": "official_website",
+      "excerpt": "Pessoas Físicas leads de consumidores Formas de segmentação Região Profissão Classe Social Estado Civil Gênero Faixa Etária",
+      "locator": "Seção 'Pessoas Físicas'",
+      "note": "Dados entregues: nome ou empresa, telefone, celular, endereço completo e e-mail. A página afirma atuação 'em todo o Brasil'.",
+      "supports": [
+        "brazil_operations",
+        "natural_persons",
+        "personal_data_types",
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://marketing.fgmailing.com/origem-dos-dados/",
+      "title": "FG Mailing, Origem dos dados",
+      "source_type": "official_website",
+      "excerpt": "Empresas de telefonia móvel e fixa em todo o Brasil",
+      "locator": "'Origem dos Dados'",
+      "note": "Nas linhas seguintes a página lista também agências de eventos, feiras e congressos e empresas segmentadas de diversos setores. Declara ainda que todos os registros têm autorização (opt-in) dos titulares, sem informar como é obtida.",
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://marketing.fgmailing.com/origem-dos-dados/",
+      "title": "FG Mailing, Origem dos dados",
+      "source_type": "official_website",
+      "excerpt": "Oferecemos diferentes formatos para atender às necessidades de cada cliente:",
+      "locator": "'Formas de Fornecimento dos Dados'",
+      "note": "Formatos listados nas linhas seguintes: planilha Excel, CD-ROM, etiquetas para mala direta, listagem para telemarketing e arquivo digital por e-mail.",
+      "supports": [
+        "third_party_delivery",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://marketing.fgmailing.com/lgpd-e-seguranca-de-dados/",
+      "title": "FG Mailing, LGPD e Segurança de Dados",
+      "source_type": "official_website",
+      "excerpt": "Para exercer seus direitos ou esclarecer dúvidas relacionadas à proteção de dados, entre em contato com nosso DPO:",
+      "locator": "Seção 'Encarregado de Proteção de Dados (DPO)'",
+      "note": "A página nomeia uma pessoa e um e-mail (domínio .com) que não foram transcritos por dúvida sobre o destinatário.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://marketing.fgmailing.com/origem-dos-dados/",
+      "title": "FG Mailing, Origem dos dados",
+      "source_type": "official_website",
+      "excerpt": "Os titulares podem solicitar a exclusão de suas informações (e-mail, telefone e endereço) a qualquer momento, garantindo total transparência e segurança no uso dos dados.",
+      "locator": "'Direito à Privacidade'",
+      "note": "A frase não indica o canal.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/18288946000160",
+      "title": "BrasilAPI, consulta CNPJ 18.288.946/0001-60",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"CENTRAL DO MARKETING E COMUNICACAO LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA; CNAE 'Marketing direto'; São Paulo/SP; início de atividade em 2013.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
+    }
+  ],
+  "discovery_sources": [
+    "market",
+    "search_engine"
+  ],
+  "notes": "Mailing B2C e B2B. O site tem várias páginas satélite e o domínio raiz não foi confirmado, por isso o website aponta para o subdomínio de marketing. Indício, não fato: declara opt-in de todos os registros e origem em empresas de telefonia, sem informar base legal nem como o consentimento para a cessão a terceiros foi obtido; esta nota não conclui sobre licitude. Em 2026-12-03 o texto das páginas não continha instruções dirigidas a agentes.",
+  "country": "BR",
+  "operates_in_brazil": true,
+  "operational_status": "active",
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "next_action": null
+}

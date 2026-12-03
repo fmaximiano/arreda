@@ -1,0 +1,179 @@
+{
+  "country": "BR",
+  "operates_in_brazil": true,
+  "parent_company": null,
+  "operational_status": "active",
+  "next_action": null,
+  "pending_checks": [],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "legal_name": "CONSULTA DE PLACA LTDA",
+  "cnpj": "69973146000110",
+  "aliases": [],
+  "products": [
+    {
+      "name": "Relatório Placa Dados (pago)",
+      "description": "Relatório com nome completo, CPF, endereço, telefones, e-mails do proprietário, RENAVAM e chassi.",
+      "evidence_ids": [
+        "ev1",
+        "ev2"
+      ]
+    },
+    {
+      "name": "API de consulta de placa",
+      "description": "API REST com dados básicos do veículo (marca, modelo, restrições).",
+      "evidence_ids": [
+        "ev1"
+      ]
+    }
+  ],
+  "categories": [
+    "people_search"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "address",
+    "phone",
+    "email",
+    "vehicles"
+  ],
+  "primary_identifiers": [
+    "vehicle_plate"
+  ],
+  "data_sources": [
+    "public_records",
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "api",
+    "reports"
+  ],
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://consultadeplaca.net/llms-full.txt",
+      "title": "Consulta de Placa, documentação para LLMs",
+      "source_type": "official_website",
+      "excerpt": "Nome completo do proprietário | Sim",
+      "locator": null,
+      "note": "A tabela do Relatório Placa Dados (pago) lista também CPF, endereço completo, telefones, e-mails, RENAVAM e chassi. A mesma página descreve a API de consulta básica e a cobertura dos 27 estados.",
+      "supports": [
+        "products",
+        "natural_persons",
+        "third_party_delivery",
+        "personal_data_types",
+        "delivery_modes",
+        "primary_identifiers",
+        "brazil_operations",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://consultadeplaca.net/termos",
+      "title": "Consulta de Placa, Termos de Uso",
+      "source_type": "terms_of_use",
+      "excerpt": "obtidas através de fontes públicas, APIs comerciais, bancos de dados abertos e parceiros",
+      "locator": null,
+      "note": "Os termos listam consultas detalhadas pagas por consulta, incluindo 'Proprietário Atual', e a empresa se descreve como 'mera intermediadora tecnológica, compilando dados de terceiros'. Última versão em vigor desde 2026-11-17.",
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "third_party_delivery",
+        "products"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://consultadeplaca.net/termos",
+      "title": "Consulta de Placa, Termos de Uso (identificação)",
+      "source_type": "terms_of_use",
+      "excerpt": "CONSULTA DE PLACA LTDA, inscrita no CNPJ sob o nº 69.973.146/0001-10",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://consultadeplaca.net/privacidade",
+      "title": "Consulta de Placa, Política de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "O titular dos dados (proprietário cadastrado no veículo consultado) tem direito, a qualquer momento, a solicitar acesso, correção ou eliminação",
+      "locator": null,
+      "note": "A política indica contato por e-mail para o titular, mas o endereço aparece ofuscado no HTML e não foi registrado. Declara finalidades vedadas (perseguição, cobrança abusiva, marketing direto).",
+      "supports": [
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/69973146000110",
+      "title": "BrasilAPI, consulta CNPJ 69.973.146/0001-10",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"CONSULTA DE PLACA LTDA\"",
+      "locator": null,
+      "note": "Situação ATIVA em 2026-12-03; início de atividade em 2026-11-04.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
+    }
+  ],
+  "notes": "CNPJ com atividade iniciada em 2026-11-04 (CNAE de portais e provedores de conteúdo), isto é, empresa muito recente. A política cita como bases legais o art. 7º, IV, IX e X da LGPD; o enquadramento dessas bases não foi avaliado. A origem dos dados de contato do proprietário (telefone, e-mail) não é detalhada nas fontes lidas; a política lista apenas DETRAN/SENATRAN, FIPE e bases públicas para os dados veiculares.",
+  "website": "https://consultadeplaca.net",
+  "description": "Plataforma de Fortaleza (CE) de consulta veicular por placa. Além de dados do veículo, vende relatórios pagos que, segundo a documentação do próprio serviço, trazem nome, CPF, endereço, telefones e e-mails do proprietário, e oferece API de consulta básica a sistemas de clientes.",
+  "rationale": "Identidade: razão social e CNPJ em termos e documentação (ev1, ev3) e em registro público (ev5). Brasil: sede em Fortaleza e cobertura dos 27 estados (ev1). Pessoas físicas: relatório traz nome, CPF, endereço, telefones e e-mails do proprietário (ev1). Fontes externas: fontes públicas, APIs comerciais e parceiros (ev2). Entrega a terceiros: consultas pagas a usuários (ev1, ev2).",
+  "id": "consulta-de-placa",
+  "name": "Consulta de Placa",
+  "classification": "confirmed",
+  "discovery_sources": [
+    "search_engine"
+  ],
+  "privacy": {
+    "policy_url": "https://consultadeplaca.net/privacidade",
+    "policy_evidence_id": "ev4",
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "A política prevê pedido do proprietário do veículo por e-mail, mas o endereço está ofuscado no HTML (proteção contra robôs) e não pôde ser copiado literalmente; o e-mail geral de contato do documento para LLMs não é canal declarado para titulares. Obter o endereço por leitura da página renderizada."
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "id": "epsilon",
+  "name": "Epsilon",
+  "legal_name": "Epsilon Data Management, LLC",
+  "cnpj": null,
+  "parent_company": "Publicis Groupe",
+  "aliases": [
+    "Epsilon Brasil",
+    "Epsilon Digital",
+    "Conversant"
+  ],
+  "country": "US",
+  "operates_in_brazil": true,
+  "website": "https://www.epsilon.com/latam",
+  "operational_status": "active",
+  "description": "Empresa de tecnologia de publicidade e marketing do Publicis Groupe. Sua política de privacidade de serviços para a América Latina abrange expressamente o Brasil e aponta como controladoras, entre outras, a Epsilon Data Management, LLC, a Conversant LLC e uma filial em São Paulo identificada como 'Epsilon Brasil'. Segundo essa política, a Epsilon coleta dados de navegação e transações por tags e cookies em propriedades digitais de clientes e parceiros, recebe dados pseudonimizados e dados diretamente identificáveis (nome, endereço, e-mail, transações) de clientes e de parceiros terceiros, monta perfis publicitários e segmentos de interesse, sincroniza cookies e compartilha dados com anunciantes, publishers, DMPs, DSPs e SSPs. Na América Latina a operação veio da compra da Retargetly, que combina dados primários de clientes com dados de parceiros para criar audiências. Os titulares são identificados sobretudo por ID de cookie e ID de dispositivo; dados offline com e-mail e endereço são pseudonimizados antes do uso. Não há indicação de indexação por CPF.",
+  "products": [
+    {
+      "name": "Serviços de publicidade baseados em identidade (CORE ID, Epsilon Digital)",
+      "description": "Perfis publicitários e segmentos de interesse ligados a cookies e IDs de dispositivo, construídos com dados de tags em sites de clientes e parceiros, dados de terceiros e dados offline pseudonimizados, usados para selecionar anúncios personalizados para anunciantes e compartilhados com participantes do ecossistema (DSPs, DMPs, SSPs, publishers).",
+      "evidence_ids": [
+        "ev3",
+        "ev4",
+        "ev5"
+      ]
+    },
+    {
+      "name": "Retargetly",
+      "description": "Braço latino-americano da Epsilon, com operações principais no México, Brasil, Chile e Colômbia, que combina dados primários de anunciantes e publishers com dados de parceiros para segmentação de audiências e mensuração.",
+      "evidence_ids": [
+        "ev8"
+      ]
+    }
+  ],
+  "categories": [
+    "advertising",
+    "consumer_profiling"
+  ],
+  "personal_data_types": [
+    "cookie_id",
+    "device_id",
+    "ip_address",
+    "online_behavior",
+    "purchase_history",
+    "interests",
+    "geolocation",
+    "demographics",
+    "name",
+    "email",
+    "address"
+  ],
+  "primary_identifiers": [
+    "cookie_id",
+    "device_id",
+    "email"
+  ],
+  "data_sources": [
+    "online_tracking",
+    "client_contributed",
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "audience_segments",
+    "integrations"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade: a política LATAM define 'Epsilon' como Epsilon Data Management, LLC e Conversant LLC, com afiliadas que incluem uma filial em São Paulo identificada como 'Epsilon Brasil' (ev2). Brasil: a política abrange expressamente o Brasil e cita a LGPD (ev1, ev2), e o comunicado oficial da compra da Retargetly indica operações principais no Brasil (ev8). Pessoas físicas: dados pseudonimizados por cookie e ID de dispositivo, além de dados diretamente identificáveis de clientes e parceiros (ev3). Fontes externas: dados recebidos de clientes e de parceiros terceiros para criar perfis (ev3). Entrega a terceiros: sincronização e compartilhamento de IDs com exchanges, publishers e parceiros, e compartilhamento de dados pessoais com anunciantes, DMPs, DSPs e SSPs (ev4); a Retargetly combina dados de clientes com dados de parceiros para criar audiências (ev8). Ressalva para a verificação: a entrega a terceiros apoia-se sobretudo na política; não foi localizada página de produto específica para o Brasil no site da Epsilon (a página LATAM do Epsilon Digital é genérica).",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://legal.epsilon.com/latam/privacy-policy-services",
+    "policy_evidence_id": "ev1",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "form",
+        "value": "https://legal.epsilon.com/dsr/",
+        "evidence_id": "ev6",
+        "purposes": [
+          "data_subject_rights",
+          "access",
+          "deletion"
+        ],
+        "scope": "Titulares cujos dados são tratados pelos serviços da Epsilon na América Latina, incluindo o Brasil. A política LATAM leva a este formulário para ver e apagar os dados e segmentos ligados ao titular; o formulário lista o Brasil entre os países.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Pedido de titular, distinto do opt-out publicitário. A política de serviços não descreve a verificação de identidade; o aviso de privacidade do site LATAM (https://legal.epsilon.com/latam/latam-website-privacy-notice) diz que um provedor de verificação confirma a identidade com perguntas, mas esse aviso trata do site. Para retificação, portabilidade e restrição, a política manda usar 'Contact Us', que leva a https://legal.epsilon.com/general-privacy-request/ (página sem texto extraível)."
+      },
+      {
+        "type": "other",
+        "value": "https://legal.epsilon.com/optout",
+        "evidence_id": "ev7",
+        "purposes": [
+          "opt_out"
+        ],
+        "scope": "Opt-out de publicidade baseada em interesses da Epsilon (DMS, antiga Conversant) no navegador ou dispositivo em uso.",
+        "requires_identity_verification": false,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Mecanismo de opt-out publicitário por navegador, não é pedido de titular. A política também cita uma ferramenta de opt-out por e-mail (https://www.epsilon.com/privacy/dms/opt-out/email) e o opt-out móvel da NAI."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": "O e-mail do DPO aparece na política apenas como link ('email us here'), não no texto, e por isso não foi registrado. O e-mail privacy@epsilon.com do aviso do site é indicado para a América do Norte e para o site, não para os serviços."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://legal.epsilon.com/latam/privacy-policy-services",
+      "title": "Epsilon Privacy Policy for Services LATAM",
+      "source_type": "privacy_policy",
+      "excerpt": "This Privacy Policy (Privacy Policy) describes how Personal Data is collected and used by Epsilon when providing our Services in the Latin American region, including but not limited to Mexico, Brazil and Argentina.",
+      "locator": "Privacy commitment and scope of this Privacy Policy",
+      "note": "Há versão em português (https://legal.epsilon.com/latam/privacy-policy-services-pt), mas o texto extraído perde os caracteres acentuados; os trechos foram tirados da versão em inglês. A definição de 'Data Protection Laws' inclui a LGPD.",
+      "supports": [
+        "privacy_policy",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://legal.epsilon.com/latam/privacy-policy-services",
+      "title": "Epsilon Privacy Policy for Services LATAM",
+      "source_type": "privacy_policy",
+      "excerpt": "Epsilon means Epsilon Data Management, LLC, and Conversant LLC (both 35 W Wacker Dr., 29th Floor, Chicago, IL 60601, USA) along with our affiliates",
+      "locator": "Definitions used in this Privacy Policy",
+      "note": "A definição continua com Citrus Ad International, Inc., EPSL Data Mexico, S.A. de C.V. e 'MMS Brasil Comunicação Filial São Paulo Epsilon Brasil (Av. Presidente Juscelino Kubitschek, n. 1.909, Conj. 111, andar 11, sala B ...)', que, coletiva ou individualmente, atuam como controladoras.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://legal.epsilon.com/latam/privacy-policy-services",
+      "title": "Epsilon Privacy Policy for Services LATAM",
+      "source_type": "privacy_policy",
+      "excerpt": "Some of our clients provide Direct Identifiable Personal Data such as name, address, email address and associated transactional information, to us. We also receive Direct Identifiable Personal Data from third-party partners we contract with.",
+      "locator": "Direct Identifiable Personal Data",
+      "note": "A seção anterior diz: 'We also partner with third parties to receive Pseudonymous Personal Data about individuals', para criar perfil publicitário personalizado. Os dados offline são pseudonimizados antes do uso.",
+      "supports": [
+        "external_sources",
+        "natural_persons",
+        "data_sources",
+        "personal_data_types",
+        "primary_identifiers"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://legal.epsilon.com/latam/privacy-policy-services",
+      "title": "Epsilon Privacy Policy for Services LATAM",
+      "source_type": "privacy_policy",
+      "excerpt": "With participants of the advertising ecosystem such as advertisers, publishers, advertising exchanges, data management platforms, demand side platforms and supply side platforms, to be able to participate in RTB activities.",
+      "locator": "Who do we share Personal Data with?",
+      "note": "A mesma lista inclui 'With partners to enable personalised advertisements to be provided to users and visitors of their platforms.'",
+      "supports": [
+        "third_party_delivery",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://legal.epsilon.com/latam/privacy-policy-services",
+      "title": "Epsilon Privacy Policy for Services LATAM",
+      "source_type": "privacy_policy",
+      "excerpt": "We perform Cookie syncs with advertising exchanges, publishers and other partners, which means that we receive and share Cookie IDs or other pseudonymized identifiers with each other.",
+      "locator": "Pseudonymous Personal Data",
+      "note": "As definições dizem que 'Online identifiers such as Cookie IDs and Device IDs are usually considered Pseudonymous Personal Data'.",
+      "supports": [
+        "third_party_delivery",
+        "primary_identifiers",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://legal.epsilon.com/latam/privacy-policy-services",
+      "title": "Epsilon Privacy Policy for Services LATAM",
+      "source_type": "privacy_policy",
+      "excerpt": "You can view this information and even delete it if you choose to do so byclicking here.",
+      "locator": "Your rights",
+      "note": "O link 'clicking here' aponta para https://legal.epsilon.com/dsr/. A frase anterior se refere aos dados pessoais e aos segmentos de interesse publicitário ligados ao titular. A página do formulário traz 'Please use the form below to submit your requests.' e lista Brazil entre os países.",
+      "supports": [
+        "privacy_channel",
+        "products"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://legal.epsilon.com/latam/privacy-policy-services",
+      "title": "Epsilon Privacy Policy for Services LATAM",
+      "source_type": "privacy_policy",
+      "excerpt": "If you want to withdraw your consent for Epsilon to use Tags and Cookies, please visit this tool.",
+      "locator": "Device access",
+      "note": "O link 'this tool' aponta para https://legal.epsilon.com/optout.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://www.epsilon.com/us/about-us/pressroom/epsilon-launches-in-latin-america-with-the-acquisition-of-retargetly",
+      "title": "Epsilon Launches in Latin America with the Acquisition of Retargetly",
+      "source_type": "official_website",
+      "excerpt": "Retargetly is headquartered in Buenos Aires with main operations in Mexico, Brazil, Chile and Colombia, and brings 120 technology and data science experts to Epsilon.",
+      "locator": null,
+      "note": "O mesmo comunicado diz que a Epsilon é 'part of Publicis Groupe' e que a Retargetly 'works with marketers and publishers to combine first-party data with partner data for custom audience targeting and measurement across digital channels'.",
+      "supports": [
+        "brazil_operations",
+        "parent_company",
+        "third_party_delivery",
+        "products"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    }
+  ],
+  "discovery_sources": [
+    "initial_list",
+    "international_registry"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Brasil (imprensa): conteúdo patrocinado pela Epsilon no Meio & Mensagem (https://www.meioemensagem.com.br/patrocinado/epsilon/personalizacao-em-escala-redesenha-marketing) afirma que há 'mais de 96 milhões de Core IDs mapeados no Brasil, por meio de publishers e parceiros' e cita um vice-presidente da operação brasileira. CNPJ: a política nomeia uma filial em São Paulo da MMS Brasil Comunicação (empresa do Publicis Groupe; a matriz consta na BrasilAPI como MMS BRASIL COMUNICACAO LTDA., consulta de 2026-12-02), mas o CNPJ da filial 'Epsilon Brasil' não foi confirmado e não foi registrado. Grupo: a Retargetly (Argentina) continua com nome próprio como braço LATAM; a Lotame (comprada em 2025, ID 95 'Epsilon (Lotame)' na lista de fornecedores do IAB TCF) e a LiveRamp (compra anunciada pelo Publicis em 2026, segundo a imprensa) são entidades do grupo que não foram investigadas aqui. A Epsilon também oferece nos EUA licenciamento de dados de consumidores ('licensing of consumer data', página do formulário de titular), sem indicação de oferta no Brasil."
+}

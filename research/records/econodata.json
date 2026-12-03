@@ -1,0 +1,277 @@
+{
+  "id": "econodata",
+  "name": "Econodata",
+  "legal_name": "ECONODATA TECNOLOGIA DA INFORMACAO LTDA",
+  "cnpj": "17948237000100",
+  "parent_company": null,
+  "aliases": [],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.econodata.com.br/",
+  "operational_status": "active",
+  "description": "Plataforma de prospecção B2B e API que fornecem a empresas clientes dados de empresas brasileiras, incluindo nomes, cargos, e-mails corporativos e telefones de sócios, administradores e decisores, capturados de fontes públicas da internet e comercializados para planejamento de marketing e vendas.",
+  "products": [
+    {
+      "name": "Plataforma Econodata (Premium)",
+      "description": "Plataforma web de prospecção com listas de empresas, quadro societário, decisores e dados de contato (e-mails e telefones) para equipes de vendas e marketing.",
+      "evidence_ids": [
+        "ev4",
+        "ev5",
+        "ev7"
+      ]
+    },
+    {
+      "name": "API Econodata",
+      "description": "API de enriquecimento que devolve dados de empresas, incluindo sócios e decisores, para o CRM e sistemas do cliente.",
+      "evidence_ids": [
+        "ev8"
+      ]
+    },
+    {
+      "name": "Consulta Sócio e Decisor",
+      "description": "Ferramenta gratuita de busca de sócios e decisores por nome, com cargos e empresas em que trabalham.",
+      "evidence_ids": [
+        "ev7"
+      ]
+    }
+  ],
+  "categories": [
+    "lead_generation",
+    "data_enrichment"
+  ],
+  "personal_data_types": [
+    "name",
+    "corporate_roles",
+    "occupation",
+    "professional_contact",
+    "email",
+    "phone"
+  ],
+  "primary_identifiers": [
+    "name"
+  ],
+  "data_sources": [
+    "public_records",
+    "public_web",
+    "social_media"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "api",
+    "integrations"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade e Brasil pela política (ev1) e pelo registro (ev9). Pessoas físicas: sócios, administradores e decisores com nomes, cargos e contatos corporativos (ev2, ev5, ev7). Fontes externas: captura do ambiente público da internet, inclusive sites do poder público e redes sociais (ev3). Entrega a terceiros: a política declara que comercializa as informações com clientes (ev4) e a API as entrega ao CRM do cliente (ev8).",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://www.econodata.com.br/politica-de-privacidade",
+    "policy_evidence_id": "ev1",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "other",
+        "value": "dpo(arroba)econodata.com.br",
+        "evidence_id": "ev6",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact",
+          "general_privacy"
+        ],
+        "scope": "Titulares tratados pela Econodata, inclusive sócios e administradores cujos dados foram capturados do ambiente público da internet (parte 2 da política); não exige ser cliente.",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "E-mail publicado de forma ofuscada, com '(arroba)' no lugar de '@'; registrado como 'other' porque o validador exige que um canal do tipo e-mail apareça literalmente no trecho."
+      }
+    ],
+    "identity_verification_requirements": "A política diz que a empresa poderá pedir que o titular faça prova da sua identidade.",
+    "notes": null
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.econodata.com.br/politica-de-privacidade",
+      "title": "Política de Privacidade da Econodata",
+      "source_type": "privacy_policy",
+      "excerpt": "A Econodata, pessoa jurídica de direito privado, CNPJ 17.948.237/0001-00, com sede na Av. Carlos Gomes, 111/903, Porto Alegre, RS, fornece uma das principais plataformas de dados para prospecção B2B do Brasil.",
+      "locator": "Quem Somos",
+      "note": null,
+      "supports": [
+        "identity",
+        "cnpj",
+        "brazil_operations",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.econodata.com.br/politica-de-privacidade",
+      "title": "Política de Privacidade da Econodata",
+      "source_type": "privacy_policy",
+      "excerpt": "Tratamos Dados Pessoais com o objetivo de identificar empresas e, por consequência, também seus sócios e administradores, localizadas em determinadas regiões geográficas ou em um segmento de mercado pré-definido pelos nossos clientes.",
+      "locator": "Seção 2",
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.econodata.com.br/politica-de-privacidade",
+      "title": "Política de Privacidade da Econodata",
+      "source_type": "privacy_policy",
+      "excerpt": "Todos os dados tratados pela Econodata são originalmente dados de pessoas jurídicas, obtidos do ambiente público da internet, tais como, mas não restrito a, sites do poder público, websites das próprias empresas, buscadores e redes sociais.",
+      "locator": "Seção 2.2",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.econodata.com.br/politica-de-privacidade",
+      "title": "Política de Privacidade da Econodata",
+      "source_type": "privacy_policy",
+      "excerpt": "Comercializamos as informações capturadas do ambiente público da internet com nossos clientes para que eles consigam fazer seu planejamento de marketing e vendas e alcançar potenciais novos clientes empresariais.",
+      "locator": "Seção 2.5",
+      "note": null,
+      "supports": [
+        "third_party_delivery",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.econodata.com.br/politica-de-privacidade",
+      "title": "Política de Privacidade da Econodata",
+      "source_type": "privacy_policy",
+      "excerpt": "Dados de contato da empresa, tais como endereços da empresa, telefones corporativos e emails corporativos tanto da empresa quanto de seus sócios e administradores",
+      "locator": "Seção 2.1",
+      "note": null,
+      "supports": [
+        "personal_data_types",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.econodata.com.br/politica-de-privacidade",
+      "title": "Política de Privacidade da Econodata",
+      "source_type": "privacy_policy",
+      "excerpt": "ou resolver quaisquer dúvidas relacionadas ao Tratamento de seus Dados Pessoais, favor contatar-nos no e-mail dpo(arroba)econodata.com.br.",
+      "locator": "Seção 5, Contato sobre Dados Pessoais",
+      "note": "A frase começa com 'Caso pretenda exercer qualquer um dos direitos previstos, inclusive retirar o seu consentimento'. O endereço é publicado com '(arroba)' no lugar de '@'. A seção 4 diz que a empresa poderá pedir prova de identidade.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.econodata.com.br/consulta-socio-decisor",
+      "title": "Consulta Sócio e Decisor (Econodata)",
+      "source_type": "official_website",
+      "excerpt": "Obtenha detalhes como nomes, cargos e as empresas em que trabalham os sócios, diretores, gerentes e líderes em geral no Brasil.",
+      "locator": null,
+      "note": "Ferramenta gratuita de busca por 'Nome do sócio ou decisor'; a mesma página oferece, na Plataforma Premium, 'e-mails e telefones validados dos decisores'.",
+      "supports": [
+        "natural_persons",
+        "products",
+        "primary_identifiers",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://www.econodata.com.br/api",
+      "title": "API Econodata",
+      "source_type": "api_docs",
+      "excerpt": "O lead preenche o formulário e o CRM já recebe faturamento estimado, CNAE, porte e sócios, em milissegundos, sem ação manual do SDR.",
+      "locator": null,
+      "note": "A documentação lista o grupo de campos 'Pessoas & Organograma' (decisores, colaboradores, cargos, sócios, e-mails).",
+      "supports": [
+        "products",
+        "delivery_modes",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev9",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/17948237000100",
+      "title": "BrasilAPI, consulta de CNPJ 17.948.237/0001-00",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"ECONODATA TECNOLOGIA DA INFORMACAO LTDA\"",
+      "locator": null,
+      "note": "Resposta JSON com situação cadastral ATIVA e município Porto Alegre/RS, coerente com a política.",
+      "supports": [
+        "cnpj",
+        "legal_name",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
+    }
+  ],
+  "discovery_sources": [
+    "initial_list",
+    "search_engine"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "A política afirma que 'todos os dados tratados pela Econodata são originalmente dados de pessoas jurídicas', mas na mesma seção declara tratar nomes e e-mails corporativos de sócios e administradores. Busca de pessoas por nome existe na ferramenta Consulta Sócio e Decisor; a indexação principal da base é por empresa (CNPJ). Página /termos-de-uso retornou 404 em 2026-12-03."
+}

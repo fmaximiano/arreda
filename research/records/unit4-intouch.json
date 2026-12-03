@@ -1,0 +1,292 @@
+{
+  "id": "unit4-intouch",
+  "name": "Unitfour (InTouch)",
+  "legal_name": "UNITFOUR TECNOLOGIA DA INFORMACAO LTDA",
+  "cnpj": "07583629000150",
+  "parent_company": null,
+  "aliases": [
+    "Unit4",
+    "UnitFour",
+    "Unitfour Tecnologia",
+    "InTouch",
+    "DataFour"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://unit4.com.br/",
+  "operational_status": "active",
+  "description": "Empresa brasileira de bureau de dados que oferece a clientes com CNPJ ativo o sistema InTouch (consulta cadastral de pessoas físicas e jurídicas, por login ou API, usada para localizar devedores, validar cadastros, analisar crédito e prevenir fraudes) e o DataFour (atualização e enriquecimento cadastral em lote). Os dados vêm de bases públicas, parceiros de negócio e fontes privadas e são entregues a empresas contratantes.",
+  "products": [
+    {
+      "name": "InTouch",
+      "description": "Plataforma multiconsultas (login ou API) com dados cadastrais de pessoas físicas (telefones, e-mails, endereço, pessoas relacionadas, participação empresarial, renda presumida) para localização de devedores, crédito, KYC/PLD e antifraude.",
+      "evidence_ids": [
+        "ev1",
+        "ev2",
+        "ev3"
+      ]
+    },
+    {
+      "name": "DataFour / InTouch em Lote",
+      "description": "Atualização e enriquecimento de dados cadastrais em lote, com layout de arquivo personalizado; o blog o cita como ferramenta de higienização em massa de devedores.",
+      "evidence_ids": [
+        "ev3",
+        "ev4"
+      ]
+    }
+  ],
+  "categories": [
+    "debt_collection",
+    "people_search",
+    "data_enrichment",
+    "credit_intelligence",
+    "fraud_prevention",
+    "background_check"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "birth_date",
+    "family_relations",
+    "phone",
+    "email",
+    "address",
+    "corporate_roles",
+    "lawsuits",
+    "social_benefits",
+    "income",
+    "occupation",
+    "death_records",
+    "consumption",
+    "pep_status"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "phone",
+    "address"
+  ],
+  "data_sources": [
+    "public_records",
+    "open_government_data",
+    "commercial_partners",
+    "social_media",
+    "telecom_operators",
+    "client_contributed"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "api",
+    "batch_file"
+  ],
+  "classification": "confirmed",
+  "rationale": "A página do produto (ev1, ev2), o blog (ev3) e o aviso de privacidade (ev4, ev8) mostram que a Unitfour entrega a empresas clientes dados cadastrais de pessoas físicas (telefones, e-mails, endereço, parentes, renda presumida) para localizar devedores e analisar crédito, obtidos de órgãos públicos, redes sociais, empresas privadas e parceiros (ev8). A identidade (razão social e CNPJ) consta do rodapé (ev6) e do registro público (ev7).",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://unit4.com.br/politica-de-privacidade/",
+    "policy_evidence_id": "ev5",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "dpo@unitfour.com.br",
+        "evidence_id": "ev5",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact"
+        ],
+        "scope": "Unitfour Tecnologia LTDA; titulares de dados pessoais tratados nos produtos e serviços da empresa (aviso de privacidade em geral), sem exigir conta de cliente.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "O aviso oferece o e-mail e o Portal da Privacidade como alternativas, sem declarar preferência."
+      },
+      {
+        "type": "portal",
+        "value": "https://portaldaprivacidade.unitfour.com.br/",
+        "evidence_id": "ev5",
+        "purposes": [
+          "data_subject_rights"
+        ],
+        "scope": "Portal da Privacidade da Unitfour para pedidos de titulares; a página da empresa (aba Painel de Privacidade da política) linka para este endereço.",
+        "requires_identity_verification": true,
+        "requires_login": true,
+        "preferred": false,
+        "notes": "O aviso informa que o cadastro no portal exige login e senha e que podem ser pedidas cópia de documento oficial com foto e selfie para verificar a identidade."
+      }
+    ],
+    "identity_verification_requirements": "Segundo o aviso, no Portal da Privacidade o titular informa nome, CPF, data de nascimento, e-mail e telefone e pode enviar cópia de documento oficial com foto e selfie.",
+    "notes": "O aviso (atualizado em 11/04/2022) cobre a Unitfour e os produtos InTouch e DataFour. A página de direitos do titular (/direitos-dos-titulares/) responde 404; a ancora #direitos está na própria página da política."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://unit4.com.br/sistema-intouch/",
+      "title": "Sistema Intouch - Unitfour",
+      "source_type": "official_website",
+      "excerpt": "Localização de devedores para recuperação de crédito;",
+      "locator": "Funcionalidades do InTouch",
+      "note": "Lista de funcionalidades; a mesma página informa que o acesso é por login em plataforma online ou integração via API.",
+      "supports": [
+        "products",
+        "categories",
+        "third_party_delivery",
+        "natural_persons",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://unit4.com.br/sistema-intouch/",
+      "title": "Sistema Intouch - Unitfour",
+      "source_type": "official_website",
+      "excerpt": "Dados Cadastrais PF: Nome completo Data de nascimento Pessoas Relacionadas Telefones E-mails Endereço completo",
+      "locator": "O que nossos clientes tem acesso?",
+      "note": "Também lista participação empresarial, processos judiciais, Bolsa Família, renda presumida e ocupação; acesso por login ou API.",
+      "supports": [
+        "personal_data_types",
+        "natural_persons",
+        "delivery_modes",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://unit4.com.br/blog/localizacao-pessoas-e-empresas/",
+      "title": "Como localizar pessoas e empresas para cobrança de dívidas? (blog Unitfour)",
+      "source_type": "official_website",
+      "excerpt": "A outra forma em como achar uma pessoa pelo CPF (rastrear pelo CPF), é um a um – através de chaves de busca como CPF, CNPJ, Telefone ou Endereço – em uma ferramenta especializada, como o InTouch.",
+      "locator": null,
+      "note": "O mesmo artigo cita o DataFour para enriquecimento em massa dos dados cadastrais de devedores.",
+      "supports": [
+        "primary_identifiers",
+        "categories",
+        "products"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://unit4.com.br/politica-de-privacidade/",
+      "title": "Política de privacidade - Unitfour (aviso, seção 5)",
+      "source_type": "privacy_policy",
+      "excerpt": "É um sistema de atualização de dados em lote. Esta ferramenta permite a customização de layout do arquivo conforme a necessidade dos nossos clientes, com as informações que coletamos.",
+      "locator": "5) Condições específicas dos produtos InTouch e DataFour",
+      "note": null,
+      "supports": [
+        "products",
+        "delivery_modes",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://unit4.com.br/politica-de-privacidade/",
+      "title": "Política de privacidade - Unitfour (aviso, seções 2 e 9)",
+      "source_type": "privacy_policy",
+      "excerpt": "Para colocar em prática os seus direitos, você pode fazer uma solicitação diretamente no nosso “Portal da Privacidade” ou entrar em contato conosco por e-mail dpo@unitfour.com.br.",
+      "locator": "9) Quais são seus direitos e como exercê-los?",
+      "note": null,
+      "supports": [
+        "privacy_policy",
+        "privacy_channel",
+        "identity_verification"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://unit4.com.br/contato/",
+      "title": "Contato - Unitfour",
+      "source_type": "official_website",
+      "excerpt": "© 2025 Unitfour. Todos os direitos reservados – CNPJ: 07.583.629/0001-50",
+      "locator": "Rodapé",
+      "note": null,
+      "supports": [
+        "identity",
+        "cnpj",
+        "legal_name"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/07583629000150",
+      "title": "BrasilAPI - consulta de CNPJ 07583629000150",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"UNITFOUR TECNOLOGIA DA INFORMACAO LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA na consulta. Nomes de sócios omitidos.",
+      "supports": [
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://unit4.com.br/politica-de-privacidade/",
+      "title": "Política de privacidade - Unitfour (aviso, seção 2)",
+      "source_type": "privacy_policy",
+      "excerpt": "dados obtidos de fontes não-governamentais, como redes sociais (Facebook, LinkedIn, etc.) e empresas privadas de prestação de serviços regulamentados (empresas de telefonias, de anúncios e publicidade).",
+      "locator": "2) Como coletamos seus dados pessoais?",
+      "note": "A mesma seção lista dados de órgãos públicos (Receita Federal, Tribunais, Cartórios, JUCESP) e conjuntos de dados recebidos de parceiros de negócio.",
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Marca 'Unit4' vem do domínio unit4.com.br; a entidade se chama Unitfour (não confundir com a Unit4, fornecedora internacional de ERP). O DataFour é produto desta mesma entidade (política, seção 5): o registro research/records/datafour.json (CNPJ nulo) trata a mesma pessoa jurídica e deve ser conciliado com este (CNPJ repetido é erro no catálogo final). A empresa declara trabalhar apenas com clientes com CNPJ ativo. Fontes de dados com o trecho literal na seção 2 do aviso (ev5, nota). Cookies: o aviso diz que dados do site não são fornecidos a terceiros; isso se refere a visitantes do site, não ao produto. DataFour é produto da Unitfour Tecnologia da Informação Ltda., segundo o aviso de privacidade da própria empresa; o site datafour.com.br não pôde ser ligado à entidade e segue como pendência."
+}

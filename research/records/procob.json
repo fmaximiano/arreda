@@ -1,0 +1,351 @@
+{
+  "id": "procob",
+  "name": "Procob",
+  "legal_name": "Procob Proteção ao Crédito S/A",
+  "cnpj": "06116543000155",
+  "parent_company": null,
+  "aliases": [
+    "Sistema Procob",
+    "PROCOB PROTEÇÃO AO CRÉDITO",
+    "iDProcob"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.procob.com/",
+  "operational_status": "active",
+  "description": "Empresa de Pinhais (PR), criada em 2004, que vende a empresas acesso ao Sistema Procob, uma base de dados de pessoas físicas e jurídicas consultada pela web ou via API. O contrato de adesão publicado no site lista como categorias de consulta a localização de pessoas, restrições comerciais (como distribuidora autorizada da Serasa Experian), consultas sobre veículos e serviços cartoriais. A empresa também oferece verificação cadastral por CPF e CNPJ, análise de quadro societário, pesquisa de mídias negativas e de processos judiciais, monitoramento cadastral e ferramentas antifraude e de background check, voltadas a instituições financeiras, e-commerce, varejo, cobrança, jurídico e outros setores.",
+  "products": [
+    {
+      "name": "Sistema Procob (localização de pessoas e consultas cadastrais)",
+      "description": "Acesso, mediante contrato e compra de créditos, às informações da base de dados da Procob, com consultas de localização de pessoas, restrições comerciais, veículos e serviços cartoriais, pela web ou por API.",
+      "evidence_ids": [
+        "ev1",
+        "ev2",
+        "ev3",
+        "ev4"
+      ]
+    },
+    {
+      "name": "Gestão de identidade e cadastral",
+      "description": "Verificação de dados cadastrais por CPF e CNPJ, análise de quadro societário, pesquisa de mídias negativas, consulta de processos judiciais e monitoramento cadastral contínuo de pessoas físicas e jurídicas.",
+      "evidence_ids": [
+        "ev5"
+      ]
+    },
+    {
+      "name": "Análise de Risco (antifraude e background check)",
+      "description": "Background check com certidões de pessoas físicas e jurídicas e Datamatch, que compara dados do comprador com os do titular do cartão.",
+      "evidence_ids": [
+        "ev6"
+      ]
+    }
+  ],
+  "categories": [
+    "people_search",
+    "data_aggregation",
+    "credit_intelligence",
+    "debt_collection",
+    "fraud_prevention",
+    "background_check"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "corporate_roles",
+    "debts",
+    "vehicles",
+    "lawsuits"
+  ],
+  "primary_identifiers": [
+    "cpf"
+  ],
+  "data_sources": [
+    "public_records",
+    "commercial_partners",
+    "not_disclosed"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "api"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade: razão social e CNPJ no contrato publicado no site (ev1) e nos termos do iDProcob, confirmados em registro público (ev9). Brasil: sede em Pinhais (PR) (ev1). Pessoas físicas: consultas de localização de pessoas (ev1) e acesso a 'dados minuciosos sobre Pessoas Físicas' (ev2); verificação por CPF (ev5). Fontes externas: o aviso de privacidade declara dados recebidos de agregadores de dados, parceiros e fontes públicas (ev7); distribuidora autorizada da Serasa Experian (ev2). Entrega a terceiros: contrato de acesso de clientes às informações da base de dados (ev1), API (ev3) e compartilhamento com empresas que usam os serviços para proteção do crédito e prevenção a fraude (ev7).",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://www.procob.com/aviso-de-privacidade/",
+    "policy_evidence_id": "ev7",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "portal",
+        "value": "https://atendimento.procob.com",
+        "evidence_id": "ev8",
+        "purposes": [
+          "data_subject_rights",
+          "access",
+          "correction",
+          "deletion",
+          "opt_out"
+        ],
+        "scope": "Titulares de dados tratados pela Procob Proteção ao Crédito S/A; o FAQ indica o canal também para quem quer remover seus dados do sistema Procob (ev4).",
+        "requires_identity_verification": true,
+        "requires_login": null,
+        "preferred": false,
+        "notes": "O aviso chama o portal de 'canal oficial' e pede envio de RG e CPF ou CNH pelo portal; o acompanhamento ocorre na aba 'Minhas Solicitações', o que sugere cadastro no portal. O portal é renderizado por JavaScript e não foi possível confirmar se exige login."
+      },
+      {
+        "type": "email",
+        "value": "dpo@procob.com",
+        "evidence_id": "ev10",
+        "purposes": [
+          "dpo_contact"
+        ],
+        "scope": "Encarregado (DPO) da Procob Proteção ao Crédito S/A; a função é exercida por escritório jurídico externo indicado no aviso de privacidade.",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "O aviso exige validação de identidade com cópia do RG ou meio equivalente para o exercício de direitos."
+      }
+    ],
+    "identity_verification_requirements": "Cópia de RG ou meio equivalente; no portal, envio de RG e CPF ou CNH. Pedidos sem prova de legitimidade são rejeitados, segundo o aviso de privacidade.",
+    "notes": "O CNPJ que aparece na seção do encarregado é do escritório jurídico que exerce a função, não da Procob."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.procob.com/contrato_site/",
+      "title": "Procob, Contrato de prestação de serviços (condições de uso)",
+      "source_type": "terms_of_use",
+      "excerpt": "O presente contrato possibilitará a realização de consultas pela CONTRATANTE nas seguintes categorias de informações: a) localização de pessoas; b) restrições comerciais; c) consultas sobre veículos; d) serviços cartoriais.",
+      "locator": "Cláusula segunda, 2.2",
+      "note": "O cabeçalho do contrato qualifica a CONTRATADA como PROCOB PROTECAO AO CRÉDITO SA, CNPJ/MF 06.116.543/0001-55, com sede em Pinhais (PR); a cláusula 1.2 trata do acesso do contratante às 'informações constantes na base de dados da CONTRATADA'.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "brazil_operations",
+        "natural_persons",
+        "third_party_delivery",
+        "products",
+        "categories",
+        "personal_data_types",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.procob.com/sobre-nos/",
+      "title": "Procob, Sobre Nós",
+      "source_type": "official_website",
+      "excerpt": "A Procob foi criada em 2004, com a finalidade de ser uma solução para as empresas de Recuperação de Crédito, que sofriam com a falta de uma ferramenta completa para acessar dados minuciosos sobre Pessoas Físicas e Jurídicas, e informações de dívidas em aberto.",
+      "locator": null,
+      "note": "A mesma página diz que a empresa é Distribuidora Autorizada da Serasa Experian desde 2010, que a API responde por 94% das consultas e que 'fornece dados pessoais não sensíveis com a finalidade de Proteção ao Crédito e Combate às Fraudes'.",
+      "supports": [
+        "identity",
+        "natural_persons",
+        "third_party_delivery",
+        "categories",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.procob.com/produto/",
+      "title": "Procob, Produtos",
+      "source_type": "official_website",
+      "excerpt": "disponibilizamos uma API de integração que possibilita a obtenção dos dados fornecidos pela Procob, permitindo sua consulta sem a necessidade de acessar diretamente a plataforma de origem.",
+      "locator": "Seção 'Nossa API'",
+      "note": "A documentação da API (apidocs.procob.com) é renderizada por JavaScript e não foi lida.",
+      "supports": [
+        "third_party_delivery",
+        "delivery_modes",
+        "products"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.procob.com/faq/",
+      "title": "Procob, Perguntas frequentes",
+      "source_type": "official_website",
+      "excerpt": "nossos consultores irão instruir sobre o funcionamento do sistema, e oferecer um determinado número de consultas teste de localização para que você possa visualizar o layout dos relatórios e a efetividade das consultas.",
+      "locator": "Pergunta 'É possível testar o sistema antes de contratar?'",
+      "note": "Na mesma página, a pergunta 'Como faço para remover meus dados do sistema Procob?' remete a um canal de atendimento aos titulares.",
+      "supports": [
+        "products",
+        "categories",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.procob.com/procob-com-solucoes/",
+      "title": "Procob, Soluções de gestão de identidade e cadastral",
+      "source_type": "official_website",
+      "excerpt": "Consulte CPF, CNPJ e informações associadas a pessoas físicas e jurídicas para confirmar a consistência das informações fornecidas.",
+      "locator": "Seção 'Verificação de dados cadastrais'",
+      "note": "A página também lista análise de quadro societário, pesquisa de mídias negativas, consulta de processos judiciais e monitoramento cadastral contínuo.",
+      "supports": [
+        "natural_persons",
+        "products",
+        "primary_identifiers",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.procob.com/produto/antifraude/",
+      "title": "Procob, Análise de Risco",
+      "source_type": "official_website",
+      "excerpt": "Garanta maior segurança e precisão de seus processos de background check ao obter certidões negativas para validar as informações de pessoas físicas e jurídicas.",
+      "locator": "Card 'Advanced Background Check'",
+      "note": null,
+      "supports": [
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.procob.com/aviso-de-privacidade/",
+      "title": "Procob, Aviso de privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "Dados recebidos de terceiros: Incluindo, mas não limitado a redes sociais e sites de terceiros como, por exemplo, Facebook, Instagram, Linkedin, e similares, serviços de agregadores de dados, parceiros da PROCOB, fontes públicas e dados recebidos durante aquisição de outras empresas.",
+      "locator": "Seção 'Fonte de dados pessoais'",
+      "note": "Na seção sobre compartilhamento, o aviso diz que 'Empresas públicas ou privadas podem utilizar os serviços da PROCOB para proteção do crédito e prevenção a fraude'.",
+      "supports": [
+        "privacy_policy",
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://www.procob.com/aviso-de-privacidade/",
+      "title": "Procob, Aviso de privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "Registre e acompanhe sua solicitação no canal oficial da PROCOB em atendimento.procob.com. Use esse canal para solicitar acesso, correção, eliminação ou bloqueio de Dados Pessoais, apresentar oposição e exercer os demais direitos previstos na LGPD.",
+      "locator": "Seção 'Como exercer seus direitos como titular de Dados Pessoais'",
+      "note": "Em seguida o aviso pede o envio de RG e CPF ou CNH pelo portal para confirmar a identidade.",
+      "supports": [
+        "privacy_channel",
+        "identity_verification"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev9",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/06116543000155",
+      "title": "BrasilAPI, consulta CNPJ 06.116.543/0001-55",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"PROCOB PROTECAO AO CREDITO S/A\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA; município Pinhais (PR).",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
+    },
+    {
+      "id": "ev10",
+      "url": "https://www.procob.com/aviso-de-privacidade/",
+      "title": "Procob, Aviso de privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "E-mail para contato: dpo@procob.com",
+      "locator": "Seção 'Encarregado pelo tratamento de dados pessoais'",
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev11",
+      "url": "https://tecnoblog.net/noticias/mp-investiga-empresa-por-venda-de-dados-pessoais-de-brasileiros/",
+      "title": "Tecnoblog, MP investiga empresa por venda de dados pessoais de brasileiros",
+      "source_type": "press",
+      "excerpt": "O Ministério Público do Distrito Federal e Territórios (MPDFT) anunciou que analisará as operações da Procob, que oferece para empresas o acesso a dados pessoais de brasileiros.",
+      "locator": null,
+      "note": "Reportagem sem data absoluta na versão lida; descreve relatório com endereço, telefone, e-mail, possíveis parentes, residentes no mesmo endereço e vizinhos.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    }
+  ],
+  "discovery_sources": [
+    "research_press",
+    "reference_project",
+    "market",
+    "search_engine"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Fato com fonte secundária: segundo reportagem do Tecnoblog (ev11), o MPDFT instaurou inquérito civil público, conduzido pela Espec e pelo Ncyber, sobre a obtenção, o tratamento e o uso de dados pessoais pela Procob, tendo como foco relatório oferecido a empresas com endereço, telefone, e-mail, situação na Receita Federal, possíveis parentes, residentes no mesmo endereço e vizinhos; a mesma reportagem diz que o MPDFT mencionou condenação anterior da empresa em ação de dano moral por compartilhamento de dados. O resultado do inquérito não foi localizado. A empresa é citada como corretora de dados em discussion paper do Data Privacy Brasil e em dissertação da PUC Minas, no contexto do REsp 1.758.799-MG (STJ); a decisão não foi lida nesta rodada. Os tipos de dado retornados na localização de pessoas (endereço, telefone etc.) não estão descritos nas páginas atuais da empresa, por isso não entram em personal_data_types."
+}

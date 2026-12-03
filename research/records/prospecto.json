@@ -1,0 +1,203 @@
+{
+  "country": "BR",
+  "operates_in_brazil": true,
+  "operational_status": "active",
+  "parent_company": null,
+  "aliases": [
+    "Prospecto (AgisCode)"
+  ],
+  "legal_name": null,
+  "cnpj": null,
+  "next_action": "Localizar CNPJ da AgisCode em documento próprio e consultar a BrasilAPI; se confirmado, promover a confirmed.",
+  "pending_checks": [
+    "Identificar razão social e CNPJ da AgisCode (política e termos só citam \"AgisCode\"); testar rodapé do site agiscode.com, página de contato e notas públicas.",
+    "Verificar no produto autenticado, sem criar conta, se há mais detalhe da ficha do decisor; apenas documentação pública foi lida."
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Entidade distinta da Prospecta (prospectavendas.com.br, produto da Tiex): domínios, marca controladora e políticas diferentes, sem vínculo declarado. O blog do Prospecto compara a si mesmo com Econodata, Speedio e outros. Nenhum cadastro foi criado.",
+  "id": "prospecto",
+  "name": "Prospecto",
+  "website": "https://prospecto.agiscode.com",
+  "description": "Plataforma de prospecção B2B da AgisCode que encontra empresas (CNPJ recém-aberto, Google Maps, anunciantes) e decisores no LinkedIn e redes sociais, entregando ao cliente telefone, e-mail e nota do lead, com abordagem por WhatsApp e e-mail.",
+  "products": [
+    {
+      "name": "Prospecto",
+      "description": "Plataforma web que busca leads por canal (empresas locais, CNPJ novo, LinkedIn, Instagram, TikTok, anunciantes), com e-mail verificado do decisor no LinkedIn, pipeline e envio de mensagens.",
+      "evidence_ids": [
+        "ev3",
+        "ev4"
+      ]
+    }
+  ],
+  "categories": [
+    "lead_generation",
+    "data_enrichment"
+  ],
+  "personal_data_types": [
+    "name",
+    "corporate_roles",
+    "occupation",
+    "professional_contact",
+    "email",
+    "social_media"
+  ],
+  "primary_identifiers": [
+    "other"
+  ],
+  "data_sources": [
+    "public_web",
+    "social_media",
+    "public_records"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "integrations"
+  ],
+  "classification": "probable",
+  "rationale": "Pessoas físicas (decisores do LinkedIn com nome, cargo e e-mail profissional), fontes públicas e entrega a clientes estão em fonte primária (ev3 a ev7). Falta razão social e CNPJ da AgisCode em documento da empresa, então a identidade jurídica não está fechada.",
+  "privacy": {
+    "policy_url": "https://prospecto.agiscode.com/privacy",
+    "policy_evidence_id": "ev1",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "prospecto@agiscode.com",
+        "evidence_id": "ev8",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact",
+          "access",
+          "correction",
+          "deletion",
+          "opt_out"
+        ],
+        "scope": "Qualquer pessoa ou empresa que apareça no Prospecto, inclusive não clientes (\"Se você ou a sua empresa aparece no Prospecto\"); a AgisCode pode encaminhar o pedido ao cliente responsável pelo uso.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "A política não descreve verificação de identidade. É o único e-mail da política, usado também para dúvidas sobre os termos."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": null
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://prospecto.agiscode.com/privacy",
+      "title": "Política de privacidade do Prospecto",
+      "source_type": "privacy_policy",
+      "excerpt": "O Prospecto é uma plataforma de prospecção B2B da AgisCode, que é a controladora dos dados pessoais descritos nesta política",
+      "locator": "Seção 1",
+      "note": "A política não informa razão social completa nem CNPJ da AgisCode.",
+      "supports": [
+        "identity",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://prospecto.agiscode.com/privacy",
+      "title": "Política de privacidade do Prospecto",
+      "source_type": "privacy_policy",
+      "excerpt": "© 2026 AgisCode. Todos os direitos reservados. Feito no Brasil.",
+      "locator": "Rodapé",
+      "note": "A política cita a LGPD (Lei 13.709/2018) como base.",
+      "supports": [
+        "brazil_operations",
+        "identity"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://prospecto.agiscode.com",
+      "title": "Prospecto (página inicial)",
+      "source_type": "official_website",
+      "excerpt": "O Prospecto é a plataforma de prospecção B2B que acha clientes pelo sinal de compra: empresas que acabaram de abrir CNPJ, negócios locais sem site ou com o site fora do ar e o decisor certo no LinkedIn.",
+      "locator": "Topo",
+      "note": null,
+      "supports": [
+        "products",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://prospecto.agiscode.com/precos",
+      "title": "Preços do Prospecto",
+      "source_type": "official_website",
+      "excerpt": "Cada lead encontrado usa créditos: 1 em empresas locais e empresas recém-abertas, 2 no LinkedIn (4 com o e-mail verificado do decisor), 2 em anunciantes e 3 no TikTok.",
+      "locator": "O que é um crédito?",
+      "note": "Os planos listam \"E-mail verificado do decisor no LinkedIn\" e \"Até 1.000 leads por campanha\".",
+      "supports": [
+        "natural_persons",
+        "third_party_delivery",
+        "products",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://prospecto.agiscode.com/privacy",
+      "title": "Política de privacidade do Prospecto",
+      "source_type": "privacy_policy",
+      "excerpt": "Em alguns canais, dados de profissionais: nome, cargo, empresa, perfil público em redes profissionais ou sociais (como LinkedIn, Instagram e TikTok) e e-mail profissional, quando disponível.",
+      "locator": "Seção 2",
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://prospecto.agiscode.com/privacy",
+      "title": "Política de privacidade do Prospecto",
+      "source_type": "privacy_policy",
+      "excerpt": "Esses dados vêm de fontes publicamente disponíveis na internet, como diretórios de empresas, redes profissionais e sociais, bibliotecas públicas de anúncios, sites de vagas e os próprios sites das empresas.",
+      "locator": "Seção 2",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://prospecto.agiscode.com/privacy",
+      "title": "Política de privacidade do Prospecto",
+      "source_type": "privacy_policy",
+      "excerpt": "Quando um cliente usa os dados de leads na própria prospecção, ele é o controlador desse uso e o Prospecto atua como operador, seguindo as instruções do cliente.",
+      "locator": "Seção 4",
+      "note": "A mesma seção diz que a organização dos dados públicos antes de chegarem à campanha é feita pela AgisCode com base no legítimo interesse.",
+      "supports": [
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev8",
+      "url": "https://prospecto.agiscode.com/privacy",
+      "title": "Política de privacidade do Prospecto",
+      "source_type": "privacy_policy",
+      "excerpt": "Se você ou a sua empresa aparece no Prospecto e quer saber quais dados temos ou pedir a exclusão, escreva para prospecto@agiscode.com.",
+      "locator": "Seção 4",
+      "note": "Continua: \"Atendemos o pedido e, quando for o caso, encaminhamos ao cliente responsável.\" A seção 9 repete o mesmo e-mail para todos os direitos, com resposta em até 15 dias, e a seção 1 o indica também como canal do encarregado.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ]
+}

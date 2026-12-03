@@ -1,0 +1,276 @@
+{
+  "country": "BR",
+  "operates_in_brazil": true,
+  "operational_status": "active",
+  "parent_company": null,
+  "aliases": [],
+  "legal_name": "NOCK LTDA",
+  "cnpj": "68872798000103",
+  "next_action": null,
+  "pending_checks": [],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Descoberta via busca por plataformas de prospecção B2B. A política afirma que, para dados de leads enviados pelo cliente, o cliente é o controlador e a Nock opera conforme instruções. A página inicial exibe exemplos ilustrativos com pessoas e contatos fictícios, não registrados. A API é documentada como beta. Nenhum cadastro ou chamada foi feito.",
+  "id": "nock",
+  "name": "Nock",
+  "website": "https://usenock.com",
+  "description": "Plataforma brasileira de geração de pipeline B2B que busca decisores por cargo, setor, porte e região e entrega a clientes e-mail e celular profissionais, por interface web, API e MCP, com sinais de compra e campanhas.",
+  "products": [
+    {
+      "name": "Nock (busca e enriquecimento)",
+      "description": "Busca de pessoas e empresas por cargo, setor, porte e região, com e-mail, celular e CNPJ, e enriquecimento de planilhas.",
+      "evidence_ids": [
+        "ev5",
+        "ev7"
+      ]
+    },
+    {
+      "name": "API e MCP da Nock",
+      "description": "API HTTP e servidor MCP para buscar pessoas e empresas, enriquecer registros e criar prospecções.",
+      "evidence_ids": [
+        "ev6"
+      ]
+    }
+  ],
+  "categories": [
+    "lead_generation",
+    "data_enrichment"
+  ],
+  "personal_data_types": [
+    "name",
+    "corporate_roles",
+    "occupation",
+    "professional_contact",
+    "email",
+    "phone",
+    "social_media"
+  ],
+  "primary_identifiers": [
+    "name",
+    "email",
+    "phone"
+  ],
+  "data_sources": [
+    "public_web",
+    "commercial_partners",
+    "public_records",
+    "client_contributed"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "api",
+    "integrations"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade e Brasil pela política, pelo registro e pelo site (ev1 a ev3). Pessoas físicas: decisores com nome, cargo, e-mail profissional e telefone (ev4, ev5, ev7). Fontes externas: fontes públicas e provedores contratados (ev4). Entrega a terceiros: busca e enriquecimento vendidos a clientes por créditos, web e API (ev5, ev6).",
+  "privacy": {
+    "policy_url": "https://usenock.com/privacy",
+    "policy_evidence_id": "ev1",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "nock@usenock.com",
+        "evidence_id": "ev8",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact",
+          "access",
+          "correction",
+          "deletion",
+          "opt_out"
+        ],
+        "scope": "Pedidos de titulares ao encarregado da NOCK LTDA, inclusive pessoas que não são clientes (descadastro de contato vale para todos os clientes da Nock). Para dados que um cliente enviou ou tratou, a política orienta procurar primeiro o cliente.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "A política pede que o pedido indique o e-mail, telefone ou perfil do LinkedIn a que se refere; não declara verificação de identidade. O rodapé lista contato@usenock.com para outros assuntos."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": "A política não menciona verificação de identidade do titular."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://usenock.com/privacy",
+      "title": "Política de Privacidade da Nock",
+      "source_type": "privacy_policy",
+      "excerpt": "a Nock é a NOCK LTDA, CNPJ 68.872.798/0001-03",
+      "locator": "Quem somos",
+      "note": null,
+      "supports": [
+        "identity",
+        "cnpj",
+        "legal_name",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/68872798000103",
+      "title": "BrasilAPI, consulta de CNPJ 68.872.798/0001-03",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"NOCK LTDA\"",
+      "locator": null,
+      "note": "Resposta JSON com situação cadastral ATIVA, município Curitiba/PR.",
+      "supports": [
+        "cnpj",
+        "legal_name",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://usenock.com",
+      "title": "Nock: geração de pipeline B2B no Brasil",
+      "source_type": "official_website",
+      "excerpt": "A Nock (usenock.com) é uma plataforma brasileira de geração de pipeline B2B.",
+      "locator": "Rodapé",
+      "note": null,
+      "supports": [
+        "brazil_operations",
+        "identity"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://usenock.com/privacy",
+      "title": "Política de Privacidade da Nock",
+      "source_type": "privacy_policy",
+      "excerpt": "Dados profissionais B2B: informações empresariais e profissionais consultadas em fontes públicas ou provedores contratados, como nome, cargo, empresa, domínio, e-mail profissional, telefone e perfil público.",
+      "locator": "Seção 1",
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "external_sources",
+        "personal_data_types",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://usenock.com",
+      "title": "Nock: geração de pipeline B2B no Brasil",
+      "source_type": "official_website",
+      "excerpt": "Busque por cargo, setor, porte e região, ou suba a sua planilha. A Nock completa e-mail, celular e CNPJ e só cobra pelo que encontra.",
+      "locator": "Seção Busca e enriquecimento",
+      "note": "A mesma seção anuncia \"100 milhões+ decisores\" e \"24 milhões+ empresas\".",
+      "supports": [
+        "third_party_delivery",
+        "products",
+        "personal_data_types",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://usenock.com/docs/api",
+      "title": "Documentação da API da Nock",
+      "source_type": "api_docs",
+      "excerpt": "Uma API HTTP para buscar pessoas e empresas, enriquecer registros, pesquisar na web, gerar campos com IA e criar prospecções.",
+      "locator": null,
+      "note": "O endpoint \"Buscar pessoas\" encontra profissionais por cargo, função, senioridade, empresa, setor, tecnologia, faturamento ou localização. Nenhuma chamada foi feita.",
+      "supports": [
+        "products",
+        "delivery_modes",
+        "third_party_delivery",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://usenock.com/privacy",
+      "title": "Política de Privacidade da Nock",
+      "source_type": "privacy_policy",
+      "excerpt": "Os decisores encontrados para uma empresa ficam até 1 ano depois da última atualização",
+      "locator": "Seção 7",
+      "note": "Mostra que a Nock mantém uma base de decisores consultada em fontes públicas e provedores, além dos dados que o cliente envia.",
+      "supports": [
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://usenock.com/privacy",
+      "title": "Política de Privacidade da Nock",
+      "source_type": "privacy_policy",
+      "excerpt": "Para exercer seus direitos, escreva para o encarregado pelo tratamento de dados pessoais em nock@usenock.com.",
+      "locator": "Seção 8",
+      "note": "Pede indicar \"o e-mail, telefone ou perfil do LinkedIn a que o pedido se refere\".",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev9",
+      "url": "https://usenock.com/privacy",
+      "title": "Política de Privacidade da Nock",
+      "source_type": "privacy_policy",
+      "excerpt": "Pedidos de titulares contatados por um cliente pela Nock devem ser dirigidos primeiro ao cliente que usou a Nock para tratar esses registros; auxiliaremos esse cliente conforme exigido.",
+      "locator": "Seção 8",
+      "note": "Aplica-se a dados que o cliente enviou ou tratou. A seção também diz que, em caso de descadastro, a Nock para de enviar mensagens a esse contato \"por qualquer cliente da Nock\".",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ]
+}

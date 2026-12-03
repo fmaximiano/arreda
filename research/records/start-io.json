@@ -1,0 +1,349 @@
+{
+  "id": "start-io",
+  "name": "Start.io",
+  "legal_name": "Start.io Inc.",
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": [
+    "StartApp"
+  ],
+  "country": "US",
+  "operates_in_brazil": true,
+  "website": "https://www.start.io",
+  "operational_status": "active",
+  "description": "Empresa de publicidade e dados móveis (antes StartApp), sediada em Nova York, que coleta por SDK embutido em aplicativos de terceiros, por leilões em tempo real e por parceiros dados como ID de publicidade, IP, localização, apps instalados e propriedades do dispositivo, e oferece a anunciantes, agências e DSPs mais de 4.000 segmentos de audiência pré-prontos e personalizados, ativáveis em DSPs e DMPs. A política diz que a empresa compartilha, licencia e vende dados a anunciantes, redes de anúncios, parceiros comerciais e parceiros de dados. O site publica audiências com dados do Brasil (por exemplo, usuários em São Paulo, com operadoras Claro, Tim e Vivo). Os titulares são identificados por ID de publicidade (IDFA, ADID), não por CPF. Não foi localizada entidade brasileira nem menção à LGPD.",
+  "products": [
+    {
+      "name": "Device-based audience segmentation (segmentos de audiência)",
+      "description": "Mais de 4.000 segmentos de audiência (demografia, interesses, compras, viagens etc.) e segmentos personalizados, construídos com sinais de apps e dispositivos coletados pelo SDK, entregues a DSPs e DMPs.",
+      "evidence_ids": [
+        "ev5",
+        "ev6",
+        "ev7"
+      ]
+    },
+    {
+      "name": "Rede publicitária Start.io (RTB e SDK)",
+      "description": "Rede que coleta e compartilha dados de usuários finais com anunciantes, parceiros comerciais e parceiros de dados para direcionar anúncios personalizados.",
+      "evidence_ids": [
+        "ev1",
+        "ev2",
+        "ev4"
+      ]
+    }
+  ],
+  "categories": [
+    "advertising",
+    "data_marketplace",
+    "consumer_profiling"
+  ],
+  "personal_data_types": [
+    "advertising_id",
+    "ip_address",
+    "geolocation",
+    "device_id",
+    "gender",
+    "age",
+    "interests",
+    "online_behavior",
+    "demographics"
+  ],
+  "primary_identifiers": [
+    "advertising_id"
+  ],
+  "data_sources": [
+    "online_tracking",
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "audience_segments",
+    "integrations",
+    "sdk"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade: Start.io Inc., sede em Nova York (ev8, ev9). Brasil: páginas da própria empresa com audiências em São Paulo e operadoras brasileiras, ativáveis por anunciantes (ev10); a empresa não tem entidade brasileira nem política com LGPD localizadas. Pessoas físicas: ID de publicidade, IP, localização e dados de dispositivo, tratados como dados pessoais (ev3). Fontes externas: SDK embutido em apps de terceiros, plataformas de leilão e outros provedores de dados (ev2). Entrega a terceiros: venda, licenciamento e compartilhamento com anunciantes, redes e parceiros de dados (ev4) e segmentos entregues a DSPs e DMPs (ev5, ev6). Os segmentos se baseiam em identificadores de dispositivo, não em estatística agregada.",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://www.start.io/policy/privacy-policy/",
+    "policy_evidence_id": "ev1",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "dpo@start.io",
+        "evidence_id": "ev11",
+        "purposes": [
+          "data_subject_rights",
+          "access",
+          "deletion",
+          "dpo_contact"
+        ],
+        "scope": "Start.io, pedidos de titulares (retirada de consentimento, oposição, eliminação, acesso e portabilidade) 'de acordo com as leis aplicáveis'. A política não menciona o Brasil nem a LGPD nem entidade brasileira.",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Pedido de titular. O mesmo trecho indica privacy@start.io. Para exercer, a política diz que o titular deve fornecer o ID de publicidade do dispositivo (seção de opt-out)."
+      },
+      {
+        "type": "email",
+        "value": "privacy@start.io",
+        "evidence_id": "ev12",
+        "purposes": [
+          "opt_out"
+        ],
+        "scope": "Start.io. Opt-out de coleta de dados, compartilhamento e publicidade direcionada da rede Start.io, informando de qual serviço deseja sair; a política exige o ID de publicidade do dispositivo.",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Opt-out publicitário, distinto do pedido de titular. A política menciona também a página 'Do Not Sell or Share My Personal Information' (https://www.start.io/do-not-sell-or-sharemy-personal-information/), não lida."
+      }
+    ],
+    "identity_verification_requirements": "O opt-out pede o ID de publicidade do dispositivo; a política indica como obtê-lo.",
+    "notes": "Política em inglês (com traduções em francês e espanhol), sem seção para o Brasil. Titulares identificados por ID de publicidade; o opt-out exige informar o ID de publicidade (IDFA/ADID)."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.start.io/policy/privacy-policy/",
+      "title": "Privacy Policy | Start.io",
+      "source_type": "privacy_policy",
+      "excerpt": "Start.io is a mobile advertising and data company that develops, operates and supports an advertising platform, solution and network (“Start.io Solution”) for the purpose of serving targeted and personalized advertisements to individuals",
+      "locator": "Introdução",
+      "note": null,
+      "supports": [
+        "identity",
+        "privacy_policy",
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.start.io/policy/privacy-policy/",
+      "title": "Privacy Policy | Start.io",
+      "source_type": "privacy_policy",
+      "excerpt": "Start.io Solution collects and processes your personal data, location and other data from several sources (such as through Start.io SDK (software development kit) embedded or integrated in variety of mobile apps",
+      "locator": "Introdução",
+      "note": "A frase continua com plataforma RTB, SSPs, parceiros, anunciantes e outros provedores de dados (Data Sources).",
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.start.io/policy/privacy-policy/",
+      "title": "Privacy Policy | Start.io",
+      "source_type": "privacy_policy",
+      "excerpt": "We will collect, process, use and share (pursuant to this Policy) the following data if available to us: your Advertising ID, Internet Protocol addresses, Location, name of app (where our SDK is installed), gender and age",
+      "locator": "Information we collect",
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "primary_identifiers",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.start.io/policy/privacy-policy/",
+      "title": "Privacy Policy | Start.io",
+      "source_type": "privacy_policy",
+      "excerpt": "We will share, license, sell, transfer or make available your data (or part of it) with Advertisers, advertising networks, Business Partners and/or our Data Partners",
+      "locator": "Sharing of your personal information",
+      "note": "Data Partners são terceiros com bases e plataformas próprias que podem combinar os dados com outros que já tratam sobre a pessoa.",
+      "supports": [
+        "third_party_delivery",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.start.io/device-based-audience/",
+      "title": "Device-based audience segmentation | Start.io",
+      "source_type": "official_website",
+      "excerpt": "Start.io provides access to more than 4,000 audience segments spanning demographics, interests, shopping behavior, travel, entertainment, technology, lifestyle, and more.",
+      "locator": "Perguntas frequentes",
+      "note": null,
+      "supports": [
+        "products",
+        "third_party_delivery",
+        "categories",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.start.io/device-based-audience/",
+      "title": "Device-based audience segmentation | Start.io",
+      "source_type": "official_website",
+      "excerpt": "Start.io segments can be activated across leading DSPs and DMPs. Custom segments are delivered directly to the DSP of your choice, enabling seamless integration into existing programmatic advertising workflows.",
+      "locator": "Perguntas frequentes",
+      "note": null,
+      "supports": [
+        "third_party_delivery",
+        "delivery_modes",
+        "products"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.start.io/device-based-audience/",
+      "title": "Device-based audience segmentation | Start.io",
+      "source_type": "official_website",
+      "excerpt": "Start.io's data is sourced directly through its own SDK, integrated across thousands of mobile apps.",
+      "locator": "Perguntas frequentes",
+      "note": "A empresa chama o dado de 'first-party', mas ele é coletado dentro de apps de terceiros (desenvolvedores).",
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "products"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://www.start.io/llms.txt",
+      "title": "Start.io (llms.txt)",
+      "source_type": "official_website",
+      "excerpt": "Headquartered in New York with offices in Tel Aviv, Beijing, the U.K., Ukraine, Poland, and India.",
+      "locator": null,
+      "note": "O mesmo texto diz que a empresa nasceu em 2010 como StartApp e adotou o nome Start.io em 2022.",
+      "supports": [
+        "identity",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev9",
+      "url": "https://www.start.io/policy/data-licensing-transfer-terms/",
+      "title": "Data Licensing and Transfer Terms | Start.io",
+      "source_type": "terms_of_use",
+      "excerpt": "These Data Licensing and Transfer Terms (the “Terms”) are a binding agreement between Start.io Inc. and/or the applicable entity within the Start.io Group",
+      "locator": null,
+      "note": "Termos de licenciamento e transferência de dados a clientes; o texto sobre o objeto licenciado não foi detalhado.",
+      "supports": [
+        "legal_name",
+        "identity",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev10",
+      "url": "https://www.start.io/audience/browser-app-users-in-sao-paulo",
+      "title": "Browser App Users in Sao Paulo | Start.io",
+      "source_type": "official_website",
+      "excerpt": "INSIGHTS ON Browser App Users in Sao Paulo",
+      "locator": null,
+      "note": "Página de audiência da empresa, atualizada em 07/2026, com perfil etário, de gênero e de dispositivos de usuários em São Paulo, principais operadoras Claro, Tim e Vivo e botão 'Activate this Audience'. A empresa publica páginas semelhantes por cidade.",
+      "supports": [
+        "brazil_operations",
+        "products",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev11",
+      "url": "https://www.start.io/policy/privacy-policy/",
+      "title": "Privacy Policy | Start.io",
+      "source_type": "privacy_policy",
+      "excerpt": "You have the right to exercise any of the following rights, subject to and in accordance with the laws apply to you, by sending us an email to dpo@start.io or privacy@start.io",
+      "locator": "Privacy rights",
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev12",
+      "url": "https://www.start.io/policy/privacy-policy/",
+      "title": "Privacy Policy | Start.io",
+      "source_type": "privacy_policy",
+      "excerpt": "You may easily opt-out of certain data collection, sharing process and targeted advertising related to Start.io Network, by sending us an email to privacy@start.io",
+      "locator": "Opt-out rights",
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    }
+  ],
+  "discovery_sources": [
+    "privacy_policy_trail"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Pista: citada como parceira de dados de terceiros da DMP Retargetly em conteúdo patrocinado do Meio & Mensagem (research/discovery.jsonl); essa citação não foi lida como fonte. A presença no Brasil é demonstrada só pela oferta de audiências com dados brasileiros no site da empresa (páginas por cidade); não foi encontrada entidade brasileira, CNPJ, política em português nem menção à LGPD, o que justifica revisão independente do critério Brasil. A política afirma que, com opt-out, o ID de publicidade é anonimizado e os dados deixam de ser compartilhados com clientes."
+}

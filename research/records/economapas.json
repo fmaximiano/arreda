@@ -1,0 +1,135 @@
+{
+  "id": "economapas",
+  "name": "Economapas",
+  "legal_name": "ECONOMAPAS SISTEMAS E TECNOLOGIA LTDA",
+  "cnpj": "29165327000103",
+  "parent_company": "Nology",
+  "aliases": [
+    "Nology"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://nology.com.br/economapas/",
+  "operational_status": "active",
+  "description": "Plataforma de geomarketing e inteligência de mercado (produto da Nology) que oferece dados geolocalizados de mercado, bases de empresas com cadastro, porte e contatos, geração de leads B2B e API de enriquecimento.",
+  "products": [
+    {
+      "name": "Economapas e enriquecimento de dados (API)",
+      "description": "Plataforma de geomarketing e API para enriquecer bases com dados de mercado geolocalizados (socioeconômicos, consumo, fluxo) e dados de empresas (cadastrais, porte, contatos).",
+      "evidence_ids": [
+        "ev1",
+        "ev2"
+      ]
+    }
+  ],
+  "categories": [
+    "market_intelligence",
+    "data_enrichment",
+    "lead_generation"
+  ],
+  "personal_data_types": [],
+  "primary_identifiers": [],
+  "data_sources": [
+    "not_disclosed"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "api"
+  ],
+  "classification": "probable",
+  "rationale": "Identidade e Brasil: política do Economapas com CNPJ (ev3), conferido no registro (ev4). Entrega a terceiros: plataforma e API de enriquecimento (ev2). Fontes externas: bases de empresas e dados de mercado de mais de 500 bases (ev1). Falta demonstrar que a oferta envolve pessoas físicas identificáveis: as fontes falam de dados agregados por microárea e de empresas com 'contatos', sem dizer se são contatos nominais de pessoas, sócios ou CPF.",
+  "pending_checks": [
+    "natural_persons: confirmar se as bases de empresas incluem sócios, administradores ou contatos nominais (pessoa física) e se há leads com nome/e-mail/telefone de pessoas.",
+    "Origem declarada dos dados (fontes das 500 bases)."
+  ],
+  "next_action": "Ler a página de geração de leads e a documentação da API (acesso pelo app pode exigir conta) e procurar descrição dos campos de contato; se incluírem pessoas nominais, promover para confirmed.",
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "economapas.com.br redireciona para o site da Nology; o registro é do Economapas (razão social própria) com Nology em parent_company por ser o nome da marca/site, mas a relação societária não foi verificada. 'Mais de 1 bilhão de dados' são dados de microáreas (setor censitário etc.), em tese não individualizáveis. primary_identifiers vazio: a documentação lida não diz por quais campos localiza pessoas.",
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://nology.com.br/enriquecimento-de-dados/",
+      "title": "Nology - Enriquecimento de Dados",
+      "source_type": "official_website",
+      "excerpt": "Mais de 23 milhões de empresas ativas e 60 milhões de empresas inativas geolocalizadas com informações de localização tratadas, cadastrais, porte, contatos e mais.",
+      "locator": null,
+      "note": "Economapas é produto da Nology (economapas.com.br redireciona para nology.com.br). A página não esclarece se 'contatos' inclui pessoas físicas nominais.",
+      "supports": [
+        "identity",
+        "products",
+        "external_sources",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://nology.com.br/enriquecimento-de-dados/",
+      "title": "Nology - Enriquecimento de Dados",
+      "source_type": "official_website",
+      "excerpt": "API pronta para o consumo de dados em grandes volumes para enriquecimento ou compra de dados com baixa latência, logs e entendimento de consumo.",
+      "locator": null,
+      "note": "Também descreve 'Mais de 1 Bilhão de dados de mercado geolocalizados', como fluxo de passantes, socioeconômicos e estimativa de consumo, por microáreas.",
+      "supports": [
+        "third_party_delivery",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://nology.com.br/politica-de-privacidade/",
+      "title": "Economapas - Política de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "Economapas Sistemas e Tecnologia Ltda (“Economapas”), mantenedora e operadora da Plataforma Economapas (“Plataforma”)",
+      "locator": null,
+      "note": "Política do Economapas hospedada no site da Nology. Endereço da empresa no Rio de Janeiro. O CNPJ consta no mesmo parágrafo (29.165.327/0001-03).",
+      "supports": [
+        "identity",
+        "legal_name",
+        "privacy_policy",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/29165327000103",
+      "title": "BrasilAPI - CNPJ 29165327000103",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"ECONOMAPAS SISTEMAS E TECNOLOGIA LTDA\"",
+      "locator": null,
+      "note": "Consulta pontual em 2026-12-03; situação cadastral ATIVA.",
+      "supports": [
+        "cnpj",
+        "legal_name"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://nology.com.br/politica-de-privacidade/",
+      "title": "Economapas - Política de Privacidade",
+      "source_type": "privacy_policy",
+      "excerpt": "Dados fornecidos pelo Usuário : São os dados inseridos pelo Usuário na Plataforma para criação de uma conta de acesso e faturamento",
+      "locator": null,
+      "note": "Escopo da política: só usuários da plataforma (clientes que criam conta), não as pessoas cujos dados constam das bases de enriquecimento.",
+      "supports": [
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "privacy": {
+    "policy_url": "https://nology.com.br/politica-de-privacidade/",
+    "policy_evidence_id": "ev5",
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "A política só trata de dados de usuários da plataforma e remete a 'canais de atendimento' sem endereço; não há canal específico para pessoas cujos dados constam das bases. Busca encerrada nas páginas lidas; falta checar página de contato/LGPD da Nology."
+  }
+}

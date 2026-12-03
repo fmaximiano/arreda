@@ -1,0 +1,490 @@
+{
+  "id": "serasa-experian",
+  "name": "Serasa Experian",
+  "legal_name": "Serasa S.A.",
+  "cnpj": "62173620000180",
+  "parent_company": "Experian plc",
+  "aliases": [
+    "Serasa",
+    "Serasa S.A.",
+    "ClearSale",
+    "Clear Sale",
+    "AllowMe",
+    "BrScan"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.serasaexperian.com.br",
+  "operational_status": "active",
+  "description": "Birô de crédito e empresa de banco de dados que mantém cadastro de inadimplentes e Cadastro Positivo, calcula o Serasa Score e vende a empresas relatórios de crédito sobre pessoas físicas e jurídicas. Também comercializa enriquecimento de bases de CPF, segmentação de público e audiências digitais para marketing, verificação de identidade, background check e prevenção a fraudes.",
+  "products": [
+    {
+      "name": "Relatórios de crédito, Serasa Score e Cadastro Positivo",
+      "description": "Atividade de birô: registro de dívidas informadas por credores, Cadastro Positivo (Lei 12.414/2011), relatórios de crédito e scores consultados por empresas na análise de propostas.",
+      "evidence_ids": [
+        "ev3",
+        "ev6"
+      ]
+    },
+    {
+      "name": "Enriquecimento de dados (Prospecção e gestão de carteira)",
+      "description": "Enriquecimento de bases de CPFs ou CNPJs do cliente com variáveis da Serasa, para prospecção outbound e atualização de CRM; dados de marketing declarados como coletados de fontes públicas e privadas.",
+      "evidence_ids": [
+        "ev9",
+        "ev10"
+      ]
+    },
+    {
+      "name": "Marketing Services (Audiências Digitais, Insights Hub, Mosaic, Clone Express)",
+      "description": "Segmentação de públicos e audiências entregues nos gerenciadores de anúncio, plataforma de segmentação com dados cadastrais e de crédito, classificação da população em segmentos (Mosaic) e lookalike.",
+      "evidence_ids": [
+        "ev11"
+      ]
+    },
+    {
+      "name": "Background Check e autenticação/prevenção à fraude",
+      "description": "Validação de identidade, enriquecimento de cadastros, diligência sobre clientes, colaboradores e parceiros, PEP/PEM e listas de restrições.",
+      "evidence_ids": [
+        "ev12",
+        "ev3"
+      ]
+    }
+  ],
+  "categories": [
+    "credit_intelligence",
+    "data_aggregation",
+    "data_enrichment",
+    "advertising",
+    "consumer_profiling",
+    "fraud_prevention",
+    "background_check"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "address",
+    "email",
+    "credit_score",
+    "credit_history",
+    "debts",
+    "payment_history",
+    "demographics",
+    "pep_status",
+    "sanctions_lists"
+  ],
+  "primary_identifiers": [
+    "cpf"
+  ],
+  "data_sources": [
+    "commercial_partners",
+    "public_records",
+    "client_contributed",
+    "positive_credit_registry"
+  ],
+  "delivery_modes": [
+    "reports",
+    "audience_segments",
+    "web_platform"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade e CNPJ no rodapé do site e no registro (ev1, ev2); a política da Serasa S.A. declara reunir e prestar informações sobre pessoas a clientes (ev3), com dados de fornecedores privados, bases públicas, convênios e clientes (ev5), e descreve relatórios e scores consultados por empresas (ev6). Produtos de enriquecimento e audiências com dados de fontes públicas e privadas em páginas oficiais (ev9, ev10, ev11).",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://www.serasaexperian.com.br/termos-de-uso-e-politicas-de-privacidade/",
+    "policy_evidence_id": "ev3",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "dpo@br.experian.com",
+        "evidence_id": "ev7",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact",
+          "access",
+          "correction",
+          "deletion"
+        ],
+        "scope": "Titulares de dados tratados pela Serasa S.A., usuários ou não dos sites e do aplicativo (a política declara que os direitos não dependem de cadastro).",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "E-mail do encarregado indicado nos itens 11 e 13 da política."
+      },
+      {
+        "type": "portal",
+        "value": "https://www.serasa.com.br/protecao-dados-pessoais/conheca-seus-direitos",
+        "evidence_id": "ev7",
+        "purposes": [
+          "data_subject_rights",
+          "access",
+          "correction",
+          "deletion"
+        ],
+        "scope": "Portal de Proteção de Dados da Serasa para titulares.",
+        "requires_identity_verification": null,
+        "requires_login": null,
+        "preferred": false,
+        "notes": "Página renderizada por JavaScript: não foi possível verificar, por leitura passiva, se exige login ou cadastro."
+      },
+      {
+        "type": "portal",
+        "value": "https://www.serasa.com.br/protecao-dados-pessoais/gerenciar-preferencias",
+        "evidence_id": "ev8",
+        "purposes": [
+          "opt_out"
+        ],
+        "scope": "Oposição ao tratamento para direcionamento de ofertas (item 5.4 da política).",
+        "requires_identity_verification": null,
+        "requires_login": null,
+        "preferred": false,
+        "notes": "Página renderizada por JavaScript; não está claro se a oposição abrange os produtos de marketing vendidos a clientes (audiências, segmentação) ou só as ofertas exibidas pela Serasa."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": "A política nomeia o encarregado; o nome não é registrado aqui. O Cadastro Positivo tem canais próprios (serasa.com.br/cadastro-positivo e telefone gratuito) citados no item 13."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.serasaexperian.com.br/",
+      "title": "Serasa Experian - página inicial (rodapé)",
+      "source_type": "official_website",
+      "excerpt": "© Serasa Experian - São Paulo - Av das Nações Unidas, 14.401 - Torre Sucupira - 24º andar - Chácara Sto. Antônio - São Paulo - SP - CEP 04794-000 - CNPJ 62.173.620/0001-80",
+      "locator": "Rodapé",
+      "note": null,
+      "supports": [
+        "identity",
+        "cnpj",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/62173620000180",
+      "title": "BrasilAPI, consulta de CNPJ 62.173.620/0001-80",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"SERASA S.A.\"",
+      "locator": null,
+      "note": "Resposta JSON com situação cadastral ATIVA e município São Paulo/SP.",
+      "supports": [
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.serasaexperian.com.br/termos-de-uso-e-politicas-de-privacidade/",
+      "title": "Política de Privacidade - Serasa Experian",
+      "source_type": "privacy_policy",
+      "excerpt": "A Serasa é uma empresa de banco de dados que reúne e presta informações sobre pessoas e empresas, bem como também atua na disponibilização de soluções voltadas para a gestão de risco, proteção do crédito, prevenção a fraudes",
+      "locator": "Item 1, Quem somos",
+      "note": "A política (atualizada em 23/10/2026) declara aplicar-se à Serasa S.A. e a todas as suas marcas, produtos e serviços, salvo os que tenham política própria.",
+      "supports": [
+        "privacy_policy",
+        "identity",
+        "natural_persons",
+        "third_party_delivery",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.serasaexperian.com.br/termos-de-uso-e-politicas-de-privacidade/",
+      "title": "Política de Privacidade - Serasa Experian",
+      "source_type": "privacy_policy",
+      "excerpt": "A Serasa é parte do grupo Experian, cuja empresa controladora é a Experian plc com sede em Dublin, na Irlanda.",
+      "locator": "Item 1, Quem somos",
+      "note": null,
+      "supports": [
+        "parent_company"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.serasaexperian.com.br/termos-de-uso-e-politicas-de-privacidade/",
+      "title": "Política de Privacidade - Serasa Experian",
+      "source_type": "privacy_policy",
+      "excerpt": "(i) fornecedores privados; (ii) dados não confidenciais, disponíveis em bases de dados públicas e privadas. (iii) convênios com órgãos públicos; (iv) recebimento de informações de Clientes",
+      "locator": "Item 4, Como a Serasa obtém os Dados Pessoais?",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.serasaexperian.com.br/termos-de-uso-e-politicas-de-privacidade/",
+      "title": "Política de Privacidade - Serasa Experian",
+      "source_type": "privacy_policy",
+      "excerpt": "Entre essas soluções estão o registro de dívidas vencidas e não pagas informadas pelos credores, o Cadastro Positivo, que reúne o seu histórico de pagamentos nos termos da Lei nº 12.414/2011, os relatórios de crédito consultados por empresas na análise de uma proposta",
+      "locator": "Item 5.1, Proteção do Crédito",
+      "note": null,
+      "supports": [
+        "third_party_delivery",
+        "products",
+        "personal_data_types",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.serasaexperian.com.br/termos-de-uso-e-politicas-de-privacidade/",
+      "title": "Política de Privacidade - Serasa Experian",
+      "source_type": "privacy_policy",
+      "excerpt": "Você pode acessar canais de contato específicos relativos ao tratamento de seus Dados Pessoais, por meio link https://www.serasa.com.br/protecao-dados-pessoais/conheca-seus-direitos e por meio do e-mail dpo@br.experian.com .",
+      "locator": "Item 13, Canais de Atendimento",
+      "note": "No início da política: 'Seus direitos não estão vinculados ao cadastro dos Sites.' O item 11 repete o e-mail e o link para acesso, correção e eliminação, além de endereço postal em São Carlos/SP.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://www.serasaexperian.com.br/termos-de-uso-e-politicas-de-privacidade/",
+      "title": "Política de Privacidade - Serasa Experian",
+      "source_type": "privacy_policy",
+      "excerpt": "Caso Você seja titular, igualmente Você poderá, de forma gratuita, sinalizar para a Serasa que não tem interesse que seus Dados Pessoais sejam tratados para essa finalidade. Veja como fazê-lo aqui: https://www.serasa.com.br/protecao-dados-pessoais/gerenciar-preferencias.",
+      "locator": "Item 11, Gerenciar preferências para Direcionamento de Ofertas",
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev9",
+      "url": "https://www.serasaexperian.com.br/solucoes/estudos-de-publico-alvo/",
+      "title": "Prospecção e gestão de carteira (Estudos de público-alvo) - Serasa Experian",
+      "source_type": "official_website",
+      "excerpt": "Analise suas bases de CPFs ou CNPJs, selecione variáveis para potencializar a visão sobre seus clientes, melhore a prospecção outbound e atualize o seu CRM com a inteligência analítica da primeira e maior Datatech do país.",
+      "locator": "Seção Enriquecimento de dados",
+      "note": "A mesma seção anuncia '+157 milhões de endereços distintos por CPF' e '+92 milhões de e-mails'.",
+      "supports": [
+        "products",
+        "categories",
+        "primary_identifiers",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev10",
+      "url": "https://www.serasaexperian.com.br/solucoes/estudos-de-publico-alvo/",
+      "title": "Prospecção e gestão de carteira (Estudos de público-alvo) - Serasa Experian",
+      "source_type": "official_website",
+      "excerpt": "Os dados coletados e utilizados pela Serasa Experian para marketing não são baseados em dados de cookies, são informações coletadas de fontes públicas e privadas, as quais são tratadas para identificação dos brasileiros.",
+      "locator": "Perguntas frequentes",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "primary_identifiers"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev11",
+      "url": "https://www.serasaexperian.com.br/solucoes/analise-de-mercado-e-segmentacao-de-campanhas/",
+      "title": "Marketing Services - Análise de mercado e segmentação de público - Serasa Experian",
+      "source_type": "official_website",
+      "excerpt": "Combinamos nosso big data e inteligência analítica para segmentar as audiências mais propícias a conversão, entregues direto em seus gerenciadores de anúncio.",
+      "locator": "Audiências Digitais",
+      "note": "A mesma página descreve o Insights Hub (segmentação com dados cadastrais e de crédito), o Clone Express (lookalike a partir de listagem do cliente) e o Mosaic ('A partir de 400 variáveis, classificamos a população em 12 grupos e 40 segmentos').",
+      "supports": [
+        "products",
+        "categories",
+        "delivery_modes",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev12",
+      "url": "https://www.serasaexperian.com.br/solucoes/background-check/",
+      "title": "Background Check - Serasa Experian",
+      "source_type": "official_website",
+      "excerpt": "O Background Check é uma plataforma completa para: validação de identidades, enriquecimento de cadastros, mitigação de riscos regulatórios e financeiros, diligência devida em clientes, fornecedores, colaboradores e parceiros comerciais",
+      "locator": null,
+      "note": "A página inclui verificação de PEP/PEM e de 'restrições e antecedentes através de listas nacionais e internacionais'.",
+      "supports": [
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev13",
+      "url": "https://www.tjdft.jus.br/institucional/imprensa/noticias/2021/julho/lgpd-justica-determina-que-serasa-deixe-de-comercializar-dados-pessoais",
+      "title": "LGPD: Justiça confirma liminar e determina que Serasa deixe de comercializar dados pessoais (TJDFT, 2021)",
+      "source_type": "court",
+      "excerpt": "determinou que a Serasa Experian pare de comercializar dados pessoais dos titulares por meio dos produtos Lista Online e Prospecção de Clientes",
+      "locator": null,
+      "note": "Notícia institucional do TJDFT sobre sentença de 1ª instância (5ª Vara Cível de Brasília) em ação do MPDFT, julho de 2021.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev14",
+      "url": "https://www.serasaexperian.com.br/sala-de-imprensa/institucional/serasa-experian-conclui-aquisicao-da-clearsale-e-assume-a-lideranca-em-autenticacao-e-prevencao-a-fraude/",
+      "title": "Serasa Experian conclui aquisição da ClearSale (sala de imprensa, 02/04/2025)",
+      "source_type": "official_website",
+      "excerpt": "A Serasa Experian, primeira e maior datatech do Brasil, conclui hoje a aquisição da ClearSale, empresa referência em soluções antifraude em diversos segmentos, que se destaca pela sua ampla cobertura de proteção transacional.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev15",
+      "url": "https://www.serasaexperian.com.br/novas-marcas/clearsale",
+      "title": "ClearSale agora é Serasa Experian",
+      "source_type": "official_website",
+      "excerpt": "A ClearSale passa a integrar a Serasa Experian, combinando sua reconhecida expertise em prevenção à fraude com a robustez de dados e inteligência da maior datatech do país.",
+      "locator": null,
+      "note": "Destino atual dos domínios br.clear.sale e www.clearsale.com.br.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev16",
+      "url": "https://www.serasaexperian.com.br/sala-de-imprensa/institucional/serasa-experian-conclui-aquisicao-da-clearsale-e-assume-a-lideranca-em-autenticacao-e-prevencao-a-fraude/",
+      "title": "Serasa Experian conclui aquisição da ClearSale",
+      "source_type": "official_website",
+      "excerpt": "somando-se a movimentos estratégicos anteriores como a incorporação da BrScan e da AllowMe",
+      "locator": "Declaração do CEO",
+      "note": "Declaração do CEO da Serasa Experian no comunicado de imprensa sobre a ClearSale.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev17",
+      "url": "https://brscan.com.br",
+      "title": "brscan.com.br (redireciona para Serasa Experian - Antifraude)",
+      "source_type": "official_website",
+      "excerpt": "Autenticação e Prevenção à Fraude",
+      "locator": null,
+      "note": "A consulta a https://brscan.com.br e https://www.brscan.com.br terminou em https://www.serasaexperian.com.br/solucoes/antifraude/ (final_url do fetch). O trecho é do menu da página de destino.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    }
+  ],
+  "discovery_sources": [
+    "initial_list",
+    "market",
+    "official_registry",
+    "research_press",
+    "reference_project",
+    "search_engine",
+    "privacy_policy_trail"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Indício judicial: em 2021 o TJDFT, em ação do MPDFT, confirmou liminar e determinou que a Serasa deixasse de comercializar dados pessoais pelos produtos Lista Online e Prospecção de Clientes (ev13); o desfecho de recursos não foi verificado e esses produtos não foram localizados no site atual. A ClearSale aparece no site como 'nova marca' da Serasa Experian (antifraude para vendas online): deve ser avaliada na consolidação, sem transferência de evidência entre registros. Gestor de Banco de Dados do Cadastro Positivo: a lista oficial do Banco Central não pôde ser lida (página renderizada por JavaScript). A Clear Sale S.A. (CNPJ baixado por incorporação em 2026-04-01 no registro público) foi adquirida pela Serasa Experian (comunicado da Serasa, 2025). A marca ClearSale passa a constar como alias; a atividade antifraude da ClearSale não foi avaliada neste registro. AllowMe Tecnologias Ltda. teve o CNPJ baixado por incorporação em 2024-04-30 e consta no comunicado da Serasa Experian sobre incorporações; marca registrada como alias. BrScan Processamento de Dados e Tecnologia Ltda. teve o CNPJ baixado por incorporação em 2021-08-31; brscan.com.br redireciona para a página de antifraude da Serasa Experian; marca registrada como alias."
+}

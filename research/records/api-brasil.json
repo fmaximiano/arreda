@@ -1,0 +1,46 @@
+{
+  "country": "BR",
+  "operates_in_brazil": true,
+  "parent_company": null,
+  "operational_status": "unknown",
+  "next_action": "Revisar por navegação manual em conexão direta: solução de consulta por CPF, termos, política e identificação da empresa.",
+  "pending_checks": [
+    "Ler página de soluções, documentação pública, termos e política (bloqueio anti-bot; documentação exige login).",
+    "Confirmar dados de PF retornados por CPF (endereços, telefones, e-mails, participações) e a origem declarada; se é revenda, quem fornece.",
+    "Razão social e CNPJ em documento da empresa.",
+    "Canal do titular."
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "legal_name": null,
+  "cnpj": null,
+  "aliases": [],
+  "products": [],
+  "categories": [
+    "data_marketplace",
+    "people_search"
+  ],
+  "personal_data_types": [],
+  "primary_identifiers": [],
+  "data_sources": [],
+  "delivery_modes": [],
+  "evidence": [],
+  "notes": "Registro de pista, baseado apenas na descrição da pista em research/discovery.jsonl; a oferta anunciada não foi verificada por mim.",
+  "id": "api-brasil",
+  "name": "API Brasil",
+  "website": "https://www.apibrasil.io",
+  "description": "Hub de APIs (WhatsApp, CNPJ, CPF, CEP, FIPE) cuja página de soluções, segundo a pista de descoberta, anuncia consulta cadastral por CPF; oferta não lida em fonte primária por bloqueio de acesso.",
+  "classification": "unverified",
+  "rationale": "O site retornou verificação anti-bot (HTTP 429, checkpoint da Vercel) e a documentação exige login; nada foi contornado. Nenhuma página da empresa foi lida nesta rodada.",
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Site bloqueado por anti-bot; política e canal não lidos."
+  },
+  "discovery_sources": [
+    "market"
+  ]
+}

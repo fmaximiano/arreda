@@ -1,0 +1,201 @@
+{
+  "id": "nielsen",
+  "name": "Nielsen (Nielsen Marketing Cloud e Audience Segments)",
+  "legal_name": "The Nielsen Company (US), LLC",
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": [
+    "The Nielsen Company",
+    "Nielsen Marketing Cloud",
+    "Nielsen Audience Segments"
+  ],
+  "country": "US",
+  "operates_in_brazil": true,
+  "website": "https://www.nielsen.com",
+  "operational_status": "active",
+  "description": "Empresa de medição de audiência e dados de mídia com sede nos EUA e escritório em São Paulo. Além da medição, oferece o Nielsen Marketing Cloud, plataforma em que clientes organizam e ativam dados de audiência primários, secundários e de terceiros, e o Nielsen Audience Segments, mais de 20.000 segmentos de audiência (demográficos, comportamentais, de compra e de consumo de mídia) ativáveis em plataformas de compra de mídia (DSPs). Segundo o aviso de privacidade do Marketing Cloud, parte dos dados pessoais tratados nesse serviço não é coletada diretamente dos indivíduos. As páginas consultadas não dizem por quais identificadores as pessoas são localizadas (a empresa fala em solução 'agnóstica de ID'), nem demonstram que esses produtos são vendidos no Brasil; a medição de audiência (painéis, resultados agregados) está fora do escopo e não foi considerada.",
+  "products": [
+    {
+      "name": "Nielsen Audience Segments",
+      "description": "Mais de 20.000 segmentos de audiência personalizados e sindicalizados, com dados demográficos, psicográficos, comportamentais, de compra e de consumo de mídia, entregues sob medida ou em DSPs participantes.",
+      "evidence_ids": [
+        "ev2"
+      ]
+    },
+    {
+      "name": "Nielsen Marketing Cloud",
+      "description": "Plataforma para coletar, organizar e ativar dados de audiência próprios, de segundo e de terceiros em plataformas digitais e de mídia, com transações de dados entre vendedores e compradores de mídia.",
+      "evidence_ids": [
+        "ev3",
+        "ev4"
+      ]
+    }
+  ],
+  "categories": [
+    "advertising",
+    "consumer_profiling",
+    "data_marketplace"
+  ],
+  "personal_data_types": [
+    "demographics",
+    "interests",
+    "online_behavior",
+    "purchase_history",
+    "consumption"
+  ],
+  "primary_identifiers": [],
+  "data_sources": [
+    "commercial_partners",
+    "surveys_panels",
+    "client_contributed"
+  ],
+  "delivery_modes": [
+    "audience_segments",
+    "integrations",
+    "web_platform"
+  ],
+  "classification": "probable",
+  "rationale": "Atividade: Nielsen Audience Segments e Nielsen Marketing Cloud entregam segmentos e ativação de dados de audiência de terceiros a compradores e vendedores de mídia, a partir de dados que, segundo o aviso do Marketing Cloud, nem sempre são coletados diretamente dos indivíduos (ev2, ev3, ev4, ev5). Brasil: escritório em São Paulo e página brasileira que lista planejamento de mídia entre as soluções disponíveis (ev1). Fica como provável porque nenhuma fonte demonstra que esses dois produtos são oferecidos a clientes no Brasil, nem por quais identificadores (cookie, ID de dispositivo, e-mail com hash) as pessoas são localizadas.",
+  "pending_checks": [
+    "Demonstrar que Nielsen Audience Segments ou Nielsen Marketing Cloud são oferecidos a clientes no Brasil (página de produto com cobertura Brasil, cases brasileiros, termos ou entidade brasileira contratante).",
+    "Identificar os identificadores usados (cookie, ID de publicidade, e-mail com hash): o Aviso do Artigo 14 do Marketing Cloud, citado na página de privacidade, não é legível como texto nas páginas consultadas.",
+    "Identificar a entidade brasileira (razão social e CNPJ) e política com menção à LGPD para o Marketing Cloud; a página de privacidade consultada é a do Reino Unido (Nielsen Media Research Limited)."
+  ],
+  "next_action": "Localizar o Aviso do Artigo 14 do Nielsen Marketing Cloud (PDF ou página) e materiais de produto/termos para o Brasil; se não houver oferta no Brasil, reclassificar como excluded com fonte.",
+  "privacy": {
+    "policy_url": "https://www.nielsen.com/pt/legal/privacy-principles/",
+    "policy_evidence_id": "ev5",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "privacy.department@nielsen.com",
+        "evidence_id": "ev5",
+        "purposes": [
+          "general_privacy"
+        ],
+        "scope": "Grupo Nielsen, perguntas sobre privacidade, em página da versão em português do site. A página não menciona LGPD, titulares sem conta nem o Marketing Cloud especificamente.",
+        "requires_identity_verification": null,
+        "requires_login": null,
+        "preferred": false,
+        "notes": "Canal geral de dúvidas de privacidade, não é declarado como canal de pedido de titular. A página de privacidade do Marketing Cloud aponta para um Aviso do Artigo 14 do GDPR do Reino Unido, que não foi lido. O rodapé tem o link 'Limitar o uso de minhas informações pessoais confidenciais' (página de opt-out em JavaScript, não lida)."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": "Política de privacidade e e-mail geral publicados no site brasileiro da Nielsen; não foi localizado canal de titular específico para o Marketing Cloud no Brasil nem texto em português sobre a LGPD. Titulares do Marketing Cloud seriam identificados por identificadores online (cookie, ID de dispositivo), não por CPF."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.nielsen.com/pt/about-us/locations/brazil/",
+      "title": "Nielsen no Brasil (Locais)",
+      "source_type": "official_website",
+      "excerpt": "Escritório em São Paulo Avenida Paulista 1374, 4º andar - cj.111 Bela Vista - São Paulo, SP 01310-100 Brasil",
+      "locator": null,
+      "note": "A mesma página lista entre as 'Soluções disponíveis' no Brasil: Medição do público, Planejamento de mídia, Otimização de marketing e Metadados de conteúdo. O Marketing Cloud e o Audience Segments aparecem no menu de Planejamento de mídia do site, mas a página do Brasil não os cita nominalmente.",
+      "supports": [
+        "brazil_operations",
+        "identity"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.nielsen.com/solutions/media-planning/audience-segments/",
+      "title": "Audience Segments | Nielsen",
+      "source_type": "official_website",
+      "excerpt": "Nielsen Audience Segments provides more than 20,000 of the custom and syndicated segments that matter most to marketers and media owners.",
+      "locator": null,
+      "note": "A mesma página diz que os segmentos estão disponíveis 'on a custom basis directly, or on participating demand-side platforms' e que são 'ID agnostic'. Os números de cobertura citados na página são dos EUA.",
+      "supports": [
+        "products",
+        "third_party_delivery",
+        "categories",
+        "personal_data_types",
+        "delivery_modes",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.nielsen.com/solutions/media-planning/marketing-cloud/",
+      "title": "Marketing Cloud | Nielsen",
+      "source_type": "official_website",
+      "excerpt": "Collect, organize and activate data directly from Nielsen Marketing Cloud to form a complete view of the consumer using our universe of premium, first, second and third-party audience data.",
+      "locator": null,
+      "note": "A versão em português do site (https://www.nielsen.com/pt/solutions/media-planning/marketing-cloud/) traz o mesmo texto traduzido; é página traduzida, não demonstra oferta no Brasil.",
+      "supports": [
+        "products",
+        "external_sources",
+        "third_party_delivery",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.nielsen.com/solutions/media-planning/marketing-cloud/",
+      "title": "Marketing Cloud | Nielsen",
+      "source_type": "official_website",
+      "excerpt": "Maximize the value of your assets with peer-to-peer data transactions that help you activate private deals with leading global brands and agencies.",
+      "locator": "Casos de uso, Media sellers",
+      "note": null,
+      "supports": [
+        "third_party_delivery",
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.nielsen.com/pt/legal/privacy-principles/",
+      "title": "Nossos princípios de privacidade | Nielsen",
+      "source_type": "privacy_policy",
+      "excerpt": "Perguntas sobre privacidade podem ser enviadas por e-mail para: privacy.department@nielsen.com",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "privacy_policy",
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.nielsen.com/legal/privacy-principles/nielsen-marketing-cloud-services-privacy-statement/",
+      "title": "Nielsen Marketing Cloud Privacy Statement",
+      "source_type": "privacy_policy",
+      "excerpt": "Nielsen Media Research Limited (NMRL) obtains and processes personal data to provide its Nielsen Marketing Cloud (NMC) services to clients. Not all of this data is collected directly from individuals.",
+      "locator": "(UK) GDPR Article 14 Notice",
+      "note": "Aviso da entidade do Reino Unido; o texto completo do Aviso do Artigo 14 (categorias de dados e identificadores) não está na página em texto.",
+      "supports": [
+        "natural_persons",
+        "external_sources",
+        "identity"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.nielsen.com/legal/privacy-principles/",
+      "title": "Our Privacy Principles | Nielsen",
+      "source_type": "official_website",
+      "excerpt": "Copyright © 2026 The Nielsen Company (US), LLC. All Rights Reserved.",
+      "locator": "Rodapé",
+      "note": null,
+      "supports": [
+        "legal_name",
+        "identity"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "international_registry"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Registrada no registro de data brokers da Califórnia (pista de descoberta). Marca eXelate não confirmada em fonte lida: o endereço antigo do aviso do Marketing Cloud (aparecido em busca) contém 'exelate-privacy-policy', mas a página não foi lida. A medição de audiência (painéis, TV, digital) entrega resultados agregados e não foi considerada; o aviso 'Privacy Statement on Media Analysis' (https://www.nielsen.com/legal/privacy-statement-on-media-analysis/) descreve participação voluntária em painéis. Entidade e CNPJ brasileiros não localizados."
+}

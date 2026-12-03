@@ -1,0 +1,75 @@
+{
+  "id": "help-data",
+  "name": "Help Data",
+  "legal_name": null,
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": [],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": null,
+  "operational_status": "unknown",
+  "description": "Empresa citada em reportagem antiga (cerca de 2010, jornal paulistano) como especializada na venda de mailing de consumidores, cuja base seria abastecida por cadastros de clientes de estabelecimentos comerciais, como supermercados. Não foi localizado site, CNPJ ou oferta atual da empresa.",
+  "products": [
+    {
+      "name": "Mailing de consumidores",
+      "description": "Venda de mailing de consumidores a partir de cadastros de estabelecimentos comerciais, segundo declaração atribuída à empresa em reportagem.",
+      "evidence_ids": [
+        "ev1"
+      ]
+    }
+  ],
+  "categories": [
+    "mailing_lists"
+  ],
+  "personal_data_types": [],
+  "primary_identifiers": [],
+  "data_sources": [
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "list_rental"
+  ],
+  "classification": "probable",
+  "rationale": null,
+  "pending_checks": [
+    "Localizar site, razão social e CNPJ da empresa (buscas por 'Help Data' e variações não retornaram site da empresa).",
+    "Comprovar oferta atual e que as listas incluem pessoas físicas (B2C): a única fonte é uma reportagem de cerca de 16 anos.",
+    "Comprovar fonte externa e entrega a terceiros em fonte primária (site, termos, política).",
+    "Canal de privacidade não verificado: sem site localizado."
+  ],
+  "next_action": "Buscar o site oficial por razão social, CNPJ (registro público) e marca; se não houver atividade atual, reclassificar como excluded com fonte.",
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Nenhum site ou política da empresa foi localizado; a busca não está concluída. Os domínios helpdata.com.br e variações testados não responderam."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.jusbrasil.com.br/noticias/empresas-vendem-dados-pessoais-do-consumidor-na-internet/2556744",
+      "title": "Jusbrasil, Empresas vendem dados pessoais do consumidor na internet",
+      "source_type": "press",
+      "excerpt": "A Help Data, empresa especializada na venda de mailing, afirmou à reportagem do JT, que o banco de dados da companhia é abastecido por meio dos cadastros de clientes de estabelecimentos comerciais, como supermercados.",
+      "locator": null,
+      "note": "Reportagem republicada no Jusbrasil e marcada como publicada 'há 16 anos' (cerca de 2010), por fonte 'possivelmente não jornalística' segundo o próprio site. Fonte secundária e antiga; não comprova oferta atual.",
+      "supports": [
+        "products",
+        "categories",
+        "natural_persons",
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "A reportagem afirma que listas assim seriam ilegais sem autorização do consumidor, opinião de entrevistados citados na matéria (indício, sem decisão judicial). Nenhum registro público ou site da empresa foi localizado nesta etapa."
+}

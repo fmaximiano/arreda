@@ -1,0 +1,231 @@
+{
+  "id": "relinq-score",
+  "name": "Relinq Score",
+  "legal_name": "RELINQ SCORE LTDA",
+  "cnpj": "61860390000164",
+  "parent_company": null,
+  "aliases": [
+    "Grupo Relinq"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://relinqscore.com.br/",
+  "operational_status": "active",
+  "description": "Plataforma brasileira de inteligência de crédito B2B, fundada em 2023, que reúne consultas de CPF e CNPJ (score, renda presumida, restrições, protestos, processos, CADIN, SCR e dados cadastrais), motor de crédito e consulta veicular, via painel e API, para empresas como imobiliárias. Atua como intermediária de dados de bureaus e fontes judiciais.",
+  "products": [
+    {
+      "name": "Consulta de crédito PF/PJ (painel e API)",
+      "description": "Consulta de CPF e CNPJ com score, renda presumida, restrições, processos e dados cadastrais, com protocolo e PDF, para análise de locatários e fiadores e outras decisões de crédito.",
+      "evidence_ids": [
+        "ev1",
+        "ev2"
+      ]
+    }
+  ],
+  "categories": [
+    "credit_intelligence",
+    "background_check"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "phone",
+    "address",
+    "income",
+    "credit_score",
+    "credit_history",
+    "debts",
+    "lawsuits",
+    "corporate_roles",
+    "vehicles"
+  ],
+  "primary_identifiers": [
+    "cpf"
+  ],
+  "data_sources": [
+    "commercial_partners",
+    "public_records"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "api",
+    "reports"
+  ],
+  "classification": "confirmed",
+  "rationale": "O site (ev1) e a política (ev2, ev3) mostram que a empresa consulta CPFs de terceiros em bureaus de crédito e fontes judiciais e entrega score, renda presumida, restrições e processos a empresas clientes. A identidade (CNPJ) está na política (ev4) e no registro público (ev5).",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://relinqscore.com.br/politica-privacidade",
+    "policy_evidence_id": "ev4",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "privacidade@relinqscore.com.br",
+        "evidence_id": "ev6",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact"
+        ],
+        "scope": "Relinq Score LTDA; titulares de dados tratados pela empresa, incluindo pessoas consultadas pelos clientes (a empresa se declara operadora desses dados).",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "A política informa resposta em 15 dias úteis. Para dados de terceiros consultados, ela declara que o cliente é o controlador; o canal indicado é do encarregado da Relinq Score, sem esclarecer o fluxo de encaminhamento ao controlador."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": "A política não descreve exigência de identificação para pedidos de titulares."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://relinqscore.com.br/analise-de-credito-para-imobiliarias",
+      "title": "Análise de crédito para imobiliárias - Relinq Score",
+      "source_type": "official_website",
+      "excerpt": "Com a Relinq Score, a imobiliária consulta CPF e CNPJ no mesmo painel, com score, renda presumida, restrições, processos e dados cadastrais, e guarda cada análise com protocolo e PDF.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "products",
+        "natural_persons",
+        "third_party_delivery",
+        "categories",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://relinqscore.com.br/politica-privacidade",
+      "title": "Política de Privacidade - Relinq Score",
+      "source_type": "privacy_policy",
+      "excerpt": "A Relinq Score processa dados de CPF e CNPJ de terceiros em nome dos clientes (empresas contratantes), na condição de operadora de dados.",
+      "locator": "2.3 Dados de terceiros consultados via plataforma",
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "third_party_delivery",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://relinqscore.com.br/termos-de-uso",
+      "title": "Termos de Uso - Relinq Score",
+      "source_type": "terms_of_use",
+      "excerpt": "Os dados obtidos via consultas pertencem aos bureaus de crédito e fontes originais. A Relinq Score é intermediária e não detém titularidade sobre esses dados.",
+      "locator": null,
+      "note": "A política (seção 5) cita 'Fornecedores de bureau de crédito: para execução das consultas contratadas' e os termos citam bureaus, tribunais, DETRAN e CADIN.",
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://relinqscore.com.br/politica-privacidade",
+      "title": "Política de Privacidade - Relinq Score",
+      "source_type": "privacy_policy",
+      "excerpt": "A Relinq Score LTDA, inscrita no CNPJ sob o nº 61.860.390/0001-64, com sede na Av. Gisele Constantino, 1451, Sala 12, Parque Bela Vista, Sorocaba — SP",
+      "locator": "Abertura",
+      "note": null,
+      "supports": [
+        "identity",
+        "cnpj",
+        "legal_name",
+        "brazil_operations",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/61860390000164",
+      "title": "BrasilAPI - consulta de CNPJ 61860390000164",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"RELINQ SCORE LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA. Nomes de sócios omitidos.",
+      "supports": [
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match",
+        "note": "JSON bruto"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://relinqscore.com.br/politica-privacidade",
+      "title": "Política de Privacidade - Relinq Score",
+      "source_type": "privacy_policy",
+      "excerpt": "Para exercer seus direitos, entre em contato com nosso Encarregado de Proteção de Dados (DPO) pelo e-mail privacidade@relinqscore.com.br. Responderemos no prazo de 15 dias úteis.",
+      "locator": "8 Direitos do Titular (Art. 18 da LGPD)",
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://relinqscore.com.br/seguranca-lgpd",
+      "title": "Segurança e LGPD - Relinq Score",
+      "source_type": "official_website",
+      "excerpt": "Plataforma de análise de crédito para empresas. Reúne consultas de CPF e CNPJ, score, protestos, processos, CADIN e SCR, e um motor de crédito que recomenda a decisão com os motivos e um limite sugerido, no painel ou via API.",
+      "locator": "Rodapé 'Sobre a Relinq Score'",
+      "note": "O rodapé também informa 'Uma empresa do Grupo Relinq' sem identificar a controladora.",
+      "supports": [
+        "products",
+        "delivery_modes",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "O rodapé cita 'Grupo Relinq' sem controladora identificada, por isso parent_company ficou nulo. A página sobre a empresa informa 2.000+ empresas clientes. Nenhuma consulta foi feita na plataforma."
+}

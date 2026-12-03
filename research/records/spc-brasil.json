@@ -1,0 +1,180 @@
+{
+  "id": "spc-brasil",
+  "name": "SPC Brasil",
+  "legal_name": "SPC Brasil S.A.",
+  "cnpj": "29341643000180",
+  "parent_company": null,
+  "aliases": [
+    "Loja SPC Brasil",
+    "Serviço Central de Proteção ao Crédito",
+    "CNDL/SPC Brasil"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.spcbrasil.org.br",
+  "operational_status": "active",
+  "description": "Birô de crédito do Sistema CNDL. A Loja SPC Brasil, operada pela SPC Brasil S.A., vende a empresas e profissionais consultas de CPF e CNPJ com dados cadastrais, registros de inadimplência do SPC e de outro birô, protestos, cheques, score, Cadastro Positivo, renda presumida e participação societária.",
+  "products": [
+    {
+      "name": "Consultas de CPF da Loja SPC Brasil",
+      "description": "Relatórios pré-pagos sobre pessoa física consultada por CPF (inadimplência SPC, registros Serasa, protestos, CCF, consultas, score positivo, renda presumida, participação em empresas), vendidos a usuários cadastrados.",
+      "evidence_ids": [
+        "ev3",
+        "ev4",
+        "ev5"
+      ]
+    }
+  ],
+  "categories": [
+    "credit_intelligence"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "debts",
+    "credit_score",
+    "credit_history",
+    "income",
+    "corporate_roles"
+  ],
+  "primary_identifiers": [
+    "cpf"
+  ],
+  "data_sources": [
+    "client_contributed",
+    "commercial_partners",
+    "public_records"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "reports"
+  ],
+  "classification": "probable",
+  "rationale": "A Loja SPC Brasil (SPC Brasil S.A., ev1, ev2) vende relatórios sobre pessoas físicas por CPF (ev3, ev5) que reúnem informações de diferentes bases, inclusive registros de outro birô (ev4). Fica como provável porque não foi possível ler o site principal nem a política de privacidade, e há dúvida material sobre qual pessoa jurídica controla o banco de dados SPC/Cadastro Positivo: a SPC Brasil S.A. ou a CNDL, que tem filial com nome fantasia SPC BRASIL (ev6, ev7).",
+  "pending_checks": [
+    "Ler a política de privacidade e o rodapé do site principal (spcbrasil.org.br / spcbrasil.com.br, bloqueados por WAF Incapsula para leitura automatizada) e confirmar o controlador do banco de dados SPC e do Cadastro Positivo.",
+    "Definir a relação entre SPC Brasil S.A. (CNPJ 29.341.643/0001-80) e a CNDL (filial 34.173.682/0003-18, nome fantasia SPC BRASIL) e qual delas é o gestor de banco de dados registrado no Banco Central (imprensa de 2019 cita 'CNDL-SPC Brasil').",
+    "Verificar produtos de marketing/enriquecimento anunciados em spcbrasil.com.br/empresas (marketing e vendas, análise de clientes), localizados apenas por ferramenta de resumo.",
+    "Localizar canal do encarregado: o link 'política de privacidade' da loja (loja.spcbrasil.com.br/lgpd/) retorna 404."
+  ],
+  "next_action": "Revisar manualmente em navegador o site spcbrasil.org.br (política de privacidade, página LGPD e rodapé) e a lista de GBDs do Banco Central; decidir se a CNDL precisa de registro próprio.",
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Site principal bloqueado (HTTP 403, Incapsula) para leitura passiva; o link de política de privacidade da loja aponta para página inexistente (404). A loja divulga apenas e-mail de atendimento comercial (SAC da loja), que não é canal de titular e não foi registrado. Uma ferramenta de resumo indicou páginas spcbrasil.com.br/lgpd e /lgpd/politicas, não verificadas literalmente."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://loja.spcbrasil.com.br/para-pessoas-juridicas/consulta",
+      "title": "Loja SPC Brasil - Consulta (pessoas jurídicas)",
+      "source_type": "official_website",
+      "excerpt": "São Paulo - Alameda Tocantins, 125 - Conjunto 1502 - 15º Andar - São Paulo -SP - CEP 06455-931 - CNPJ 29.341.643/0001-80",
+      "locator": "Rodapé",
+      "note": "O rodapé também traz '© 2026 SPC Brasil. Todos os direitos reservados.'",
+      "supports": [
+        "identity",
+        "cnpj",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/29341643000180",
+      "title": "BrasilAPI, consulta de CNPJ 29.341.643/0001-80",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"SPC BRASIL S.A.\"",
+      "locator": null,
+      "note": "Resposta JSON: situação ATIVA, sociedade anônima fechada, Barueri/SP, início de atividade em 2018-01-02.",
+      "supports": [
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://loja.spcbrasil.com.br/para-pessoas-juridicas/consulta",
+      "title": "Loja SPC Brasil - Consulta (pessoas jurídicas)",
+      "source_type": "official_website",
+      "excerpt": "Consultar CNPJ e CPF no SPC Brasil é fácil: encontre a informação que você procura, com a agilidade que sua empresa precisa.",
+      "locator": null,
+      "note": "A página lista 'Consulta de CPF com Cadastro Positivo e Inadimplência', 'Consulta CPF Renda Presumida e Limite de Crédito' e 'Consulta Avançada de CPF', vendidas por créditos pré-pagos a usuários cadastrados.",
+      "supports": [
+        "natural_persons",
+        "third_party_delivery",
+        "primary_identifiers",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://loja.spcbrasil.com.br/consulta-pf-avancada-restricoes-score?category=28",
+      "title": "Consulta avançada de CPF com Score e restrições financeiras - Loja SPC Brasil",
+      "source_type": "official_website",
+      "excerpt": "A consulta reúne informações de diferentes bases em um único relatório, incluindo restrições financeiras e Score Positivo, facilitando análises mais completas do CPF consultado.",
+      "locator": "Descrição do produto",
+      "note": "O relatório inclui dados cadastrais, registros SPC, 'Registros Serasa', CCF, protestos, consultas realizadas, cheque lojista, renda presumida e participação em empresas.",
+      "supports": [
+        "external_sources",
+        "products",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://loja.spcbrasil.com.br/condicoes-de-uso-compra",
+      "title": "Condições de Uso e Compras na Loja Online - SPC Brasil",
+      "source_type": "terms_of_use",
+      "excerpt": "b) Ser pessoa jurídica, nos termos da lei, que mantém ou pretende manter relação comercial com a pessoa consultada, especificamente, para subsidiar tal(is) decisão(ões) de negócios; ou",
+      "locator": "1. Responsabilidades do usuário",
+      "note": "O mesmo termo admite como usuário pessoa natural em relação comercial com profissional liberal ou autônomo e menciona 'condenação judicial do SPC BRASIL e/ou CDL’s'.",
+      "supports": [
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://site.cndl.org.br/institucional/",
+      "title": "Institucional - CNDL",
+      "source_type": "official_website",
+      "excerpt": "A CNDL, representante do varejo brasileiro, está compromissada em congregar a representação institucional do Sistema CNDL e através do SPC Brasil, desenvolver serviços de proteção ao crédito",
+      "locator": "Política da Qualidade",
+      "note": null,
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/34173682000318",
+      "title": "BrasilAPI, consulta de CNPJ 34.173.682/0003-18",
+      "source_type": "registry",
+      "excerpt": "\"nome_fantasia\":\"SPC BRASIL\"",
+      "locator": null,
+      "note": "Filial ativa da Confederação Nacional de Dirigentes Lojistas (razão social CONFEDERACAO NACIONAL DE DIRIGENTES LOJISTAS), em Barueri/SP, com nome fantasia SPC BRASIL. A matriz da CNDL é 34.173.682/0001-56 (Brasília/DF).",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "initial_list",
+    "market",
+    "research_press",
+    "reference_project"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Relação com a CNDL: a CNDL declara desenvolver serviços de proteção ao crédito 'através do SPC Brasil' (ev6) e possui filial com nome fantasia SPC BRASIL (ev7); a loja é operada pela SPC Brasil S.A. (ev1, ev2), e os termos da loja citam o 'SPC BRASIL e/ou CDL’s' (ev5). As CDLs locais também integram o sistema. Segundo resumo automatizado (não verificado literalmente), o rodapé de spcbrasil.com.br traz o mesmo CNPJ da SPC Brasil S.A. Nenhuma evidência foi transferida entre CNDL e SPC Brasil S.A."
+}

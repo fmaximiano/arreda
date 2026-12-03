@@ -1,0 +1,312 @@
+{
+  "id": "criteo",
+  "name": "Criteo",
+  "legal_name": "Criteo S.A.",
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": [
+    "Criteo do Brasil"
+  ],
+  "country": "FR",
+  "operates_in_brazil": true,
+  "website": "https://www.criteo.com/br/",
+  "operational_status": "active",
+  "description": "Empresa francesa de publicidade digital (retargeting, commerce media e audiências) com escritório em São Paulo e site e política de privacidade em português. Coleta eventos de navegação e compra em sites e apps de anunciantes e publishers que usam sua tecnologia, recebe de parceiros correspondências de identificadores, geolocalização aproximada e compras em lojas físicas, e recebe de anunciantes e publishers e-mails e telefones com hash. Com esses dados monta audiências (Commerce Audiences) usadas para segmentar anúncios para anunciantes e oferecidas a publishers e compradores em pacotes ativáveis em qualquer DSP (Commerce Grid). Os titulares são identificados por ID de cookie da Criteo, ID de publicidade móvel, ID cross-device e e-mail ou telefone com hash, não por CPF; segundo a empresa, ela não usa nome, endereço ou e-mail em texto simples.",
+  "products": [
+    {
+      "name": "Commerce Audiences",
+      "description": "Segmentos de audiência construídos com sinais de pesquisa, visualização e compra observados em mais de 17.000 sites de e-commerce, mais de 200 varejistas e milhares de publishers da rede da Criteo, usados por anunciantes para segmentar campanhas.",
+      "evidence_ids": [
+        "ev6"
+      ]
+    },
+    {
+      "name": "Commerce Grid",
+      "description": "SSP da Criteo que oferece a media owners e compradores pacotes de audiências comerciais exclusivas da Criteo para ativação via DSP escolhida pelo comprador, e permite a publishers enriquecer o inventário com segmentos de Commerce Audiences.",
+      "evidence_ids": [
+        "ev5"
+      ]
+    },
+    {
+      "name": "Dynamic Retargeting e publicidade personalizada",
+      "description": "Exibição de anúncios personalizados a navegadores e dispositivos reconhecidos pelo ID da Criteo, com base em produtos vistos, colocados no carrinho ou comprados em sites de anunciantes.",
+      "evidence_ids": [
+        "ev1"
+      ]
+    }
+  ],
+  "categories": [
+    "advertising",
+    "consumer_profiling"
+  ],
+  "personal_data_types": [
+    "cookie_id",
+    "advertising_id",
+    "device_id",
+    "ip_address",
+    "online_behavior",
+    "purchase_history",
+    "interests",
+    "geolocation",
+    "gender"
+  ],
+  "primary_identifiers": [
+    "cookie_id",
+    "advertising_id",
+    "hashed_email",
+    "hashed_phone"
+  ],
+  "data_sources": [
+    "online_tracking",
+    "client_contributed",
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "audience_segments"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade: controladora Criteo, sociedade anônima com sede em Paris, RCS 484 786 249 (ev2). Brasil: escritório em São Paulo (ev7), política e produtos em português no site /br/ e cases de anunciantes brasileiros (ev1, ev8). Pessoas físicas: dados vinculados a cookie, ID de publicidade móvel e e-mail com hash, tratados pela própria empresa como dados pessoais (ev1, ev4). Fontes externas: eventos coletados em sites de anunciantes e publishers e dados enviados por parceiros (geolocalização, compras em loja física, correspondência de identificadores) (ev3, ev6). Entrega a terceiros: audiências construídas com dados de 17.000 sites de e-commerce usadas por anunciantes e pacotes de audiências comerciais ativáveis em qualquer DSP (ev5, ev6). Os segmentos são aplicados a navegadores e dispositivos individualmente reconhecidos, não a estatística agregada.",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://www.criteo.com/br/privacy/",
+    "policy_evidence_id": "ev1",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "dpo@criteo.com",
+        "evidence_id": "ev9",
+        "purposes": [
+          "data_subject_rights",
+          "access",
+          "deletion",
+          "correction",
+          "dpo_contact"
+        ],
+        "scope": "Criteo S.A. (controladora, Paris). Canal publicado na página 'Seus direitos' da política em português do site brasileiro, para acesso, esquecimento, oposição, portabilidade, retificação e restrição. O texto cita os artigos do GDPR e não menciona a LGPD.",
+        "requires_identity_verification": null,
+        "requires_login": null,
+        "preferred": false,
+        "notes": "Pedido de titular (acesso, eliminação etc.), distinto do opt-out publicitário. A página não diz quais dados o titular deve informar; como a Criteo indexa por cookie, ID de publicidade e e-mail com hash, o pedido provavelmente exigirá o identificador do navegador ou dispositivo."
+      },
+      {
+        "type": "other",
+        "value": "https://www.criteo.com/br/privacy/disable-criteo-services-on-internet-browsers/",
+        "evidence_id": "ev10",
+        "purposes": [
+          "opt_out"
+        ],
+        "scope": "Opt-out dos serviços da Criteo no navegador em uso (cookie de exclusão); para apps, a página correlata orienta redefinir o ID de publicidade do dispositivo.",
+        "requires_identity_verification": false,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Mecanismo de opt-out publicitário por navegador ou dispositivo, não é pedido de titular. A própria página informa que a Criteo pode continuar tratando dados coletados antes do opt-out com base em legítimo interesse."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": "A política em português é a versão traduzida da política global, redigida com base no GDPR. Não foi localizado canal específico da Criteo do Brasil nem menção à LGPD."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.criteo.com/br/privacy/",
+      "title": "Política de Privacidade | Criteo (Brasil)",
+      "source_type": "privacy_policy",
+      "excerpt": "Esses dados de navegação são vinculados a um identificador exclusivo, ou seja, a um cookie de identificação ou a qualquer outra tecnologia similar (como identificadores de publicidade mobile e tecnologias noncookies), dependendo do seu ambiente de navegação.",
+      "locator": "Como nossos serviços funcionam?",
+      "note": null,
+      "supports": [
+        "privacy_policy",
+        "natural_persons",
+        "primary_identifiers",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.criteo.com/br/privacy/how-we-use-your-data/",
+      "title": "Como usamos seus dados | Criteo",
+      "source_type": "privacy_policy",
+      "excerpt": "A empresa responsável por processar dados pessoais em relação aos nossos serviços é a Criteo, uma sociedade anônima com sede em 32 rue Blanche, 75009, Paris, FRANCE, inscrita no Registre du Commerce et des Sociétés (RCS), sob o número 484 786 249.",
+      "locator": "Identidade e detalhes de contato da controladora",
+      "note": null,
+      "supports": [
+        "identity",
+        "legal_name"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.criteo.com/br/privacy/how-we-use-your-data/",
+      "title": "Como usamos seus dados | Criteo",
+      "source_type": "privacy_policy",
+      "excerpt": "Nossos parceiros nos enviam informações sobre sua localização geográfica derivada do seu endereço IP truncado, sobre pontos de interesse próximos a você (por exemplo, lojas perto da sua casa) ou sobre os produtos que você comprou em uma loja física",
+      "locator": "Dados coletados por nossos parceiros",
+      "note": "A mesma seção descreve parceiros que fornecem correspondências entre o ID da Criteo, IDs de publicidade e e-mails com hash.",
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.criteo.com/br/privacy/how-we-use-your-data/",
+      "title": "Como usamos seus dados | Criteo",
+      "source_type": "privacy_policy",
+      "excerpt": "Os endereços de email transmitidos pelos Anunciantes estão sujeitos a métodos de anonimização, para que sejam transformados, de modo irreversível, em uma série de caracteres.",
+      "locator": "Dados transmitidos pelo Anunciante",
+      "note": "A lista da mesma seção inclui 'Números de telefone com hash' e 'Endereços de email com hash', além do identificador de CRM atribuído pelo anunciante.",
+      "supports": [
+        "primary_identifiers",
+        "natural_persons",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.criteo.com/br/platform/commerce-grid/",
+      "title": "Commerce Grid | Criteo",
+      "source_type": "official_website",
+      "excerpt": "Pacotes de audiências comerciais exclusivas da Criteo com supply premium para ativação via DSP de sua escolha.",
+      "locator": null,
+      "note": "A mesma página oferece a publishers 'Enriqueça seu supply com dados exclusivos de Commerce Audiences'.",
+      "supports": [
+        "third_party_delivery",
+        "products",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.criteo.com/br/solutions/commerce-audiences/",
+      "title": "Commerce Audiences | Criteo",
+      "source_type": "official_website",
+      "excerpt": "As audiências de comércio (commerce audiences) são construídas a partir de sinais determinísticos e/ou probabilísticos consentidos observados na rede da Criteo, composta por mais de 17.000 sites de e-commerce, mais de 200 varejistas e milhares de sites de publishers.",
+      "locator": "Perguntas frequentes",
+      "note": "A mesma página cita atributos do usuário como país, gênero, poder de compra e consumo de conteúdo.",
+      "supports": [
+        "external_sources",
+        "third_party_delivery",
+        "products",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.criteo.com/br/contact-us/find-us/",
+      "title": "Locais dos escritórios | Criteo",
+      "source_type": "official_website",
+      "excerpt": "São Paulo Avenida Brigadeiro Faria Lima, 4055, 1º andar Itaim Bibi São Paulo/SP, 04538-133 Brazil",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://www.criteo.com/br/solutions/audiences/",
+      "title": "Audiences | Criteo",
+      "source_type": "official_website",
+      "excerpt": "Bemol aumenta o retorno do investimento em publicidade com lances automatizados.",
+      "locator": "Cases de sucesso",
+      "note": "Case de anunciante brasileiro na página de audiências do site /br/; a página também cita iPlace.",
+      "supports": [
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev9",
+      "url": "https://www.criteo.com/br/privacy/your-rights/",
+      "title": "Seus direitos | Criteo",
+      "source_type": "privacy_policy",
+      "excerpt": "Você tem o direito de acessar seus dados pessoais. Em conformidade com seu direito de acesso (Artigo 15 do GDPR), enviaremos a você uma planilha do Excel com todos os seus dados pessoais. Para exercer esse direito, envie-nos um email para dpo@criteo.com.",
+      "locator": "Direito de acesso aos seus dados pessoais",
+      "note": "O mesmo e-mail é indicado para esquecimento, oposição, portabilidade, retificação e restrição.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev10",
+      "url": "https://www.criteo.com/br/privacy/disable-criteo-services-on-internet-browsers/",
+      "title": "Desativar serviços da Criteo em navegadores da Internet",
+      "source_type": "privacy_policy",
+      "excerpt": "Para retirar seu consentimento para todos os serviços da Criteo, basta clicar no botão abaixo:",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "raw_text_match"
+      }
+    }
+  ],
+  "discovery_sources": [
+    "initial_list",
+    "international_registry"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Entidade brasileira: os termos em PDF da Plataforma Retail Media para publishers no Brasil (https://criteo.com/wp-content/uploads/2023/07/Criteo-Terms_Retail-Media_Publisher_PR_BR.pdf, lidos em 2026-12-02 por extração de PDF, não verificáveis com fetch_text) dizem que o serviço é prestado pela 'Criteo do Brasil', sob lei brasileira e com citação da LGPD. Razão social completa e CNPJ da subsidiária não foram confirmados em documento da empresa ou registro público; o registro descreve a controladora indicada na política (Criteo S.A.). A lista pública de parceiros (https://www.criteo.com/br/privacy/our-partners/) inclui provedores de correspondência de identificadores (LiveRamp, ID5, Tapad, TowerData, TrueData) e de geolocalização (Adsquare, PlaceIQ)."
+}

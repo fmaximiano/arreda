@@ -1,0 +1,215 @@
+{
+  "id": "carrefour-brasil",
+  "name": "Carrefour Brasil",
+  "legal_name": "CARREFOUR COMERCIO E INDUSTRIA LTDA",
+  "cnpj": "45543915000181",
+  "parent_company": null,
+  "aliases": [
+    "Grupo Carrefour Brasil",
+    "Meu Carrefour",
+    "Carrefour Links",
+    "Unlimitail Brasil"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.carrefour.com.br/",
+  "operational_status": "active",
+  "description": "Varejista que mantém o programa Meu Carrefour e, por meio da Unlimitail (operação oficial de retail media do Grupo Carrefour no Brasil, com pessoa jurídica própria), vende a marcas anunciantes mídia in-store, onsite, offsite e de CRM ativada por dados de compra de clientes. A política de privacidade do Carrefour Brasil prevê compartilhar dados de clientes do Meu Carrefour com plataformas de mídia social e empresas de publicidade para direcionar campanhas do Carrefour e de parceiros comerciais.",
+  "products": [
+    {
+      "name": "Unlimitail Brasil (retail media, inclusive offsite com dados de compra)",
+      "description": "Mídia para marcas em lojas, sites e apps e em plataformas externas (TikTok, Meta, Google, YouTube, CTV, entre outras), 'ativados por dados de compra reais'; operada pela Unlimitail Publicidade Brasil Ltda.",
+      "evidence_ids": [
+        "ev4",
+        "ev5"
+      ]
+    },
+    {
+      "name": "Campanhas com audiências do Carrefour via LiveRamp",
+      "description": "Campanhas de marcas (por exemplo Heineken, Coca-Cola, Qualy) conduzidas com audiências de clientes do Carrefour encontradas fora do ambiente da varejista por identificadores codificados, segundo a imprensa.",
+      "evidence_ids": [
+        "ev6"
+      ]
+    }
+  ],
+  "categories": [
+    "advertising",
+    "consumer_profiling"
+  ],
+  "personal_data_types": [
+    "purchase_history",
+    "consumption",
+    "cpf",
+    "geolocation"
+  ],
+  "primary_identifiers": [
+    "cpf"
+  ],
+  "data_sources": [
+    "own_platform_users"
+  ],
+  "delivery_modes": [
+    "audience_segments"
+  ],
+  "classification": "probable",
+  "rationale": "Identidade: Carrefour Comércio e Indústria Ltda. e CNPJ nos termos do aplicativo, dentro da política (ev1), conferidos na Receita (ev8). Pessoas físicas e dados: clientes cadastrados por CPF no Meu Carrefour, com perfil e preferências de consumo usados em campanhas de terceiros (ev1, ev2). Entrega a terceiros: o Grupo Carrefour vende a marcas retail media ativada por dados de compra, inclusive em plataformas externas (ev4), e a imprensa relata campanhas de marcas sobre audiências do Carrefour via LiveRamp (ev6). Fontes externas, do ponto de vista do comprador: para a marca, o dado de compra do cliente do Carrefour é externo à sua relação com o titular; o Carrefour trata dados dos próprios clientes, o que sozinho não entra, mas a oferta de audiências individualizadas a anunciantes pode entrar. Por que probable: a operadora da oferta é a Unlimitail Publicidade Brasil Ltda., pessoa jurídica distinta (ev5), cuja política lida cobre só o site e não declara como usa dados de clientes do Carrefour, e a política do Carrefour não nomeia a Unlimitail nem diz que marcas externas recebem dados ou audiências (ev2, ev3); as fontes de imprensa são secundárias e anteriores.",
+  "pending_checks": [
+    "Definir a entidade responsável pelo retail media: a Unlimitail Publicidade Brasil Ltda. (CNPJ 51.401.014/0001-58) é pessoa jurídica própria e deve ter registro separado se confirmada a oferta; confirmar o contrato de dados entre Carrefour e Unlimitail.",
+    "Verificar em fonte primária (mídia kit da Unlimitail, política de dados) se anunciantes recebem audiências individualizáveis ou só ativação e relatórios agregados.",
+    "Confirmar o estado do Carrefour Links e da integração com LiveRamp no Brasil.",
+    "Ler a Central de Privacidade do Carrefour (carrefour.com.br/central-de-privacidade) para o escopo do canal de titulares."
+  ],
+  "next_action": "Ler o mídia kit da Unlimitail e a política de dados, e abrir registro próprio para a Unlimitail Publicidade Brasil Ltda.",
+  "privacy": {
+    "policy_url": "https://www.carrefour.com.br/institucional/politicas-carrefour/politica-de-privacidade-carrefour",
+    "policy_evidence_id": "ev2",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "portal",
+        "value": "https://privacy-central.securiti.ai/#/dsr/07fe8b35-bbb9-41cb-8069-1bcf45e914af",
+        "evidence_id": "ev7",
+        "purposes": [
+          "data_subject_rights",
+          "access",
+          "correction",
+          "deletion",
+          "opt_out"
+        ],
+        "scope": "Titulares de dados tratados pelo Carrefour Brasil (clientes e usuários dos sites e apps do Carrefour); o escopo para não clientes não é declarado.",
+        "requires_identity_verification": true,
+        "requires_login": null,
+        "preferred": false,
+        "notes": "Portal da Securiti linkado explicitamente pela página da política do Carrefour (links 'formulário de atendimento' e 'formulário disponível aqui'). A política diz que o Carrefour pode autenticar a identidade do solicitante."
+      }
+    ],
+    "identity_verification_requirements": "A política diz que o Carrefour pode implementar mecanismos de autenticação de identidade do solicitante.",
+    "notes": "O canal vale para o Carrefour Brasil. A Unlimitail tem política e e-mail próprios (dpo@unlimitail.com) que cobrem apenas o site dela; não foram registrados como canal desta entidade."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.carrefour.com.br/institucional/politicas-carrefour/politica-de-privacidade-carrefour",
+      "title": "Política de Privacidade do Carrefour Brasil",
+      "source_type": "privacy_policy",
+      "excerpt": "CARREFOUR COMÉRCIO E INDÚSTRIA LTDA, pessoa jurídica de direito privado, inscrita no CNPJ sob o nº. 45.543.915/0001-81",
+      "locator": "Termos do aplicativo, definições",
+      "note": "A política cobre o Grupo Carrefour Brasil; o preâmbulo dos termos nomeia esta empresa como 'CARREFOUR'.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "brazil_operations",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.carrefour.com.br/institucional/politicas-carrefour/politica-de-privacidade-carrefour",
+      "title": "Política de Privacidade do Carrefour Brasil",
+      "source_type": "privacy_policy",
+      "excerpt": "Realização de campanhas publicitárias e direcionamento de ofertas e produtos do Grupo Carrefour Brasil e de seus parceiros comerciais, inclusive através de colaborações com veículos da mídia e redes sociais, conforme análise de seu perfil e preferências;",
+      "locator": "Finalidades do tratamento",
+      "note": "A política também lista o compartilhamento de dados de clientes do Meu Carrefour com Facebook Ads, Google Ads e TikTok Ads para campanhas do próprio Carrefour.",
+      "supports": [
+        "privacy_policy",
+        "personal_data_types",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.carrefour.com.br/institucional/politicas-carrefour/politica-de-privacidade-carrefour",
+      "title": "Política de Privacidade do Carrefour Brasil",
+      "source_type": "privacy_policy",
+      "excerpt": "empresas de publicidade e empresas de transporte, logística e demais parceiros comerciais para fins de análise de consumo, oferta de produtos, realização de campanhas publicitárias e serviços personalizados",
+      "locator": "Com quem compartilhamos os dados pessoais?",
+      "note": "Cláusula genérica de compartilhamento; não comprova entrega a anunciantes.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.unlimitail.com.br/",
+      "title": "Unlimitail Brasil: retail media oficial do Grupo Carrefour",
+      "source_type": "official_website",
+      "excerpt": "TikTok, Meta, Pinterest, Google, YouTube, DOOH, CTV e influenciadores, ativados por dados de compra reais.",
+      "locator": null,
+      "note": "A página se apresenta como 'Retail media oficial do Grupo Carrefour', com '+15M usuários identificados' e relatórios de campanha de venda e mídia para marcas e agências.",
+      "supports": [
+        "products",
+        "categories",
+        "brazil_operations",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.unlimitail.com.br/privacidade.html",
+      "title": "Política de Privacidade e Cookies da Unlimitail Brasil",
+      "source_type": "privacy_policy",
+      "excerpt": "Unlimitail Publicidade Brasil Ltda., inscrita no CNPJ sob n. 51.401.014/0001-58",
+      "locator": null,
+      "note": "A política se aplica apenas ao site da Unlimitail; indica que a Unlimitail e suas subsidiárias podem compartilhar dados dentro do grupo. Registro público conferido na BrasilAPI: UNLIMITAIL PUBLICIDADE BRASIL LTDA, ativa.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://mercadoeconsumo.com.br/21/07/2024/destaque-do-dia/varejo-usa-ferramenta-que-torna-cliente-anonimo-mas-pode-esbarrar-na-lgpd/",
+      "title": "Varejo usa ferramenta que torna cliente anônimo, mas pode esbarrar na LGPD (Mercado&Consumo, 21/07/2024)",
+      "source_type": "press",
+      "excerpt": "Entre seus parceiros mais conhecidos está o Carrefour, que por meio da plataforma, já conduziu campanhas de publicidade com marcas como a Heineken, Coca-Cola e Qualy.",
+      "locator": null,
+      "note": "Reportagem secundária sobre a LiveRamp: a audiência de compradores é separada no Carrefour e procurada por identificadores codificados em redes sociais.",
+      "supports": [
+        "products",
+        "external_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.carrefour.com.br/institucional/politicas-carrefour/politica-de-privacidade-carrefour",
+      "title": "Política de Privacidade do Carrefour Brasil",
+      "source_type": "privacy_policy",
+      "excerpt": "Através do formulário, você poderá exercer seus direitos de titular e realizar solicitações tais como: quais informações coletamos e processamos sobre você",
+      "locator": "Quer solicitar algo relacionado aos seus dados?",
+      "note": "A página linka o formulário (privacy-central.securiti.ai) nos textos 'formulário de atendimento' e 'formulário disponível aqui'.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev8",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/45543915000181",
+      "title": "BrasilAPI: consulta CNPJ 45.543.915/0001-81",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"CARREFOUR COMERCIO E INDUSTRIA LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "search_engine",
+    "research_press"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Escopo: retail media sobre dados dos próprios clientes só entra se houver oferta a terceiros; ver rationale. Entidade: o Carrefour Brasil é o controlador dos dados de clientes (Meu Carrefour); a Unlimitail Publicidade Brasil Ltda. é a pessoa jurídica que opera a mídia, e a atribuição de cada atividade a cada entidade está pendente. Fonte secundária (Mercado&Consumo) cita o Carrefour entre parceiros da LiveRamp; a empresa não foi consultada. O candidato originalmente mencionava telecom e dados de localização; nenhuma oferta de localização ou telecomunicações do Carrefour foi encontrada (o texto cita geolocalização apenas na navegação em apps e sites). Não há apuração oficial localizada sobre este tema."
+}

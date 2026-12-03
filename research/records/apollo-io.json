@@ -1,0 +1,208 @@
+{
+  "cnpj": null,
+  "legal_name": "ZenLeads, Inc.",
+  "parent_company": null,
+  "aliases": [
+    "Apollo",
+    "ZenLeads"
+  ],
+  "country": "US",
+  "operates_in_brazil": null,
+  "operational_status": "active",
+  "next_action": "Abrir o artigo 'Apollo Data Overview' em navegador e localizar menção ao Brasil; procurar lista de países ou aviso para titulares brasileiros.",
+  "discovery_sources": [
+    "market",
+    "international_registry"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "id": "apollo-io",
+  "name": "Apollo.io",
+  "website": "https://www.apollo.io",
+  "description": "Plataforma estadunidense de prospecção e engajamento de vendas com banco de contatos B2B (nome, e-mail, cargo, telefones, histórico profissional) compilado de fontes públicas, provedores terceiros e contribuição de clientes, disponibilizado a clientes por plataforma, API e extensão de navegador. Interface e páginas em português.",
+  "products": [
+    {
+      "name": "Apollo Data (Contributor Database)",
+      "description": "Base de contatos e empresas B2B acessada por créditos na plataforma, API e integrações.",
+      "evidence_ids": [
+        "ev2",
+        "ev3",
+        "ev4"
+      ]
+    }
+  ],
+  "categories": [
+    "lead_generation",
+    "data_enrichment"
+  ],
+  "personal_data_types": [
+    "professional_contact",
+    "name",
+    "email",
+    "phone",
+    "occupation",
+    "employment",
+    "corporate_roles",
+    "social_media"
+  ],
+  "primary_identifiers": [
+    "name",
+    "email"
+  ],
+  "data_sources": [
+    "public_web",
+    "commercial_partners",
+    "client_contributed",
+    "public_records"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "api",
+    "integrations"
+  ],
+  "classification": "probable",
+  "rationale": "Identidade, pessoas físicas, fontes externas e entrega a terceiros demonstrados em fonte primária (ev1 a ev4). Falta demonstrar atuação no Brasil: a política não cita Brasil nem LGPD; o site em português e o parceiro certificado são insuficientes isoladamente (ev6).",
+  "pending_checks": [
+    "brazil_operations: sem cobertura declarada de contatos no Brasil, entidade brasileira ou menção à LGPD/titulares brasileiros em fonte primária. A central de ajuda (knowledge.apollo.io) retornou 403 ao script e não foi lida; uma busca indicou que a documentação lista o Brasil entre regiões em que um e-mail automático é enviado ao contato adicionado, a conferir em navegador."
+  ],
+  "privacy": {
+    "policy_url": "https://www.apollo.io/privacy-policy",
+    "policy_evidence_id": "ev1",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "portal",
+        "value": "https://www.apollo.io/company/privacy-center",
+        "evidence_id": "ev5",
+        "purposes": [
+          "opt_out",
+          "deletion",
+          "access",
+          "data_subject_rights"
+        ],
+        "scope": "Pessoas presentes no banco de contatos da Apollo (ZenLeads, Inc.), sem exigir conta de cliente.",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Privacy Center com botões 'Submit opt-out request' e 'Submit information access request'; a política diz que pode verificar identidade. Não aberto nem enviado."
+      },
+      {
+        "type": "email",
+        "value": "privacy@apollo.io",
+        "evidence_id": "ev7",
+        "purposes": [
+          "data_subject_rights",
+          "general_privacy"
+        ],
+        "scope": "Mesmo escopo; indicado pela política como alternativa ao Privacy Center.",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Seção 5 'Your choices'."
+      }
+    ],
+    "identity_verification_requirements": "A política diz que a Apollo pode exigir verificação de identidade antes de responder.",
+    "notes": "Política orientada a GDPR/CCPA; sem seção para o Brasil."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.apollo.io/privacy-policy",
+      "title": "Política de Privacidade da Apollo",
+      "source_type": "privacy_policy",
+      "excerpt": "This Privacy Policy explains how ZenLeads, Inc. d/b/a Apollo.io (“Apollo,” “we,” “us,” or “our”) collects, maintains, uses, discloses, and protects business contact information",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "identity",
+        "legal_name",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.apollo.io/privacy-policy",
+      "title": "Política de Privacidade da Apollo",
+      "source_type": "privacy_policy",
+      "excerpt": "If you are in Apollo’s databases, Apollo may make your business contact information available to Customers and Authorized Users. That may include identifiers such as your name, email address, including business email addresses, employment history",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "personal_data_types",
+        "primary_identifiers"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.apollo.io/privacy-policy",
+      "title": "Política de Privacidade da Apollo",
+      "source_type": "privacy_policy",
+      "excerpt": "We obtain business contact and company information from publicly accessible websites, professional directories, public regulatory and government sources, and vetted third-party data providers.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.apollo.io/privacy-policy",
+      "title": "Política de Privacidade da Apollo",
+      "source_type": "privacy_policy",
+      "excerpt": "Apollo sells personal information in its Contributor Database to customers for B2B sales, marketing, and recruiting purposes",
+      "locator": "Seção 5",
+      "note": null,
+      "supports": [
+        "third_party_delivery",
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.apollo.io/company/privacy-center",
+      "title": "Privacy Center da Apollo",
+      "source_type": "official_website",
+      "excerpt": "Opt out of Apollo - object to our processing, opt out of sales, and request deletion of your profile",
+      "locator": null,
+      "note": "A política (seção 5) diz: 'we’ve made it easy for you to submit privacy requests via Apollo’s Privacy Center or by emailing privacy@apollo.io.' ",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.apollo.io/privacy-policy",
+      "title": "Política de Privacidade da Apollo",
+      "source_type": "privacy_policy",
+      "excerpt": "we’ve made it easy for you to submit privacy requests via Apollo’s Privacy Center or by emailing privacy@apollo.io.",
+      "locator": "Seção 5, Your choices",
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.apollo.io/pt",
+      "title": "Apollo.io em português",
+      "source_type": "official_website",
+      "excerpt": "Acesse 240 mi de contatos e 30 mi de empresas",
+      "locator": null,
+      "note": "Site em português, cobertura global sem menção ao Brasil; não prova atuação no Brasil.",
+      "supports": [
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "notes": "Pista de descoberta: registro de data brokers da Califórnia (como Zenleads) e guias brasileiros de prospecção. A política afirma que os planos proíbem uso B2C."
+}
