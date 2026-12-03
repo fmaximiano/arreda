@@ -18,20 +18,20 @@ O arreda existe para facilitar esse trabalho.
 
 ## Como vai funcionar
 
-1. Você consulta o catálogo de empresas e escolhe quais deseja contatar.
-2. O arreda prepara os requerimentos com os dados estritamente necessários e a fundamentação legal aplicável.
-3. Você revisa e autoriza o envio pelos canais oficiais das empresas.
-4. O arreda registra os pedidos, acompanha as respostas e prepara cobranças quando necessário.
+1. Você consulta o catálogo e escolhe quais empresas deseja contatar. O arreda distingue empresas pesquisadas de **destinatários com canal adequado para o seu pedido**.
+2. O arreda prepara **um requerimento inicial por destinatário**, reunindo confirmação e acesso aos dados, informações sobre origem e compartilhamento e, quando cabível, eliminação ou oposição ao tratamento. Você não precisa esperar uma resposta para só então solicitar as providências legais aplicáveis.
+3. Você revisa os destinatários, o texto e as informações pessoais estritamente necessárias e autoriza cada envio ou utiliza o canal externo indicado.
+4. O arreda registra os pedidos, acompanha as respostas e prepara cobranças quando necessário, respeitando os prazos aplicáveis a cada direito.
 5. Se o pedido não for atendido adequadamente, o arreda organiza as evidências para uma eventual petição à ANPD.
 
-Você também poderá solicitar informações sobre a origem e o compartilhamento dos seus dados. As empresas identificadas nas respostas poderão ser incluídas em novas rodadas de solicitações, mediante sua aprovação.
+Se uma resposta revelar outros agentes de tratamento ou exigir uma decisão sua, o arreda poderá sugerir um novo passo, sempre mediante sua aprovação. O fluxo proposto está detalhado em [Fluxo de solicitação](docs/PRODUCT_FLOW.md).
 
 ## Privacidade por princípio
 
 - Sem cadastro, assinatura, publicidade ou telemetria.
 - Dados pessoais e histórico de solicitações armazenados localmente, sem uma base central de usuários.
 - Nenhum requerimento enviado sem sua autorização.
-- Nenhum documento de identidade coletado pela ferramenta.
+- Nenhum documento de identidade ou selfie coletado ou armazenado pela ferramenta. Quando a empresa exigir comprovação, o titular tratará disso diretamente no canal oficial dela.
 
 Enviar um requerimento a uma empresa que ainda não possui seus dados pode acabar revelando informações a ela. Por isso, você escolhe os destinatários e quais informações fornecer.
 
@@ -57,7 +57,7 @@ Saiba mais sobre os [direitos dos titulares](https://www.gov.br/anpd/pt-br/assun
 
 O arreda não presta assessoria jurídica nem garante a eliminação dos dados. A LGPD admite hipóteses de tratamento e conservação que independem do consentimento. Quando houver necessidade legítima de comprovação de identidade, caberá ao titular avaliar como proceder por um canal oficial e seguro.
 
-A inclusão de uma empresa no catálogo não significa que ela tenha cometido qualquer irregularidade ou que possua seus dados.
+A inclusão de uma empresa no catálogo não significa que ela tenha cometido qualquer irregularidade ou que possua seus dados. A existência de um canal publicado também não garante que seja adequado para todas as pessoas ou todos os tratamentos. Consulte os [achados que exigem revisão](docs/REVIEW_QUEUE.md).
 
 ## Como contribuir
 
@@ -74,6 +74,6 @@ Inspirado no projeto [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_br
 ## Licenças
 
 - Código-fonte: [GNU AGPL v3.0](https://www.gnu.org/licenses/agpl-3.0.html).
-- Catálogo de dados e documentação: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), na medida em que sejam protegidos por direitos aplicáveis.
+- Catálogo de dados e documentação originais: [CC BY-SA 4.0](LICENSE-DATA.md), na medida em que sejam protegidos por direitos aplicáveis.
 
-Conteúdos de terceiros permanecem sujeitos às suas respectivas licenças.
+Trechos citados, evidências e demais conteúdos de terceiros não são relicenciados pelo arreda; permanecem sujeitos aos direitos e limitações legais aplicáveis. Consulte [LICENSE-DATA.md](LICENSE-DATA.md).
