@@ -23,6 +23,14 @@
 
 Regras de escopo aplicadas: CPF não é o único identificador (publicidade indexa por cookie, ID de dispositivo ou e-mail com hash); validação de formato de CPF não prova intermediação; operadoras e varejistas só entram com oferta a terceiros; sócios e decisores nominais são dados pessoais, dados só de PJ não; site ou tradução em português não provam atuação no Brasil. A Neoway consta sob a B3 S.A. (sucessora), explicitado em `notes`. Marcas absorvidas (ClearSale, AllowMe, BrScan, Konduto, DataFour) são aliases das controladoras.
 
+## Decisões de escopo que merecem leitura crítica
+
+- Casa dos Dados e Empresaqui permanecem `confirmed`: expõem e vendem (planilha e API) o quadro societário por nome de sócio, que é dado pessoal, ainda que republicado da base pública da Receita. Se o projeto decidir que dados públicos republicados sem enriquecimento ficam fora do escopo, os dois devem ser reavaliados.
+- Consulta de Placa permanece `confirmed`: a recência do CNPJ não é critério de exclusão.
+- Advice permanece `confirmed` sem CNPJ confirmado: o CNPJ não é critério de `confirmed`; a identidade vem da política de proteção de dados. A pendência fica em `pending_checks`.
+- Incode, Sumsub, Start.io, LiveRamp, Taboola e Vivo Ads são `confirmed` com ressalvas em `pending_checks` (sem entidade brasileira ou CNPJ localizado, ou canal de titulares não lido). Recomenda-se segunda leitura humana desses casos antes do lançamento.
+- O aviso do validador sobre o domínio `epsilon.com` repetido em `epsilon` e `retargetly` é esperado: são entidades distintas, cada uma com CNPJ próprio.
+
 ## Reproduzir e manter
 
 ```bash
@@ -34,5 +42,7 @@ python3 scripts/assemble.py
 python3 scripts/validate_catalog.py --export-csv
 python3 scripts/validate_catalog.py --check-urls   # lento, opcional
 ```
+
+Testes negativos feitos na primeira rodada, em cópia temporária de `data/`: um `confirmed` sem evidência e sem produtos, e um canal com e-mail que não consta no `excerpt`, são rejeitados pelo validador (além da divergência do CSV). Repita-os após qualquer mudança no schema ou no validador.
 
 Para atualizar um registro: edite `research/records/<id>.json`, releia as fontes, atualize `last_verified_at` e reexecute a montagem. O `id` nunca muda.
