@@ -28,7 +28,6 @@
     "privacy_channel: confirmar em leitura renderizada o e-mail do encarregado publicado na página de políticas."
   ],
   "next_action": "Revisar em navegador (rendered_page_review) as páginas /politicas, /sobre e /plataforma de localize.com.br para obter razão social, CNPJ, fontes dos dados e canal do titular; conferir CNPJ na BrasilAPI.",
-  "exclusion_reason": null,
   "privacy": {
     "policy_url": null,
     "policy_evidence_id": null,
