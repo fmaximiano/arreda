@@ -1,0 +1,302 @@
+{
+  "id": "think-data",
+  "name": "Think Data",
+  "legal_name": "Think Data Consultoria e Tecnologia LTDA",
+  "cnpj": "29329573000145",
+  "parent_company": null,
+  "aliases": [
+    "Thinkdata"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.thinkdata.com.br/",
+  "operational_status": "active",
+  "description": "Empresa de São Paulo (SP) que fornece a empresas consultas cadastrais de pessoas físicas e jurídicas por plataforma web, API e arquivo em lote. Partindo de CPF, CNPJ, nome, endereço ou e-mail, devolve telefones, endereços, e-mails, dados profissionais, faixa de renda presumida, parentes, dados societários, óbito e veículos, obtidos por robôs em fontes públicas e privadas. Os produtos são voltados a análise de crédito, cobrança e localização de clientes e devedores, higienização cadastral, prevenção a fraude e validação de identidade via operadoras. Oferece também mailing B2B de decisores de compra e revende a consulta de CPF e CNPJ da Serasa Experian.",
+  "products": [
+    {
+      "name": "Localização de Clientes Online",
+      "description": "Plataforma de consulta a pessoas e empresas, com dados cadastrais, profissionais, financeiros, telefônicos e relacionais, para análise de crédito, cobrança e combate à fraude.",
+      "evidence_ids": [
+        "ev1",
+        "ev2"
+      ]
+    },
+    {
+      "name": "Enriquecimento Cadastral em Alto Volume",
+      "description": "Completa bases de clientes com telefones, endereços, e-mails e dados societários a partir de CPF ou CNPJ, por arquivo em lote ou API.",
+      "evidence_ids": [
+        "ev3",
+        "ev4"
+      ]
+    },
+    {
+      "name": "Localização Garantida",
+      "description": "Certificação e geolocalização de telefones e endereços enviados pelo contratante, com score de contato e indicação de WhatsApp ativo.",
+      "evidence_ids": [
+        "ev5"
+      ]
+    },
+    {
+      "name": "Mailing Segmentado com Decisores de Compra (B2B)",
+      "description": "Listas de pessoas jurídicas e seus decisores de compra, sob projeto personalizado.",
+      "evidence_ids": [
+        "ev11"
+      ]
+    }
+  ],
+  "categories": [
+    "people_search",
+    "data_enrichment",
+    "debt_collection",
+    "fraud_prevention",
+    "data_aggregation"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "rg",
+    "birth_date",
+    "gender",
+    "mother_name",
+    "family_relations",
+    "death_records",
+    "email",
+    "phone",
+    "address",
+    "income",
+    "occupation",
+    "employment",
+    "social_benefits",
+    "corporate_roles",
+    "vehicles"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "name",
+    "address",
+    "email",
+    "phone",
+    "vehicle_plate"
+  ],
+  "data_sources": [
+    "public_records",
+    "open_government_data",
+    "public_web",
+    "commercial_partners",
+    "telecom_operators",
+    "client_contributed"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "api",
+    "batch_file"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade: razão social e CNPJ no rodapé (ev9), confirmados em registro público (ev10). Brasil e pessoas físicas: consulta de dados pessoais de pessoas físicas em todo o Brasil (ev1, ev3). Fontes externas: robôs que consultam mais de 400 fontes de fé pública, órgãos como Receita Federal e TSE, e fontes públicas e privadas (ev2, ev4, ev6). Entrega a terceiros: consulta e enriquecimento vendidos a empresas contratantes por plataforma, API e arquivo (ev1, ev3).",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://www.thinkdata.com.br/lgpd/",
+    "policy_evidence_id": "ev6",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "form",
+        "value": "https://www.thinkdata.com.br/lgpd/#fale-conosco",
+        "evidence_id": "ev7",
+        "purposes": [
+          "dpo_contact",
+          "data_subject_rights",
+          "access",
+          "correction",
+          "deletion"
+        ],
+        "scope": "Titulares cujos dados constam nas bases da Think Data Consultoria e Tecnologia LTDA; o formulário não exige conta de cliente.",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Seção 'Fale Conosco sobre a LGPD' da página LGPD, para contato com o DPO e exercício de direitos. O FAQ da mesma página afirma que o titular pode conhecer, editar e pedir exclusão após validar a identidade (ev8). Nada foi preenchido ou enviado."
+      }
+    ],
+    "identity_verification_requirements": "O formulário pede nome, CPF, data de nascimento, nome da mãe, e-mail, telefone validado por código SMS, foto de RG ou CNH (frente e verso), selfie e endereço (ev7).",
+    "notes": "Não há e-mail do DPO publicado nas páginas lidas. A página também lista a 'Política de Cookies e Privacidade' como seção interna da página LGPD."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.thinkdata.com.br/produtos/localizacao-de-clientes-online/",
+      "title": "Think Data, Localização de Clientes Online",
+      "source_type": "official_website",
+      "excerpt": "Através do nosso Big Data disponibilizamos uma infinidade de informações cadastrais para Análise de Crédito e Combate à Fraude.",
+      "locator": null,
+      "note": "A página lista, para Pessoas, dados pessoais (nome, data de nascimento, sexo, e-mails, endereço), profissionais (empresa, profissão), financeiros (faixa de renda presumida, Bolsa Família, restituição de IR, seguro desemprego), telefônicos, relacionais (parentes, sócios) e complementares (estado civil, cônjuge, nome da mãe, RG, óbito, veículos). A página oferece 'Solicite um teste' e acesso por conta (plataforma web).",
+      "supports": [
+        "brazil_operations",
+        "natural_persons",
+        "third_party_delivery",
+        "products",
+        "categories",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.thinkdata.com.br/produtos/localizacao-de-clientes-online/",
+      "title": "Think Data, Localização de Clientes Online",
+      "source_type": "official_website",
+      "excerpt": "Disponibilizamos status atualizados de Pessoas e Empresas na Receita Federal, Ministério do Trabalho, TSE, SUFRAMA, SEFAZ, dentre outras fontes.",
+      "locator": null,
+      "note": "Fontes consultadas por robôs em tempo real; a mesma página apresenta a ferramenta como plataforma de consulta para analistas.",
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.thinkdata.com.br/produtos/enriquecimento-cadastral-em-alto-volume/",
+      "title": "Think Data, Enriquecimento Cadastral em Alto Volume",
+      "source_type": "official_website",
+      "excerpt": "Enriquecimento de dados cadastrais é o processo de completar e atualizar a base de clientes da sua empresa com telefones, endereços, e-mails e dados societários a partir de um CPF ou CNPJ, em lote, por arquivo, ou via API.",
+      "locator": null,
+      "note": "A página diz que os arquivos são enviados com CPF, CNPJ, nome, endereço, e-mail ou outras chaves de busca e que o retorno inclui renda presumida e óbito.",
+      "supports": [
+        "products",
+        "categories",
+        "third_party_delivery",
+        "delivery_modes",
+        "natural_persons",
+        "primary_identifiers"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.thinkdata.com.br/produtos/enriquecimento-cadastral-em-alto-volume/",
+      "title": "Think Data, Enriquecimento Cadastral em Alto Volume",
+      "source_type": "official_website",
+      "excerpt": "Robôs consultam mais de 400 fontes de fé pública, sem tratar dado sensível, e reúnem as informações atualizadas de cada CPF ou CNPJ enviado.",
+      "locator": null,
+      "note": "A mesma página afirma que a empresa é 'parceira exclusiva de Serasa Experian, Claro, Vivo e TIM no Brasil' e atende mais de 1.000 empresas de médio e grande porte.",
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.thinkdata.com.br/produtos/localizacao-garantida/",
+      "title": "Think Data, Localização Garantida",
+      "source_type": "official_website",
+      "excerpt": "conseguimos mapear aproximadamente 50% dos telefones móveis no Brasil, com foco exclusivo para a análise de crédito e combate à fraude.",
+      "locator": null,
+      "note": "A página diz que a geolocalização vem de robôs e de parceria com 'os principais APP (Aplicativos) do país', e que as certificações ocorrem para telefones e endereços enviados pelos contratantes. O produto também aparece associado à localização de clientes e devedores.",
+      "supports": [
+        "products",
+        "categories",
+        "external_sources",
+        "data_sources",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.thinkdata.com.br/lgpd/",
+      "title": "Think Data, LGPD",
+      "source_type": "privacy_policy",
+      "excerpt": "Nossos dados possuem origem de fontes públicas e privadas legalmente constituídas, se restringindo unicamente a informações cadastrais.",
+      "locator": "Seção 'Embasamento Legal', pergunta sobre fontes de origem",
+      "note": "A seção cita proteção ao crédito e legítimo interesse como base de tratamento e diz que a atuação visa identificação do titular, atualização cadastral e apoio ao ciclo de crédito.",
+      "supports": [
+        "privacy_policy",
+        "external_sources",
+        "data_sources",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.thinkdata.com.br/lgpd/",
+      "title": "Think Data, LGPD",
+      "source_type": "privacy_policy",
+      "excerpt": "Para maiores informações relacionadas ao processo da LGPD, tratamento de dados, contatar o DPO e exercício dos seus direitos, preencha os dados dos formulários a seguir para confirmar sua identidade*",
+      "locator": "Seção 'Fale Conosco sobre a LGPD'",
+      "note": "O formulário em etapas pede nome, CPF, data de nascimento, nome da mãe, e-mail, telefone validado por SMS, foto de RG ou CNH (frente e verso), selfie e endereço. Nada foi preenchido ou enviado. A página não publica e-mail do DPO.",
+      "supports": [
+        "privacy_channel",
+        "identity_verification"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev8",
+      "url": "https://www.thinkdata.com.br/lgpd/",
+      "title": "Think Data, LGPD (FAQ)",
+      "source_type": "privacy_policy",
+      "excerpt": "O titular do dado poderá a qualquer momento e através de um de nossos canais de atendimento, após a validação da sua identidade, conhecer, editar e solicitar a exclusão de suas informações de nossa base de dados nos termos da lei.",
+      "locator": "Principais Dúvidas, 'Eu posso retirar os meus dados do banco de dados da Think Data?'",
+      "note": "O FAQ também diz que a Think Data é 'apenas uma das empresas que atuam no setor' e que o titular deve procurar as demais.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev9",
+      "url": "https://www.thinkdata.com.br/lgpd/",
+      "title": "Think Data, LGPD (rodapé)",
+      "source_type": "official_website",
+      "excerpt": "Think Data Consultoria e Tecnologia LTDA - Av. Paulista, 2064 - 14º andar - Bela Vista - CEP 01310-200 - São Paulo - SP - CNPJ 29.329.573/0001-45",
+      "locator": "Rodapé",
+      "note": null,
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev10",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/29329573000145",
+      "title": "BrasilAPI, consulta CNPJ 29.329.573/0001-45",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"THINK DATA CONSULTORIA E TECNOLOGIA LTDA\"",
+      "locator": null,
+      "note": "Situação cadastral ATIVA; nome fantasia THINK DATA; São Paulo/SP; CNAE principal 'Desenvolvimento de programas de computador sob encomenda'.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev11",
+      "url": "https://www.thinkdata.com.br/produtos/mailing-segmentado-com-decisores-de-compra/",
+      "title": "Think Data, Mailing Segmentado com Decisores de Compra",
+      "source_type": "official_website",
+      "excerpt": "Trabalhamos com projetos personalizados onde o cliente indica qual a quantidade e informações de Pessoas Jurídicas deseja receber, nos termos da LGPD.",
+      "locator": null,
+      "note": "O mailing é oferecido como B2B (pessoas jurídicas e decisores de compra), não como lista de consumidores. O home descreve o produto como 'Mailing Segmentado com Decisores de Compra B2B'.",
+      "supports": [
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "O mailing oferecido é B2B (pessoas jurídicas e decisores de compra); as pessoas físicas entram pelos produtos de localização e enriquecimento, que partem de CPF/CNPJ enviados pelo cliente. A página inicial descreve 'Quebra de Captcha' como técnica dos robôs de rastreamento nas fontes de fé pública (indício a avaliar, sem decisão sobre legalidade). O site diz que a empresa é parceira exclusiva de Serasa Experian, Claro, Vivo e TIM; a relação com a Serasa Experian (revenda de consulta CPF/CNPJ) não foi detalhada. A empresa afirma tratar só dados cadastrais e não sensíveis, mas lista Bolsa Família, seguro desemprego e óbito entre os campos retornados. Pistas: o anúncio na OHub e a página 'Descobrir CPF pelo nome' (blog) descrevem busca de CPF por nome para cobrança, sem página de produto própria lida."
+}

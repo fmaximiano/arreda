@@ -1,0 +1,247 @@
+{
+  "id": "liveramp",
+  "name": "LiveRamp",
+  "legal_name": "LiveRamp France SAS (entidade indicada na política brasileira)",
+  "cnpj": null,
+  "parent_company": "Publicis Groupe",
+  "aliases": [
+    "LiveRamp Brasil",
+    "RampID",
+    "Authenticated Traffic Solution (ATS)",
+    "LiveRamp Marketplace"
+  ],
+  "country": "US",
+  "operates_in_brazil": true,
+  "website": "https://liverampbrasil.com.br/",
+  "operational_status": "active",
+  "description": "Empresa de resolução de identidade e conectividade de dados para publicidade, com site e política de privacidade específicos para o Brasil em português. Segundo a política brasileira, sincroniza dados de clientes anunciantes (e-mail com hash, identificadores de cookie) com ambientes publicitários, opera o ATS (identificador pseudônimo criado a partir de e-mail com hash) e disponibiliza no LiveRamp Marketplace segmentos de marketing de clientes vendedores de dados para ativação por outros clientes. A política afirma que a empresa atua como processadora sob a responsabilidade da LiveRamp France SAS e que os dados são pseudonimizados. Os titulares são identificados por e-mail com hash, ID de cookie e ID de publicidade móvel, não por CPF. O site informa que a LiveRamp agora faz parte do Publicis Groupe. Não foi localizada entidade brasileira.",
+  "products": [
+    {
+      "name": "LiveRamp Marketplace (Data Marketplace)",
+      "description": "Plataforma em que clientes vendedores de dados disponibilizam segmentos de marketing (dados pseudonimizados) para ativação seletiva nos ambientes publicitários de outros clientes; a página global cita audiências de mais de 200 vendedores de dados.",
+      "evidence_ids": [
+        "ev3",
+        "ev5"
+      ]
+    },
+    {
+      "name": "Authenticated Traffic Solution (ATS)",
+      "description": "Serviço de reconhecimento em que parceiros enviam e-mail com hash e a LiveRamp gera um identificador técnico pseudônimo usado em publicidade.",
+      "evidence_ids": [
+        "ev4"
+      ]
+    }
+  ],
+  "categories": [
+    "advertising",
+    "data_marketplace"
+  ],
+  "personal_data_types": [
+    "email",
+    "cookie_id",
+    "advertising_id",
+    "ip_address",
+    "interests",
+    "demographics",
+    "online_behavior"
+  ],
+  "primary_identifiers": [
+    "hashed_email",
+    "cookie_id",
+    "advertising_id"
+  ],
+  "data_sources": [
+    "client_contributed",
+    "online_tracking",
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "audience_segments",
+    "integrations"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade: política brasileira indica a LiveRamp France SAS como responsável (ev1). Brasil: site e política específicos em português, que citam a LGPD e o grupo atuando no Brasil, e canal por país para o Brasil (ev1, ev7). Pessoas físicas: dados pessoais que identificam direta ou indiretamente pessoas físicas, por e-mail com hash e cookie (ev2, ev4). Fontes externas: clientes e parceiros enviam e-mails e identificadores associados a segmentos (ev3, ev4, ev6). Entrega a terceiros: segmentos pseudonimizados disponibilizados no LiveRamp Marketplace para ativação nos ambientes de outros clientes (ev3, ev5). Ressalva: a política brasileira se declara processadora e a oferta usa dados pseudonimizados (individualizáveis por identificador), não CPF; não foi demonstrada oferta específica de dados de pessoas no Brasil no Marketplace global.",
+  "pending_checks": [
+    "Confirmar se existe entidade brasileira (CNPJ) da LiveRamp; a política brasileira só cita a LiveRamp France SAS.",
+    "Confirmar se o catálogo do Data Marketplace inclui segmentos de pessoas no Brasil (a página global não distingue países).",
+    "Confirmar o conteúdo do comunicado oficial de aquisição pelo Publicis Groupe (lido apenas o título no site)."
+  ],
+  "next_action": "Verificação independente da atuação como processadora no Brasil e do canal privacy.br.",
+  "privacy": {
+    "policy_url": "https://liverampbrasil.com.br/politica-de-privacidade/",
+    "policy_evidence_id": "ev1",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "privacy.br@liveramp.com",
+        "evidence_id": "ev7",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact"
+        ],
+        "scope": "LiveRamp, listado como canal para o Brasil em 'Your Privacy Choices' da página global de privacidade (também consta na seção de contato da política global de produtos e serviços). A política brasileira cita a LGPD e remete ao encarregado da LiveRamp, sem repetir o e-mail.",
+        "requires_identity_verification": null,
+        "requires_login": null,
+        "preferred": false,
+        "notes": "A página não diz quais dados informar. Como a empresa indexa por e-mail com hash, cookie e ID de publicidade, o pedido provavelmente exigirá esses identificadores."
+      },
+      {
+        "type": "other",
+        "value": "https://optout.liveramp.com/opt_out_cookies",
+        "evidence_id": "ev8",
+        "purposes": [
+          "opt_out"
+        ],
+        "scope": "Opt-out global de cookies de terceiros da LiveRamp no navegador usado; existe também opt-out do identificador móvel em https://liveramp.com/opt_out/mobile.",
+        "requires_identity_verification": false,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Opt-out publicitário por navegador ou dispositivo, não é pedido de titular."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": "A política brasileira afirma que a LiveRamp atua como processadora; segundo ela, os clientes são os controladores e os titulares são informados por eles. O pedido ao e-mail do Brasil pode ser respondido com remissão ao cliente controlador."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://liverampbrasil.com.br/politica-de-privacidade/",
+      "title": "Política de Privacidade para Serviços e Cookies | LiveRamp Brasil",
+      "source_type": "privacy_policy",
+      "excerpt": "No Brasil e nos países da União Europeia onde está presente, o grupo LiveRamp desenvolve suas atividades como processador sob a responsabilidade do processamento de dados da empresa LiveRamp France SAS, empresa francesa inscrita no RCS Nanterre sob o número 399 792 381",
+      "locator": "I. Qual é a finalidade desta política?",
+      "note": "Política específica para o Brasil (última atualização indicada: maio de 2025), que cita a LGPD. A entidade citada é a LiveRamp France SAS; não foi localizada entidade brasileira nem CNPJ.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "brazil_operations",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://liverampbrasil.com.br/politica-de-privacidade/",
+      "title": "Política de Privacidade para Serviços e Cookies | LiveRamp Brasil",
+      "source_type": "privacy_policy",
+      "excerpt": "O grupo LiveRamp oferece a seus clientes ferramentas para otimizar suas atividades de marketing on-line. No âmbito dessas atividades, são coletados e processados dados pessoais que podem identificar direta ou indiretamente pessoas físicas.",
+      "locator": "I. Qual é a finalidade desta política?",
+      "note": null,
+      "supports": [
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://liverampbrasil.com.br/politica-de-privacidade/",
+      "title": "Política de Privacidade para Serviços e Cookies | LiveRamp Brasil",
+      "source_type": "privacy_policy",
+      "excerpt": "Nosso papel é pseudonimizá-los e disponibilizá-los no “LiveRamp Marketplace”, uma plataforma tecnológica que permite sincronizá-los com os ambientes publicitários de nossos clientes de forma seletiva, segura e pseudônima.",
+      "locator": "II.A, monetização de segmentos de público",
+      "note": "O trecho anterior da mesma seção diz que clientes 'podem nos enviar dados como dados de contato (por exemplo, um endereço de e-mail) e/ou identificadores digitais (por exemplo, um identificador de cookie) associados a segmentos de marketing'.",
+      "supports": [
+        "third_party_delivery",
+        "external_sources",
+        "data_sources",
+        "delivery_modes",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://liverampbrasil.com.br/politica-de-privacidade/",
+      "title": "Política de Privacidade para Serviços e Cookies | LiveRamp Brasil",
+      "source_type": "privacy_policy",
+      "excerpt": "Nossos parceiros ATS compartilham apenas dados pseudônimos conosco (seu endereço de e-mail em formato hash), o que não permite que você seja identificado diretamente",
+      "locator": "II.B, serviços ATS",
+      "note": "A mesma seção diz que o e-mail com hash é excluído logo após a criação de um identificador técnico pseudônimo.",
+      "supports": [
+        "primary_identifiers",
+        "products",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://liveramp.com/our-platform/data-marketplace",
+      "title": "Data Marketplace | LiveRamp",
+      "source_type": "official_website",
+      "excerpt": "Go beyond first-party targeting with behavioral, geographic, transaction-level, and CTV audiences from 200+ trusted data sellers.",
+      "locator": "Wider Reach From One Marketplace",
+      "note": "Página global em inglês; não distingue o Brasil.",
+      "supports": [
+        "third_party_delivery",
+        "products",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://liveramp.com/service-privacy-policy",
+      "title": "Product and Service Privacy Notice | LiveRamp",
+      "source_type": "privacy_policy",
+      "excerpt": "When you are logged in to one of our partner websites (or sometimes, if you open emails from them), that partner may set 1st-party cookies and disclose personal information collected from you, such as your email, cookies set on your browser, IP address",
+      "locator": "General Privacy Information",
+      "note": "Política global (inglês), válida para os produtos em que a LiveRamp atua como 'business' ou 'controller'. A mesma política lista também identificadores de dispositivos móveis (ID de publicidade) e cookies de terceiros.",
+      "supports": [
+        "external_sources",
+        "primary_identifiers",
+        "personal_data_types",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://liveramp.com/privacy",
+      "title": "Data Privacy Portal | LiveRamp",
+      "source_type": "privacy_policy",
+      "excerpt": "Brazil, email privacy.br@liveramp.com",
+      "locator": "Your Privacy Choices",
+      "note": "Lista por país dentro de 'Your Privacy Choices', ao lado de opt-outs de cookie e identificador móvel. A política brasileira manda contatar 'o diretor de proteção de dados da LiveRamp', sem repetir o e-mail.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev8",
+      "url": "https://optout.liveramp.com/opt_out_cookies",
+      "title": "LiveRamp Cookie Opt Out",
+      "source_type": "official_website",
+      "excerpt": "You have successfully opted out of LiveRamp cookies.",
+      "locator": "Página de opt-out de cookies",
+      "note": "Opt-out global por navegador, linkado em liveramp.com/privacy.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev9",
+      "url": "https://liveramp.com/about",
+      "title": "About Us | LiveRamp",
+      "source_type": "official_website",
+      "excerpt": "Publicis Groupe Completes LiveRamp Acquisition Launches the Industry's First Plug-And-Play AI Growth Engine that Clients Fully Own and Control",
+      "locator": "News",
+      "note": "Banner do site: 'LiveRamp is now part of Publicis Groupe!'. Fonte primária do site da empresa; o comunicado em si não foi lido.",
+      "supports": [
+        "parent_company"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "international_registry",
+    "reference_project",
+    "research_press"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Fontes de descoberta: registro da Califórnia, f-ck_data_brokers e reportagem da Mercado&Consumo (2024) sobre varejo e RampID, não lida em profundidade. A reportagem não foi usada como evidência. A política global afirma vender dados pessoais a terceiros nos EUA (https://liveramp.com/service-privacy-policy), sem relação demonstrada com o Brasil. A política brasileira informa nome de encarregado, não registrado aqui."
+}

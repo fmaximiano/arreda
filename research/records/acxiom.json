@@ -1,0 +1,126 @@
+{
+  "id": "acxiom",
+  "name": "Acxiom",
+  "legal_name": "Acxiom, LLC",
+  "cnpj": null,
+  "parent_company": "Omnicom",
+  "aliases": [
+    "Acxiom International",
+    "Real ID"
+  ],
+  "country": "US",
+  "operates_in_brazil": null,
+  "website": "https://www.acxiom.com/",
+  "operational_status": "active",
+  "description": "Empresa norte-americana de dados e resolução de identidade para marketing (Acxiom, LLC, Conway, Arkansas), hoje apresentada em seu site como a fundação de dados e identidade da Omnicom. A única oferta ligada ao Brasil encontrada é o produto Brazil Consumer Segmentation, vendido no AWS Data Exchange: classificação socioeconômica e geodemográfica de vizinhanças, anonimizada em nível de setor censitário (no mínimo 100 indivíduos por unidade), sem dado individualizado por pessoa. Não foi localizada entidade brasileira, política de privacidade específica para o Brasil nem oferta de dados individualizados de pessoas no Brasil. Fora do escopo do catálogo, nos termos desta pesquisa, enquanto não houver oferta individualizada.",
+  "products": [
+    {
+      "name": "Brazil Consumer Segmentation – Code Sector (AWS Data Exchange)",
+      "description": "Arquivo anual (.dbf com mapas) de segmentação geodemográfica por setor censitário do Brasil, com dados agregados e anonimizados (mínimo de 100 indivíduos por setor), usado para análise de mercado e segmentação por região.",
+      "evidence_ids": [
+        "ev1",
+        "ev2"
+      ]
+    }
+  ],
+  "categories": [
+    "market_intelligence"
+  ],
+  "personal_data_types": [
+    "demographics",
+    "income"
+  ],
+  "primary_identifiers": [
+    "address"
+  ],
+  "data_sources": [
+    "open_government_data",
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "batch_file"
+  ],
+  "classification": "excluded",
+  "rationale": "A oferta encontrada para o Brasil é estatística agregada e anonimizada por setor censitário (ev1, ev2), sem entrega de dado individualizável. Não há, nas fontes consultadas, entidade brasileira nem política específica para o Brasil (ev3). A exclusão se limita ao que foi encontrado: a Acxiom oferece globalmente produtos de identidade (Real ID) e dados de consumidores em outros países, e pode ter ofertas individualizadas para o Brasil não localizadas.",
+  "exclusion_reason": "A única oferta encontrada para o Brasil (AWS Data Exchange, Brazil Consumer Segmentation) é agregada e anonimizada por setor censitário, com no mínimo 100 indivíduos por unidade geográfica; sem fornecimento de dados individualizáveis de pessoas no Brasil. Reavaliar se surgir oferta de dados de pessoas ou identificadores no Brasil.",
+  "pending_checks": [
+    "Verificar se a Acxiom (ou a Omnicom) oferece dados ou identidade de pessoas individualizadas no Brasil por outro produto ou contrato.",
+    "Ler o Data Use Agreement citado na listagem da AWS (não consultado)."
+  ],
+  "next_action": "Reavaliar se surgir fonte primária de oferta individualizada para o Brasil.",
+  "privacy": {
+    "policy_url": "https://www.acxiom.com/privacy/international-privacy-notice/",
+    "policy_evidence_id": "ev3",
+    "contact_status": "not_found",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "O Privacy Center da Acxiom não lista o Brasil; há portal internacional para 'all other countries' (mediante formulário externo no OneTrust, não registrado por não haver evidência de que atenda o Brasil). Sem canal específico encontrado."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://aws.amazon.com/marketplace/pp/prodview-6h3x4kbfbxgdm",
+      "title": "Brazil Consumer Segmentation – Code Sector | AWS Marketplace (Acxiom)",
+      "source_type": "third_party_catalog",
+      "excerpt": "Data has been anonymized to the code sector level, representing no fewer than 100 individuals per geography aggregated. File contains data for 316,574 code sectors.",
+      "locator": "Geographic Level of Aggregation",
+      "note": "Listagem de terceiro (AWS Data Exchange), vendedor Acxiom. Mostra que a oferta encontrada para o Brasil é agregada por setor censitário, sem dado individualizado.",
+      "supports": [
+        "exclusion",
+        "products",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://aws.amazon.com/marketplace/pp/prodview-6h3x4kbfbxgdm",
+      "title": "Brazil Consumer Segmentation – Code Sector | AWS Marketplace (Acxiom)",
+      "source_type": "third_party_catalog",
+      "excerpt": "Brazil Consumer Segmentation provides a powerful set of consumer classification systems that assess the socio-economic and geodemographic portraits of neighborhoods across Brazil.",
+      "locator": "Overview",
+      "note": "A mesma página diz que o produto 'classifies households' em categorias com base em 'census, government and commercial data'.",
+      "supports": [
+        "exclusion",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.acxiom.com/privacy/international-privacy-notice/",
+      "title": "Acxiom International Privacy Notice",
+      "source_type": "privacy_policy",
+      "excerpt": "The name of our company is Acxiom, LLC. Our principal place of business is 301 Dave Ward Drive, Conway, Arkansas, USA.",
+      "locator": "Who We Are",
+      "note": "O aviso internacional não menciona o Brasil nem a LGPD (busca por 'Brazil', 'Brasil' e 'LGPD' sem resultado). A página 'Privacy Center / All Countries' lista direitos para Canadá, México, Alemanha, Itália, França e 'all other countries'.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.acxiom.com/about/",
+      "title": "About Acxiom",
+      "source_type": "official_website",
+      "excerpt": "As the connected data and identity foundation for Omnicom (OMC), Acxiom unifies, connects, and prepares data for AI-driven marketing and decision-making",
+      "locator": "About Acxiom",
+      "note": "Fonte primária do site da empresa sobre a controladora atual (Omnicom); notícias do mesmo site usam 'Omnicom’s Acxiom'.",
+      "supports": [
+        "parent_company"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market",
+    "research_press",
+    "international_registry"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Pistas: listagem AWS Data Exchange, discussion paper da Data Privacy Brasil (2022) e registro da Califórnia. A listagem da AWS é fonte secundária (catálogo de terceiro) para o conteúdo do produto; o site da Acxiom não descreve o produto brasileiro."
+}

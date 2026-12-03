@@ -12,3 +12,6 @@
 - epsilon (confirmed com ressalva): entrega a terceiros apoiada sobretudo na política LATAM; verificação independente deve avaliar suficiência. Retargetly = braço LATAM da Epsilon (comunicado oficial); Lotame = Epsilon. LiveRamp: compra pelo Publicis noticiada (2026), confirmar.
 - navegg (probable): entidade jurídica não ligada à marca por documento da empresa; site bloqueado (Akamai).
 - Pistas novas (parceiros da Criteo, https://www.criteo.com/br/privacy/our-partners/): ID5, Tapad, TowerData, TrueData, Mediawallah, Adsquare, PlaceIQ. Atuação no Brasil não verificada. mediasmart (DSP).
+- liveramp (confirmed provisório): sem entidade/CNPJ brasileiro; política em PT cita LiveRamp France SAS; Marketplace global sem prova de segmentos do Brasil; parent Publicis Groupe (comunicado no site). Verificação independente deve avaliar suficiência.
+- acxiom (excluded): só oferta agregada por setor censitário no AWS Data Exchange; reavaliar se surgir oferta individualizada. parent Omnicom.
+- eyeota (probable): sem prova de atuação no Brasil (só depoimento YouGov); parent Dun & Bradstreet. Canais globais.

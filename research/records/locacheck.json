@@ -1,0 +1,214 @@
+{
+  "id": "locacheck",
+  "name": "LocaCheck",
+  "legal_name": "MULTI MARKETING DIRETO LTDA",
+  "cnpj": "34654167000198",
+  "parent_company": null,
+  "aliases": [
+    "Multi Negócios",
+    "Locafy Tecnologia"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://loca-check.com/",
+  "operational_status": "active",
+  "description": "Plataforma SaaS brasileira que gera, a partir do CPF, dossiês de risco (dados cadastrais, CNH, processos judiciais, score, endereços, contatos, vínculos empresariais e empregos) para locadoras de veículos, imobiliárias e agentes de locação, com dados de bases públicas e bureaus de crédito. Mantém ainda uma base colaborativa de ocorrências de locação registradas pelos usuários e oferece consulta veicular por placa.",
+  "products": [
+    {
+      "name": "Dossiê de risco por CPF",
+      "description": "Relatório consolidado por CPF com dados cadastrais, validação de CNH, processos, score de risco, endereços, contatos, participação societária e histórico de empregos, para locadoras e imobiliárias.",
+      "evidence_ids": [
+        "ev1",
+        "ev2",
+        "ev3"
+      ]
+    },
+    {
+      "name": "Registro colaborativo de ocorrências",
+      "description": "Anotações de ocorrências de locação (atraso, avaria, inadimplência) registradas pelos usuários e associadas a CPFs, usadas para enriquecer dossiês futuros.",
+      "evidence_ids": [
+        "ev4"
+      ]
+    }
+  ],
+  "categories": [
+    "background_check",
+    "credit_intelligence",
+    "data_aggregation"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "rg",
+    "birth_date",
+    "mother_name",
+    "gender",
+    "phone",
+    "address",
+    "email",
+    "corporate_roles",
+    "employment",
+    "credit_score",
+    "lawsuits",
+    "social_benefits",
+    "payment_history",
+    "vehicles",
+    "other"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "vehicle_plate"
+  ],
+  "data_sources": [
+    "public_records",
+    "open_government_data",
+    "commercial_partners",
+    "client_contributed"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "reports"
+  ],
+  "classification": "confirmed",
+  "rationale": "Os termos (ev2), a política (ev3, ev4) e o site (ev1) descrevem um serviço que consulta CPFs de terceiros em Receita Federal, tribunais, Detran e bureaus de crédito e entrega o dossiê a locadoras e imobiliárias contratantes. A identidade (CNPJ) consta da política (ev5) e do registro público (ev6); a operação é no Brasil (sede em Goiânia, foro e lei brasileiros).",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://loca-check.com/politica-de-privacidade",
+    "policy_evidence_id": "ev3",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "dpo@loca-check.com",
+        "evidence_id": "ev7",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact"
+        ],
+        "scope": "Multi Negócios (plataforma LocaCheck); titulares consultados e usuários da plataforma, sem exigir conta.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "A política diz que a empresa atua predominantemente como operadora e que locadoras e imobiliárias são as controladoras; o canal é do encarregado da Multi Negócios. A política também cita canais de suporte da plataforma, sem preferência declarada."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": "A política não descreve exigência de identificação para pedidos de titulares."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://loca-check.com/",
+      "title": "LocaCheck - Consulta de CPF e Análise de Risco",
+      "source_type": "official_website",
+      "excerpt": "Alugue com segurança, decida com dados. Gere dossiês completos de risco a partir do CPF — processos, score, documentos e muito mais. Ideal para locadoras e imobiliárias que querem reduzir riscos.",
+      "locator": null,
+      "note": "A mesma página lista dados cadastrais, CNH, mandados de prisão, processos, benefícios do governo, histórico de endereços e empregos, contatos e score de risco, e diz '58+ fontes de dados'.",
+      "supports": [
+        "products",
+        "categories",
+        "natural_persons",
+        "third_party_delivery",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://loca-check.com/termos-de-uso",
+      "title": "Termos de Uso - LocaCheck",
+      "source_type": "terms_of_use",
+      "excerpt": "O LocaCheck é uma plataforma SaaS de análise de risco voltada para locadoras de veículos, imobiliárias e agentes de locação de bens móveis e/ou imóveis.",
+      "locator": "4. Descrição dos Serviços",
+      "note": "A cláusula 12 diz que os dossiês usam dados de APIs de terceiros, bureaus de crédito e bases públicas governamentais; a 11 descreve consulta veicular por placa; a 23 elege o foro de Goiânia e a lei brasileira.",
+      "supports": [
+        "products",
+        "third_party_delivery",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://loca-check.com/politica-de-privacidade",
+      "title": "Política de Privacidade - LocaCheck",
+      "source_type": "privacy_policy",
+      "excerpt": "Dados obtidos de bases públicas e oficiais, como Receita Federal, Tribunais de Justiça, Detran, bureaus de crédito e demais fontes legalmente acessíveis, mediante consulta por CPF realizada pelo Usuário autorizado.",
+      "locator": "7. Coleta de Dados",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "privacy_policy",
+        "primary_identifiers"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://loca-check.com/politica-de-privacidade",
+      "title": "Política de Privacidade - LocaCheck",
+      "source_type": "privacy_policy",
+      "excerpt": "Ocorrências operacionais: registros de incidentes passados (inadimplência, fraude, danos a veículos ou imóveis) informados colaborativamente pela rede de Usuários;",
+      "locator": "4.2. Dados dos Titulares Consultados",
+      "note": "Os itens 4.2(a) a (h) listam nome, CPF, RG, nascimento, filiação, CNH, telefones e endereços, vínculos corporativos, score, processos e protestos, e, 'excepcionalmente', dados sensíveis; a seção 9 descreve a base colaborativa que enriquece dossiês futuros.",
+      "supports": [
+        "personal_data_types",
+        "data_sources",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://loca-check.com/politica-de-privacidade",
+      "title": "Política de Privacidade - LocaCheck",
+      "source_type": "privacy_policy",
+      "excerpt": "A Multi Negócios, inscrita no CNPJ sob o nº 34.654.167/0001-98, com sede na cidade de Goiânia, Estado de Goiás, Brasil,",
+      "locator": "1. Introdução",
+      "note": "O rodapé do site usa 'Locafy Tecnologia' nos direitos autorais e 'Multi Negócios — CNPJ 34.654.167/0001-98' como desenvolvedora.",
+      "supports": [
+        "identity",
+        "cnpj",
+        "brazil_operations",
+        "parent_company"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/34654167000198",
+      "title": "BrasilAPI - consulta de CNPJ 34654167000198",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"MULTI MARKETING DIRETO LTDA\"",
+      "locator": null,
+      "note": "Nome fantasia MULTI NEGOCIOS, situação cadastral ATIVA. Nomes de sócios omitidos.",
+      "supports": [
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://loca-check.com/politica-de-privacidade",
+      "title": "Política de Privacidade - LocaCheck",
+      "source_type": "privacy_policy",
+      "excerpt": "entre em contato com nosso Encarregado de Proteção de Dados (DPO) pelo e-mail dpo@loca-check.com ou através dos canais de suporte disponíveis na plataforma LocaCheck.",
+      "locator": "14. Contato",
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Fato: os termos (cláusula 10) afirmam que o registro colaborativo de ocorrências é um 'diário operacional' B2B e não um cadastro de restrição de crédito; a política (4.2.g) menciona tratamento excepcional de dados sensíveis. O nome 'Locafy Tecnologia' aparece só no rodapé de direitos autorais, sem CNPJ próprio, e não foi tratado como entidade distinta. O acesso ao produto exige cadastro de locadora, imobiliária ou agente de locação; nenhuma consulta foi feita."
+}
