@@ -1,6 +1,6 @@
 # Licença do catálogo e da documentação
 
-Salvo indicação expressa em contrário e na medida em que existam direitos autorais ou direitos sobre bases de dados aplicáveis, o conteúdo original produzido pelos contribuidores do **arreda** nos diretórios `data/` e `docs/` está disponibilizado sob a licença **Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional (CC BY-SA 4.0)**.
+Salvo indicação expressa em contrário e na medida em que existam direitos autorais ou direitos sobre bases de dados aplicáveis, o conteúdo original produzido pelos contribuidores do **arreda** nos diretórios `data/` e `docs/`, bem como nos registros, arquivos de descoberta e documentos de pesquisa em `research/` (exceto scripts e outros arquivos de código-fonte) está disponibilizado sob a licença **Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional (CC BY-SA 4.0)**.
 
 - Resumo: https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br
 - Texto jurídico integral: https://creativecommons.org/licenses/by-sa/4.0/legalcode
