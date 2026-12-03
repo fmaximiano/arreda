@@ -1,0 +1,202 @@
+{
+  "country": "BR",
+  "operates_in_brazil": true,
+  "operational_status": "active",
+  "parent_company": "Tiex",
+  "aliases": [],
+  "legal_name": null,
+  "cnpj": null,
+  "next_action": "Localizar o CNPJ da Tiex em documento próprio, consultar a BrasilAPI e promover a confirmed.",
+  "pending_checks": [
+    "Identificar razão social e CNPJ da Tiex (nenhum documento do site traz); procurar nos termos de produtos irmãos da Tiex ou em registro público.",
+    "Conferir no navegador o e-mail do encarregado da política (exibido ofuscado no texto bruto) e, se confirmado, acrescentá-lo como canal."
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Descoberta pelo comparativo de ferramentas do blog da própria Prospecta (que também publica \"Alternativas ao Econodata\" e \"Alternativas ao Speedio\"). Entidade distinta do Prospecto (AgisCode, prospecto.agiscode.com): marcas controladoras e políticas diferentes, sem vínculo declarado. A política diz que dados de MEI/empresário individual não saem nas planilhas.",
+  "id": "prospecta",
+  "name": "Prospecta",
+  "website": "https://prospectavendas.com.br",
+  "description": "Plataforma de prospecção B2B que monta listas de empresas brasileiras a partir dos Dados Abertos do CNPJ da Receita Federal, com telefone, e-mail e sócio de cada empresa, exportáveis por créditos, com CRM, disparador de WhatsApp e API/MCP.",
+  "products": [
+    {
+      "name": "Prospecta (listas de empresas por CNPJ)",
+      "description": "Busca com IA no catálogo de CNPJ, com telefone, e-mail e sócio de cada empresa, exportação por créditos, CRM e mensagens de WhatsApp.",
+      "evidence_ids": [
+        "ev1",
+        "ev3"
+      ]
+    }
+  ],
+  "categories": [
+    "lead_generation",
+    "data_enrichment"
+  ],
+  "personal_data_types": [
+    "name",
+    "corporate_roles",
+    "phone",
+    "email",
+    "professional_contact"
+  ],
+  "primary_identifiers": [
+    "other"
+  ],
+  "data_sources": [
+    "open_government_data",
+    "public_records",
+    "public_web"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "api",
+    "batch_file",
+    "integrations"
+  ],
+  "classification": "probable",
+  "rationale": "Oferta inclui sócios das empresas, a partir do quadro societário da Receita, entregues a clientes (ev1, ev2, ev3), com atuação no Brasil (ev4). Falta documento da empresa com razão social e CNPJ da entidade responsável (o site cita apenas \"Tiex\"), portanto a identidade jurídica não está fechada. A política afirma que não vende dados a anunciantes ou data brokers; a atividade aqui é a entrega de listas aos usuários da plataforma.",
+  "privacy": {
+    "policy_url": "https://prospectavendas.com.br/privacidade",
+    "policy_evidence_id": "ev2",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "form",
+        "value": "https://prospectavendas.com.br/remover-dados",
+        "evidence_id": "ev6",
+        "purposes": [
+          "opt_out",
+          "deletion"
+        ],
+        "scope": "Remoção de CNPJ, telefone ou e-mail do catálogo da Prospecta; não exige conta nem ser cliente. Não cobre pedidos de acesso ou correção, que a página remete à política (e-mail do encarregado, ofuscado).",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "A remoção vale para novas buscas e planilhas; planilhas já baixadas por clientes não são apagadas. Guardam o registro do pedido para impedir o retorno do dado. A página não menciona verificação de identidade. Nada foi enviado."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": "Há também e-mail do encarregado na política (seção 1 e 7), exibido como \"[email protected]\" no texto bruto; não registrado por não ser legível."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://prospectavendas.com.br",
+      "title": "Prospecta (página inicial)",
+      "source_type": "official_website",
+      "excerpt": "A IA busca no CNPJ da Receita Federal e entrega a lista com telefone, e-mail e sócio.",
+      "locator": "Topo",
+      "note": "A página também anuncia \"Telefone, e-mail e o sócio de cada empresa, com aviso quando o número é do contador\".",
+      "supports": [
+        "products",
+        "natural_persons",
+        "third_party_delivery",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://prospectavendas.com.br/privacidade",
+      "title": "Política de Privacidade da Prospecta",
+      "source_type": "privacy_policy",
+      "excerpt": "quadro societário (nomes de sócios — CPFs vêm mascarados pela própria Receita por LGPD)",
+      "locator": "Seção 2.2",
+      "note": "Início da frase: \"O catálogo de empresas vem dos Dados Abertos da Receita Federal (CNPJ): razão social, nome fantasia, CNAE, endereço, telefone, e-mail (quando público)...\".",
+      "supports": [
+        "natural_persons",
+        "external_sources",
+        "personal_data_types",
+        "data_sources",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://prospectavendas.com.br",
+      "title": "Prospecta (página inicial)",
+      "source_type": "official_website",
+      "excerpt": "Pague só pelo que exporta",
+      "locator": "Nosso diferencial",
+      "note": "Texto seguinte: \"Buscar é grátis. 1 crédito por empresa com contato, e empresa já exportada não paga de novo.\" Também há \"Servidor MCP e API de dados\".",
+      "supports": [
+        "delivery_modes",
+        "third_party_delivery",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://prospectavendas.com.br/sobre",
+      "title": "Sobre a Prospecta",
+      "source_type": "official_website",
+      "excerpt": "A Prospecta é construída de dentro dessa realidade, em português, para vendedores e equipes comerciais que vendem aqui.",
+      "locator": "Feito no Brasil, para o mercado brasileiro",
+      "note": null,
+      "supports": [
+        "brazil_operations",
+        "identity"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://prospectavendas.com.br",
+      "title": "Prospecta (página inicial)",
+      "source_type": "official_website",
+      "excerpt": "A Prospecta é um produto da Tiex",
+      "locator": "Rodapé",
+      "note": "A página não informa razão social nem CNPJ da Tiex. O rodapé lista outros produtos da Tiex (Link Vendas, Provador de Joias, Provador de Cabelo).",
+      "supports": [
+        "identity",
+        "parent_company"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://prospectavendas.com.br/privacidade",
+      "title": "Política de Privacidade da Prospecta",
+      "source_type": "privacy_policy",
+      "excerpt": "você pode pedir a remoção, mesmo sendo dados públicos, em prospectavendas.com.br/remover-dados. A remoção vale na hora para novas buscas e planilhas, sem precisar de conta.",
+      "locator": "Seção 8",
+      "note": "Título da seção: \"Direitos de pessoas mencionadas no catálogo público\". A seção 7 indica e-mail do encarregado para os demais direitos (o texto bruto exibe \"[email protected]\", ofuscado).",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://prospectavendas.com.br/remover-dados",
+      "title": "Remover meus dados (Prospecta)",
+      "source_type": "official_website",
+      "excerpt": "Telefone ou e-mail: só esse contato sai, de todas as empresas em que aparece.",
+      "locator": null,
+      "note": "O formulário aceita CNPJ, telefone ou e-mail, nome e motivo opcional. A página diz que não é possível apagar planilhas que clientes já baixaram. Nada foi preenchido ou enviado.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev8",
+      "url": "https://prospectavendas.com.br/privacidade",
+      "title": "Política de Privacidade da Prospecta",
+      "source_type": "privacy_policy",
+      "excerpt": "Telefone e e-mail de MEI e de empresário individual não saem nas planilhas: nesses casos a empresa é a própria pessoa.",
+      "locator": "Seção 8",
+      "note": null,
+      "supports": [
+        "natural_persons",
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ]
+}

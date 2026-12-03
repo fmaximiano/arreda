@@ -1,0 +1,188 @@
+{
+  "country": "BR",
+  "operates_in_brazil": true,
+  "operational_status": "active",
+  "parent_company": null,
+  "aliases": [],
+  "legal_name": null,
+  "cnpj": null,
+  "next_action": "Procurar CNPJ nos Termos de Serviço, Política de Reembolso ou página Contato; se achar, consultar a BrasilAPI e promover a confirmed.",
+  "pending_checks": [
+    "Identificar razão social e CNPJ da entidade responsável pela Kaptto (política, termos e rodapé não trazem; testar /terms e página de contato, ou nota fiscal pública do próprio site).",
+    "Conferir se a ficha do lead entrega ao cliente o nome do sócio/decisor com telefone (a política diz que armazena \"nome dos sócios\"; a página do produto é visual)."
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Descoberta no comparativo de ferramentas do blog da própria Kaptto. A política afirma que não vende os dados da conta do cliente e que não guarda CPF como campo próprio, mas usa o CPF mascarado do quadro de sócios para relacionar pessoas às empresas. Há \"base compartilhada de responsáveis\" entre usuários. Não confundir com Prospecto/Prospecta (entidades distintas).",
+  "id": "kaptto",
+  "name": "Kaptto",
+  "website": "https://www.kaptto.com.br",
+  "description": "Plataforma de prospecção B2B com IA que busca empresas brasileiras na base de CNPJs e no Google Maps, enriquece cada lead (inclusive nome de sócios e responsáveis), e conduz a abordagem por WhatsApp para os clientes.",
+  "products": [
+    {
+      "name": "Kaptto (prospecção com IA)",
+      "description": "Busca de empresas na base de CNPJs e no Google Maps, enriquecimento e qualificação por IA, conversa por WhatsApp e agendamento.",
+      "evidence_ids": [
+        "ev1",
+        "ev4"
+      ]
+    }
+  ],
+  "categories": [
+    "lead_generation",
+    "data_enrichment"
+  ],
+  "personal_data_types": [
+    "name",
+    "corporate_roles",
+    "phone",
+    "professional_contact"
+  ],
+  "primary_identifiers": [
+    "other"
+  ],
+  "data_sources": [
+    "open_government_data",
+    "public_web",
+    "social_media",
+    "public_records",
+    "own_platform_users"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "integrations"
+  ],
+  "classification": "probable",
+  "rationale": "Marca, Brasil, pessoas físicas (nome de sócios e responsáveis), fontes públicas e entrega a clientes estão documentados em fonte primária (ev1 a ev5). Falta documento da empresa com razão social e CNPJ, portanto a entidade jurídica responsável não está identificada.",
+  "privacy": {
+    "policy_url": "https://www.kaptto.com.br/privacy",
+    "policy_evidence_id": "ev2",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "contato@kaptto.com.br",
+        "evidence_id": "ev7",
+        "purposes": [
+          "data_subject_rights",
+          "access",
+          "correction",
+          "deletion",
+          "opt_out",
+          "general_privacy"
+        ],
+        "scope": "A política indica o e-mail da seção Contato para qualquer titular exercer exclusão, acesso e correção, o que alcança sócios e responsáveis que não são clientes (ev6). É o mesmo e-mail de contato geral da empresa.",
+        "requires_identity_verification": null,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Não há encarregado nomeado nem formulário. A política não descreve verificação de identidade. A política diz que descadastro pelo botão da mensagem oficial do WhatsApp remove o número da base compartilhada."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": "Canal único e geral (e-mail de contato); a política não distingue SAC de pedidos de titular."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.kaptto.com.br",
+      "title": "Kaptto (página inicial)",
+      "source_type": "official_website",
+      "excerpt": "A Kaptto encontra empresas do seu perfil entre 55 milhões de CNPJs, conversa no WhatsApp e agenda reuniões por você.",
+      "locator": "Topo",
+      "note": null,
+      "supports": [
+        "products",
+        "brazil_operations",
+        "identity"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.kaptto.com.br/privacy",
+      "title": "Política de Privacidade da Kaptto",
+      "source_type": "privacy_policy",
+      "excerpt": "Dados de leads: informações de empresas e dos seus responsáveis obtidas de fontes públicas, como razão social, endereço, telefone, atividade econômica e nome dos sócios.",
+      "locator": "Seção 2",
+      "note": "A seção 4 acrescenta \"sócios, administradores e responsáveis\" e diz que não guarda CPF como campo próprio.",
+      "supports": [
+        "natural_persons",
+        "personal_data_types",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.kaptto.com.br/privacy",
+      "title": "Política de Privacidade da Kaptto",
+      "source_type": "privacy_policy",
+      "excerpt": "Cadastros públicos de empresas: dados abertos do CNPJ e do quadro de sócios da Receita Federal.",
+      "locator": "Seção 4",
+      "note": "Outras fontes listadas: cadastros de órgãos do governo (CNES/DATASUS, SICAF, CEIS e CNEP), perfil no Google, site e redes sociais da empresa, verificação de WhatsApp e conversas pela plataforma.",
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.kaptto.com.br/privacy",
+      "title": "Política de Privacidade da Kaptto",
+      "source_type": "privacy_policy",
+      "excerpt": "Buscar e identificar potenciais clientes (leads) para o seu negócio.",
+      "locator": "Seção 3",
+      "note": null,
+      "supports": [
+        "third_party_delivery",
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.kaptto.com.br/privacy",
+      "title": "Política de Privacidade da Kaptto",
+      "source_type": "privacy_policy",
+      "excerpt": "essa informação pode ser usada para direcionar o contato com a mesma empresa por outros usuários do Kaptto.",
+      "locator": "Seção 4, Base compartilhada de responsáveis",
+      "note": "Antes: nome ou número do responsável confirmado em conversa passa a compor base compartilhada; só o primeiro nome do responsável, o número e a origem são guardados.",
+      "supports": [
+        "third_party_delivery",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.kaptto.com.br/privacy",
+      "title": "Política de Privacidade da Kaptto",
+      "source_type": "privacy_policy",
+      "excerpt": "Qualquer titular pode pedir a exclusão do número da base, ou acesso e correção dos seus dados, pelo e-mail ou WhatsApp da seção Contato.",
+      "locator": "Seção 4",
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.kaptto.com.br/privacy",
+      "title": "Política de Privacidade da Kaptto",
+      "source_type": "privacy_policy",
+      "excerpt": "Email: contato@kaptto.com.br",
+      "locator": "Seção 11, Contato",
+      "note": "A seção lista também um número de WhatsApp da empresa; não registrado como canal.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ]
+}

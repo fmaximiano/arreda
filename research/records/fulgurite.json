@@ -6,13 +6,13 @@
   "aliases": [
     "Fulgurite Lists"
   ],
-  "legal_name": "65.961.687 VINICIUS SOUZA DOS REIS",
+  "legal_name": null,
   "cnpj": "65961687000177",
   "next_action": null,
   "pending_checks": [],
   "first_verified_at": "2026-12-03",
   "last_verified_at": "2026-12-03",
-  "notes": "Descoberta via busca por plataformas de prospecção B2B. O site publica páginas comparativas com Econodata, Apollo, Lusha e outras. A política afirma não incluir CPF nem e-mails pessoais. O nome do encarregado consta da política e não foi registrado. A razão social é nome de empresário individual.",
+  "notes": "Descoberta via busca por plataformas de prospecção B2B. O site publica páginas comparativas com Econodata, Apollo, Lusha e outras. A política afirma não incluir CPF nem e-mails pessoais. O nome do encarregado consta da política e não foi registrado. A razão social é nome de empresário individual. Empresário individual: a razão social é nome de pessoa física e foi omitida de propósito; o CNPJ foi mantido.",
   "id": "fulgurite",
   "name": "Fulgurite",
   "website": "https://fulgurite.io",
@@ -128,12 +128,11 @@
       "url": "https://brasilapi.com.br/api/cnpj/v1/65961687000177",
       "title": "BrasilAPI, consulta de CNPJ 65.961.687/0001-77",
       "source_type": "registry",
-      "excerpt": "\"razao_social\":\"65.961.687 VINICIUS SOUZA DOS REIS\"",
+      "excerpt": "\"cnpj\":\"65961687000177\"",
       "locator": null,
-      "note": "Resposta JSON com situação cadastral ATIVA, município São Paulo/SP.",
+      "note": "Resposta JSON: situação cadastral \"descricao_situacao_cadastral\":\"ATIVA\" e natureza jurídica \"Empresário (Individual)\". Razão social omitida do registro por conter nome de pessoa física.",
       "supports": [
         "cnpj",
-        "legal_name",
         "operational_status"
       ],
       "accessed_at": "2026-12-03"

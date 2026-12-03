@@ -1,0 +1,76 @@
+{
+  "country": "BR",
+  "operates_in_brazil": null,
+  "operational_status": "unknown",
+  "parent_company": null,
+  "aliases": [],
+  "legal_name": null,
+  "cnpj": null,
+  "next_action": "Procurar o domínio oficial (ex.: busca pela razão social ou pelo CNPJ) e ler produto e política.",
+  "pending_checks": [
+    "Localizar o site oficial da Wivo (a página do B2B Stack não informa e a busca só devolveu o próprio catálogo; wivo.io respondeu sem texto extraível e não foi associado).",
+    "Verificar a origem dos dados enriquecidos e se a oferta inclui pessoas físicas; pode ser software que apenas enriquece a base do cliente (nesse caso excluded).",
+    "Verificar CNPJ, política de privacidade e atuação no Brasil."
+  ],
+  "first_verified_at": null,
+  "last_verified_at": null,
+  "notes": "Domínios testados sem resultado útil: wivo.com.br, wivo.app, wivo.tech e wivo.ai (conexão recusada ou bloqueada pelo proxy, não contornado); wivo.com e wivo.io sem texto extraível. Nenhum foi associado à Wivo do catálogo.",
+  "id": "wivo",
+  "name": "Wivo",
+  "website": null,
+  "description": "Ferramenta descrita em catálogo de software como enriquecedora automática de contatos e identificadora de perfil de cliente ideal; site oficial, fontes de dados e escopo (dados de pessoas físicas ou apenas de empresas) não confirmados.",
+  "products": [
+    {
+      "name": "Wivo",
+      "description": "Enriquecimento automático de contatos e recomendação de oportunidades, segundo o catálogo B2B Stack.",
+      "evidence_ids": [
+        "ev1"
+      ]
+    }
+  ],
+  "categories": [
+    "data_enrichment"
+  ],
+  "personal_data_types": [
+    "name",
+    "professional_contact"
+  ],
+  "primary_identifiers": [
+    "other"
+  ],
+  "data_sources": [
+    "not_disclosed"
+  ],
+  "delivery_modes": [
+    "web_platform"
+  ],
+  "classification": "unverified",
+  "rationale": null,
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Site oficial não localizado; política não lida."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.b2bstack.com.br/product/wivo",
+      "title": "Wivo (B2B Stack)",
+      "source_type": "third_party_catalog",
+      "excerpt": "Wivo é uma ferramenta que enriquece automaticamente os contatos com informações relevantes e descobre qual é o perfil do seu cliente ideal para recomendar novas oportunidades.",
+      "locator": null,
+      "note": "Catálogo de terceiros; indica fundação em 2020, suporte por e-mail, chat e telefone, e execução em navegador. A página não informa site nem fontes de dados.",
+      "supports": [
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "market"
+  ]
+}

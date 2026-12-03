@@ -1,0 +1,235 @@
+{
+  "id": "comscore",
+  "name": "Comscore",
+  "legal_name": null,
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": [
+    "Comscore, Inc.",
+    "ScorecardResearch"
+  ],
+  "country": "US",
+  "operates_in_brazil": true,
+  "website": "https://www.comscore.com",
+  "operational_status": "active",
+  "description": "Empresa americana de medição de audiência e publicidade com escritório em São Paulo e site em português. Além da mensuração (resultados agregados, fora do escopo), oferece produtos de ativação: segmentos Comscore e Audiências Preditivas que podem ser ativados em DMP ou DSP escolhidos pelo cliente. Segundo a política de privacidade em português, tags ScorecardResearch coletam dados de navegação por cookies e identificadores online, e a empresa compartilha, e nos termos de leis estaduais americanas pode 'vender', identificadores online, atividade de navegação e geolocalização geral a clientes como empresas de mídia, redes de anúncios e agências. Os titulares são identificados por cookie, ID de máquina ou de dispositivo, não por CPF. A política em português é tradução do texto americano e não menciona a LGPD; a origem dos dados dos segmentos e a oferta desses produtos no Brasil não foram demonstradas.",
+  "products": [
+    {
+      "name": "Comscore Audience Activation e segmentos em DSP/DMP",
+      "description": "Segmentos multiplataforma de dados demográficos e comportamentais para ativar audiências em computadores, dispositivos móveis e CTV, disponibilizados em DMP ou DSP escolhido pelo cliente (acordos PMP).",
+      "evidence_ids": [
+        "ev2",
+        "ev3"
+      ]
+    },
+    {
+      "name": "Audiências Preditivas",
+      "description": "Segmentação sem cookies baseada em sinais contextuais, segundo a empresa.",
+      "evidence_ids": [
+        "ev2"
+      ]
+    }
+  ],
+  "categories": [
+    "advertising",
+    "market_intelligence"
+  ],
+  "personal_data_types": [
+    "cookie_id",
+    "device_id",
+    "ip_address",
+    "online_behavior",
+    "geolocation",
+    "demographics"
+  ],
+  "primary_identifiers": [
+    "cookie_id",
+    "device_id"
+  ],
+  "data_sources": [
+    "online_tracking",
+    "surveys_panels",
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "audience_segments",
+    "integrations",
+    "reports"
+  ],
+  "classification": "probable",
+  "rationale": "Atividade: a empresa oferece ativação de segmentos Comscore em DSP/DMP (ev2, ev3) e declara compartilhar com clientes, entre eles redes de anúncios, identificadores online, atividade de navegação e geolocalização, o que em leis estaduais americanas pode ser 'venda' (ev4, ev5). Brasil: escritório em São Paulo (ev1) e política e produtos em português. Fica como provável porque não está demonstrado de onde vêm os dados dos segmentos (tags em sites de parceiros, painéis ou terceiros), se os segmentos chegam a pessoas identificáveis no Brasil e que a política (tradução da americana, sem LGPD) abrange o produto de ativação.",
+  "pending_checks": [
+    "Demonstrar a fonte dos dados dos segmentos de ativação (tags ScorecardResearch em sites de terceiros, painéis, parceiros) com fonte primária.",
+    "Demonstrar que os segmentos ou Audience Activation são vendidos a clientes no Brasil (cases, termos ou entidade brasileira) e se o produto entrega IDs individualizáveis ou apenas segmentos agregados de audiência.",
+    "Identificar a entidade brasileira (razão social e CNPJ): a página de escritórios lista dois endereços em São Paulo sem razão social; e confirmar canal de titular aplicável ao Brasil (a política não cita a LGPD)."
+  ],
+  "next_action": "Ler as páginas em inglês de Audience Activation e dos serviços de dados da Comscore e buscar entidade brasileira (CNPJ) em documentos da empresa; se os segmentos forem apenas agregados de painel, reclassificar como excluded.",
+  "privacy": {
+    "policy_url": "https://www.comscore.com/por/Sobre/Politica-de-Privacidade",
+    "policy_evidence_id": "ev4",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "DSR@comscore.com",
+        "evidence_id": "ev6",
+        "purposes": [
+          "data_subject_rights",
+          "access",
+          "deletion",
+          "correction",
+          "opt_out"
+        ],
+        "scope": "Comscore (Reston, EUA). Canal citado na política em português para direitos de titulares, inclusive opt-out de 'venda' e compartilhamento para publicidade direcionada. A política menciona leis dos EUA, GDPR e 'certas leis nacionais e internacionais', sem citar a LGPD.",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Pedido de titular. A política diz que não é preciso criar conta e que a empresa pode pedir e-mail, identificador de cookie, de máquina ou de dispositivo para verificar a identidade. Distinto do opt-out de publicidade e de pesquisa de mercado (links de autoexclusão da política, não lidos)."
+      },
+      {
+        "type": "form",
+        "value": "https://www.comscore.com/About/Privacy/Data-Subject-Rights",
+        "evidence_id": "ev7",
+        "purposes": [
+          "data_subject_rights",
+          "access",
+          "deletion",
+          "correction",
+          "opt_out"
+        ],
+        "scope": "Comscore. Página de direitos dos titulares com formulários conforme a relação do titular com a empresa; linkada na política em português.",
+        "requires_identity_verification": null,
+        "requires_login": null,
+        "preferred": false,
+        "notes": "Página em inglês; os formulários não foram abertos."
+      }
+    ],
+    "identity_verification_requirements": "A empresa pode pedir informações adicionais para verificar a identidade (e-mail, identificador de cookie, de máquina e/ou de dispositivo); não é preciso criar conta.",
+    "notes": "Política em português (tradução da política dos EUA); canais globais da Comscore, sem menção à LGPD nem entidade brasileira. Exige, quando necessário, e-mail, identificador de cookie, de máquina ou de dispositivo."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.comscore.com/por/Sobre/office-locations",
+      "title": "Escritórios | Comscore",
+      "source_type": "official_website",
+      "excerpt": "Avenida Paulisto. n1.374. 11 andar, Bela Vista, CEP 01310-100. São Paulo, SP Brasil",
+      "locator": "Brazil",
+      "note": "O trecho preserva a grafia da página ('Paulisto'). A página lista também um endereço registrado na Rua Boa Vista, São Paulo.",
+      "supports": [
+        "brazil_operations",
+        "identity"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.comscore.com/por/Produtos/Ativacao",
+      "title": "Ativação | Comscore",
+      "source_type": "official_website",
+      "excerpt": "Combine dados comportamentais e contextuais multiplataforma para ativar um público-alvo acionável em computadores, dispositivos móveis e CTV",
+      "locator": null,
+      "note": "Página em português do site; a Comscore também publica estudos sobre o Brasil. A Audiência Preditiva é descrita como segmentação sem cookies.",
+      "supports": [
+        "products",
+        "third_party_delivery",
+        "categories",
+        "delivery_modes",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.comscore.com/por/Produtos/Ativacao",
+      "title": "Ativação | Comscore",
+      "source_type": "official_website",
+      "excerpt": "Ative os segmentos Comscore no seu DMP ou DSP de sua escolha",
+      "locator": null,
+      "note": "A página lista DSPs (Adobe, Amobee, Basis, DV360, MediaMath, The Trade Desk, Yahoo) onde a equipe disponibiliza PMPs.",
+      "supports": [
+        "third_party_delivery",
+        "delivery_modes",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.comscore.com/por/Sobre/Politica-de-Privacidade",
+      "title": "Política de Privacidade | Comscore",
+      "source_type": "privacy_policy",
+      "excerpt": "Informações coletadas usando cookies ScorecardResearch ou tecnologias similares (“Tags”).",
+      "locator": null,
+      "note": "A mesma seção diz que as tags coletam dados para o serviço ScorecardResearch, do grupo de pesquisa de mercado da Comscore.",
+      "supports": [
+        "privacy_policy",
+        "natural_persons",
+        "primary_identifiers",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.comscore.com/por/Sobre/Politica-de-Privacidade",
+      "title": "Política de Privacidade | Comscore",
+      "source_type": "privacy_policy",
+      "excerpt": "nossos clientes, que incluem, entre outros, empresas de mídia, marcas, empresas de relações públicas, redes de anúncios, provedores de serviços análise de dados, parceiros de distribuição e redes sociais e agências de marketing e publicidade; e",
+      "locator": "Compartilhamento para fins comerciais",
+      "note": "A seção seguinte diz que, sob leis estaduais americanas, a empresa 'vende' e compartilha para publicidade baseada em interesses 'identificadores online, Internet ou outra atividade de rede eletrónica, informações gerais de geolocalização (inferidas a partir do endereço IP)'. O trecho acima pode se referir também a visitantes do site, e a política não separa os dados dos produtos.",
+      "supports": [
+        "third_party_delivery",
+        "natural_persons",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.comscore.com/por/Sobre/Politica-de-Privacidade",
+      "title": "Política de Privacidade | Comscore",
+      "source_type": "privacy_policy",
+      "excerpt": "Você também poderá entrar em contato conosco pelo e-mail DSR@comscore.com",
+      "locator": "Direitos do titular",
+      "note": "A mesma seção indica a Página direitos dos titulares de dados e um telefone dos EUA.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.comscore.com/About/Privacy/Data-Subject-Rights",
+      "title": "Data Subject Rights | Comscore",
+      "source_type": "privacy_policy",
+      "excerpt": "To submit a DSR request in relation to personal information processed by Comscore, please fill out the appropriate form(s) linked below depending on your relationship with Comscore.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev8",
+      "url": "https://www.comscore.com/por/Sobre/Politica-de-Privacidade",
+      "title": "Política de Privacidade | Comscore",
+      "source_type": "privacy_policy",
+      "excerpt": "Talvez seja preciso solicitar informações adicionais para verificar sua identidade (por exemplo, seu endereço de e-mail, identificador de cookie, identificador de máquina e / ou identificador de dispositivo)",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "identity_verification",
+        "primary_identifiers"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "international_registry"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Registrada no registro de data brokers da Califórnia (pista de descoberta). A medição de audiência (painéis, ScorecardResearch) entrega resultados agregados e não foi considerada isoladamente. A política afirma que, com opt-out da pesquisa de mercado, as tags 'poderão apenas fazer uma contagem de sua visita' sem identificar o dispositivo."
+}

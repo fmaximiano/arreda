@@ -182,7 +182,8 @@
       "note": "A frase continua com contato (endereço, telefone, e-mail) e dados socioeconômicos (renda, ocupação, instrução).",
       "supports": [
         "natural_persons",
-        "personal_data_types"
+        "personal_data_types",
+        "privacy_policy"
       ],
       "accessed_at": "2026-12-03"
     },
