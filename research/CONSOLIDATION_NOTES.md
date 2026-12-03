@@ -21,3 +21,6 @@
 - infortexto (probable): CNPJ inapto desde 2018; sem oferta atual; só atividade passada documentada em ação do MPDFT. operational_status unknown. Candidata a inactive/excluded se nada surgir.
 - marketdata (excluded): consultoria CRM/martech do grupo WPP/VML; site SPA com Incapsula; reabrir se alguém ler no navegador.
 - help-data (probable): única fonte é reportagem antiga; sem site nem CNPJ.
+- allowme e brscan (excluded, merged): CNPJs baixados por incorporação (AllowMe 2024-04-30, BrScan 2021-08-31); sites redirecionam/inacessíveis; tratar como aliases de serasa-experian (com evidência do comunicado da Serasa) ou manter excluídos. Decidir na etapa 4.
+- serpro (confirmed provisório): Datavalid é validação contra base oficial, sem devolver a base; Consulta CPF devolve nome/situação/nascimento. Canal `pending` (Serpro é majoritariamente operador; PDC exige login gov.br). Decidir se registra o portal. Avaliar na verificação se entra como confirmed.
+- netrin (confirmed provisório): e-mail do DPO decodificado de data-cfemail do HTML; verificação independente deve conferir na página renderizada. Razão social do aviso difere da da BrasilAPI.
