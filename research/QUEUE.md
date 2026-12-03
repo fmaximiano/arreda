@@ -10,15 +10,15 @@ Gerada a partir de `research/discovery.jsonl` (campo `candidate_id`). Cada lote 
 | L4 | Publicidade | navegg, epsilon, criteo | concluído |
 | L5 | Consulta cadastral / localização (BR) | procob, credilink, previnity, direct-data, ph3a, shiftdata, think-data | concluído |
 | L6 | APIs de consulta por CPF (BR) | data-stone, credify, fontedata, idcerberus, dabra, konsulte, up-consultas | concluído |
-| L7 | APIs e hubs de consulta (BR) | api-brasil, cpf-cnpj, cpfhub, hub-do-desenvolvedor, infosimples, mega-consultas, consultacpfecnpj, antifraude-brasil | pendente |
+| L7 | APIs e hubs de consulta (BR) | api-brasil, cpf-cnpj, cpfhub, hub-do-desenvolvedor, infosimples, mega-consultas, consultacpfecnpj, antifraude-brasil | em andamento (sonnet) |
 | L8 | Localização de devedores e investigação | localize, datafour, pgmais, leme-forense, edossie, sismix, hunter, locacheck, relinq-score, risk-money, unit4-intouch | concluído |
 | L9 | Mailing B2C (1) | data-mailing, marketdata, contatus, contact-pro, telekall, infortexto, help-data, veles | concluído |
 | L10 | Mailing B2C (2) | base-mailing, personale, ged-leads, ananda-mailing, fg-mailing, midia-mundial, telek, data-base-brasil | em andamento (sonnet) |
-| L11 | Prospecção B2B estrangeira | apollo-io, lusha, zoominfo, snov-io, clearbit, forager, leadgenius | em andamento (sonnet) |
+| L11 | Prospecção B2B estrangeira | apollo-io, lusha, zoominfo, snov-io, clearbit, forager, leadgenius | concluído |
 | L12 | Prospecção B2B (BR, 1) | ramper, prospectei, capturama, casa-dos-dados, cnpj-biz, empresaqui, driva, cortex | pendente |
 | L13 | Prospecção B2B (BR, 2) | prospecta, prospecto, kaptto, dataseek, wivo, fulgurite, nock, leadeasy, leadfinder | pendente |
 | L14 | Identidade e antifraude (BR) | idwall, unico, certta, allowme, brscan, serpro, netrin | concluído |
-| L15 | Risco e identidade (estrangeiras) | lexisnexis-risk, transunion, mastercard-ekata, incode, sumsub, didit, oscilar | pendente |
+| L15 | Risco e identidade (estrangeiras) | lexisnexis-risk, transunion, mastercard-ekata, incode, sumsub, didit, oscilar | em andamento (sonnet) |
 | L16 | Background check | guep, hireright, first-advantage, checkr, hs-prevent, sherlocker | pendente |
 | L17 | Dados judiciais e compliance | escavador, jusbrasil, judit, tramitafind, alude, auto-crivo, advice-compliance | em andamento (sonnet) |
 | L18 | Audiência e DMP | tail, retargetly, opl-digital, social-miners, liveramp, acxiom, eyeota | concluído |
