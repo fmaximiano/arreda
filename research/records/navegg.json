@@ -1,0 +1,193 @@
+{
+  "id": "navegg",
+  "name": "Navegg",
+  "legal_name": null,
+  "cnpj": null,
+  "parent_company": "Dentsu",
+  "aliases": [],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.navegg.com/",
+  "operational_status": "active",
+  "description": "Plataforma brasileira de audiências e inteligência de dados (DMP/CDP), marca do grupo dentsu desde 2016. Segundo a dentsu, cobre 84% da internet no Brasil, constrói audiências por interesse e intenção de compra e entrega audiências prontas em DSPs, além de estudos de audiência. Fontes de terceiros descrevem a coleta de dados de navegação por uma tag JavaScript instalada em sites parceiros, com mais de 100 milhões de usuários segmentados. Os titulares tendem a ser identificados por cookie e ID de dispositivo, não por CPF; a política de privacidade da Navegg não pôde ser lida para confirmar isso.",
+  "products": [
+    {
+      "name": "Navegg DMP e Activation",
+      "description": "Construção de audiências por interesse e intenção de compra e disponibilização de audiências qualificadas em DSPs para anunciantes, segundo a página da Navegg no site da dentsu Brasil.",
+      "evidence_ids": [
+        "ev1",
+        "ev2"
+      ]
+    },
+    {
+      "name": "Navegg Analytics e Discovery",
+      "description": "Análise de visitantes de sites (oferecida sem custo, segundo a dentsu) e estudos de audiência sobre interesses e intenções de compra.",
+      "evidence_ids": [
+        "ev1"
+      ]
+    }
+  ],
+  "categories": [
+    "advertising",
+    "consumer_profiling"
+  ],
+  "personal_data_types": [
+    "cookie_id",
+    "device_id",
+    "ip_address",
+    "online_behavior",
+    "interests",
+    "demographics",
+    "geolocation"
+  ],
+  "primary_identifiers": [
+    "cookie_id",
+    "device_id"
+  ],
+  "data_sources": [
+    "online_tracking"
+  ],
+  "delivery_modes": [
+    "audience_segments"
+  ],
+  "classification": "probable",
+  "rationale": "Marca do grupo dentsu com atuação no Brasil demonstrada pela própria dentsu (ev1, ev3) e pela imprensa (ev6). A entrega de audiências a DSPs aparece em fonte primária (ev2). A coleta de dados de navegação em sites de terceiros e os identificadores usados (cookie, ID de dispositivo) só estão documentados por catálogos de terceiros (ev4, ev5), e a entidade jurídica responsável não foi confirmada.",
+  "pending_checks": [
+    "Ler a política de privacidade e os termos da Navegg (https://www.navegg.com/politica-de-privacidade/ e https://www.navegg.com/en/privacy-policy/). O site respondeu 403 (Access Denied, Akamai) a todas as requisições deste ambiente, e o arquivo do web.archive.org não estava acessível.",
+    "Confirmar em fonte primária a coleta de dados de navegação em sites de terceiros (tag JavaScript) e os identificadores (cookie, ID de dispositivo) usados para segmentar pessoas.",
+    "Confirmar a entidade controladora e o CNPJ. O Evidon cita 'Navegg S.A.'; a BrasilAPI mostra o CNPJ 12285481000108 (NVG PARTICIPACOES LTDA., nome fantasia NAVEGG, ativa), mas falta documento da Navegg que vincule a marca a esse CNPJ.",
+    "Localizar canal de titular e de opt-out publicado pela Navegg (página de opt-out e encarregado)."
+  ],
+  "next_action": "Abrir https://www.navegg.com/politica-de-privacidade/ e a página de opt-out a partir de uma rede não bloqueada pelo Akamai (ou de uma cópia arquivada), extrair trechos sobre coleta, identificadores, compartilhamento com DSPs e parceiros, encarregado e CNPJ, e reavaliar para confirmed.",
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "A política da Navegg (navegg.com) não pôde ser lida: 403 do Akamai em todas as URLs do domínio. A política da dentsu Brasil (ev7) se aplica ao site da dentsu e exclui expressamente o tratamento feito na prestação de serviços a clientes, por isso seu encarregado não foi registrado como canal da Navegg. O e-mail de contato citado pelo Evidon vem de agregador e não foi usado. A página da dentsu traz um e-mail comercial da Navegg ('Fale com o time da Navegg'), que não é canal de titular."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.dentsu.com/br/pt/navegg",
+      "title": "Navegg | dentsu Brasil",
+      "source_type": "official_website",
+      "excerpt": "Somos uma plataforma brasileira de audiências e inteligência de dados. Começamos no Brasil, onde hoje cobrimos 84% da internet, e levamos esse conhecimento para toda a América Latina.",
+      "locator": null,
+      "note": "Página da Navegg no site da dentsu Brasil, controladora da marca. A mesma página descreve o produto DMP: 'Fale com as pessoas certas, por interesse e intenção de compra.'",
+      "supports": [
+        "identity",
+        "brazil_operations",
+        "categories",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.dentsu.com/br/pt/navegg",
+      "title": "Navegg | dentsu Brasil",
+      "source_type": "official_website",
+      "excerpt": "Activation | Ativar Audiências qualificadas prontas nas DSPs.",
+      "locator": "Seção de soluções",
+      "note": null,
+      "supports": [
+        "third_party_delivery",
+        "delivery_modes",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://www.dentsu.com/news-releases/dentsu-aegis-network-acquires-navegg-in-brazil",
+      "title": "Dentsu Aegis Network acquires Navegg in Brazil",
+      "source_type": "official_website",
+      "excerpt": "Navegg's proprietary technology classifies the Internet User based on the browsing behavior.",
+      "locator": "About Navegg",
+      "note": "Comunicado de 8/1/2016, que anuncia a compra da Navegg pela Dentsu Aegis Network. Na época, a Navegg declarava base de mais de 250 milhões de internautas em mais de 100.000 sites.",
+      "supports": [
+        "parent_company",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://help.mediasmart.io/kb/guide/en/navegg-AcJ8un6Wgp/Steps/3154414",
+      "title": "Navegg | mediasmart Knowledge Base",
+      "source_type": "third_party_catalog",
+      "excerpt": "Navegg collects navigation data on every website that has Navegg’s technology, a JavaScript tag.",
+      "locator": null,
+      "note": "Base de conhecimento de uma DSP que integra audiências da Navegg ('Navegg Audiences'). A mesma página diz: 'It has over 100 million online users segmented according to their interests, purchase intention, online behavior, and social-demographics information.'",
+      "supports": [
+        "external_sources",
+        "data_sources",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://cop.evidon.com/companies/navegg",
+      "title": "Navegg | Evidon",
+      "source_type": "third_party_catalog",
+      "excerpt": "Pseudônimo : Dados baseados em localização, Endereço IP, ID do dispositivo",
+      "locator": "Que dados são recolhidos por esta empresa?",
+      "note": "Perfil mantido pela Evidon, sem endosso da empresa. Indica dados de cookies, compartilhamento com terceiros e opt-out por cookie de exclusão.",
+      "supports": [
+        "personal_data_types",
+        "primary_identifiers"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.meioemensagem.com.br/portfoliodeagencias/conteudos/dentsu-brasil-expande-navegg-e-amplia-oferta-de-solucoes-de-dados-e-audiencia",
+      "title": "Dentsu Brasil expande Navegg e amplia oferta de soluções de dados e audiência",
+      "source_type": "press",
+      "excerpt": "Com 17 anos de atuação, a Navegg, marca do grupo dentsu, é uma empresa brasileira que atende anunciantes, publishers e plataformas de mídia",
+      "locator": null,
+      "note": "Publicado em 08/10/2026 no portfólio de agências do Meio & Mensagem.",
+      "supports": [
+        "brazil_operations",
+        "parent_company",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.dentsu.com/br/pt/policies/privacidade",
+      "title": "Política de Privacidade | dentsu Brasil",
+      "source_type": "privacy_policy",
+      "excerpt": "Atenção! Essa Política de Privacidade não se aplica ao tratamento de seus dados pessoais realizados pela dentsu Brasil na execução de serviços prestados aos nossos clientes.",
+      "locator": "1.3",
+      "note": null,
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev8",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/12285481000108",
+      "title": "BrasilAPI: CNPJ 12285481000108",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"NVG PARTICIPACOES LTDA.\"",
+      "locator": null,
+      "note": "Consulta pontual (JSON, sem texto extraível por fetch_text). O mesmo JSON traz \"nome_fantasia\":\"NAVEGG\", situação cadastral ATIVA e município São Paulo/SP. O vínculo com a controladora da plataforma Navegg não foi confirmado em documento da empresa.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "initial_list"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Segundo o resultado de busca (não confirmado, página bloqueada), o FAQ da Navegg diria que a empresa só trabalha com dados não identificáveis e não coleta nome, e-mail, endereço ou documento. Mesmo assim, perfis por cookie e ID de dispositivo podem ser dados pessoais. O site do ConsentStack descreve a Navegg (domínio de rastreamento navdmp.com) compartilhando segmentos com parceiros de demanda, mas não foi usado como evidência por ser fonte de baixa confiabilidade."
+}

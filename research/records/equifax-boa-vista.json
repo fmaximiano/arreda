@@ -1,0 +1,292 @@
+{
+  "id": "equifax-boa-vista",
+  "name": "Equifax BoaVista",
+  "legal_name": "Boa Vista Serviços S.A.",
+  "cnpj": "11725176000127",
+  "parent_company": "Equifax do Brasil (controlada pela Equifax Inc.)",
+  "aliases": [
+    "Equifax Boa Vista",
+    "Boa Vista Serviços",
+    "Boa Vista SCPC",
+    "BVS",
+    "SCPC"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://www.equifax.com.br",
+  "operational_status": "active",
+  "description": "Birô de crédito que administra o SCPC (cadastro de inadimplentes) e atua como gestor de banco de dados do Cadastro Positivo; vende a empresas consultas e relatórios de crédito sobre pessoas físicas e jurídicas por CPF ou CNPJ. Também comercializa enriquecimento de bases (DataPlus), listas de leads segmentadas (Prospecção Qualificada) e soluções de validação de identidade e prevenção a fraudes.",
+  "products": [
+    {
+      "name": "SCPC, Cadastro Positivo e relatórios de crédito (Acerta, score)",
+      "description": "Atividade de birô: negativação no SCPC, gestão do Cadastro Positivo e consultas de CPF/CNPJ com dados cadastrais, restritivos, comportamentais e score, vendidas a empresas por portal com login.",
+      "evidence_ids": [
+        "ev1",
+        "ev2"
+      ]
+    },
+    {
+      "name": "DataPlus",
+      "description": "Enriquecimento e limpeza da base enviada pelo cliente com dados da Equifax BoaVista (renda presumida, score, histórico de pagamentos) e atribuição de CPF a partir de nome e endereço; entrega em lote.",
+      "evidence_ids": [
+        "ev9"
+      ]
+    },
+    {
+      "name": "Prospecção Qualificada",
+      "description": "Entrega de novos leads e contatos segmentados com dados cadastrais, demográficos, socioeconômicos e de crédito, em lote ou autosserviço.",
+      "evidence_ids": [
+        "ev9",
+        "ev10"
+      ]
+    }
+  ],
+  "categories": [
+    "credit_intelligence",
+    "data_aggregation",
+    "data_enrichment",
+    "lead_generation",
+    "fraud_prevention"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "address",
+    "demographics",
+    "credit_score",
+    "credit_history",
+    "debts",
+    "payment_history",
+    "biometrics",
+    "document_images"
+  ],
+  "primary_identifiers": [
+    "cpf",
+    "name",
+    "address"
+  ],
+  "data_sources": [
+    "public_records",
+    "positive_credit_registry",
+    "client_contributed",
+    "commercial_partners"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "batch_file",
+    "reports"
+  ],
+  "classification": "confirmed",
+  "rationale": "Boa Vista Serviços S.A. identificada no aviso de privacidade e no registro (ev3, ev4); site e aviso descrevem dados de pessoas físicas no Brasil (ev1, ev4) obtidos de cartórios, juntas, diários oficiais, BACEN, instituições financeiras e parceiros (ev5) e fornecidos a clientes, parceiros e revendedores (ev6), com consulta por CPF (ev2), enriquecimento e leads (ev9, ev10).",
+  "pending_checks": [
+    "Confirmar na lista oficial do Banco Central o registro atual de GBD do Cadastro Positivo (página do BCB renderizada por JavaScript)."
+  ],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://www.equifax.com.br/legal/termo-de-uso-e-aviso-de-privacidade/",
+    "policy_evidence_id": "ev4",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "bvs_dpo@equifax.com",
+        "evidence_id": "ev7",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact",
+          "opt_out"
+        ],
+        "scope": "Titulares de dados tratados pela Equifax BoaVista (Boa Vista Serviços S.A.) no Brasil, incluindo oposição às soluções de marketing qualificado e prospecção de clientes.",
+        "requires_identity_verification": true,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "A página LGPD (https://www.equifax.com.br/lgpd/) repete o mesmo e-mail. Exige cópia de documento oficial com foto e selfie com o documento (ev8)."
+      }
+    ],
+    "identity_verification_requirements": "Cópia simples de documento oficial com foto (RG, CNH ou passaporte) e selfie segurando o documento (ev8).",
+    "notes": "O 'Portal de Auto Consulta' do consumidor (consumidor.boavistaservicos.com.br) exige cadastro e login; não foi usado como canal de direitos. O formulário 'DPO and Privacy Form' linkado no aviso aponta para endereço interno não público (link quebrado). O aviso informa que a imagem do documento enviada pode ser reutilizada em produtos de autenticação vendidos a clientes."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.equifax.com.br/",
+      "title": "Equifax BoaVista - página inicial",
+      "source_type": "official_website",
+      "excerpt": "Como administradora do SCPC e Gestora de Banco de Dados do Cadastro Positivo, trabalhamos com dados exclusivos, confiáveis e atualizados sobre a pessoa física e jurídica",
+      "locator": null,
+      "note": "O domínio boavistaservicos.com.br redireciona para equifax.com.br. O rodapé traz 'Boa Vista Serviços S.A.' e 'CNPJ 11.725.176/0001-27'.",
+      "supports": [
+        "identity",
+        "brazil_operations",
+        "natural_persons",
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://www.equifax.com.br/",
+      "title": "Equifax BoaVista - página inicial",
+      "source_type": "official_website",
+      "excerpt": "Após logar, para realizar a consulta será necessário apenas o número CPF para Pessoa Física ou CNPJ para Pessoa Jurídica que você deseja consultar.",
+      "locator": "Perguntas frequentes",
+      "note": "A mesma página informa que as soluções são destinadas apenas a empresas (exigem CNPJ) e oferece negativação de devedores no SCPC.",
+      "supports": [
+        "third_party_delivery",
+        "primary_identifiers",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/11725176000127",
+      "title": "BrasilAPI, consulta de CNPJ 11.725.176/0001-27",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"BOA VISTA SERVICOS S.A.\"",
+      "locator": null,
+      "note": "Resposta JSON com situação cadastral ATIVA, município Barueri/SP.",
+      "supports": [
+        "legal_name",
+        "cnpj",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://www.equifax.com.br/legal/termo-de-uso-e-aviso-de-privacidade/",
+      "title": "Termo de Uso e Aviso de Privacidade - Equifax BoaVista",
+      "source_type": "privacy_policy",
+      "excerpt": "Este Aviso de Privacidade descreve como a Equifax BoaVista (“Equifax”, “BoaVista”, “nós”, e “nosso”) trata dados pessoais de indivíduos no Brasil. A Equifax BoaVista é uma filial da Equifax Inc., cuja sede está localizada nos Estados Unidos.",
+      "locator": "Abertura (última atualização: maio de 2026)",
+      "note": "O rodapé desta página identifica 'Boa Vista Serviços S.A.' e 'CNPJ 11.725.176/0001-27'.",
+      "supports": [
+        "privacy_policy",
+        "brazil_operations",
+        "parent_company",
+        "identity"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://www.equifax.com.br/legal/termo-de-uso-e-aviso-de-privacidade/",
+      "title": "Termo de Uso e Aviso de Privacidade - Equifax BoaVista",
+      "source_type": "privacy_policy",
+      "excerpt": "coletadas de fontes legítimas como Cartórios de Protestos, Juntas Comerciais, Cartórios Distribuidores Judiciais, publicações em Diários Oficiais, Cadastro de Emitentes de Cheques sem Fundos do BACEN, além de dados fornecidos por instituições financeiras, nossos clientes, empresas parceiras",
+      "locator": "Sobre nós",
+      "note": "Frase iniciada por 'Nosso banco de dados contém informações de mais de 282 milhões de CPFs e CNPJs'.",
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://www.equifax.com.br/legal/termo-de-uso-e-aviso-de-privacidade/",
+      "title": "Termo de Uso e Aviso de Privacidade - Equifax BoaVista",
+      "source_type": "privacy_policy",
+      "excerpt": "O acesso às informações contidas em nossos produtos e serviços é restrito às empresas do grupo econômico da Equifax BoaVista, aos nossos clientes, parceiros, fornecedores, revendedores e distribuidores que as utilizam para atingimento das finalidades informadas acima.",
+      "locator": "Compartilhamento de dados pessoais com terceiros",
+      "note": "As finalidades incluem auxiliar clientes em ofertas de marketing, atualização de dados cadastrais em bancos de dados de clientes e validação de identidade em sistemas de terceiros.",
+      "supports": [
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.equifax.com.br/legal/termo-de-uso-e-aviso-de-privacidade/",
+      "title": "Termo de Uso e Aviso de Privacidade - Equifax BoaVista",
+      "source_type": "privacy_policy",
+      "excerpt": "Para exercer seus direitos ou tirar dúvidas sobre o tratamento de seus dados pessoais, entre em contato por um dos canais abaixo: E-mail: bvs_dpo@equifax.com",
+      "locator": "Canal de atendimento aos titulares de dados",
+      "note": "Seguem telefone 3003-0201 e prazo de resposta de até 15 dias. O link 'DPO and Privacy Form' da mesma página aponta para um endereço interno de homologação (webcoe-mktglobalstaging...gcp.efx), não acessível ao público.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev8",
+      "url": "https://www.equifax.com.br/legal/termo-de-uso-e-aviso-de-privacidade/",
+      "title": "Termo de Uso e Aviso de Privacidade - Equifax BoaVista",
+      "source_type": "privacy_policy",
+      "excerpt": "solicitamos o envio de uma cópia simples de um documento de identificação oficial (RG, CNH ou passaporte) e uma foto selfie nítida, em que apareçam seu rosto e o documento ao lado, de forma legível.",
+      "locator": "Canal de atendimento aos titulares de dados",
+      "note": "O parágrafo seguinte informa que o documento com foto mantido na base poderá ser usado nas soluções de autenticação, prevenção a fraudes e validação cadastral comercializadas a clientes.",
+      "supports": [
+        "identity_verification"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev9",
+      "url": "https://www.equifax.com.br/negocios/produto/dataplus/",
+      "title": "DataPlus - Equifax BoaVista",
+      "source_type": "official_website",
+      "excerpt": "Enquanto a Prospecção Qualificada entrega novos leads e contatos para que as empresas possam encontrar clientes, o DataPlus tem como entrega o enriquecimento de uma base própria.",
+      "locator": "Perguntas frequentes",
+      "note": "A página descreve ainda 'Atribuição de documentos: Identifique CPFs e CNPJs a partir de outros atributos, como nome e endereço' e entrega 'Em lote, por meio da plataforma de compartilhamento seguro'.",
+      "supports": [
+        "products",
+        "categories",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev10",
+      "url": "https://www.equifax.com.br/negocios/produto/prospeccao-qualificada/",
+      "title": "Prospecção Qualificada - Equifax BoaVista",
+      "source_type": "official_website",
+      "excerpt": "Dados cadastrais, demográficos, socioeconômicos, positivos e negativos de crédito",
+      "locator": "Dados variados",
+      "note": "Mesma página: segmentação por filtros e atributos, 'Base de pré-aprovados' e entrega 'Em lote ou em formato de autosserviço'.",
+      "supports": [
+        "products",
+        "personal_data_types",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev11",
+      "url": "https://convergenciadigital.com.br/governo/rachado-stj-condena-bureau-de-credito-por-compartilhamento-de-dados-pessoais/",
+      "title": "Rachado, STJ condena bureau de crédito por compartilhamento de dados pessoais (Convergência Digital)",
+      "source_type": "press",
+      "excerpt": "O Superior Tribunal de Justiça decidiu que a Boa Vista Serviços não poderia ter compartilhado dados cadastrais de um consumidor sem sua autorização prévia.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev12",
+      "url": "https://investor.equifax.com/news-events/press-releases/detail/1299/equifax-completes-acquisition-of-boa-vista-servios",
+      "title": "Equifax Completes Acquisition of Boa Vista Serviços (Equifax Investor Relations)",
+      "source_type": "official_website",
+      "excerpt": "Boa Vista Serviços, an Equifax company, is now a wholly-owned subsidiary of Equifax do Brasil (\"Equifax Brasil\").",
+      "locator": null,
+      "note": "O mesmo comunicado informa que a Equifax detém 80% da Equifax Brasil e a Associação Comercial de São Paulo e outros ex-acionistas, 20%.",
+      "supports": [
+        "parent_company"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "initial_list",
+    "market",
+    "research_press",
+    "reference_project"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Decisão de entidade: no Brasil, o site equifax.com.br, o aviso de privacidade e o SCPC são da Boa Vista Serviços S.A. (CNPJ 11.725.176/0001-27); a Equifax do Brasil é holding que a detém integralmente desde agosto de 2023 (ev12). Não se localizou, em fonte primária lida, operação de dados ao consumidor em nome próprio da Equifax do Brasil, por isso há um único registro, com Equifax como marca. Indício judicial (fonte de imprensa, ev11): a 3ª Turma do STJ condenou a Boa Vista por disponibilizar a terceiros dados cadastrais de consumidor sem autorização; a 4ª Turma tem entendimento diverso em caso semelhante, segundo a mesma imprensa."
+}

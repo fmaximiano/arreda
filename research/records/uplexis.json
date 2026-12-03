@@ -1,0 +1,55 @@
+{
+  "id": "uplexis",
+  "name": "upLexis",
+  "legal_name": "upLexis Tecnologia Ltda.",
+  "cnpj": "06242066000174",
+  "parent_company": null,
+  "aliases": ["upMiner", "upLink", "upSearch", "Ficha Cadastral upLexis"],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://uplexis.com.br/",
+  "operational_status": "active",
+  "description": "Empresa de Barueri (SP) que vende a empresas a plataforma upMiner e APIs de background check, due diligence e enriquecimento de dados. A partir de CPF, CNPJ, nome ou razão social, a plataforma coleta e cruza dados de pessoas físicas e jurídicas em mais de 2.000 fontes públicas e privadas: processos judiciais, bens, listas restritivas e PEP, relacionamentos familiares e societários, e-mails, telefones e localização. Entrega dossiês, fichas cadastrais, teias de relacionamento e enriquecimento de bases em lote.",
+  "products": [
+    {"name": "upMiner (Dossiês, upSearch, Enriquecimento de Dados)", "description": "Plataforma que automatiza buscas em milhares de fontes sobre pessoas físicas e jurídicas a partir de CPF ou CNPJ e gera relatórios, consulta processual em todos os tribunais e enriquecimento de bases cadastrais em lote.", "evidence_ids": ["ev3", "ev4", "ev5"]},
+    {"name": "Ficha Cadastral", "description": "Consulta por nome, CPF, razão social ou CNPJ que retorna dados de perfil, relacionamentos familiares e societários, e-mail, telefone e localização, exportável em PDF ou CSV.", "evidence_ids": ["ev2", "ev3"]},
+    {"name": "upLink", "description": "Teia de relacionamentos entre pessoas e empresas: sócios, representantes legais, parentes, vizinhos e correlacionados.", "evidence_ids": ["ev6"]},
+    {"name": "Marketplace de APIs", "description": "APIs com dados cadastrais, financeiros, jurídicos, socioambientais, listas de sanções e PEP para integração aos sistemas do cliente.", "evidence_ids": ["ev7"]}
+  ],
+  "categories": ["background_check", "data_aggregation", "data_enrichment", "people_search", "fraud_prevention"],
+  "personal_data_types": ["name", "cpf", "family_relations", "corporate_roles", "email", "phone", "address", "lawsuits", "pep_status", "sanctions_lists", "vehicles", "real_estate"],
+  "primary_identifiers": ["cpf", "name"],
+  "data_sources": ["public_records", "open_government_data", "public_web", "commercial_partners", "client_contributed"],
+  "delivery_modes": ["web_platform", "api", "reports", "batch_file"],
+  "classification": "confirmed",
+  "rationale": "Identidade: razão social e CNPJ no rodapé do site (ev1) e na política (ev8). Brasil e pessoas físicas: consulta por CPF em todos os tribunais do país (ev4) e ficha cadastral com relacionamentos familiares, e-mail e telefone de pessoas (ev2). Fontes externas: mais de 2.000 fontes públicas e privadas (ev3) e, na política, fontes públicas, parceiros e fornecedores de dados (ev8). Entrega a terceiros: plataforma e APIs vendidas a empresas para background check e due diligence (ev5, ev7).",
+  "pending_checks": [],
+  "next_action": null,
+  "privacy": {
+    "policy_url": "https://uplsite.cdn.prismic.io/uplsite/d0yczYvVS1BnO6RB_Pol%C3%ADticadePrivacidadeeTratamentodeDadosdaupLexis-Vers%C3%A3o7-2026.pdf",
+    "policy_evidence_id": "ev8",
+    "contact_status": "official",
+    "channels": [
+      {"type": "email", "value": "privacidade@uplexis.com.br", "evidence_id": "ev9", "purposes": ["general_privacy", "data_subject_rights"], "scope": "upLexis Tecnologia Ltda.; página institucional sobre LGPD.", "requires_identity_verification": null, "requires_login": false, "preferred": false, "notes": "Também na seção 7 da política (PDF). A política diz que o titular pode pedir confirmação, acesso, retificação, limitação, oposição e exclusão ao encarregado pelo 'Canal de Atendimento'."},
+      {"type": "email", "value": "dpo@uplexis.com.br", "evidence_id": "ev9", "purposes": ["dpo_contact", "data_subject_rights"], "scope": "Encarregado da upLexis Tecnologia Ltda.", "requires_identity_verification": null, "requires_login": false, "preferred": false, "notes": null}
+    ],
+    "identity_verification_requirements": null,
+    "notes": "A página de LGPD diz que a upLexis se classifica como operadora (ev10). Pedidos sobre dados exibidos nos relatórios podem ser remetidos aos clientes; não há instrução específica para pessoas sem conta."
+  },
+  "evidence": [
+    {"id": "ev1", "url": "https://uplexis.com.br/", "title": "upLexis, página inicial", "source_type": "official_website", "excerpt": "© 2026. Todos os direitos reservados à upLexis Tecnologia LTDA. CNPJ: 06.242.066/0001-74", "locator": "Rodapé", "note": "CNPJ conferido na BrasilAPI (https://brasilapi.com.br/api/cnpj/v1/06242066000174): razão social UPLEXIS TECNOLOGIA LTDA, situação ATIVA, Barueri/SP.", "supports": ["identity", "legal_name", "cnpj", "operational_status"], "accessed_at": "2026-12-03"},
+    {"id": "ev2", "url": "https://uplexis.com.br/produtos/ficha-cadastral/", "title": "Ficha Cadastral", "source_type": "official_website", "excerpt": "Tenha em mãos informações estratégicas como relacionamentos familiares e societários, contatos de e-mail e telefone e dados de localização, facilitando investigações corporativas, validação de informações e análise de vínculos empresariais.", "locator": null, "note": "A mesma página diz: 'Busque por nome, CPF, razão social e CNPJ'.", "supports": ["natural_persons", "personal_data_types", "products", "primary_identifiers"], "accessed_at": "2026-12-03"},
+    {"id": "ev3", "url": "https://uplexis.com.br/produtos/ficha-cadastral/", "title": "Ficha Cadastral", "source_type": "official_website", "excerpt": "Automatize a coleta e o cruzamento de dados de pessoas físicas e jurídicas em mais de 2.000 fontes públicas e privadas.", "locator": "'Conheça mais sobre a upMiner'", "note": null, "supports": ["external_sources", "natural_persons", "products"], "accessed_at": "2026-12-03"},
+    {"id": "ev4", "url": "https://uplexis.com.br/", "title": "upLexis, página inicial", "source_type": "official_website", "excerpt": "Apenas com CPF ou CNPJ, você é capaz de consultar de uma única vez todos os tribunais do país e ter acesso a uma base com mais de 570 milhões de processos.", "locator": "'Busca jurídica'", "note": null, "supports": ["brazil_operations", "primary_identifiers", "personal_data_types"], "accessed_at": "2026-12-03"},
+    {"id": "ev5", "url": "https://uplexis.com.br/solucoes/enriquecimento-de-dados/", "title": "Enriquecimento de Dados", "source_type": "official_website", "excerpt": "Enriqueça sua base de dados de forma inteligente, utilizando apenas o CPF ou CNPJ. Automatize a coleta de informações relevantes sobre pessoas físicas e jurídicas, agregando dados públicos e estruturados em poucos segundos.", "locator": null, "note": "A FAQ da página cita upload de arquivos com nome, CPF, razão social e CNPJ para processamento em massa e atualização de endereço e telefone.", "supports": ["third_party_delivery", "categories", "delivery_modes", "primary_identifiers"], "accessed_at": "2026-12-03"},
+    {"id": "ev6", "url": "https://uplexis.com.br/", "title": "upLexis, página inicial", "source_type": "official_website", "excerpt": "Visualize as conexões entre pessoas e empresas de forma instantânea em uma teia de relacionamentos dinâmica e interativa. Identifique relações diretas ou indiretas entre sócios, representantes legais, parentes, vizinhos e correlacionados.", "locator": "'Teia de relacionamentos' (upLink)", "note": null, "supports": ["products", "personal_data_types"], "accessed_at": "2026-12-03"},
+    {"id": "ev7", "url": "https://uplexis.com.br/produtos/marketplace-de-apis/", "title": "Marketplace de APIs", "source_type": "official_website", "excerpt": "Consulte dados cadastrais, financeiros, jurídicos, socioambientais e muitos outros em poucos minutos e otimize práticas como due diligence e background check.", "locator": "'Algumas das nossas APIs'", "note": "A página também oferece APIs de listas de sanções, PEP e watchlists fornecidas pela Info4C.", "supports": ["third_party_delivery", "delivery_modes", "products"], "accessed_at": "2026-12-03"},
+    {"id": "ev8", "url": "https://uplsite.cdn.prismic.io/uplsite/d0yczYvVS1BnO6RB_Pol%C3%ADticadePrivacidadeeTratamentodeDadosdaupLexis-Vers%C3%A3o7-2026.pdf", "title": "Política de Privacidade e Tratamento de Dados, v.7.0", "source_type": "privacy_policy", "excerpt": "Podemos obter informações, incluindo Dados Pessoais, de terceiros e de outras fontes de dados, como fontes públicas, parceiros e clientes.", "locator": "Seção 1, 'Informação de fontes externas'", "note": "PDF; trecho extraído com pdftotext, pois fetch_text.py não lê PDF. Como fontes públicas, a política lista registros públicos, setor público e reguladores, listas de sanções e PEP, sites da internet e buscadores. Como fontes não públicas, lista o titular, entidades comerciais e seus clientes e 'Fornecedores e parceiros de dados nacionais e internacionais'. O cabeçalho traz a razão social e o CNPJ 06.242.066/0001-74.", "supports": ["external_sources", "data_sources", "privacy_policy", "legal_name"], "accessed_at": "2026-12-03"},
+    {"id": "ev9", "url": "https://uplexis.com.br/lgpd-significado/", "title": "O que é LGPD? (upLexis)", "source_type": "official_website", "excerpt": "Envie um e-mail para privacidade@uplexis.com.br ou através do contato direto com nosso DPO, e-mail dpo@uplexis.com.br", "locator": "'Ficou com alguma dúvida?'", "note": "Os mesmos endereços aparecem na seção 7 da política em PDF ('Canais de Atendimento ou e-mail: privacidade@uplexis.com.br ou dpo@uplexis.com.br').", "supports": ["privacy_channel"], "accessed_at": "2026-12-03"},
+    {"id": "ev10", "url": "https://uplexis.com.br/lgpd-significado/", "title": "O que é LGPD? (upLexis)", "source_type": "official_website", "excerpt": "A upLexis fornece a solução final para o mercado, sendo assim uma Operadora do Tratamento dos Dados Pessoais.", "locator": "'Dentre os Agentes Principais, como a upLexis se classifica?'", "note": null, "supports": ["notes"], "accessed_at": "2026-12-03"}
+  ],
+  "discovery_sources": ["initial_list"],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "A upLexis se classifica como operadora (ev10), mas o site descreve coleta própria e cruzamento de dados de pessoas físicas em mais de 2.000 fontes públicas e privadas, entregues a clientes (ev3, ev5, ev7). Por isso o registro foi mantido no escopo; o enquadramento como operadora é declaração da empresa. A política (seção 2) também diz que a empresa fornece 'informações comerciais, que podem conter dados pessoais para as atividades de marketing e prospecção de novos negócios', e afirma que não vende dados pessoais a terceiros para uso promocional. Os bens (vehicles, real_estate) vêm da página do upSearch (imóveis, veículos, aeronaves, marcas e patentes)."
+}

@@ -1,0 +1,180 @@
+{
+  "id": "speedio",
+  "name": "Speedio",
+  "legal_name": "SPEED IO - SERVICOS ESPECIALIZADOS LTDA",
+  "cnpj": "21071712000171",
+  "parent_company": null,
+  "aliases": [],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://speedio.com.br/",
+  "operational_status": "active",
+  "description": "Plataforma e API de geração e enriquecimento de leads B2B que fornecem a clientes dados de empresas brasileiras, incluindo o quadro de sócios e administradores e tomadores de decisão com nome, cargo, e-mail e perfil do LinkedIn, extraídos de perfis públicos do LinkedIn e de outras fontes.",
+  "products": [
+    {
+      "name": "API Speedio, Buscar Tomadores de Decisão",
+      "description": "Endpoint que devolve, por CNPJ, os decisores da empresa com nome, cargo, departamento, localização, e-mail e dados do perfil do LinkedIn.",
+      "evidence_ids": [
+        "ev4",
+        "ev5"
+      ]
+    },
+    {
+      "name": "API Speedio, Buscar Leads Enriquecidos por CNPJ",
+      "description": "Endpoint que devolve dados cadastrais e de contato da empresa, incluindo nomes e qualificações de sócios e administradores.",
+      "evidence_ids": [
+        "ev1",
+        "ev6"
+      ]
+    }
+  ],
+  "categories": [
+    "lead_generation",
+    "data_enrichment"
+  ],
+  "personal_data_types": [
+    "name",
+    "corporate_roles",
+    "occupation",
+    "professional_contact",
+    "email",
+    "social_media"
+  ],
+  "primary_identifiers": [
+    "name"
+  ],
+  "data_sources": [
+    "social_media",
+    "not_disclosed"
+  ],
+  "delivery_modes": [
+    "api",
+    "web_platform"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade pela documentação da API, que mostra a razão social e o CNPJ da própria Speedio (ev2), conferidos no registro (ev3). Brasil e entrega a terceiros: API de enriquecimento de leads sobre empresas brasileiras, com credenciais fornecidas a clientes (ev1, ev7). Pessoas físicas: decisores com perfis, contatos e LinkedIn, e sócios/administradores (ev4, ev6). Fontes externas: perfis públicos do LinkedIn e outras fontes (ev5).",
+  "pending_checks": [
+    "Localizar a política de privacidade e o canal do encarregado no site speedio.com.br (bloqueado ao fetch_text com HTTP 403), verificando se atende titulares que não são clientes."
+  ],
+  "next_action": "Revisar speedio.com.br/politica-de-privacidade em navegador (revisão renderizada) e registrar o canal oficial, se houver.",
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "O site speedio.com.br (inclusive /politica-de-privacidade e sitemap) devolveu HTTP 403 ao fetch_text em 2026-12-02 e 2026-12-03; o blog e a documentação não trazem política nem canal do encarregado. Busca na web não localizou política em outro domínio."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://docs.speedio.com.br/introducao",
+      "title": "Introdução à API Speedio",
+      "source_type": "api_docs",
+      "excerpt": "A API Speedio oferece acesso programático à nossa plataforma de geração e enriquecimento de leads B2B. Com nossa API, você pode buscar informações detalhadas sobre empresas brasileiras, validar dados e enriquecer suas bases de leads.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "brazil_operations",
+        "third_party_delivery",
+        "products",
+        "delivery_modes",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://docs.speedio.com.br/introducao",
+      "title": "Introdução à API Speedio",
+      "source_type": "api_docs",
+      "excerpt": "\"razao_social\": \"SPEED IO - SERVICOS ESPECIALIZADOS LTDA\"",
+      "locator": null,
+      "note": "Exemplo de resposta da própria documentação, que consulta o CNPJ 21071712000171 da Speedio (nome fantasia SPEEDIO, website speedio.com.br).",
+      "supports": [
+        "identity",
+        "legal_name"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/21071712000171",
+      "title": "BrasilAPI, consulta de CNPJ 21.071.712/0001-71",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"SPEED IO - SERVICOS ESPECIALIZADOS LTDA\"",
+      "locator": null,
+      "note": "Resposta JSON com nome fantasia SPEEDIO, situação cadastral ATIVA, Colatina/ES.",
+      "supports": [
+        "cnpj",
+        "legal_name",
+        "operational_status"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://docs.speedio.com.br/endpoints/search-enriched-leads-decision-makers",
+      "title": "Buscar Tomadores de Decisão (API Speedio)",
+      "source_type": "api_docs",
+      "excerpt": "Este endpoint retorna informações detalhadas sobre os tomadores de decisão (decision makers) das empresas, incluindo perfis profissionais, contatos e dados do LinkedIn.",
+      "locator": null,
+      "note": "Campos documentados incluem nome completo, cargo, departamento, localização, e-mail, URL do perfil no LinkedIn e resumo profissional.",
+      "supports": [
+        "natural_persons",
+        "third_party_delivery",
+        "products",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://docs.speedio.com.br/endpoints/search-enriched-leads-decision-makers",
+      "title": "Buscar Tomadores de Decisão (API Speedio)",
+      "source_type": "api_docs",
+      "excerpt": "As informações são extraídas de perfis públicos do LinkedIn e outras fontes.",
+      "locator": "Limites e Considerações",
+      "note": null,
+      "supports": [
+        "external_sources",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://docs.speedio.com.br/endpoints/search-enriched-leads-cnpj",
+      "title": "Buscar Leads Enriquecidos por CNPJ (API Speedio)",
+      "source_type": "api_docs",
+      "excerpt": "Nome do sócio/administrador",
+      "locator": null,
+      "note": "Campo do objeto 'qsa' (Quadro Societário e Administrativo) devolvido pelo endpoint.",
+      "supports": [
+        "natural_persons",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://docs.speedio.com.br/introducao",
+      "title": "Introdução à API Speedio",
+      "source_type": "api_docs",
+      "excerpt": "A API utiliza Basic Authentication. Você precisará de credenciais de acesso fornecidas pela Speedio.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "third_party_delivery",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "initial_list"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "A consulta da API é indexada pelo CNPJ da empresa; pessoas aparecem vinculadas às empresas, identificadas por nome e URL do perfil no LinkedIn. Os exemplos de resposta da documentação trazem nomes e e-mails de funcionários da própria Speedio; não foram reproduzidos aqui."
+}
