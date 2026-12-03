@@ -1,0 +1,51 @@
+{
+  "id": "tramitafind",
+  "name": "TramitaFind (Tramitação Inteligente)",
+  "legal_name": null,
+  "cnpj": null,
+  "aliases": [
+    "Tramitação Inteligente"
+  ],
+  "website": "https://www.tramitacaointeligente.com.br",
+  "description": "Produto 'TramitaFind', da marca Tramitação Inteligente, descrito na pista de descoberta como busca de dados completos de pessoa por CPF voltada a advogados. A oferta não pôde ser lida: o site devolve bloqueio (HTTP 403) a acessos automatizados.",
+  "products": [],
+  "categories": [
+    "people_search",
+    "data_aggregation"
+  ],
+  "personal_data_types": [],
+  "primary_identifiers": [
+    "cpf"
+  ],
+  "data_sources": [
+    "not_disclosed"
+  ],
+  "delivery_modes": [],
+  "operates_in_brazil": true,
+  "classification": "unverified",
+  "rationale": null,
+  "pending_checks": [
+    "Todas as páginas consultadas de tramitacaointeligente.com.br (home, planilha/TramitaFind, privacidade, termos, sitemap) responderam HTTP 403 a acesso automatizado; o bloqueio não foi contornado.",
+    "Identidade da entidade responsável (razão social e CNPJ), dados retornados pelo TramitaFind, origem dos dados e forma de entrega.",
+    "Política de privacidade e canal de titulares."
+  ],
+  "next_action": "Reabrir o site com leitura manual em navegador (rendered_page_review) ou buscar termos de uso e política em PDF ou em outro domínio da empresa; só então avaliar entrada no escopo (a plataforma pode apenas gerir processos do cliente, com o TramitaFind como módulo de consulta).",
+  "discovery_sources": [
+    "market"
+  ],
+  "notes": "Pista em research/discovery.jsonl: página 'TramitaFind - Dados Completos de Pessoa por CPF' em planilha.tramitacaointeligente.com.br/paginas/tramitafind/buscar-pessoa-por-cpf, com a dica 'busca de dados completos de pessoa por CPF voltada a advogados'. Esse conteúdo não foi lido nesta investigação. Busca na web (WebSearch) não retornou resultado sobre o produto.",
+  "evidence": [],
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Site bloqueado a acesso automatizado (HTTP 403); política e canal de titulares não puderam ser verificados."
+  },
+  "country": "BR",
+  "parent_company": null,
+  "operational_status": "active",
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03"
+}

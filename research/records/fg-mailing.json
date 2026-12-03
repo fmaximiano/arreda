@@ -102,12 +102,11 @@
       "url": "https://marketing.fgmailing.com/origem-dos-dados/",
       "title": "FG Mailing, Origem dos dados",
       "source_type": "official_website",
-      "excerpt": "Nossa base de dados é enriquecida constantemente por meio de: Empresas de telefonia móvel e fixa em todo o Brasil Agências de eventos, feiras e congressos Empresas segmentadas de diversos setores",
+      "excerpt": "Empresas de telefonia móvel e fixa em todo o Brasil",
       "locator": "'Origem dos Dados'",
-      "note": "A página também declara que todos os registros têm autorização (opt-in) dos titulares, sem informar como é obtida.",
+      "note": "Nas linhas seguintes a página lista também agências de eventos, feiras e congressos e empresas segmentadas de diversos setores. Declara ainda que todos os registros têm autorização (opt-in) dos titulares, sem informar como é obtida.",
       "supports": [
         "external_sources",
-        "third_party_delivery",
         "data_sources"
       ],
       "accessed_at": "2026-12-03"
@@ -117,9 +116,9 @@
       "url": "https://marketing.fgmailing.com/origem-dos-dados/",
       "title": "FG Mailing, Origem dos dados",
       "source_type": "official_website",
-      "excerpt": "Planilha Excel Ideal para segmentação e análise estratégica CD-ROM Para armazenamento físico dos dados Etiquetas Pronto para envio de mala direta via correio Listagem Para campanhas de telemarketing Arquivo Digital (E-mail)",
+      "excerpt": "Oferecemos diferentes formatos para atender às necessidades de cada cliente:",
       "locator": "'Formas de Fornecimento dos Dados'",
-      "note": null,
+      "note": "Formatos listados nas linhas seguintes: planilha Excel, CD-ROM, etiquetas para mala direta, listagem para telemarketing e arquivo digital por e-mail.",
       "supports": [
         "third_party_delivery",
         "delivery_modes"
