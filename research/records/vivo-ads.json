@@ -57,8 +57,7 @@
     "own_platform_users"
   ],
   "delivery_modes": [
-    "audience_segments",
-    "other"
+    "audience_segments"
   ],
   "classification": "confirmed",
   "rationale": "Identidade e atuação: produto da Telefônica Brasil S.A. (registro ev6), com plataforma e materiais comerciais ativos (ev1, ev2). Pessoas físicas: a segmentação e a ativação incidem sobre usuários de linhas móveis identificados pela operadora (ev1, ev2). Entrega a terceiros: a Vivo vende a anunciantes o acesso a audiências individualizadas por perfil e localização, ativadas linha a linha (geofencing, mensageria) e, no retail media, a audiências definidas por modelo de propensão sobre dados de consumo (ev2, ev3). Fontes externas, do ponto de vista do comprador: o anunciante não tem relação com esses usuários, e a audiência é construída com dados de rede e cadastro que ele não possui; a operadora trata os dados dos próprios clientes, o que isoladamente não bastaria, mas aqui eles são empacotados e ofertados a terceiros. Ressalva: a Vivo afirma que os dados não são repassados aos anunciantes (ev5), o que a coloca no limite do escopo (ativação de audiência, não entrega de dados); a classificação reflete a oferta de audiências individualizáveis, e a revisão deve ponderar essa ressalva.",

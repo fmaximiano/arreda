@@ -1,0 +1,192 @@
+{
+  "id": "rd-ads",
+  "name": "Impulso (antiga RD Ads, RD Saúde)",
+  "legal_name": "IMPULSO MÍDIA LTDA",
+  "cnpj": null,
+  "parent_company": "RD Saúde (Raia Drogasil S.A.)",
+  "aliases": [
+    "RD Ads",
+    "Impulso Retail Media",
+    "Impulso Mídia",
+    "RD Saúde Media Solutions"
+  ],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://impulsomidia.com/",
+  "operational_status": "active",
+  "description": "Unidade de retail media da RD Saúde (redes Drogasil e Droga Raia), atualmente chamada Impulso e antes RD Ads, que vende a marcas anunciantes campanhas direcionadas a audiências formadas a partir da base de clientes da rede (mais de 51 milhões de clientes, segundo o site). Segundo sua política, o anunciante e a Impulso definem o perfil da audiência e a RD Saúde fornece uma relação de códigos (ID Cliente) dos clientes que o atendem; a ativação ocorre em canais próprios da rede e, em canais externos, por listas codificadas que o canal casa com sua base, e o anunciante recebe relatórios agregados.",
+  "products": [
+    {
+      "name": "Impulso Retail Media (onsite, instore, offsite e CRM)",
+      "description": "Mídia em sites e apps, telas nas lojas, canais externos e programáticos e comunicações de CRM (e-mail, push, SMS), direcionada a audiências derivadas dos clientes da RD Saúde.",
+      "evidence_ids": [
+        "ev2",
+        "ev3"
+      ]
+    }
+  ],
+  "categories": [
+    "advertising",
+    "consumer_profiling"
+  ],
+  "personal_data_types": [
+    "purchase_history",
+    "consumption",
+    "age",
+    "gender",
+    "demographics"
+  ],
+  "primary_identifiers": [
+    "cpf"
+  ],
+  "data_sources": [
+    "own_platform_users"
+  ],
+  "delivery_modes": [
+    "audience_segments",
+    "reports"
+  ],
+  "classification": "probable",
+  "rationale": "Identidade: a RD Saúde lista a IMPULSO MÍDIA LTDA entre as empresas do grupo (ev1) e o site da Impulso a descreve como solução de retail media (ev2). Entrega a terceiros: a política da Impulso descreve a venda a marcas anunciantes de campanhas sobre audiências formadas com dados de clientes da RD Saúde (ev3). Fontes externas, do ponto de vista do comprador: o conhecimento sobre os clientes vem da relação da RD Saúde com eles e, segundo a própria política, 'não poderia ser livremente compartilhado com terceiros'; a Impulso o disponibiliza às marcas como audiência (ev3). A RD Saúde trata dados dos próprios clientes, o que sozinho não entra. Por que probable: a política afirma que nem a Impulso nem o anunciante acessam dados pessoais e que as marcas recebem relatórios agregados (ev4), o que aproxima a oferta de ativação de audiência sem entrega de dado individualizável; falta confirmar se listas codificadas de clientes seguem a canais externos em formato que permita reidentificação e verificar a apuração da Senacon (ev5). Pessoas físicas: as audiências são formadas por clientes individuais, identificados por ID Cliente (ev3).",
+  "pending_checks": [
+    "Confirmar o CNPJ e a razão social atuais da Impulso: a política da RD Saúde cita IMPULSO MÍDIA LTDA, e a consulta pública devolveu IMPULSO SOLUCOES DE MIDIA LTDA (CNPJ base 06.186.457), sem documento da empresa que ligue os dois nomes.",
+    "Verificar se as listas codificadas de audiência entregues a canais externos (SMS, e-mail, redes sociais) e os relatórios ao anunciante permitem identificar indivíduos, e se algum produto entrega dados ou segmentos individualizados ao anunciante (clean room, integrações).",
+    "Acompanhar o desfecho da notificação da Senacon à RaiaDrogasil sobre a RD Ads."
+  ],
+  "next_action": "Ler a página de soluções e o mídia kit da Impulso (impulsomidia.com) e a descrição de dados de audiência para decidir entre confirmed e excluded (ativação sem entrega de dados identificáveis).",
+  "privacy": {
+    "policy_url": "https://impulsomidia.com/Politica-de-Privacidade-Impulso.pdf",
+    "policy_evidence_id": "ev3",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "email",
+        "value": "encarregado@impulsomidia.com",
+        "evidence_id": "ev6",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact",
+          "general_privacy"
+        ],
+        "scope": "Titulares que integram as audiências da Impulso (clientes da RD Saúde); a política remete os direitos sobre os dados em si à RD Saúde, com quem a pessoa tem relação direta.",
+        "requires_identity_verification": null,
+        "requires_login": null,
+        "preferred": false,
+        "notes": "A política diz que 'se necessário, os direitos' serão exercidos junto à RD Saúde (dpo@rdsaude.com.br ou Portal do Titular de Dados), sem declarar preferência; o canal da RD Saúde não foi registrado aqui por pertencer a outra entidade."
+      }
+    ],
+    "identity_verification_requirements": null,
+    "notes": "A política da Impulso é voltada a quem integra as audiências (clientes da RD Saúde). Os dados pessoais ficam sob a RD Saúde (Raia Drogasil S.A.), que tem política e Encarregado próprios (dpo@rdsaude.com.br, na política da RD Saúde, ev1); não se transferiu esse canal para a Impulso."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://rdsaude.com.br/wp-content/uploads/2026/05/Politica-de-Privacidade-Raia-Drogasil.pdf",
+      "title": "Política de Privacidade Raia Drogasil S.A. (RD Saúde, maio de 2026)",
+      "source_type": "privacy_policy",
+      "excerpt": "STIX FIDELIDADE E INTELIGÊNCIA S.A. (“STIX”), HEALTHBIT - INTELIGÊNCIA EM SAÚDE LTDA. (“HEALTHBIT”), DR. CUCO DESENVOLVIMENTO DE SOFTWARE LTDA. (“CUCO”), IMPULSO MÍDIA LTDA. (“IMPULSO”),",
+      "locator": "p. 1, abertura",
+      "note": "PDF lido com pdftotext. A política não traz o CNPJ da Impulso. Também lista a STIX Fidelidade e Inteligência S.A. como empresa da RD Saúde.",
+      "supports": [
+        "identity",
+        "legal_name"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://impulsomidia.com/",
+      "title": "Impulso Mídia",
+      "source_type": "official_website",
+      "excerpt": "A Impulso é a maior solução de retail media omnichannel para saúde, beleza e bem-estar, conectando tecnologia e publicidade para gerar resultados com mensuração completa em todos os canais.",
+      "locator": null,
+      "note": "A página informa 'mais de 51 milhões de clientes' e '97% das vendas RD são identificadas'.",
+      "supports": [
+        "identity",
+        "brazil_operations",
+        "products",
+        "categories"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://impulsomidia.com/Politica-de-Privacidade-Impulso.pdf",
+      "title": "Política de Privacidade da Impulso",
+      "source_type": "privacy_policy",
+      "excerpt": "a IMPULSO é a solução segura para que esse conhecimento possa ser utilizado por grandes marcas que também querem contribuir para a formação de uma sociedade mais saudável",
+      "locator": "Seção 2 (modelo de operação)",
+      "note": "PDF lido com pdftotext. A seção explica o fluxo: targeting (perfil macro definido por anunciante e Impulso), RD Saúde fornece lista de 'ID Cliente', ativação e mensuração. Nos canais não proprietários, a RD Saúde fornece 'relação codificada da audiência' ao canal.",
+      "supports": [
+        "natural_persons",
+        "external_sources",
+        "third_party_delivery",
+        "privacy_policy",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://impulsomidia.com/Politica-de-Privacidade-Impulso.pdf",
+      "title": "Política de Privacidade da Impulso",
+      "source_type": "privacy_policy",
+      "excerpt": "não coletamos, acessamos, compartilhamos, armazenamos, ou de qualquer outro modo tratamos informações que revelem ou possam relevar a identidade de cada integrante das nossas audiências.",
+      "locator": "Seção 2",
+      "note": "Declaração da empresa; limita a oferta à ativação de audiência, com relatórios agregados.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://agenciagov.ebc.com.br/noticias/202310/senacon-notifica-raiadrogasil-sobre-tratamento-indevido-de-dados-pessoais-dos-consumidores",
+      "title": "Senacon notifica RaiaDrogasil sobre tratamento indevido de dados pessoais dos consumidores (Agência Gov, 23/10/2023)",
+      "source_type": "government",
+      "excerpt": "empresas do Grupo RaiaDrogasil estariam coletando informações sem o consentimento dos clientes, de forma inadequada, e comercializando as informações para anunciantes.",
+      "locator": null,
+      "note": "A Senacon notificou a RaiaDrogasil para prestar esclarecimentos após reportagem do UOL sobre a RD Ads; a notícia relata alegações e a abertura de investigação, não conclusão.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://impulsomidia.com/Politica-de-Privacidade-Impulso.pdf",
+      "title": "Política de Privacidade da Impulso",
+      "source_type": "privacy_policy",
+      "excerpt": "Os titulares dos dados pessoais poderão exercer os seus direitos previstos na LGPD por meio do endereço encarregado@impulsomidia.com.",
+      "locator": "Seção 7",
+      "note": null,
+      "supports": [
+        "privacy_channel",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.baguete.com.br/noticias/raiadrogasil-faz-negocio-com-dados-dos-clientes",
+      "title": "RaiaDrogasil faz negócio com dados dos clientes (Baguete, 04/09/2023)",
+      "source_type": "press",
+      "excerpt": "para vender uma curadoria específica de propagandas de anunciantes para cada um de seus clientes.",
+      "locator": null,
+      "note": "Reportagem baseada em matéria do UOL; informa que o anunciante pode estabelecer até 20 filtros sobre o cliente e que a empresa afirma vender as informações de forma anônima.",
+      "supports": [
+        "products",
+        "notes"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "official_registry",
+    "research_press",
+    "privacy_policy_trail"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Unidade e entidade: a RD Ads foi rebatizada Impulso (2024, segundo imprensa) e, segundo a política da RD Saúde, a IMPULSO MÍDIA LTDA é empresa própria do grupo; por isso a entidade registrada é a Impulso, com RD Ads em aliases. Apuração (fato com fonte): em outubro de 2023 a Senacon notificou a RaiaDrogasil para esclarecer alegações de coleta de dados de saúde sem consentimento e venda de publicidade segmentada, inclusive a terceiros, pela RD Ads (ev5); não foi localizada conclusão. A empresa nega condicionar descontos à identificação e afirma que as informações são vendidas de forma anônima (ev7). Indício (imprensa, ev7): o anunciante poderia aplicar até 20 filtros (produtos comprados, idade, sexo, intensidade de gastos, região) com base no CPF dos clientes. A STIX (programa de fidelidade) tem registro próprio."
+}
