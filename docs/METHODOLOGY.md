@@ -42,9 +42,9 @@ As ressalvas deste bloco integram a pesquisa, não acusações de irregularidade
 A oferta de dados pessoais republicados de bases públicas também deve ser distinguida da capacidade efetiva de excluir dados que têm origem em obrigações legais ou registros oficiais.
 
 - Casa dos Dados e Empresaqui permanecem `confirmed`: expõem e vendem (planilha e API) o quadro societário por nome de sócio, que é dado pessoal, ainda que republicado da base pública da Receita. Se o projeto decidir que dados públicos republicados sem enriquecimento ficam fora do escopo, os dois devem ser reavaliados.
-- Consulta de Placa permanece `confirmed`: a recência do CNPJ não é critério de exclusão.
+- Consulta de Placa permanecia `confirmed` na primeira rodada: a recência do CNPJ não é critério de exclusão. Na auditoria de 2026-12-03 foi rebaixada para `probable` por outros motivos (identidade do responsável contraditória entre páginas e origem dos dados de contato não declarada), com resultado operacional `do_not_contact`.
 - Advice permanece `confirmed` sem CNPJ confirmado: o CNPJ não é critério de `confirmed`; a identidade vem da política de proteção de dados. A pendência fica em `pending_checks`.
-- Incode, Sumsub, Start.io, LiveRamp, Taboola e Vivo Ads são `confirmed` com ressalvas em `pending_checks` (sem entidade brasileira ou CNPJ localizado, ou canal de titulares não lido). Recomenda-se segunda leitura humana desses casos antes do lançamento.
+- Incode, Sumsub, Start.io, LiveRamp, Taboola e Vivo Ads eram `confirmed` com ressalvas em `pending_checks` (sem entidade brasileira ou CNPJ localizado, ou canal de titulares não lido). Na auditoria de 2026-12-03, Taboola e Vivo Ads foram rebaixadas para `probable` porque a oferta documentada é ativação de audiência na própria rede, sem entrega de dado individualizável demonstrada; a interpretação adotada está em [`OPERATIONAL_REVIEW.md`](OPERATIONAL_REVIEW.md) e aguarda confirmação humana.
 - O aviso do validador sobre o domínio `epsilon.com` repetido em `epsilon` e `retargetly` é esperado: são entidades distintas, cada uma com CNPJ próprio.
 
 ## Reproduzir e manter
