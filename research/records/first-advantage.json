@@ -27,7 +27,7 @@
   ],
   "personal_data_types": [
     "name",
-    "cpf",
+    "rg",
     "birth_date",
     "address",
     "email",
@@ -38,7 +38,6 @@
     "other"
   ],
   "primary_identifiers": [
-    "cpf",
     "name",
     "birth_date"
   ],
@@ -172,5 +171,5 @@
   ],
   "first_verified_at": "2026-12-03",
   "last_verified_at": "2026-12-03",
-  "notes": "'other' em personal_data_types: antecedentes criminais e informações de saúde ocupacional, citados na política como dados sensíveis tratados quando permitido. A política cita 'Social Security Number or other identification document'; o uso de CPF como identificador não foi expresso e foi inferido apenas pelo contexto brasileiro, por isso a verificação deve confirmá-lo. Nenhum canal ou entidade da matriz foi atribuído a subsidiária brasileira além do que a política brasileira publica."
+  "notes": "'other' em personal_data_types: antecedentes criminais e informações de saúde ocupacional, citados na política como dados sensíveis tratados quando permitido. A política fala em documento de identificação genérico (na versão inglesa, Social Security Number or other identification document); o CPF não é citado, por isso rg e name valem como tipos genéricos de identificação e não há CPF nos identificadores. Nenhum canal ou entidade da matriz foi atribuído a subsidiária brasileira além do que a política brasileira publica."
 }
