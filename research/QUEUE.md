@@ -11,7 +11,7 @@ Gerada a partir de `research/discovery.jsonl` (campo `candidate_id`). Cada lote 
 | L5 | Consulta cadastral / localização (BR) | procob, credilink, previnity, direct-data, ph3a, shiftdata, think-data | em andamento (agente sonnet, só os ids sem arquivo) |
 | L6 | APIs de consulta por CPF (BR) | data-stone, credify, fontedata, idcerberus, dabra, konsulte, up-consultas | em andamento (sonnet) |
 | L7 | APIs e hubs de consulta (BR) | api-brasil, cpf-cnpj, cpfhub, hub-do-desenvolvedor, infosimples, mega-consultas, consultacpfecnpj, antifraude-brasil | pendente |
-| L8 | Localização de devedores e investigação | localize, datafour, pgmais, leme-forense, edossie, sismix, hunter, locacheck, relinq-score, risk-money, unit4-intouch | em andamento (agente sonnet, só os ids sem arquivo) |
+| L8 | Localização de devedores e investigação | localize, datafour, pgmais, leme-forense, edossie, sismix, hunter, locacheck, relinq-score, risk-money, unit4-intouch | concluído |
 | L9 | Mailing B2C (1) | data-mailing, marketdata, contatus, contact-pro, telekall, infortexto, help-data, veles | em andamento (agente sonnet, só os ids sem arquivo) |
 | L10 | Mailing B2C (2) | base-mailing, personale, ged-leads, ananda-mailing, fg-mailing, midia-mundial, telek, data-base-brasil | pendente |
 | L11 | Prospecção B2B estrangeira | apollo-io, lusha, zoominfo, snov-io, clearbit, forager, leadgenius | em andamento (sonnet) |

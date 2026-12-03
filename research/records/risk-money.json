@@ -1,0 +1,92 @@
+{
+  "id": "risk-money",
+  "name": "Risk Money",
+  "legal_name": null,
+  "cnpj": null,
+  "parent_company": null,
+  "aliases": [],
+  "country": "BR",
+  "operates_in_brazil": true,
+  "website": "https://riskmoney.com.br",
+  "operational_status": "active",
+  "description": "Empresa que se apresenta como banco de dados reputacional para background check, com contagens de pessoas envolvidas em crimes, Lava Jato, pessoas expostas politicamente e terrorismo. O site público tem apenas página de login; a oferta detalhada, as fontes e os clientes não são descritos.",
+  "products": [
+    {
+      "name": "Banco de dados reputacional para background check",
+      "description": "Base de pessoas com apontamentos reputacionais (crimes, PEP, terrorismo), acessada por login; detalhes não públicos.",
+      "evidence_ids": [
+        "ev1",
+        "ev2"
+      ]
+    }
+  ],
+  "categories": [
+    "background_check",
+    "fraud_prevention"
+  ],
+  "personal_data_types": [
+    "pep_status",
+    "sanctions_lists",
+    "lawsuits"
+  ],
+  "primary_identifiers": [],
+  "data_sources": [
+    "not_disclosed"
+  ],
+  "delivery_modes": [
+    "web_platform"
+  ],
+  "classification": "probable",
+  "rationale": "A página inicial oficial (ev1, ev2) descreve um banco de dados reputacional para background check, com contagens de pessoas expostas politicamente e envolvidas em crimes e terrorismo, e área de login para clientes. Faltam identidade jurídica, fontes dos dados, descrição do produto e prova de entrega a terceiros em documento da empresa.",
+  "pending_checks": [
+    "identity: razão social e CNPJ não aparecem no site (só telefones de São Paulo e copyright 2019); localizar em documento da empresa ou registro público.",
+    "external_sources e third_party_delivery: o site não descreve fontes nem clientes; as páginas de produto, política e termos não existem em /sobre, /servicos, /privacidade, /lgpd (404) e o link do fuxico-dos-dados cita apenas a página inicial.",
+    "privacy_channel: nenhuma política de privacidade ou canal de titular localizado."
+  ],
+  "next_action": "Procurar em outra rota ou domínio da empresa (política de privacidade, termos de uso, PDF institucional) e conferir CNPJ na BrasilAPI.",
+  "privacy": {
+    "policy_url": null,
+    "policy_evidence_id": null,
+    "contact_status": "pending",
+    "channels": [],
+    "identity_verification_requirements": null,
+    "notes": "Nenhuma política de privacidade ou canal para titulares localizado no site, que só tem página de login; busca incompleta (rotas comuns retornam 404)."
+  },
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://riskmoney.com.br",
+      "title": "Risk Money - página inicial",
+      "source_type": "official_website",
+      "excerpt": "O maior e mais assertivo banco de dados reputacional da América Latina para as ações de background check.",
+      "locator": "Chamada principal",
+      "note": "Página inicial com campos de e-mail e senha; telefones +55 11 no rodapé.",
+      "supports": [
+        "products",
+        "categories",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://riskmoney.com.br",
+      "title": "Risk Money - página inicial",
+      "source_type": "official_website",
+      "excerpt": "1669866 Pessoas expostas politicamente",
+      "locator": "Contadores da base",
+      "note": "Os demais contadores informam envolvidos em crimes e infrações patrimoniais, identificados na Lava Jato e envolvidos em terrorismo e seu financiamento.",
+      "supports": [
+        "personal_data_types",
+        "natural_persons"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "discovery_sources": [
+    "reference_project"
+  ],
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03",
+  "notes": "Indício de terceiros (não verificado na fonte primária): o projeto fuxico-dos-dados (https://raw.githubusercontent.com/marco-jardim/fuxico-dos-dados/main/src/data.js) lista a empresa como corretor com 'consultas de CPF e CNPJ' e 'due diligence de fornecedores'. O texto da página inicial inclui notícias recentes e contadores; nenhuma instrução dirigida a agentes foi encontrada. Nenhuma consulta foi feita e o login não foi usado."
+}

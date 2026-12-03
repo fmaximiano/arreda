@@ -137,7 +137,8 @@
         "identity",
         "cnpj",
         "legal_name",
-        "brazil_operations"
+        "brazil_operations",
+        "privacy_policy"
       ],
       "accessed_at": "2026-12-03"
     },

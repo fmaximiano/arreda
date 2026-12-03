@@ -15,3 +15,5 @@
 - liveramp (confirmed provisório): sem entidade/CNPJ brasileiro; política em PT cita LiveRamp France SAS; Marketplace global sem prova de segmentos do Brasil; parent Publicis Groupe (comunicado no site). Verificação independente deve avaliar suficiência.
 - acxiom (excluded): só oferta agregada por setor censitário no AWS Data Exchange; reavaliar se surgir oferta individualizada. parent Omnicom.
 - eyeota (probable): sem prova de atuação no Brasil (só depoimento YouGov); parent Dun & Bradstreet. Canais globais.
+- datafour e unit4-intouch: mesma entidade (Unitfour Tecnologia da Informação Ltda., CNPJ 07583629000150); DataFour é produto. Fundir em um registro (id unitfour ou manter unit4-intouch) na etapa 4. "Unit4" é só domínio; não confundir com a fornecedora de ERP Unit4.
+- pgmais (unverified): site com erro 520 da Cloudflare; revisitar. risk-money (probable): site é só login.
