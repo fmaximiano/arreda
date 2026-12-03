@@ -1,0 +1,280 @@
+{
+  "id": "jusbrasil",
+  "name": "Jusbrasil",
+  "legal_name": "GOSHME SOLUCOES PARA A INTERNET LTDA",
+  "cnpj": "07112529000146",
+  "aliases": [
+    "Goshme",
+    "Jusbrasil Soluções",
+    "Jusbrasil Confere",
+    "Jusbrasil Acompanha",
+    "API Jusbrasil"
+  ],
+  "website": "https://www.jusbrasil.com.br",
+  "description": "Plataforma jurídica brasileira que coleta processos de tribunais e Diários Oficiais e os organiza em páginas de processo e de nome. Além do conteúdo editorial e aberto, oferece consulta de processos por nome, CPF ou número CNJ em planos pagos, consulta de processos por nome, CPF ou CNPJ (Jusbrasil Confere), acompanhamento de nome, CPF ou CNPJ com notificações, e, para empresas, o Jusbrasil Soluções (API de dados processuais e produto de informações processuais com monitoramento). Este registro avalia a oferta de consulta, API e monitoramento a terceiros.",
+  "products": [
+    {
+      "name": "Planos Jusbrasil Pro (consulta processual)",
+      "description": "Planos pagos que incluem consulta de processos por nome, CPF ou número CNJ; planos corporativos para escritórios, empresas e instituições.",
+      "evidence_ids": [
+        "ev1"
+      ]
+    },
+    {
+      "name": "Jusbrasil Soluções (API e Informações Processuais)",
+      "description": "API que entrega dados jurídicos públicos estruturados e produto de consulta e monitoramento de processos em todos os tribunais, para lawtechs, escritórios, departamentos jurídicos e consultorias; a página cita due diligence.",
+      "evidence_ids": [
+        "ev2"
+      ]
+    },
+    {
+      "name": "Acompanhamento de nome, CPF ou CNPJ",
+      "description": "Alertas sobre novos processos e eventos vinculados a nome, CPF ou CNPJ, inclusive de quem não tem cadastro; os termos tratam do acompanhamento de dados de terceiros por interesse legítimo.",
+      "evidence_ids": [
+        "ev3"
+      ]
+    }
+  ],
+  "categories": [
+    "background_check",
+    "data_aggregation",
+    "people_search"
+  ],
+  "personal_data_types": [
+    "name",
+    "cpf",
+    "lawsuits",
+    "address",
+    "phone"
+  ],
+  "primary_identifiers": [
+    "name",
+    "cpf",
+    "other"
+  ],
+  "data_sources": [
+    "public_records",
+    "open_government_data"
+  ],
+  "delivery_modes": [
+    "web_platform",
+    "api",
+    "integrations"
+  ],
+  "classification": "confirmed",
+  "rationale": "Identidade pelos Termos e pela política (ev4, ev5) e pelo registro público (ev6). Fontes externas e pessoas físicas: a política declara extração automatizada de diários oficiais e dados de tribunais com pessoas envolvidas em processos (ev7). Entrega a terceiros: planos pagos com consulta por nome, CPF ou CNJ (ev1), API e informações processuais para empresas (ev2) e termos que regulam a checagem de histórico processual de terceiros e o acompanhamento de CPF (ev3, ev8).",
+  "pending_checks": [
+    "Política de privacidade em www.jusbrasil.com.br, central de privacidade e páginas solucoes.jusbrasil.com.br/empresas devolvem desafio anti-robô (HTTP 403); não foram contornados. A versão da política usada é a do Centro de Ajuda (suporte.jusbrasil.com.br).",
+    "Formulário de privacidade (zendesk) linkado pela política não foi aberto; escopo e exigência de login não verificados."
+  ],
+  "next_action": null,
+  "discovery_sources": [
+    "market",
+    "reference_project"
+  ],
+  "notes": "Escopo: avaliada apenas a oferta de consulta, API e monitoramento a terceiros; o conteúdo editorial, os perfis de pessoas e as páginas de nome e de processo abertas não foram avaliados como produto. O site principal e subdomínios de soluções bloqueiam acesso automatizado (desafio de segurança); o bloqueio foi respeitado. A página 'Acompanhe seu CPF' é voltada ao acompanhamento do próprio CPF; os Termos (7.4) e o artigo de ajuda sobre Jusbrasil Confere indicam consulta também de outras pessoas. 'primary_identifiers' inclui 'other' para número CNJ. 'address' e 'phone' constam apenas como dados que o titular pode pedir para desidentificar nas páginas (ev9), sem detalhar a oferta de dados cadastrais. O site de suporte registra como fato que o Jusbrasil não reproduz o nome em processos sensíveis e desidentifica (acrônimo) a pedido, exceto pessoas expostas politicamente e candidatos, em que pode negar. Rede de desidentificação não alcança as páginas de nome e de pessoa física, segundo o mesmo artigo.",
+  "evidence": [
+    {
+      "id": "ev1",
+      "url": "https://www.jusbrasil.com.br/pro",
+      "title": "Jusbrasil - Planos",
+      "source_type": "official_website",
+      "excerpt": "consulta de processos por nome, CPF ou número CNJ",
+      "note": "Texto da página de planos para advogados, com planos corporativos para escritórios, instituições públicas e empresas e rodapé listando 'Empresas' e 'API Jusbrasil'. Os planos limitam consultas processuais por mês.",
+      "supports": [
+        "third_party_delivery",
+        "natural_persons",
+        "brazil_operations",
+        "products",
+        "primary_identifiers",
+        "delivery_modes"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev2",
+      "url": "https://insight.jusbrasil.com.br",
+      "title": "Jusbrasil Soluções (insight.jusbrasil.com.br)",
+      "source_type": "official_website",
+      "excerpt": "Busque processos judiciais pelo nome, razão social das partes, ou número CNJ, e monitore os processos judiciais estratégicos para seu negócio.",
+      "note": "Página linkada pelo rodapé de /pro como 'API Jusbrasil'. Descreve a API (dados jurídicos públicos estruturados via API) para lawtechs, software jurídico, escritórios e órgãos jurídicos, e informações processuais com monitoramento para escritórios, departamentos jurídicos e consultorias; cita due diligence. Copyright 2023 no rodapé.",
+      "supports": [
+        "third_party_delivery",
+        "external_sources",
+        "products",
+        "delivery_modes",
+        "categories",
+        "natural_persons"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev3",
+      "url": "https://suporte.jusbrasil.com.br/hc/pt-br/articles/360041534072-Termos-de-Uso-da-Plataforma-Jusbrasil",
+      "title": "Termos de Uso da Plataforma Jusbrasil",
+      "source_type": "terms_of_use",
+      "excerpt": "A Pessoa Usuária que utilizar os Serviços para realizar checagem de histórico processual de terceiros deverá fazê-lo estritamente para finalidades lícitas",
+      "locator": "Cláusula 4.11",
+      "note": "A cláusula 7.4 prevê notificações sobre novos processos vinculados ao nome, CPF ou CNPJ de uma pessoa, inclusive a pessoas sem cadastro, e a 7.4.3 diz que quem ativa o acompanhamento declara ser titular ou ter interesse legítimo.",
+      "supports": [
+        "third_party_delivery",
+        "natural_persons",
+        "products"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev4",
+      "url": "https://suporte.jusbrasil.com.br/hc/pt-br/articles/360041534072-Termos-de-Uso-da-Plataforma-Jusbrasil",
+      "title": "Termos de Uso da Plataforma Jusbrasil",
+      "source_type": "terms_of_use",
+      "excerpt": "de titularidade da GOSHME SOLUÇÕES PARA A INTERNET LTDA., inscrita no CNPJ/MF sob o nº 07.112.529/0001-46 (“Jusbrasil”).",
+      "locator": "Cláusula 1.1",
+      "note": "Termos publicados na Central de Ajuda da empresa; abrangem as marcas Jusbrasil Acompanha, Jusbrasil Confere e outras.",
+      "supports": [
+        "identity",
+        "legal_name",
+        "cnpj",
+        "brazil_operations"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://suporte.jusbrasil.com.br/hc/pt-br/articles/360041534212-Pol%C3%ADtica-de-Privacidade-da-Plataforma-Jusbrasil",
+      "title": "Política de Privacidade da Plataforma Jusbrasil",
+      "source_type": "privacy_policy",
+      "excerpt": "Esta Política de Privacidade indica as formas de coleta, acesso e utilização de dados pessoais pela Goshme Soluções para Internet Ltda., CNPJ nº 07.112.529/0001-46",
+      "locator": "Cláusula 1.2",
+      "note": "Política em português publicada na Central de Ajuda; a versão em www.jusbrasil.com.br está atrás de desafio anti-robô.",
+      "supports": [
+        "identity",
+        "privacy_policy",
+        "legal_name",
+        "cnpj"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev6",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/07112529000146",
+      "title": "BrasilAPI - CNPJ 07.112.529/0001-46",
+      "source_type": "registry",
+      "excerpt": "\"razao_social\":\"GOSHME SOLUCOES PARA A INTERNET LTDA\"",
+      "note": "Situação cadastral ATIVA; Salvador/BA.",
+      "supports": [
+        "cnpj",
+        "legal_name",
+        "identity",
+        "operational_status"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev7",
+      "url": "https://suporte.jusbrasil.com.br/hc/pt-br/articles/360041534212-Pol%C3%ADtica-de-Privacidade-da-Plataforma-Jusbrasil",
+      "title": "Política de Privacidade da Plataforma Jusbrasil",
+      "source_type": "privacy_policy",
+      "excerpt": "dados pessoais são extraídos pelo Jusbrasil, de forma automatizada, de fontes publicamente disponíveis, como diários oficiais, dados oriundos de tribunais referentes a processos",
+      "locator": "Cláusula 3.1.8",
+      "note": "A cláusula 4.2.1 trata de disponibilizar dados pessoais de 'Pessoas Envolvidas em Processos' obtidos de fontes oficiais, 'respeitando camadas de acesso'.",
+      "supports": [
+        "external_sources",
+        "natural_persons",
+        "data_sources",
+        "personal_data_types"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev8",
+      "url": "https://suporte.jusbrasil.com.br/hc/pt-br/articles/49605686931860-De-onde-v%C3%AAm-as-informa%C3%A7%C3%B5es-que-o-Jusbrasil-Confere-mostra",
+      "title": "De onde vêm as informações que o Jusbrasil Confere mostra?",
+      "source_type": "official_website",
+      "excerpt": "Todas as informações exibidas no Jusbrasil Confere têm origem nos sistemas dos próprios tribunais brasileiros, nos diários oficiais e em outras fontes oficiais do Poder Público.",
+      "note": "Artigo da Central de Ajuda (maio/2026) sobre o produto Jusbrasil Confere; cita a pesquisa por nome, CPF ou CNPJ e que o nome 'de outra pessoa' pode aparecer. Há salvaguardas: não exibe vítimas, menores, segredo de justiça e reclamantes trabalhistas.",
+      "supports": [
+        "external_sources",
+        "natural_persons",
+        "third_party_delivery",
+        "products"
+      ],
+      "locator": null,
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev9",
+      "url": "https://suporte.jusbrasil.com.br/hc/pt-br/articles/360045174831-Meu-nome-est%C3%A1-no-Jusbrasil-O-que-posso-fazer",
+      "title": "Meu nome está no Jusbrasil. O que posso fazer?",
+      "source_type": "official_website",
+      "excerpt": "Você pode solicitar a análise de restrição de acesso e proteção de dados do seu nome e de outras informações pessoais que possam identificá-lo, como CPF, telefone e endereço.",
+      "locator": "Artigo atualizado em junho de 2026",
+      "note": "Remoção específica para titulares: 'desidentificação' (troca do nome por acrônimo ou do CPF por sequência aleatória) por formulário de reporte nas páginas de processo, diário, jurisprudência e peças. Não alcança as páginas de nome e de pessoa física; PEPs e candidatos podem ser negados. O artigo remete a passo a passo por tipo de página; os formulários não foram abertos.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev10",
+      "url": "https://suporte.jusbrasil.com.br/hc/pt-br/articles/360041534212-Pol%C3%ADtica-de-Privacidade-da-Plataforma-Jusbrasil",
+      "title": "Política de Privacidade da Plataforma Jusbrasil",
+      "source_type": "privacy_policy",
+      "excerpt": "você deverá entrar em contato com a pessoa encarregada no Jusbrasil pela comunicação com titulares de dados pessoais por meio do formulário disponível em: https://privacidade-jusbrasil.zendesk.com/hc/pt-br/requests/new.",
+      "locator": "Cláusula 11.4",
+      "note": "A cláusula 10.2 manda o titular usar o formulário para exercer direitos; 10.4 permite pedir informações complementares para comprovar identidade. Aplicável a usuários e a 'Pessoas Envolvidas em Processos'. Portal zendesk linkado explicitamente pela política da empresa.",
+      "supports": [
+        "privacy_channel",
+        "identity_verification",
+        "privacy_policy"
+      ],
+      "accessed_at": "2026-12-03"
+    }
+  ],
+  "privacy": {
+    "policy_url": "https://suporte.jusbrasil.com.br/hc/pt-br/articles/360041534212-Pol%C3%ADtica-de-Privacidade-da-Plataforma-Jusbrasil",
+    "policy_evidence_id": "ev5",
+    "contact_status": "official",
+    "channels": [
+      {
+        "type": "form",
+        "value": "https://privacidade-jusbrasil.zendesk.com/hc/pt-br/requests/new",
+        "evidence_id": "ev10",
+        "purposes": [
+          "data_subject_rights",
+          "dpo_contact"
+        ],
+        "scope": "Titulares de dados tratados pelo Jusbrasil (Goshme Soluções para Internet Ltda.), incluindo usuários e pessoas envolvidas em processos; canal indicado pela política para exercer direitos LGPD e falar com a pessoa encarregada.",
+        "requires_identity_verification": true,
+        "requires_login": null,
+        "preferred": true,
+        "notes": "Distinto do suporte comercial. Não aberto na pesquisa. Preferido porque a política (10.2) manda o titular usar este formulário."
+      },
+      {
+        "type": "other",
+        "value": "https://suporte.jusbrasil.com.br/hc/pt-br/articles/360045174831-Meu-nome-est%C3%A1-no-Jusbrasil-O-que-posso-fazer",
+        "evidence_id": "ev9",
+        "purposes": [
+          "deletion",
+          "opt_out"
+        ],
+        "scope": "Pedido de desidentificação do nome e de dados como CPF, telefone e endereço em páginas de processo, diário, jurisprudência e peças; não vale para páginas de nome e de pessoa física. Atende pessoas sem conta? Não verificado.",
+        "requires_identity_verification": null,
+        "requires_login": null,
+        "preferred": false,
+        "notes": "Artigo da Central de Ajuda que descreve a solicitação por formulário de reporte; analisa individualmente e pode negar PEPs e candidatos."
+      }
+    ],
+    "identity_verification_requirements": "A política permite pedir informações complementares para comprovar a identidade do titular (ev10).",
+    "notes": "Política em www.jusbrasil.com.br e Central de Privacidade bloqueadas por desafio anti-robô; usada a versão da Central de Ajuda."
+  },
+  "country": "BR",
+  "operates_in_brazil": true,
+  "parent_company": null,
+  "operational_status": "active",
+  "first_verified_at": "2026-12-03",
+  "last_verified_at": "2026-12-03"
+}
