@@ -3,8 +3,12 @@
   "operates_in_brazil": true,
   "parent_company": null,
   "operational_status": "active",
-  "next_action": null,
-  "pending_checks": [],
+  "next_action": "Submeter a regra de escopo à decisão do projeto e verificar se as APIs de antecedentes, tribunais e PEP devolvem dados de pessoa física a partir do nome; se devolverem, a classificação confirmed volta a ser sustentável.",
+  "pending_checks": [
+    "Decisão de escopo para o projeto: automação de consultas em tempo real a fontes públicas, como operadora e sem base própria declarada (ev7, ev9), permanece no catálogo? Até essa decisão, rebaixada para probable pela dúvida não resolvida (avaliação mais conservadora, com duas avaliações independentes concordantes).",
+    "Verificar se as APIs de antecedentes, tribunais e PEP devolvem dados de pessoa física a partir do nome.",
+    "Confirmar se o canal atende titular consultado quanto aos registros de prova e se informa o cliente controlador."
+  ],
   "first_verified_at": "2026-12-03",
   "last_verified_at": "2026-12-03",
   "legal_name": "INFOSIMPLES PROCESSAMENTO DE DADOS LTDA",
@@ -181,37 +185,79 @@
         "method": "raw_text_match",
         "note": "JSON bruto"
       }
+    },
+    {
+      "id": "ev7",
+      "url": "https://infosimples.com/",
+      "title": "Infosimples, página inicial",
+      "source_type": "official_website",
+      "excerpt": "A Infosimples não comercializa bases de dados de nenhuma natureza.",
+      "locator": null,
+      "note": "Autodeclaração; trata de venda de bases, não da entrega de resultado por consulta.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://storage.googleapis.com/infosimples-termos/2026-08-21/politica-de-privacidade-e-protecao-de-dados-pessoais.pdf",
+      "title": "Infosimples, Política, item 2.1.2",
+      "source_type": "privacy_policy",
+      "excerpt": "O Usuário declara-se ciente de que, no contexto da LGPD, atuará como controlador em relação aos dados pessoais",
+      "locator": "2.1.2",
+      "note": null,
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
+    },
+    {
+      "id": "ev9",
+      "url": "https://storage.googleapis.com/infosimples-termos/2026-08-21/politica-de-privacidade-e-protecao-de-dados-pessoais.pdf",
+      "title": "Infosimples, Política, item 8.2 b",
+      "source_type": "privacy_policy",
+      "excerpt": "dados pessoais trocados com controladores são removidos após 7 (sete) dias corridos",
+      "locator": "8.2 b",
+      "note": "O prazo não cobre claramente os registros de prova das consultas (item 2.2.1 b) nem os logs (8.2 e).",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
     }
   ],
-  "notes": "A Infosimples afirma ser ferramenta de automação independente dos órgãos de origem e, na política, operadora (o cliente é o controlador). Os termos específicos de automação de consultas tratam o serviço como meio de consulta a dados de sites. O enquadramento no catálogo decorre da entrega de dados cadastrais de PF obtidos da Receita Federal a clientes.",
+  "notes": "A Infosimples afirma ser ferramenta de automação independente dos órgãos de origem e, na política, operadora (o cliente é o controlador). Os termos específicos de automação de consultas tratam o serviço como meio de consulta a dados de sites. O enquadramento no catálogo decorre da entrega de dados cadastrais de PF obtidos da Receita Federal a clientes. Os Termos Específicos de Automação de Consultas foram republicados em 05/11/2026 sem cláusula sobre papéis ou titulares.",
   "id": "infosimples",
   "name": "Infosimples",
   "website": "https://infosimples.com",
   "description": "Plataforma de São Paulo (SP) que vende a empresas, por API, consultas automatizadas em tempo real a mais de 850 portais públicos. A API de Receita Federal/CPF recebe CPF e data de nascimento e devolve nome, situação cadastral, data de inscrição e ano de óbito; o catálogo inclui ainda consultas de compliance (tribunais, antecedentes, PEP, sanções) e outras fontes federais, estaduais e municipais.",
-  "classification": "confirmed",
-  "rationale": "Identidade: razão social e CNPJ na política (ev4) e em registro público (ev6). Brasil: sede em São Paulo (ev4, ev3). Pessoas físicas: API de CPF devolve dados cadastrais de PF (ev1). Fontes externas: consulta em tempo real à fonte original, a Receita Federal (ev1, ev3). Entrega a terceiros: API vendida a empresas para KYC, antifraude e dossiês (ev1, ev2). A empresa se declara predominantemente operadora (ev4).",
+  "classification": "probable",
+  "rationale": "Rebaixado de confirmed para probable na auditoria de 2026-12-03. A entrega de dados cadastrais obtidos da Receita Federal a clientes está documentada (ev1, ev2), mas a empresa se declara operadora nas consultas, consulta as fontes em tempo real em nome do cliente, afirma não comercializar bases e remove em 7 dias os dados trocados com clientes. Diferentemente do Serpro, que opera as próprias bases federais consultadas, não há base própria demonstrada. Fundamento anterior: Identidade: razão social e CNPJ na política (ev4) e em registro público (ev6). Brasil: sede em São Paulo (ev4, ev3). Pessoas físicas: API de CPF devolve dados cadastrais de PF (ev1). Fontes externas: consulta em tempo real à fonte original, a Receita Federal (ev1, ev3). Entrega a terceiros: API vendida a empresas para KYC, antifraude e dossiês (ev1, ev2). A empresa se declara predominantemente operadora (ev4).",
   "privacy": {
     "policy_url": "https://storage.googleapis.com/infosimples-termos/2026-08-21/politica-de-privacidade-e-protecao-de-dados-pessoais.pdf",
     "policy_evidence_id": "ev4",
-    "contact_status": "official",
-    "channels": [
-      {
-        "type": "email",
-        "value": "privacidade@infosimples.com.br",
-        "evidence_id": "ev5",
-        "purposes": [
-          "data_subject_rights",
-          "dpo_contact"
-        ],
-        "scope": "Titulares de dados tratados pela Infosimples como controladora (política, item 6). Quando atua como operadora, o controlador é o cliente que fez a consulta; o canal não declara atender pedidos sobre consultas de clientes.",
-        "requires_identity_verification": null,
-        "requires_login": false,
-        "preferred": false,
-        "notes": "Política publicada em 21/08/2026 (PDF); a página de privacidade do site trata apenas de cookies."
-      }
-    ],
+    "contact_status": "pending",
+    "channels": [],
     "identity_verification_requirements": null,
-    "notes": "Abrangência para quem foi consultado por clientes é incerta; pedido pode precisar ser dirigido ao cliente controlador."
+    "notes": "Auditoria de 2026-12-03: rebaixado de official para pending. O canal privacidade@infosimples.com.br (ev5) é de titulares, mas os direitos do item 6.1 valem quando a Infosimples atua como controladora. Nas consultas ela é operadora e o cliente é o controlador (ev8). O canal pode servir para acesso aos registros de prova das consultas e para identificar o cliente controlador, não para o pedido padrão de eliminação. Abrangência para titular consultado não demonstrada."
   },
   "discovery_sources": [
     "search_engine"

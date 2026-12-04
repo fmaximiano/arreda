@@ -5,7 +5,8 @@
 ## Pesquisa concluída
 
 - Preparação, schema, descoberta, investigação, consolidação, verificação de evidências e exportação realizadas na primeira rodada.
-- 71 registros `confirmed`; 48 `probable`; 35 `unverified`; 10 `excluded` (164 entidades registradas).
+- Primeira rodada: 71 registros `confirmed`; 48 `probable`; 35 `unverified`; 10 `excluded` (164 entidades registradas).
+- Auditoria substantiva de 2026-12-03 sobre as 15 entidades da fila prioritária ([`docs/OPERATIONAL_REVIEW.md`](../docs/OPERATIONAL_REVIEW.md)): quatro rebaixamentos de `confirmed` para `probable` (`consulta-de-placa`, `infosimples`, `vivo-ads`, `taboola`) e três canais de `official` para `pending`. Situação atual: 67 `confirmed`, 52 `probable`, 35 `unverified`, 10 `excluded`.
 - 659 trechos de evidências dos `confirmed` conferidos quanto à correspondência textual (654 automaticamente e 5 manualmente). Essa conferência **não** substitui a revisão substantiva do enquadramento, da relação controlador/operador e da adequação dos canais.
 - [PR #1](https://github.com/fmaximiano/arreda/pull/1) mesclado na `main` em 2026-12-03. [PR #2](https://github.com/fmaximiano/arreda/pull/2) também mesclado em 2026-12-03.
 - Documentação de método, dicionário de dados, fontes e resultados em `docs/`.
@@ -13,7 +14,7 @@
 
 ## Pendências antes do uso por titulares
 
-1. Revisão humana dos **achados duvidosos e da aptidão dos canais**: [`docs/REVIEW_QUEUE.md`](../docs/REVIEW_QUEUE.md). Atenção especial à identificação de operadores/controladores e ao registro `consulta-de-placa`.
+1. Revisão humana dos **achados duvidosos e da aptidão dos canais**: [`docs/REVIEW_QUEUE.md`](../docs/REVIEW_QUEUE.md). A auditoria de 2026-12-03 tratou a fila prioritária e listou as decisões que dependem de revisão humana em [`docs/OPERATIONAL_REVIEW.md`](../docs/OPERATIONAL_REVIEW.md); `consulta-de-placa` ficou como `do_not_contact`. Falta a triagem dos demais `confirmed`.
 2. Definição de contrato de dados para a aptidão operacional, separada da classificação científica do catálogo. Qualquer mudança requer atualização coordenada de schema, validador, registros e exportação.
 3. Revisão jurídica do **pedido inicial único** e de seus prazos, conforme [`docs/PRODUCT_FLOW.md`](../docs/PRODUCT_FLOW.md).
 4. Piloto voluntário e supervisionado para validar funcionamento dos canais e exigências de identidade, **sem envios automáticos de teste**.
@@ -21,7 +22,7 @@
 
 ## Trabalho futuro
 
-- Retomar investigação dos 48 registros `probable` e 35 `unverified` e as frentes não saturadas, sem sacrificar a qualidade das evidências.
+- Retomar investigação dos 52 registros `probable` e 35 `unverified` e as frentes não saturadas, sem sacrificar a qualidade das evidências.
 - O mantenedor pretende revisar e, se necessário, limpar o histórico Git **antes do lançamento efetivo da ferramenta**. O repositório já é público; reescrever o histórico não garante retirada de cópias, forks ou caches. Esse trabalho não foi realizado nesta rodada e não há conclusão aqui sobre vazamento.
 
 ## Documentos de origem

@@ -1580,6 +1580,333 @@
     "notes": "Registrada no registro de data brokers da Califórnia (pista de descoberta). A medição de audiência (painéis, ScorecardResearch) entrega resultados agregados e não foi considerada isoladamente. A política afirma que, com opt-out da pesquisa de mercado, as tags 'poderão apenas fazer uma contagem de sua visita' sem identificar o dispositivo."
   },
   {
+    "country": "BR",
+    "operates_in_brazil": true,
+    "parent_company": null,
+    "operational_status": "active",
+    "next_action": "Revisão humana em navegador do rodapé de todas as páginas, da política nova e da origem dos dados de contato; reexaminar até 2027-03. Até lá, não disponibilizar para envio.",
+    "pending_checks": [
+      "Identidade do responsável: a página do produto Placa Dados indica Md Trabalhos e Soluções Digitais LTDA (ev7, ev8), as demais páginas indicam CONSULTA DE PLACA LTDA (ev3, ev5). Determinar qual pessoa jurídica é controladora do tratamento.",
+      "Origem dos telefones, e-mails e CPF do proprietário não declarada; a política lista apenas fontes veiculares oficiais (DETRAN/SENATRAN, FIPE). Os termos falam em APIs comerciais e parceiros não nomeados.",
+      "Funcionamento efetivo da oferta não demonstrado (sem relatório de exemplo); o blog do próprio site contradiz a oferta (ev9).",
+      "Política de privacidade atualizada em 2026-12-03, depois da leitura que gerou ev4: reler e conferir se passou a indicar encarregado, prazo e procedimento de verificação.",
+      "Reconferir ev5 na BrasilAPI (bloqueada ao acesso automatizado em 2026-12-03)."
+    ],
+    "first_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-03",
+    "legal_name": "CONSULTA DE PLACA LTDA",
+    "cnpj": "69973146000110",
+    "aliases": [],
+    "products": [
+      {
+        "name": "Relatório Placa Dados (pago)",
+        "description": "Relatório com nome completo, CPF, endereço, telefones, e-mails do proprietário, RENAVAM e chassi.",
+        "evidence_ids": [
+          "ev1",
+          "ev2",
+          "ev6",
+          "ev10"
+        ]
+      },
+      {
+        "name": "API de consulta de placa",
+        "description": "API REST com dados básicos do veículo (marca, modelo, restrições).",
+        "evidence_ids": [
+          "ev1"
+        ]
+      }
+    ],
+    "categories": [
+      "people_search"
+    ],
+    "personal_data_types": [
+      "name",
+      "cpf",
+      "address",
+      "phone",
+      "email",
+      "vehicles"
+    ],
+    "primary_identifiers": [
+      "vehicle_plate"
+    ],
+    "data_sources": [
+      "public_records",
+      "commercial_partners"
+    ],
+    "delivery_modes": [
+      "web_platform",
+      "api",
+      "reports"
+    ],
+    "evidence": [
+      {
+        "id": "ev1",
+        "url": "https://consultadeplaca.net/llms-full.txt",
+        "title": "Consulta de Placa, documentação para LLMs",
+        "source_type": "official_website",
+        "excerpt": "Nome completo do proprietário | Sim",
+        "locator": null,
+        "note": "A tabela do Relatório Placa Dados (pago) lista também CPF, endereço completo, telefones, e-mails, RENAVAM e chassi. A mesma página descreve a API de consulta básica e a cobertura dos 27 estados.",
+        "supports": [
+          "products",
+          "natural_persons",
+          "third_party_delivery",
+          "personal_data_types",
+          "delivery_modes",
+          "primary_identifiers",
+          "brazil_operations",
+          "categories"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "raw_text_match"
+        }
+      },
+      {
+        "id": "ev2",
+        "url": "https://consultadeplaca.net/termos",
+        "title": "Consulta de Placa, Termos de Uso",
+        "source_type": "terms_of_use",
+        "excerpt": "obtidas através de fontes públicas, APIs comerciais, bancos de dados abertos e parceiros",
+        "locator": null,
+        "note": "Os termos listam consultas detalhadas pagas por consulta, incluindo 'Proprietário Atual', e a empresa se descreve como 'mera intermediadora tecnológica, compilando dados de terceiros'. Última versão em vigor desde 2026-11-17.",
+        "supports": [
+          "external_sources",
+          "data_sources",
+          "third_party_delivery",
+          "products"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "raw_text_match"
+        }
+      },
+      {
+        "id": "ev3",
+        "url": "https://consultadeplaca.net/termos",
+        "title": "Consulta de Placa, Termos de Uso (identificação)",
+        "source_type": "terms_of_use",
+        "excerpt": "CONSULTA DE PLACA LTDA, inscrita no CNPJ sob o nº 69.973.146/0001-10",
+        "locator": null,
+        "note": null,
+        "supports": [
+          "identity",
+          "legal_name",
+          "cnpj"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "raw_text_match"
+        }
+      },
+      {
+        "id": "ev4",
+        "url": "https://consultadeplaca.net/privacidade",
+        "title": "Consulta de Placa, Política de Privacidade",
+        "source_type": "privacy_policy",
+        "excerpt": "O titular dos dados (proprietário cadastrado no veículo consultado) tem direito, a qualquer momento, a solicitar acesso, correção ou eliminação",
+        "locator": null,
+        "note": "A política indica contato por e-mail para o titular, mas o endereço aparece ofuscado no HTML e não foi registrado. Declara finalidades vedadas (perseguição, cobrança abusiva, marketing direto).",
+        "supports": [
+          "privacy_policy"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "raw_text_match"
+        }
+      },
+      {
+        "id": "ev5",
+        "url": "https://brasilapi.com.br/api/cnpj/v1/69973146000110",
+        "title": "BrasilAPI, consulta CNPJ 69.973.146/0001-10",
+        "source_type": "registry",
+        "excerpt": "\"razao_social\":\"CONSULTA DE PLACA LTDA\"",
+        "locator": null,
+        "note": "Situação ATIVA em 2026-12-03; início de atividade em 2026-11-04.",
+        "supports": [
+          "identity",
+          "legal_name",
+          "cnpj",
+          "operational_status"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "raw_text_match",
+          "note": "JSON bruto"
+        }
+      },
+      {
+        "id": "ev6",
+        "url": "https://consultadeplaca.net/produtos/placa-dados",
+        "title": "Consulta de Placa, produto Placa Dados",
+        "source_type": "official_website",
+        "excerpt": "Celulares e fixos associados ao titular, prontos para WhatsApp e ligação.",
+        "locator": null,
+        "note": "A mesma página anuncia nome completo, CPF ou CNPJ do dono, endereços e e-mails ao preço de R$ 14,97 por consulta.",
+        "supports": [
+          "products",
+          "natural_persons",
+          "personal_data_types",
+          "third_party_delivery"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "manual_review",
+          "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+        }
+      },
+      {
+        "id": "ev7",
+        "url": "https://consultadeplaca.net/produtos/placa-dados",
+        "title": "Consulta de Placa, produto Placa Dados (rodapé)",
+        "source_type": "official_website",
+        "excerpt": "Md Trabalhos e Soluções Digitais LTDA",
+        "locator": null,
+        "note": "O rodapé desta página indica como empresa responsável Md Trabalhos e Soluções Digitais LTDA, CNPJ 34.755.004/0001-00, Sala A83 do mesmo endereço; a página inicial, /produtos, termos e política indicam CONSULTA DE PLACA LTDA (ev3). Divergência confirmada por duas leituras independentes em 2026-12-03.",
+        "supports": [
+          "identity",
+          "notes"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "manual_review",
+          "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+        }
+      },
+      {
+        "id": "ev8",
+        "url": "https://minhareceita.org/34755004000100",
+        "title": "Minha Receita, CNPJ 34.755.004/0001-00",
+        "source_type": "registry",
+        "excerpt": "MD TRABALHOS E SOLUCOES DIGITAIS LTDA",
+        "locator": null,
+        "note": "Espelho de terceiros dos dados da Receita (a BrasilAPI recusou o acesso automatizado por robots em 2026-12-03). Ativa, início em 2019, Fortaleza/CE. Sócios não registrados.",
+        "supports": [
+          "identity",
+          "notes"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "manual_review",
+          "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+        }
+      },
+      {
+        "id": "ev9",
+        "url": "https://consultadeplaca.net/blog/consultar-proprietario-veiculo-pela-placa-2026",
+        "title": "Consulta de Placa, blog sobre consulta de proprietário",
+        "source_type": "official_website",
+        "excerpt": "Em consultadeplaca.net, o usuário encontra apenas informações do automóvel.",
+        "locator": null,
+        "note": "Contraevidência: o próprio blog afirma que o site só traz dados do veículo e que oferta paga de nome ou CPF estaria fora da legalidade, o que contradiz ev1 e a página do produto.",
+        "supports": [
+          "notes"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "manual_review",
+          "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+        }
+      },
+      {
+        "id": "ev10",
+        "url": "https://consultadeplaca.net/assinaturas",
+        "title": "Consulta de Placa, planos",
+        "source_type": "official_website",
+        "excerpt": "relatório completo com proprietário, telefones, e-mails, endereços e dados técnicos do veículo",
+        "locator": null,
+        "note": "Planos de assinatura de R$ 19,90 a R$ 499,90.",
+        "supports": [
+          "products",
+          "personal_data_types",
+          "third_party_delivery"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "manual_review",
+          "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+        }
+      },
+      {
+        "id": "ev11",
+        "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2016/portaria0152016_nova3.pdf",
+        "title": "Portaria DENATRAN 15/2016",
+        "source_type": "government",
+        "excerpt": "sendo vedado qualquer tipo de intermediação.",
+        "locator": null,
+        "note": "Contexto regulatório citado em notes; vigência atual dos dispositivos não confirmada (Portaria SENATRAN 139/2025 não lida).",
+        "supports": [
+          "notes"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "manual_review",
+          "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+        }
+      },
+      {
+        "id": "ev12",
+        "url": "https://www.gov.br/pt-br/servicos/emitir-o-certificado-de-registro-e-licenciamento-de-veiculo-digital-crlv-e",
+        "title": "gov.br, Emitir o CRLV-e",
+        "source_type": "government",
+        "excerpt": "Este serviço é gratuito para o cidadão.",
+        "locator": null,
+        "note": "Contexto citado em notes sobre a menção a emissão de CRLV-e nos termos.",
+        "supports": [
+          "notes"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "manual_review",
+          "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+        }
+      }
+    ],
+    "notes": "Indícios registrados na auditoria de 2026-12-03, não constatações: (a) duas pessoas jurídicas no mesmo endereço aparecem como responsáveis; o CNPJ da CONSULTA DE PLACA LTDA tem início em 2026-11-04, posterior aos domínios consultadeplaca.net (2026-01-29) e consultadeplaca.com (2024-12-10, redireciona ao .net); (b) a política rotula como art. 7º, IV o texto do inciso III da LGPD (execução de políticas públicas pela administração) e cita o inciso X (proteção do crédito) sem relação clara com a finalidade; (c) as fontes declaradas são veiculares, enquanto a Portaria DENATRAN 15/2016 (página gov.br) veda a cessão a terceiros e qualquer intermediação de dados obtidos; vigência atual não confirmada; (d) os termos listam emissão de CRLV-e, serviço oficial prestado gratuitamente ao proprietário pelo governo; (e) métricas de uso divergem entre páginas. O llms-full.txt contém convite genérico a agentes de IA, ignorado. Nada disso foi tratado como prova de irregularidade.",
+    "website": "https://consultadeplaca.net",
+    "description": "Plataforma de Fortaleza (CE) de consulta veicular por placa. Anuncia relatórios pagos que, segundo as páginas do próprio serviço, trazem nome, CPF, endereços, telefones e e-mails do proprietário, e API de consulta a sistemas de clientes. Duas pessoas jurídicas aparecem como responsáveis em páginas diferentes do site.",
+    "rationale": "Rebaixado para probable na auditoria de 2026-12-03. A oferta de dados do proprietário é anunciada em várias páginas (ev1, ev6, ev10), mas a identidade do responsável é contraditória (ev7 x ev3), a origem dos dados de contato não é declarada e o próprio site se contradiz (ev9). Classificação anterior: confirmed, com base em ev1 a ev5.",
+    "id": "consulta-de-placa",
+    "name": "Consulta de Placa",
+    "classification": "probable",
+    "discovery_sources": [
+      "search_engine"
+    ],
+    "privacy": {
+      "policy_url": "https://consultadeplaca.net/privacidade",
+      "policy_evidence_id": "ev4",
+      "contact_status": "pending",
+      "channels": [],
+      "identity_verification_requirements": null,
+      "notes": "A política reconhece pedidos do proprietário do veículo consultado (não usuário), por e-mail ofuscado no HTML. Desofuscado por dois auditores, é o e-mail geral de suporte e vendas, em domínio .com distinto do site; não é canal específico de titulares. Não há encarregado, prazo nem procedimento de verificação; o formulário de contato não tem opção LGPD; o controlador é indeterminado entre duas pessoas jurídicas. Auditoria operacional de 2026-12-03: do_not_contact."
+    }
+  },
+  {
     "parent_company": null,
     "aliases": [
       "Cortex Growth",
@@ -4113,6 +4440,271 @@
     "first_verified_at": "2026-12-03",
     "last_verified_at": "2026-12-03",
     "notes": "Fato com fonte: em 2020 o MPDFT ajuizou ação civil pública, apontada como a primeira com fundamento na LGPD, contra a empresa (ev1), pedindo o congelamento do domínio; o processo foi extinto sem resolução de mérito porque o site estava em manutenção (ev5). A ação foi proposta antes da vigência plena da LGPD (18/09/2020) e não houve decisão sobre a licitude da oferta. A situação cadastral INAPTA já existia desde 2018 (ev6). Em 2026-12-03 os domínios lojainfortexto.com.br e lembretedigital.com.br não resolveram e a página inicial do domínio não foi acessível; não se sabe se a empresa opera sob outra marca."
+  },
+  {
+    "country": "BR",
+    "operates_in_brazil": true,
+    "parent_company": null,
+    "operational_status": "active",
+    "next_action": "Submeter a regra de escopo à decisão do projeto e verificar se as APIs de antecedentes, tribunais e PEP devolvem dados de pessoa física a partir do nome; se devolverem, a classificação confirmed volta a ser sustentável.",
+    "pending_checks": [
+      "Decisão de escopo para o projeto: automação de consultas em tempo real a fontes públicas, como operadora e sem base própria declarada (ev7, ev9), permanece no catálogo? Até essa decisão, rebaixada para probable pela dúvida não resolvida (avaliação mais conservadora, com duas avaliações independentes concordantes).",
+      "Verificar se as APIs de antecedentes, tribunais e PEP devolvem dados de pessoa física a partir do nome.",
+      "Confirmar se o canal atende titular consultado quanto aos registros de prova e se informa o cliente controlador."
+    ],
+    "first_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-03",
+    "legal_name": "INFOSIMPLES PROCESSAMENTO DE DADOS LTDA",
+    "cnpj": "13480077000158",
+    "aliases": [],
+    "products": [
+      {
+        "name": "API de Consulta Receita Federal / CPF",
+        "description": "Dados cadastrais e situação fiscal de pessoa física por CPF e data de nascimento, para onboarding, antifraude, KYC e dossiês.",
+        "evidence_ids": [
+          "ev1",
+          "ev2"
+        ]
+      },
+      {
+        "name": "APIs de Consultas (850+ portais) e consultas em lote",
+        "description": "Automação de consultas a portais públicos, inclusive categoria de compliance.",
+        "evidence_ids": [
+          "ev3"
+        ]
+      }
+    ],
+    "categories": [
+      "data_aggregation",
+      "data_enrichment",
+      "background_check",
+      "fraud_prevention"
+    ],
+    "personal_data_types": [
+      "name",
+      "cpf",
+      "birth_date",
+      "death_records"
+    ],
+    "primary_identifiers": [
+      "cpf",
+      "birth_date"
+    ],
+    "data_sources": [
+      "public_records",
+      "open_government_data"
+    ],
+    "delivery_modes": [
+      "api",
+      "batch_file"
+    ],
+    "evidence": [
+      {
+        "id": "ev1",
+        "url": "https://infosimples.com/consultas/receita-federal-cpf/",
+        "title": "Infosimples, API Receita Federal / CPF",
+        "source_type": "api_docs",
+        "excerpt": "A API permite consultar dados cadastrais de uma Pessoa Física e sua situação fiscal perante a Receita Federal utilizando o número de CPF e a Data de Nascimento.",
+        "locator": null,
+        "note": "Campos retornados incluem nome, nome civil, nome social, situação cadastral, data de inscrição, data de nascimento e ano de óbito. Fonte consultada: portal público da Receita Federal.",
+        "supports": [
+          "products",
+          "natural_persons",
+          "external_sources",
+          "third_party_delivery",
+          "personal_data_types",
+          "primary_identifiers",
+          "delivery_modes",
+          "categories"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "raw_text_match"
+        }
+      },
+      {
+        "id": "ev2",
+        "url": "https://infosimples.com/consultas/receita-federal-cpf/",
+        "title": "Infosimples, API Receita Federal / CPF, aplicações",
+        "source_type": "api_docs",
+        "excerpt": "Pode ser usada para criação de dossiês ou em processos de KYC (Know Your Customer, ou, Conheça Seu Cliente)",
+        "locator": null,
+        "note": null,
+        "supports": [
+          "products",
+          "third_party_delivery",
+          "categories"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "raw_text_match"
+        }
+      },
+      {
+        "id": "ev3",
+        "url": "https://infosimples.com/",
+        "title": "Infosimples, página inicial",
+        "source_type": "official_website",
+        "excerpt": "Consulte fontes na internet em tempo real e transforme documentos em dados estruturados.",
+        "locator": null,
+        "note": "Rodapé com endereço em São Paulo. A categoria Compliance lista tribunais, antecedentes criminais, PEP e sanções como portais consultáveis; não foi verificado o retorno por pessoa física dessas consultas.",
+        "supports": [
+          "products",
+          "external_sources",
+          "brazil_operations",
+          "delivery_modes",
+          "categories"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "raw_text_match"
+        }
+      },
+      {
+        "id": "ev4",
+        "url": "https://storage.googleapis.com/infosimples-termos/2026-08-21/politica-de-privacidade-e-protecao-de-dados-pessoais.pdf",
+        "title": "Infosimples, Política de Privacidade e Proteção de Dados Pessoais (PDF)",
+        "source_type": "privacy_policy",
+        "excerpt": "A INFOSIMPLES PROCESSAMENTO DE DADOS LTDA, pessoa jurídica de direito privado, inscrita no CNPJ/MF sob o nº 13.480.077/0001-58",
+        "locator": null,
+        "note": "Texto extraído com pdftotext. Item 2.1.1: atividades a caracterizam predominantemente como operadora de dados pessoais.",
+        "supports": [
+          "privacy_policy",
+          "identity",
+          "cnpj",
+          "legal_name"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "raw_text_match",
+          "note": "PDF convertido com pdftotext"
+        }
+      },
+      {
+        "id": "ev5",
+        "url": "https://storage.googleapis.com/infosimples-termos/2026-08-21/politica-de-privacidade-e-protecao-de-dados-pessoais.pdf",
+        "title": "Infosimples, Política de Privacidade, item 6.2",
+        "source_type": "privacy_policy",
+        "excerpt": "entrar em contato com o encarregado pelo tratamento através do e-mail privacidade@infosimples.com.br.",
+        "locator": null,
+        "note": "PDF, item 6.2.",
+        "supports": [
+          "privacy_channel"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "raw_text_match",
+          "note": "PDF convertido com pdftotext"
+        }
+      },
+      {
+        "id": "ev6",
+        "url": "https://brasilapi.com.br/api/cnpj/v1/13480077000158",
+        "title": "BrasilAPI, consulta CNPJ 13.480.077/0001-58",
+        "source_type": "registry",
+        "excerpt": "\"razao_social\":\"INFOSIMPLES PROCESSAMENTO DE DADOS LTDA\"",
+        "locator": null,
+        "note": "Situação ATIVA, São Paulo (SP), em 2026-12-03. Sócios não registrados.",
+        "supports": [
+          "identity",
+          "legal_name",
+          "cnpj",
+          "operational_status"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "raw_text_match",
+          "note": "JSON bruto"
+        }
+      },
+      {
+        "id": "ev7",
+        "url": "https://infosimples.com/",
+        "title": "Infosimples, página inicial",
+        "source_type": "official_website",
+        "excerpt": "A Infosimples não comercializa bases de dados de nenhuma natureza.",
+        "locator": null,
+        "note": "Autodeclaração; trata de venda de bases, não da entrega de resultado por consulta.",
+        "supports": [
+          "notes"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "manual_review",
+          "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+        }
+      },
+      {
+        "id": "ev8",
+        "url": "https://storage.googleapis.com/infosimples-termos/2026-08-21/politica-de-privacidade-e-protecao-de-dados-pessoais.pdf",
+        "title": "Infosimples, Política, item 2.1.2",
+        "source_type": "privacy_policy",
+        "excerpt": "O Usuário declara-se ciente de que, no contexto da LGPD, atuará como controlador em relação aos dados pessoais",
+        "locator": "2.1.2",
+        "note": null,
+        "supports": [
+          "notes"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "manual_review",
+          "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+        }
+      },
+      {
+        "id": "ev9",
+        "url": "https://storage.googleapis.com/infosimples-termos/2026-08-21/politica-de-privacidade-e-protecao-de-dados-pessoais.pdf",
+        "title": "Infosimples, Política, item 8.2 b",
+        "source_type": "privacy_policy",
+        "excerpt": "dados pessoais trocados com controladores são removidos após 7 (sete) dias corridos",
+        "locator": "8.2 b",
+        "note": "O prazo não cobre claramente os registros de prova das consultas (item 2.2.1 b) nem os logs (8.2 e).",
+        "supports": [
+          "notes"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "manual_review",
+          "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+        }
+      }
+    ],
+    "notes": "A Infosimples afirma ser ferramenta de automação independente dos órgãos de origem e, na política, operadora (o cliente é o controlador). Os termos específicos de automação de consultas tratam o serviço como meio de consulta a dados de sites. O enquadramento no catálogo decorre da entrega de dados cadastrais de PF obtidos da Receita Federal a clientes. Os Termos Específicos de Automação de Consultas foram republicados em 05/11/2026 sem cláusula sobre papéis ou titulares.",
+    "id": "infosimples",
+    "name": "Infosimples",
+    "website": "https://infosimples.com",
+    "description": "Plataforma de São Paulo (SP) que vende a empresas, por API, consultas automatizadas em tempo real a mais de 850 portais públicos. A API de Receita Federal/CPF recebe CPF e data de nascimento e devolve nome, situação cadastral, data de inscrição e ano de óbito; o catálogo inclui ainda consultas de compliance (tribunais, antecedentes, PEP, sanções) e outras fontes federais, estaduais e municipais.",
+    "classification": "probable",
+    "rationale": "Rebaixado de confirmed para probable na auditoria de 2026-12-03. A entrega de dados cadastrais obtidos da Receita Federal a clientes está documentada (ev1, ev2), mas a empresa se declara operadora nas consultas, consulta as fontes em tempo real em nome do cliente, afirma não comercializar bases e remove em 7 dias os dados trocados com clientes. Diferentemente do Serpro, que opera as próprias bases federais consultadas, não há base própria demonstrada. Fundamento anterior: Identidade: razão social e CNPJ na política (ev4) e em registro público (ev6). Brasil: sede em São Paulo (ev4, ev3). Pessoas físicas: API de CPF devolve dados cadastrais de PF (ev1). Fontes externas: consulta em tempo real à fonte original, a Receita Federal (ev1, ev3). Entrega a terceiros: API vendida a empresas para KYC, antifraude e dossiês (ev1, ev2). A empresa se declara predominantemente operadora (ev4).",
+    "privacy": {
+      "policy_url": "https://storage.googleapis.com/infosimples-termos/2026-08-21/politica-de-privacidade-e-protecao-de-dados-pessoais.pdf",
+      "policy_evidence_id": "ev4",
+      "contact_status": "pending",
+      "channels": [],
+      "identity_verification_requirements": null,
+      "notes": "Auditoria de 2026-12-03: rebaixado de official para pending. O canal privacidade@infosimples.com.br (ev5) é de titulares, mas os direitos do item 6.1 valem quando a Infosimples atua como controladora. Nas consultas ela é operadora e o cliente é o controlador (ev8). O canal pode servir para acesso aos registros de prova das consultas e para identificar o cliente controlador, não para o pedido padrão de eliminação. Abrangência para titular consultado não demonstrada."
+    },
+    "discovery_sources": [
+      "search_engine"
+    ]
   },
   {
     "id": "kantar-ibope-media",
@@ -8286,6 +8878,350 @@
     "notes": "Escopo: coalizão de fidelidade que compartilha dados entre parceiras entra no catálogo apenas se houver oferta de dados ou audiências a terceiros; aqui o compartilhamento comprovado serve à operação do programa. A política menciona cookies de marketing de parceiros de publicidade no site (seção 8), sem relação com audiências vendidas. Segundo o regulamento, a STIX é afiliada da Companhia Brasileira de Distribuição e da Raia Drogasil (item 4.2); a controladora não foi registrada por falta de fonte primária sobre a estrutura societária atual. Pistas: a nota técnica da ANPD sobre drogarias (processo 00261.001371/2023-32) cita a STIX, mas o PDF exigiu autenticação e não foi lido."
   },
   {
+    "id": "taboola",
+    "name": "Taboola (Taboola Brasil Internet Ltda.)",
+    "legal_name": "Taboola Brasil Internet Ltda.",
+    "cnpj": null,
+    "parent_company": null,
+    "aliases": [
+      "Taboola",
+      "Taboola Brasil",
+      "Taboola.com Ltd."
+    ],
+    "country": "BR",
+    "operates_in_brazil": true,
+    "website": "https://www.taboola.com",
+    "operational_status": "active",
+    "description": "Plataforma de recomendação de conteúdo e anúncios que opera, no Brasil, por meio da Taboola Brasil Internet Ltda., indicada como controladora dos dados de pessoas residentes no Brasil. Coleta, em sites e aplicativos de clientes (publishers e anunciantes), dados pseudonimizados de navegação associados a ID de cookie, ID de publicidade móvel, endereço IP e, em casos limitados, e-mail com hash, e oferece a clientes segmentos de dados próprios e de parceiros de dados para direcionar conteúdo e anúncios. Segundo a política, também divulga dados a parceiros de dados e a parceiros programáticos de demanda e oferta. Os titulares são identificados por cookie ou ID de dispositivo, não por CPF; a política em inglês tem seção específica para o Brasil, com base na LGPD.",
+    "products": [
+      {
+        "name": "Segmentos de dados e direcionamento de audiência",
+        "description": "Agrupamentos de usuários por atributos (por exemplo, entusiastas de viagem), próprios e de parceiros de dados, oferecidos a clientes para direcionar conteúdo e anúncios.",
+        "evidence_ids": [
+          "ev4",
+          "ev5"
+        ]
+      },
+      {
+        "name": "Content Discovery Platform (recomendação de conteúdo e anúncios)",
+        "description": "Plataforma de recomendação exibida em sites e apps de publishers, que reconhece navegadores e dispositivos por identificadores para personalizar conteúdo e anúncios.",
+        "evidence_ids": [
+          "ev2",
+          "ev3",
+          "ev9"
+        ]
+      }
+    ],
+    "categories": [
+      "advertising",
+      "consumer_profiling"
+    ],
+    "personal_data_types": [
+      "cookie_id",
+      "advertising_id",
+      "device_id",
+      "ip_address",
+      "online_behavior",
+      "interests"
+    ],
+    "primary_identifiers": [
+      "cookie_id",
+      "advertising_id",
+      "hashed_email"
+    ],
+    "data_sources": [
+      "online_tracking",
+      "commercial_partners"
+    ],
+    "delivery_modes": [
+      "audience_segments",
+      "integrations"
+    ],
+    "classification": "probable",
+    "rationale": "Identidade: Taboola Brasil Internet Ltda. é a controladora indicada na seção para o Brasil da política (ev1) e a entidade dos termos para anunciantes no Brasil (ev9). Brasil: seção específica com a LGPD (ev1, ev6). Pessoas físicas: dados pseudonimizados vinculados a ID de cookie, ID de publicidade e IP, tratados como dados pessoais (ev2). Fontes externas: dados coletados nos sites e apps de clientes e segmentos de parceiros de dados (ev3, ev4). Entrega a terceiros: segmentos de dados próprios e de parceiros oferecidos a clientes e divulgação a parceiros de dados para que anunciantes direcionem segmentos de audiência (ev4, ev5). Os segmentos são aplicados a navegadores e dispositivos individualmente reconhecidos. Auditoria de 2026-12-03: rebaixado de confirmed para probable porque o critério de entrega a terceiros não está demonstrado para o Brasil; a oferta documentada é ativação de audiências na própria rede e a venda de dados é declarada apenas para estados dos EUA.",
+    "pending_checks": [
+      "Demonstrar com fonte primária a disponibilização de dados individualizáveis de pessoas no Brasil a outras organizações; a oferta documentada é ativação na rede Taboola (ev4, ev10).",
+      "CNPJ da Taboola Brasil Internet Ltda. não localizado em documento da empresa.",
+      "Portal accessrequest não renderizou em leitura automatizada: campos exigidos desconhecidos."
+    ],
+    "next_action": "Ler os termos para parceiros de dados e a central de ajuda para verificar se há envio de segmentos ou identificadores a terceiros fora da rede.",
+    "privacy": {
+      "policy_url": "https://policies.taboola.com/privacy-policy/",
+      "policy_evidence_id": "ev1",
+      "contact_status": "official",
+      "channels": [
+        {
+          "type": "portal",
+          "value": "https://accessrequest.taboola.com/access",
+          "evidence_id": "ev6",
+          "purposes": [
+            "data_subject_rights",
+            "access",
+            "deletion",
+            "correction"
+          ],
+          "scope": "Taboola, pessoas na condição de 'Users' (navegadores e dispositivos reconhecidos nos sites de clientes). Portal global de pedidos de acesso, citado na seção do Brasil da política, para entender quais dados e comportamento a Taboola mantém sobre o titular e exercer direitos da LGPD.",
+          "requires_identity_verification": null,
+          "requires_login": false,
+          "preferred": false,
+          "notes": "Portal de domínio da Taboola linkado pela política. Pedido de titular, distinto do opt-out de anúncios. O portal não foi aberto; a política diz que clientes (contas) usam o e-mail do DPO. Como a Taboola não conhece a identidade, o pedido deve depender do identificador do navegador ou dispositivo."
+        },
+        {
+          "type": "email",
+          "value": "dpo@taboola.com",
+          "evidence_id": "ev7",
+          "purposes": [
+            "dpo_contact",
+            "data_subject_rights"
+          ],
+          "scope": "Encarregado de proteção de dados da Taboola; a política do Brasil o indica depois do contato inicial com o suporte, para dúvidas e resolução de pedidos relativos à LGPD.",
+          "requires_identity_verification": null,
+          "requires_login": false,
+          "preferred": false,
+          "notes": "A mesma seção indica support@taboola.com como primeiro contato; o e-mail do suporte não foi registrado como canal de titular."
+        },
+        {
+          "type": "other",
+          "value": "https://policies.taboola.com/privacy-policy/#users-opting-out",
+          "evidence_id": "ev8",
+          "purposes": [
+            "opt_out"
+          ],
+          "scope": "Opt-out de anúncios com base em interesses da Taboola, no navegador (cookie de exclusão) por dispositivo e navegador; a política remete também a NAI/DAA.",
+          "requires_identity_verification": false,
+          "requires_login": false,
+          "preferred": false,
+          "notes": "Opt-out publicitário, não é pedido de titular. O link de opt-out citado na seção 2.6 não foi extraído do texto; registrada a âncora da seção. Depende de cookie e vale por navegador e dispositivo."
+        }
+      ],
+      "identity_verification_requirements": "Taboola afirma não processar nome nem e-mail; o titular precisará informar identificador de navegador ou dispositivo (não confirmado no portal).",
+      "notes": "Política global em inglês com seção 5.5 para o Brasil (controladora Taboola Brasil Internet Ltda., LGPD, ANPD). Pedido de titular identificado por cookie ou ID de dispositivo, não por CPF; a Taboola afirma não conhecer a identidade dos usuários. A Taboola Brasil Internet Ltda. declara-se controladora independente (ev11); os canais se dirigem a visitantes de sites de terceiros."
+    },
+    "evidence": [
+      {
+        "id": "ev1",
+        "url": "https://policies.taboola.com/privacy-policy/",
+        "title": "Privacy Policy | Taboola",
+        "source_type": "privacy_policy",
+        "excerpt": "If you reside in the Federative Republic of Brazil (“Brazil”), Taboola Brasil Internet Ltda. will be the controller of your Personal Data provided to, collected by or for, or processed by Taboola in connection with our Services.",
+        "locator": "5.5.1 Data Controller",
+        "note": "Seção 5.5 'Notice to Individuals in Brazil' cita a LGPD (Lei 13.709/2018) e a ANPD.",
+        "supports": [
+          "identity",
+          "legal_name",
+          "brazil_operations",
+          "privacy_policy"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "raw_text_match"
+        }
+      },
+      {
+        "id": "ev2",
+        "url": "https://policies.taboola.com/privacy-policy/",
+        "title": "Privacy Policy | Taboola",
+        "source_type": "privacy_policy",
+        "excerpt": "Instead, we only process digital identifiers such as cookie IDs, IP addresses, mobile advertising IDs on your device, Taboola network browsing history and associated preferences, and in some limited circumstances, your hashed email address.",
+        "locator": "Information we collect from Users",
+        "note": "A política trata esses dados como informação pessoal (Personal Information), pseudonimizada.",
+        "supports": [
+          "natural_persons",
+          "primary_identifiers",
+          "personal_data_types"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "raw_text_match"
+        }
+      },
+      {
+        "id": "ev3",
+        "url": "https://policies.taboola.com/privacy-policy/",
+        "title": "Privacy Policy | Taboola",
+        "source_type": "privacy_policy",
+        "excerpt": "We automatically collect User Information when Users interact with our Services that appear on our Customers’ websites and digital properties.",
+        "locator": "Information we collect from Users",
+        "note": null,
+        "supports": [
+          "external_sources",
+          "data_sources",
+          "products"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "raw_text_match"
+        }
+      },
+      {
+        "id": "ev4",
+        "url": "https://policies.taboola.com/privacy-policy/",
+        "title": "Privacy Policy | Taboola",
+        "source_type": "privacy_policy",
+        "excerpt": "We offer a number of data segments, both proprietary and from our data partners, to our Customers so that they may better target Users who are more likely to be interested in their content and advertisements.",
+        "locator": "How we use User Information",
+        "note": "Auditoria 2026-12-03: segmentos usados para direcionar campanhas na própria rede (ativação), sem entrega ao anunciante demonstrada.",
+        "supports": [
+          "third_party_delivery",
+          "external_sources",
+          "products",
+          "delivery_modes",
+          "categories"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "raw_text_match"
+        }
+      },
+      {
+        "id": "ev5",
+        "url": "https://policies.taboola.com/privacy-policy/",
+        "title": "Privacy Policy | Taboola",
+        "source_type": "privacy_policy",
+        "excerpt": "Unaffiliated third parties. We may disclose User Information to other unaffiliated third parties, specifically with (i) our data partners, so that we can connect you with relevant content by allowing our advertisers to target specific audience segments",
+        "locator": "To whom we disclose User Information",
+        "note": "O mesmo trecho cita também parceiros programáticos de demanda e oferta. Auditoria 2026-12-03: divulgação genérica a parceiros; não descreve produto de entrega de dados no Brasil.",
+        "supports": [
+          "third_party_delivery",
+          "delivery_modes"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "raw_text_match"
+        }
+      },
+      {
+        "id": "ev6",
+        "url": "https://policies.taboola.com/privacy-policy/",
+        "title": "Privacy Policy | Taboola",
+        "source_type": "privacy_policy",
+        "excerpt": "You have the right to request that Taboola (i) confirm whether we are processing your Personal Data, (ii) provide you with access to the Personal Data we hold about you, (iii) disclose the public and private entities",
+        "locator": "5.5.3 Your Rights to Your Personal Data",
+        "note": "O texto seguinte remete ao Data Subject Access Request Portal (https://accessrequest.taboola.com/access), linkado na página.",
+        "supports": [
+          "privacy_channel"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "raw_text_match"
+        }
+      },
+      {
+        "id": "ev7",
+        "url": "https://policies.taboola.com/privacy-policy/",
+        "title": "Privacy Policy | Taboola",
+        "source_type": "privacy_policy",
+        "excerpt": "If you are unable to obtain the information or resolution that you seek, you may also contact our Data Protection Officer at dpo@taboola.com.",
+        "locator": "5.5.3 Your Rights to Your Personal Data",
+        "note": null,
+        "supports": [
+          "privacy_channel"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "raw_text_match"
+        }
+      },
+      {
+        "id": "ev8",
+        "url": "https://policies.taboola.com/privacy-policy/",
+        "title": "Privacy Policy | Taboola",
+        "source_type": "privacy_policy",
+        "excerpt": "If you do not want to receive interest-based ads from Taboola, you can disable the display of such ads by clicking on the opt-out link below.",
+        "locator": "2.6 Opting Out",
+        "note": null,
+        "supports": [
+          "privacy_channel"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "raw_text_match"
+        }
+      },
+      {
+        "id": "ev9",
+        "url": "https://policies.taboola.com/terms-and-conditions/brazil/",
+        "title": "Termos e Condições para o Brasil | Taboola",
+        "source_type": "terms_of_use",
+        "excerpt": "Taboola Brasil Internet Ltda. (“Taboola”) shall distribute Advertiser Content (defined below) through Taboola’s content recommendation distribution platform (the “Platform”)",
+        "locator": null,
+        "note": "Termos de distribuição de conteúdo na rede Taboola para anunciantes no Brasil.",
+        "supports": [
+          "brazil_operations",
+          "identity",
+          "products"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "raw_text_match"
+        }
+      },
+      {
+        "id": "ev10",
+        "url": "https://realize.com/help/en/articles/10470736-targeting-marketplace-audiences",
+        "title": "Taboola Realize, Targeting Marketplace Audiences",
+        "source_type": "official_website",
+        "excerpt": "audience segments from our data marketplace",
+        "locator": null,
+        "note": "Marketplace de audiências de primeira e terceira parte para segmentação na rede; não indica entrega de dados a anunciantes nem disponibilidade no Brasil.",
+        "supports": [
+          "products",
+          "data_sources"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "manual_review",
+          "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+        }
+      },
+      {
+        "id": "ev11",
+        "url": "https://www.taboola.com/pdf/lgpd-overview-for-advertisers-portuguese",
+        "title": "Taboola, LGPD overview for advertisers (português)",
+        "source_type": "official_website",
+        "excerpt": "atuamos como um \"controlador\" independente (como definido pela LGPD).",
+        "locator": null,
+        "note": "Documento de 2020.",
+        "supports": [
+          "notes"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "manual_review",
+          "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+        }
+      }
+    ],
+    "discovery_sources": [
+      "international_registry"
+    ],
+    "first_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-03",
+    "notes": "Pistas: registrada na Califórnia; a própria política (seção 6) declara 'THE ENTITY MAINTAINING THIS WEBSITE IS A DATA BROKER UNDER TEXAS LAW' (fato com fonte, em https://policies.taboola.com/privacy-policy/). CNPJ de Taboola Brasil Internet Ltda. não localizado em documento lido (o contrato de publisher em PDF não traz CNPJ) e não consultado em registro. A política lista Taboola.com Ltd., Taboola Europe Limited, Taboola (Thailand) Limited e Taboola Brasil Internet Ltda. como afiliadas; controladora global não confirmada em fonte. Dados armazenados nos EUA e em Israel, segundo a política."
+  },
+  {
     "id": "tail",
     "name": "Tail (Tail Target)",
     "legal_name": "Tail Target Tecnologia de Informação Ltda.",
@@ -8799,8 +9735,9 @@
     "pending_checks": [
       "Entrega a terceiros não comprovada: não está claro se o anunciante recebe dado individualizado ou apenas relatórios agregados (mensuração 1:1 interna à TIM). Canal de titulares não lido (403).",
       "Ler a política de privacidade da TIM S.A. e a Central de Privacidade (tim.com.br respondeu 403 do Incapsula ao acesso automatizado) para identificar o canal de titulares e sua abrangência.",
-      "Confirmar se o TIM Ads é operado pela própria TIM S.A. ou por controlada, e se o anunciante recebe algum dado individualizado (além de relatórios) pelo TIM Vision.",
-      "Verificar quais identificadores indexam a base: primary_identifiers registra o telefone por ser a base de linhas móveis da operadora, sem que a documentação lida o declare."
+      "Verificar quais identificadores indexam a base: primary_identifiers registra o telefone por ser a base de linhas móveis da operadora, sem que a documentação lida o declare.",
+      "Esclarecer o off network (ev6): se há envio de identificadores a plataformas externas e o que a Mensuração 1:1 entrega ao anunciante.",
+      "A política da TIM (31/03/2025) foi lida apenas em cópia hospedada no provedor de relações com investidores (api.mziq.com): indica e-mail do encarregado e formulário na Central de Privacidade, abrange não clientes e diz que pode pedir documento; e diz que, em regra, não compartilha dados com parceiros na publicidade direcionada. Confirmar em tim.com.br antes de registrar canal."
     ],
     "next_action": "Ler política e materiais comerciais do TIM Ads em navegador e verificar se há segmentos individualizados ou dados entregues ao anunciante.",
     "privacy": {
@@ -8809,7 +9746,7 @@
       "contact_status": "pending",
       "channels": [],
       "identity_verification_requirements": null,
-      "notes": "A política de privacidade e a Central de Privacidade da TIM (tim.com.br) bloquearam o acesso automatizado (HTTP 403, Incapsula) e não foram contornadas. A política do site timads.digital (politica-de-privacidade.pdf) trata de visitantes e leads do próprio site, cita genericamente 'EMPRESA' e o e-mail adm@timads.digital, sem indicar que atende pedidos de clientes da TIM cujos dados alimentam as audiências; por isso não foi registrada como canal oficial."
+      "notes": "A política de privacidade e a Central de Privacidade da TIM (tim.com.br) bloquearam o acesso automatizado (HTTP 403, Incapsula) e não foram contornadas. A política do site timads.digital (politica-de-privacidade.pdf) trata de visitantes e leads do próprio site, cita genericamente 'EMPRESA' e o e-mail adm@timads.digital, sem indicar que atende pedidos de clientes da TIM cujos dados alimentam as audiências; por isso não foi registrada como canal oficial. Auditoria de 2026-12-03: identidade resolvida (TIM S.A.). Canal permanece pending até leitura da Central de Privacidade em tim.com.br."
     },
     "evidence": [
       {
@@ -8824,8 +9761,6 @@
           "identity",
           "brazil_operations",
           "natural_persons",
-          "external_sources",
-          "third_party_delivery",
           "products",
           "categories"
         ],
@@ -8840,7 +9775,6 @@
         "locator": null,
         "note": "Solução TIM Vision, descrita para anunciantes.",
         "supports": [
-          "third_party_delivery",
           "products",
           "personal_data_types"
         ],
@@ -8876,6 +9810,46 @@
           "operational_status"
         ],
         "accessed_at": "2026-12-03"
+      },
+      {
+        "id": "ev5",
+        "url": "https://timads.digital/",
+        "title": "TIM Ads, plataforma de publicidade digital da TIM",
+        "source_type": "official_website",
+        "excerpt": "© TIM S/A. Todos os direitos reservados.",
+        "locator": null,
+        "note": "Rodapé traz o CNPJ 02.421.421/0001-11 e o endereço da TIM S.A. A mesma página diz \"Cada pessoa é um CPF.\", o que indica base interna indexada por CPF.",
+        "supports": [
+          "identity",
+          "legal_name"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "manual_review",
+          "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+        }
+      },
+      {
+        "id": "ev6",
+        "url": "https://timads.digital/files/tim.pdf",
+        "title": "TIM Ads, material comercial",
+        "source_type": "official_website",
+        "excerpt": "Utilize a audiência TIM para oferecer canais externos.",
+        "locator": null,
+        "note": "Oferta off network a esclarecer: não diz se há envio de identificadores a plataformas externas.",
+        "supports": [
+          "products",
+          "notes"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "manual_review",
+          "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+        }
       }
     ],
     "discovery_sources": [
@@ -9443,6 +10417,297 @@
     "first_verified_at": "2026-12-03",
     "last_verified_at": "2026-12-03",
     "notes": "Mailing B2B ou B2C: não foi encontrada oferta de listas de consumidores nas páginas lidas; a Veles oferece consultas cadastrais, enriquecimento, consulta veicular com dados do proprietário e uma plataforma B2B (Lurik, em lurik.com.br, não investigada). A página GEO_VELES cita 'informações demográficas, financeiras e de comportamento e de consumo', sem dizer se são individualizadas. A página LGPD afirma que 'o CPF e o nome são anonimizados' nos sistemas, o que não foi explicado. O identificador cpf vem do pedido de exclusão (ev6); vehicle_plate da AUTO_VELES (ev3)."
+  },
+  {
+    "id": "vivo-ads",
+    "name": "Vivo Ads (Telefônica Brasil)",
+    "legal_name": "TELEFONICA BRASIL S.A.",
+    "cnpj": "02558157000162",
+    "parent_company": null,
+    "aliases": [
+      "Vivo Ads",
+      "Telefônica/Vivo",
+      "Mídia Geolocalizada",
+      "Terra e Vivo Ads"
+    ],
+    "country": "BR",
+    "operates_in_brazil": true,
+    "website": "https://vivoads.terra.com.br/",
+    "operational_status": "active",
+    "description": "Plataforma de publicidade móvel da operadora Vivo (Telefônica Brasil), vendida a anunciantes. Permite segmentar clientes da operadora por perfil demográfico e localização (cercas eletrônicas a partir da rede móvel), e ativar campanhas por SMS/RCS e outros canais sobre a base de usuários que deram consentimento. A oferta inclui ainda uma frente de retail media baseada em modelo de propensão sobre dados de consumo e geolocalização, e pesquisas do Terra que, no pacote M, compartilham com a marca os dados declarados.",
+    "products": [
+      {
+        "name": "Vivo Ads Geolocalização (geofencing, Mídia Geolocalizada)",
+        "description": "Campanhas disparadas para usuários da Vivo identificados em uma área definida pelo anunciante, por cercas eletrônicas de raio mínimo de 100 m, sem depender de GPS.",
+        "evidence_ids": [
+          "ev2"
+        ]
+      },
+      {
+        "name": "Gerenciador de anúncios Vivo Ads (segmentação por perfil e localização)",
+        "description": "Plataforma de autosserviço para anunciantes segmentarem usuários por faixa etária, gênero, sistema operacional e geolocalização.",
+        "evidence_ids": [
+          "ev1"
+        ]
+      },
+      {
+        "name": "Vivo Ads Retail Media",
+        "description": "Modelo de propensão e definição de audiências a partir de hábitos de consumo, geolocalização e comportamento mobile, para campanhas de marcas que levam o consumidor ao ponto de venda.",
+        "evidence_ids": [
+          "ev3"
+        ]
+      }
+    ],
+    "categories": [
+      "advertising",
+      "consumer_profiling"
+    ],
+    "personal_data_types": [
+      "geolocation",
+      "age",
+      "gender",
+      "consumption",
+      "demographics"
+    ],
+    "primary_identifiers": [
+      "phone"
+    ],
+    "data_sources": [
+      "telecom_operators",
+      "own_platform_users"
+    ],
+    "delivery_modes": [
+      "audience_segments",
+      "reports"
+    ],
+    "classification": "probable",
+    "rationale": "Rebaixado de confirmed para probable na auditoria de 2026-12-03, com segunda avaliação independente concordante. A oferta atual documentada é ativação de audiências nos canais da Vivo e do Terra, com relatórios sem exportação de dados (ev7, ev8); pela leitura aplicada aos demais registros de publicidade, ativação na própria rede sem entrega de dado individualizável não demonstra o critério de entrega a terceiros. Restam dúvidas materiais (Vivo Ads Track, Terra Insights, chave do PDV) que impedem a exclusão. Fundamento anterior: Identidade e atuação: produto da Telefônica Brasil S.A. (registro ev6), com plataforma e materiais comerciais ativos (ev1, ev2). Pessoas físicas: a segmentação e a ativação incidem sobre usuários de linhas móveis identificados pela operadora (ev1, ev2). Entrega a terceiros: a Vivo vende a anunciantes o acesso a audiências individualizadas por perfil e localização, ativadas linha a linha (geofencing, mensageria) e, no retail media, a audiências definidas por modelo de propensão sobre dados de consumo (ev2, ev3). Fontes externas, do ponto de vista do comprador: o anunciante não tem relação com esses usuários, e a audiência é construída com dados de rede e cadastro que ele não possui; a operadora trata os dados dos próprios clientes, o que isoladamente não bastaria, mas aqui eles são empacotados e ofertados a terceiros. Ressalva: a Vivo afirma que os dados não são repassados aos anunciantes (ev5), o que a coloca no limite do escopo (ativação de audiência, não entrega de dados); a classificação reflete a oferta de audiências individualizáveis, e a revisão deve ponderar essa ressalva.",
+    "pending_checks": [
+      "Entrega a terceiros não demonstrada: materiais oficiais indicam cruzamento interno e relatórios sem exportação de dados (ev7, ev8, ev2). Confirmar se o Vivo Ads Track, descrito pela imprensa como veiculado além dos canais do grupo, envia segmentos ou identificadores a DSP, SSP ou outras plataformas de terceiros.",
+      "Esclarecer o pacote do Terra Insights (ev10) e o relatório de identificação do usuário até o PDV do retail media, inclusive a origem da chave do PDV (ev9).",
+      "Ler a Central de Privacidade da Vivo em navegador (vivo.com.br recusou acesso automatizado) para identificar canal de titulares, login e documentos exigidos.",
+      "Confirmar qual pessoa jurídica opera o Vivo Ads (Telefônica Brasil S.A. ou controlada) e a relação com o Terra.",
+      "Verificar se houve recurso da sentença de 1º grau de 04/11/2019 (TJDFT, 24ª Vara Cível, proc. 0721735-15.2019.8.07.0001), que julgou improcedente a ação do MPDFT sobre a Mídia Geolocalizada; a sentença trata da oferta de 2019, não da atual."
+    ],
+    "next_action": "Localizar fonte primária sobre o mecanismo do Vivo Ads Track fora dos canais do grupo e ler a Central de Privacidade da Vivo em navegador.",
+    "privacy": {
+      "policy_url": null,
+      "policy_evidence_id": null,
+      "contact_status": "pending",
+      "channels": [],
+      "identity_verification_requirements": null,
+      "notes": "Nenhuma página de privacidade da Vivo (vivo.com.br, telefonica.com.br) pôde ser lida: todas devolveram HTTP 403 ao acesso automatizado, e não se contornou o bloqueio. Os materiais do Vivo Ads (vivoads.terra.com.br e PDFs de formatos) não trazem canal de titulares. A mensageria exige texto de opt-out em cada mensagem (PDF de formato de mensageria), mas isso é descadastro de publicidade, não canal de direitos de titular. Auditoria de 2026-12-03: a política corporativa da Telefônica Brasil S.A. (PDF) abrange não clientes, mas não traz canal específico nem cita o Vivo Ads; a Central de Privacidade continuou inacessível. O e-mail de contato do Vivo Ads é suporte comercial a anunciantes, não canal de titular."
+    },
+    "evidence": [
+      {
+        "id": "ev1",
+        "url": "https://vivoads.terra.com.br/",
+        "title": "Vivo Ads: gerenciador de anúncios",
+        "source_type": "official_website",
+        "excerpt": "Utilizando nossas ferramentas para segmentar os usuários por perfil e localização, você encontra pessoas com mais tendência de se interessarem pelo seu produto ou serviço.",
+        "locator": null,
+        "note": "A mesma página oferece segmentação por 'faixa etária, gênero e sistema operacional de smartphones' e por geolocalização ('pessoas que moram, trabalham ou passam o final de semana em locais estratégicos').",
+        "supports": [
+          "identity",
+          "brazil_operations",
+          "natural_persons",
+          "products",
+          "categories"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "raw_text_match"
+        }
+      },
+      {
+        "id": "ev2",
+        "url": "https://www.terra.com.br/especial/anuncie/_especs/formato-vivoads-geolocalizacao.pdf",
+        "title": "Vivo Ads: formato Geolocalização (2025)",
+        "source_type": "official_website",
+        "excerpt": "Identifica usuários da Vivo em área determinada, proporcionando assertividade nas campanhas, tanto de entrega de conteúdo e publicidade, quanto na experiência do usuário.",
+        "locator": "p. 3",
+        "note": "PDF lido com pdftotext. O mesmo documento cita 5.092 cercas eletrônicas de raio mínimo de 100 m e, em outro slide, que o anunciante envia latitude e longitude e a Vivo faz o 'match' com a base Vivo Ads dos clientes que deram opt-in. Publicado no site do Terra e Vivo Ads, mas rotulado internamente como 'USO INTERNO'.",
+        "supports": [
+          "natural_persons",
+          "products",
+          "personal_data_types"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "raw_text_match",
+          "note": "PDF convertido com pdftotext"
+        }
+      },
+      {
+        "id": "ev3",
+        "url": "https://www.terra.com.br/especial/anuncie/_especs/formato-vivoads-retail-media.pdf",
+        "title": "Vivo Ads: formato Retail Media (2025)",
+        "source_type": "official_website",
+        "excerpt": "Uso de machine learning para identificar consumidores com maior propensão à conversão",
+        "locator": null,
+        "note": "PDF lido com pdftotext. O mesmo documento diz usar 'o maior Data Lake da América Latina para entender hábitos de consumo, geolocalização e comportamento mobile' (texto em colunas, não copiável como trecho contínuo), cita 'coleta de dados anonimizados para traçar perfis de consumidores' e 'definição de audiências para campanhas personalizadas'.",
+        "supports": [
+          "external_sources",
+          "products",
+          "categories",
+          "personal_data_types"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "raw_text_match",
+          "note": "PDF convertido com pdftotext"
+        }
+      },
+      {
+        "id": "ev4",
+        "url": "https://teletime.com.br/01/08/2019/mp-dft-acusa-vivo-de-vender-dados-de-usuarios/",
+        "title": "MP-DFT acusa Vivo de vender dados de usuários (Teletime, 2019)",
+        "source_type": "press",
+        "excerpt": "protocolou esta semana uma ação civil pública contra a Telefônica/Vivo.",
+        "locator": null,
+        "note": "O MP-DFT pede que a empresa deixe de comercializar o produto 'Mídia Geolocalizada' do Vivo Ads. A reportagem registra que a Vivo ainda não havia sido citada e diz cumprir a legislação.",
+        "supports": [
+          "notes"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "raw_text_match"
+        }
+      },
+      {
+        "id": "ev5",
+        "url": "https://tecnoblog.net/noticias/mp-inquerito-vivo-dados-pessoais/",
+        "title": "MP investiga Vivo por possível uso indevido de dados pessoais de 73 milhões de clientes (Tecnoblog)",
+        "source_type": "press",
+        "excerpt": "as informações dos clientes não são, em hipótese alguma, compartilhadas com anunciantes",
+        "locator": null,
+        "note": "Posição da Vivo, em nota ao G1, citada pela reportagem sobre o inquérito do MPDFT.",
+        "supports": [
+          "notes"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "raw_text_match"
+        }
+      },
+      {
+        "id": "ev6",
+        "url": "https://brasilapi.com.br/api/cnpj/v1/02558157000162",
+        "title": "BrasilAPI: consulta CNPJ 02.558.157/0001-62",
+        "source_type": "registry",
+        "excerpt": "\"razao_social\":\"TELEFONICA BRASIL S.A.\"",
+        "locator": null,
+        "note": "Situação cadastral ATIVA, São Paulo/SP. O vínculo entre o Vivo Ads e esta pessoa jurídica vem da imprensa (ev4) e do mídia kit, não de um documento que a nomeie.",
+        "supports": [
+          "legal_name",
+          "cnpj",
+          "operational_status",
+          "identity"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "raw_text_match",
+          "note": "JSON bruto"
+        }
+      },
+      {
+        "id": "ev7",
+        "url": "https://www.terra.com.br/especial/anuncie/_especs/formato-vivoads-retail-media.pdf",
+        "title": "Vivo Ads, formato Retail Media",
+        "source_type": "official_website",
+        "excerpt": "Relatórios estratégicos sem exportação de dados proprietários",
+        "locator": null,
+        "note": "Contraevidência de entrega de dados individualizados ao anunciante.",
+        "supports": [
+          "notes",
+          "delivery_modes"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "manual_review",
+          "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+        }
+      },
+      {
+        "id": "ev8",
+        "url": "https://vivoads.terra.com.br/",
+        "title": "Vivo Ads, gerenciador de anúncios",
+        "source_type": "official_website",
+        "excerpt": "Todas as informações de nossos clientes são anônimas, agrupadas em perfis e obtidas com a sua autorização.",
+        "locator": null,
+        "note": null,
+        "supports": [
+          "notes"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "manual_review",
+          "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+        }
+      },
+      {
+        "id": "ev9",
+        "url": "https://www.terra.com.br/especial/anuncie/_especs/formato-vivoads-retail-media.pdf",
+        "title": "Vivo Ads, formato Retail Media (chave do PDV)",
+        "source_type": "official_website",
+        "excerpt": "para vincular a transação ao comprador",
+        "locator": null,
+        "note": "A chave única do PDV, vinda de maquininha, programa de pontos ou cadastro do mercado, é usada para vincular a transação ao comprador: indício de cruzamento com fonte externa, origem e controlador não esclarecidos.",
+        "supports": [
+          "notes"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "manual_review",
+          "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+        }
+      },
+      {
+        "id": "ev10",
+        "url": "https://www.terra.com.br/especial/anuncie/_especs/formato-vivoads-terra-insights.pdf",
+        "title": "Vivo Ads, formato Terra Insights",
+        "source_type": "official_website",
+        "excerpt": "Compartilhamento dos dados com a marca.",
+        "locator": null,
+        "note": "Pacote de pesquisa com respondentes; natureza dos dados compartilhados não esclarecida.",
+        "supports": [
+          "notes"
+        ],
+        "accessed_at": "2026-12-03",
+        "verification": {
+          "status": "passed",
+          "checked_at": "2026-12-03",
+          "method": "manual_review",
+          "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+        }
+      }
+    ],
+    "discovery_sources": [
+      "market",
+      "research_press",
+      "search_engine"
+    ],
+    "first_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-03",
+    "notes": "Apuração (fato com fonte): em 2019 o MPDFT (Espec) ajuizou ação civil pública contra a Telefônica/Vivo pedindo que deixasse de comercializar o produto 'Mídia Geolocalizada' do Vivo Ads e entregasse relatório de impacto à proteção de dados (ev4); a empresa respondeu que usa dados cadastrais e de geolocalização de clientes que consentiram e que não os repassa aos anunciantes (ev4, ev5). Não foi localizada decisão de mérito nesta investigação. Unidade de negócio: o Vivo Ads não foi identificado como pessoa jurídica própria; a entidade registrada é a operadora, com o Vivo Ads em aliases e produtos. A parceria comercial com o portal Terra (site vivoads.terra.com.br e materiais 'Terra e Vivo Ads') existe, mas a pessoa jurídica do Terra não foi registrada. O PDF de pesquisas 'Terra Insights' (pacote M) prevê 'compartilhamento dos dados com a marca' de respondentes de pesquisa, o que não foi avaliado como oferta separada. Os materiais mostram a identificação por linha móvel (telefone); não há menção a CPF ou cookie na oferta lida."
   },
   {
     "country": "BR",

@@ -66,8 +66,9 @@
   "pending_checks": [
     "Entrega a terceiros não comprovada: não está claro se o anunciante recebe dado individualizado ou apenas relatórios agregados (mensuração 1:1 interna à TIM). Canal de titulares não lido (403).",
     "Ler a política de privacidade da TIM S.A. e a Central de Privacidade (tim.com.br respondeu 403 do Incapsula ao acesso automatizado) para identificar o canal de titulares e sua abrangência.",
-    "Confirmar se o TIM Ads é operado pela própria TIM S.A. ou por controlada, e se o anunciante recebe algum dado individualizado (além de relatórios) pelo TIM Vision.",
-    "Verificar quais identificadores indexam a base: primary_identifiers registra o telefone por ser a base de linhas móveis da operadora, sem que a documentação lida o declare."
+    "Verificar quais identificadores indexam a base: primary_identifiers registra o telefone por ser a base de linhas móveis da operadora, sem que a documentação lida o declare.",
+    "Esclarecer o off network (ev6): se há envio de identificadores a plataformas externas e o que a Mensuração 1:1 entrega ao anunciante.",
+    "A política da TIM (31/03/2025) foi lida apenas em cópia hospedada no provedor de relações com investidores (api.mziq.com): indica e-mail do encarregado e formulário na Central de Privacidade, abrange não clientes e diz que pode pedir documento; e diz que, em regra, não compartilha dados com parceiros na publicidade direcionada. Confirmar em tim.com.br antes de registrar canal."
   ],
   "next_action": "Ler política e materiais comerciais do TIM Ads em navegador e verificar se há segmentos individualizados ou dados entregues ao anunciante.",
   "privacy": {
@@ -76,7 +77,7 @@
     "contact_status": "pending",
     "channels": [],
     "identity_verification_requirements": null,
-    "notes": "A política de privacidade e a Central de Privacidade da TIM (tim.com.br) bloquearam o acesso automatizado (HTTP 403, Incapsula) e não foram contornadas. A política do site timads.digital (politica-de-privacidade.pdf) trata de visitantes e leads do próprio site, cita genericamente 'EMPRESA' e o e-mail adm@timads.digital, sem indicar que atende pedidos de clientes da TIM cujos dados alimentam as audiências; por isso não foi registrada como canal oficial."
+    "notes": "A política de privacidade e a Central de Privacidade da TIM (tim.com.br) bloquearam o acesso automatizado (HTTP 403, Incapsula) e não foram contornadas. A política do site timads.digital (politica-de-privacidade.pdf) trata de visitantes e leads do próprio site, cita genericamente 'EMPRESA' e o e-mail adm@timads.digital, sem indicar que atende pedidos de clientes da TIM cujos dados alimentam as audiências; por isso não foi registrada como canal oficial. Auditoria de 2026-12-03: identidade resolvida (TIM S.A.). Canal permanece pending até leitura da Central de Privacidade em tim.com.br."
   },
   "evidence": [
     {
@@ -91,8 +92,6 @@
         "identity",
         "brazil_operations",
         "natural_persons",
-        "external_sources",
-        "third_party_delivery",
         "products",
         "categories"
       ],
@@ -107,7 +106,6 @@
       "locator": null,
       "note": "Solução TIM Vision, descrita para anunciantes.",
       "supports": [
-        "third_party_delivery",
         "products",
         "personal_data_types"
       ],
@@ -143,6 +141,46 @@
         "operational_status"
       ],
       "accessed_at": "2026-12-03"
+    },
+    {
+      "id": "ev5",
+      "url": "https://timads.digital/",
+      "title": "TIM Ads, plataforma de publicidade digital da TIM",
+      "source_type": "official_website",
+      "excerpt": "© TIM S/A. Todos os direitos reservados.",
+      "locator": null,
+      "note": "Rodapé traz o CNPJ 02.421.421/0001-11 e o endereço da TIM S.A. A mesma página diz \"Cada pessoa é um CPF.\", o que indica base interna indexada por CPF.",
+      "supports": [
+        "identity",
+        "legal_name"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://timads.digital/files/tim.pdf",
+      "title": "TIM Ads, material comercial",
+      "source_type": "official_website",
+      "excerpt": "Utilize a audiência TIM para oferecer canais externos.",
+      "locator": null,
+      "note": "Oferta off network a esclarecer: não diz se há envio de identificadores a plataformas externas.",
+      "supports": [
+        "products",
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
     }
   ],
   "discovery_sources": [

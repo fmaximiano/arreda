@@ -63,10 +63,12 @@
     "api"
   ],
   "classification": "confirmed",
-  "rationale": "Identidade: política da Incode Technologies, Inc. (ev3). Brasil, pessoas físicas, fontes externas e entrega a clientes: documentação pública de API do eKYC Brasil com consulta a registros governamentais por CPF e endpoint de renda (ev1, ev2, ev4). Canal: webform linkado na política (ev5, ev6).",
+  "rationale": "Identidade: política da Incode Technologies, Inc. (ev3). Brasil, pessoas físicas, fontes externas e entrega a clientes: documentação pública de API do eKYC Brasil com consulta a registros governamentais por CPF e endpoint de renda (ev1, ev2, ev4). Canal: webform linkado na política (ev5, ev6). Auditoria de 2026-12-03: a entrega a terceiros de dado individual decorre do endpoint de verificação de renda (ev2, ev7); o eKYC (ev1) é validação.",
   "pending_checks": [
     "Entidade brasileira, CNPJ e política específica para o Brasil não localizados; a política global só cita direitos de residentes na América Latina.",
-    "Origem dos dados de renda e da fonte BR GOVT 1 (órgão ou parceiro) não detalhada na documentação."
+    "Origem dos dados de renda e da fonte BR GOVT 1 (órgão ou parceiro) não detalhada na documentação.",
+    "Confirmar o controlador da consulta BR Income Verification e se o canal atende titulares consultados por clientes.",
+    "Verificar se o Trust Graph (rede de sinais de fraude entre clientes) envolve dados de pessoas no Brasil."
   ],
   "evidence": [
     {
@@ -176,7 +178,7 @@
       "source_type": "privacy_policy",
       "excerpt": "To submit a Privacy Rights Request, you or your authorized agent may use Incode’s Privacy Inquiry Webform to make your request.",
       "locator": "Seção 9.4",
-      "note": "O link do texto aponta para https://privacy.incode.com/.",
+      "note": "O link do texto aponta para https://privacy.incode.com/. Em 2026-12-03 o link do texto aponta para https://www.incode.com/privacy-inquiries (política de 27/07/2026); as duas URLs recusaram acesso automatizado.",
       "supports": [
         "privacy_channel"
       ],
@@ -186,6 +188,26 @@
         "checked_at": "2026-12-03",
         "method": "raw_text_match"
       }
+    },
+    {
+      "id": "ev7",
+      "url": "https://developer.incode.com/general-reference/ekyc-reference-brazil.md",
+      "title": "Incode, eKYC Brasil (documentação)",
+      "source_type": "api_docs",
+      "excerpt": "Estimated monthly income range in Brazilian Real (R$), based on a statistical prediction model.",
+      "locator": null,
+      "note": "Dado de renda inferido por modelo; fornecedor não nomeado. O eKYC de identidade devolve apenas status de correspondência.",
+      "supports": [
+        "personal_data_types",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
     }
   ],
   "notes": "Parte da oferta (comparação de selfie e documento do próprio titular) estaria fora de escopo isoladamente; a inclusão decorre das consultas a bases governamentais e de renda por CPF.",
@@ -194,26 +216,9 @@
   "privacy": {
     "policy_url": "https://incode.com/privacy-policy",
     "policy_evidence_id": "ev5",
-    "contact_status": "official",
-    "channels": [
-      {
-        "type": "portal",
-        "value": "https://privacy.incode.com/",
-        "evidence_id": "ev6",
-        "purposes": [
-          "data_subject_rights",
-          "access",
-          "correction",
-          "deletion"
-        ],
-        "scope": "Incode Technologies, Inc. como controladora; residentes na América Latina, inclusive Brasil, citados na seção 9.4. Quando age como operadora, a política remete ao cliente. Formulário não aberto.",
-        "requires_identity_verification": null,
-        "requires_login": null,
-        "preferred": false,
-        "notes": "Webform linkado pela política (texto 'Incode’s Privacy Inquiry Webform'); a política exige identificação do titular, descrição dos fatos e endereço."
-      }
-    ],
+    "contact_status": "pending",
+    "channels": [],
     "identity_verification_requirements": "A política pede identificação do titular, descrição dos fatos, endereço e documentos de apoio.",
-    "notes": "Política global em inglês; a incerteza de papel (controladora ou operadora) depende do serviço."
+    "notes": "Política global em inglês. Auditoria de 2026-12-03: rebaixado de official para pending. O webform antes registrado (https://privacy.incode.com/) mudou para https://www.incode.com/privacy-inquiries e não pôde ser lido; a política remete ao cliente quando a Incode atua como operadora, o que cobre o eKYC; não há entidade nem CNPJ no Brasil em fonte da empresa; abrangência para titular consultado por cliente não confirmada."
   }
 }

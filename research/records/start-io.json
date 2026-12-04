@@ -83,7 +83,7 @@
         "requires_identity_verification": true,
         "requires_login": false,
         "preferred": false,
-        "notes": "Pedido de titular. O mesmo trecho indica privacy@start.io. Para exercer, a política diz que o titular deve fornecer o ID de publicidade do dispositivo (seção de opt-out)."
+        "notes": "Pedido de titular. O mesmo trecho indica privacy@start.io. Para exercer, a política diz que o titular deve fornecer o ID de publicidade do dispositivo (seção de opt-out). A seção 16 pede nome, endereço e e-mail para correspondência (\"so that we can respond\"); o endereço não serve para localizar dados indexados por ID de publicidade. Orientar o titular a enviar apenas o ID de publicidade e o e-mail."
       },
       {
         "type": "email",
@@ -97,10 +97,23 @@
         "requires_login": false,
         "preferred": false,
         "notes": "Opt-out publicitário, distinto do pedido de titular. A política menciona também a página 'Do Not Sell or Share My Personal Information' (https://www.start.io/do-not-sell-or-sharemy-personal-information/), não lida."
+      },
+      {
+        "type": "form",
+        "value": "https://www.start.io/do-not-sell-or-sharemy-personal-information/",
+        "evidence_id": "ev13",
+        "purposes": [
+          "opt_out"
+        ],
+        "scope": "Start.io. Opt-out de venda e compartilhamento por ID de publicidade; em inglês.",
+        "requires_identity_verification": false,
+        "requires_login": false,
+        "preferred": false,
+        "notes": "Não é pedido de acesso ou eliminação; cobre um ID de publicidade por vez e não alcança dados já licenciados a parceiros."
       }
     ],
-    "identity_verification_requirements": "O opt-out pede o ID de publicidade do dispositivo; a política indica como obtê-lo.",
-    "notes": "Política em inglês (com traduções em francês e espanhol), sem seção para o Brasil. Titulares identificados por ID de publicidade; o opt-out exige informar o ID de publicidade (IDFA/ADID)."
+    "identity_verification_requirements": "Opt-out: ID de publicidade. Pedidos ao encarregado: a política pede nome, endereço e e-mail para resposta e pode verificar identidade por contato; sem documento, selfie ou login.",
+    "notes": "Política em inglês (com traduções em francês e espanhol), sem seção para o Brasil. Titulares identificados por ID de publicidade; o opt-out exige informar o ID de publicidade (IDFA/ADID). Auditoria de 2026-12-03: política (atualizada em 01/07/2025) sem menção ao Brasil nem à LGPD; termos de licenciamento de 11/10/2026 citam GDPR e leis dos EUA. A LGPD alcança dados coletados no Brasil (art. 3º), mas a exequibilidade é incerta. No iOS a política remete a apps de terceiros para ver o IDFA; o arreda não deve recomendá-los."
   },
   "evidence": [
     {
@@ -337,6 +350,25 @@
         "status": "passed",
         "checked_at": "2026-12-03",
         "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev13",
+      "url": "https://www.start.io/do-not-sell-or-sharemy-personal-information/",
+      "title": "Start.io, Do Not Sell or Share My Personal Information",
+      "source_type": "official_website",
+      "excerpt": "Please provide your Advertising ID",
+      "locator": null,
+      "note": "Formulário de opt-out que pede apenas o ID de publicidade, sem nome, endereço, login ou CAPTCHA, e sem restrição territorial declarada.",
+      "supports": [
+        "privacy_channel"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
       }
     }
   ],

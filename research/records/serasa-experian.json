@@ -88,7 +88,9 @@
   ],
   "classification": "confirmed",
   "rationale": "Identidade e CNPJ no rodapé do site e no registro (ev1, ev2); a política da Serasa S.A. declara reunir e prestar informações sobre pessoas a clientes (ev3), com dados de fornecedores privados, bases públicas, convênios e clientes (ev5), e descreve relatórios e scores consultados por empresas (ev6). Produtos de enriquecimento e audiências com dados de fontes públicas e privadas em páginas oficiais (ev9, ev10, ev11).",
-  "pending_checks": [],
+  "pending_checks": [
+    "Verificar em navegador se o portal de proteção de dados e o formulário da Central de Ajuda exigem login e se gerenciar-preferencias abrange os produtos de Marketing Services."
+  ],
   "next_action": null,
   "privacy": {
     "policy_url": "https://www.serasaexperian.com.br/termos-de-uso-e-politicas-de-privacidade/",
@@ -142,8 +144,8 @@
         "notes": "Página renderizada por JavaScript; não está claro se a oposição abrange os produtos de marketing vendidos a clientes (audiências, segmentação) ou só as ofertas exibidas pela Serasa."
       }
     ],
-    "identity_verification_requirements": null,
-    "notes": "A política nomeia o encarregado; o nome não é registrado aqui. O Cadastro Positivo tem canais próprios (serasa.com.br/cadastro-positivo e telefone gratuito) citados no item 13."
+    "identity_verification_requirements": "A Central de Ajuda orienta anexar selfie e foto frente e verso de documento de identidade nos pedidos LGPD (ev18); a política diz que inconsistências podem impedir a validação. Exigências do e-mail do encarregado não declaradas.",
+    "notes": "A política nomeia o encarregado; o nome não é registrado aqui. O Cadastro Positivo tem canais próprios (serasa.com.br/cadastro-positivo e telefone gratuito) citados no item 13. Auditoria de 2026-12-03: clientes que recebem dados passam a atuar como controladores autônomos (item 8 da política). Os portais conheca-seus-direitos e gerenciar-preferencias são carregados por JavaScript e não foram lidos; não se sabe se exigem login nem se o opt-out abrange os produtos de marketing."
   },
   "evidence": [
     {
@@ -473,6 +475,46 @@
         "checked_at": "2026-12-03",
         "method": "raw_text_match"
       }
+    },
+    {
+      "id": "ev18",
+      "url": "https://www.serasa.com.br/ajuda/protecao-do-cpf/como-a-serasa-trata-seus-dados-pessoais/",
+      "title": "Serasa, Como a Serasa trata seus dados pessoais",
+      "source_type": "official_website",
+      "excerpt": "Uma selfie com seu rosto bem visível, em um local bem iluminado;",
+      "locator": null,
+      "note": "Instrução da Central de Ajuda para pedidos de Proteção de Dados - LGPD: selfie e documento frente e verso.",
+      "supports": [
+        "identity_verification"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
+    },
+    {
+      "id": "ev19",
+      "url": "https://www.serasaexperian.com.br/solucoes/insights-hub/",
+      "title": "Insights Hub, Serasa Experian",
+      "source_type": "official_website",
+      "excerpt": "Faça a extração dos dados para tratá-los internamente ou explore relatórios, gráficos e mapas de calor",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "products",
+        "third_party_delivery",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
     }
   ],
   "discovery_sources": [
@@ -486,5 +528,5 @@
   ],
   "first_verified_at": "2026-12-03",
   "last_verified_at": "2026-12-03",
-  "notes": "Indício judicial: em 2021 o TJDFT, em ação do MPDFT, confirmou liminar e determinou que a Serasa deixasse de comercializar dados pessoais pelos produtos Lista Online e Prospecção de Clientes (ev13); o desfecho de recursos não foi verificado e esses produtos não foram localizados no site atual. A ClearSale aparece no site como 'nova marca' da Serasa Experian (antifraude para vendas online): deve ser avaliada na consolidação, sem transferência de evidência entre registros. Gestor de Banco de Dados do Cadastro Positivo: a lista oficial do Banco Central não pôde ser lida (página renderizada por JavaScript). A Clear Sale S.A. (CNPJ baixado por incorporação em 2026-04-01 no registro público) foi adquirida pela Serasa Experian (comunicado da Serasa, 2025). A marca ClearSale passa a constar como alias; a atividade antifraude da ClearSale não foi avaliada neste registro. AllowMe Tecnologias Ltda. teve o CNPJ baixado por incorporação em 2024-04-30 e consta no comunicado da Serasa Experian sobre incorporações; marca registrada como alias. BrScan Processamento de Dados e Tecnologia Ltda. teve o CNPJ baixado por incorporação em 2021-08-31; brscan.com.br redireciona para a página de antifraude da Serasa Experian; marca registrada como alias."
+  "notes": "Indício judicial: em 2021 o TJDFT, em ação do MPDFT, confirmou liminar e determinou que a Serasa deixasse de comercializar dados pessoais pelos produtos Lista Online e Prospecção de Clientes (ev13); o desfecho de recursos não foi verificado e esses produtos não foram localizados no site atual. A ClearSale aparece no site como 'nova marca' da Serasa Experian (antifraude para vendas online): deve ser avaliada na consolidação, sem transferência de evidência entre registros. Gestor de Banco de Dados do Cadastro Positivo: a lista oficial do Banco Central não pôde ser lida (página renderizada por JavaScript). A Clear Sale S.A. (CNPJ baixado por incorporação em 2026-04-01 no registro público) foi adquirida pela Serasa Experian (comunicado da Serasa, 2025). A marca ClearSale passa a constar como alias; a atividade antifraude da ClearSale não foi avaliada neste registro. AllowMe Tecnologias Ltda. teve o CNPJ baixado por incorporação em 2024-04-30 e consta no comunicado da Serasa Experian sobre incorporações; marca registrada como alias. BrScan Processamento de Dados e Tecnologia Ltda. teve o CNPJ baixado por incorporação em 2021-08-31; brscan.com.br redireciona para a página de antifraude da Serasa Experian; marca registrada como alias. Em 2026-12-03, Lista Online e Prospecção de Clientes não foram localizados no site; o Insights Hub segue ofertando extração de dados individualizados (ev19)."
 }

@@ -4,11 +4,14 @@
   "country": "BR",
   "operates_in_brazil": true,
   "operational_status": "active",
-  "pending_checks": [],
+  "pending_checks": [
+    "Verificar em navegador se há canal ou formulário de remoção para sócio pessoa física não usuário e se a seção 4 dos termos mudou.",
+    "Reler termos, planos e contato (ev1 a ev6), inacessíveis ao acesso automatizado em 2026-12-03; se não for possível relê-los, reavaliar a classificação."
+  ],
   "next_action": null,
   "first_verified_at": "2026-12-03",
   "last_verified_at": "2026-12-03",
-  "notes": "Caso de site de consulta CNPJ: republica o quadro societário público e o oferece a terceiros por assinatura, exportação e API. Os termos proíbem usos ilícitos e remetem à LGPD o tratamento de nomes de sócios pessoas físicas. Documentação da API em docs.casadosdados.com.br não foi detalhada.",
+  "notes": "Caso de site de consulta CNPJ: republica o quadro societário público e o oferece a terceiros por assinatura, exportação e API. Os termos proíbem usos ilícitos e remetem à LGPD o tratamento de nomes de sócios pessoas físicas. A API (v4 e v5) devolve o quadro societário com nome, documento e faixa etária dos sócios e permite pesquisa por nome de sócio e filtros de contato; a fonte não diz se os contatos são pessoais (ev8).",
   "id": "casa-dos-dados",
   "name": "Casa dos Dados",
   "legal_name": "CASA DOS DADOS TECNOLOGIA LTDA",
@@ -57,25 +60,10 @@
   "privacy": {
     "policy_url": "https://portal.casadosdados.com.br/termos-de-uso",
     "policy_evidence_id": "ev1",
-    "contact_status": "official",
-    "channels": [
-      {
-        "type": "email",
-        "value": "contato@casadosdados.com.br",
-        "evidence_id": "ev6",
-        "purposes": [
-          "general_privacy",
-          "deletion"
-        ],
-        "scope": "E-mail geral de contato. Os termos o indicam para exclusão de dados de cadastro de usuários da plataforma; a página de contato oferece à parte a remoção de 'dados da sua empresa'. Nada diz que atende sócios pessoas físicas que não são clientes.",
-        "requires_identity_verification": null,
-        "requires_login": false,
-        "preferred": false,
-        "notes": "Não é canal exclusivo de privacidade; não há política de privacidade separada nem encarregado identificado nas páginas lidas."
-      }
-    ],
+    "contact_status": "pending",
+    "channels": [],
     "identity_verification_requirements": null,
-    "notes": "Os termos de uso fazem as vezes de política (seção 4, Privacidade e Proteção de Dados), voltada a dados cadastrais de usuários."
+    "notes": "O único canal localizado é o e-mail geral contato@casadosdados.com.br (ev6), que os termos indicam para exclusão de dados de cadastro de usuários e a página de contato associa à remoção de dados da empresa. Não há política separada, encarregado identificado nem canal declarado para sócio pessoa física que apenas consta da base republicada. Auditoria de 2026-12-03: rebaixado de official para pending; o site recusou acesso automatizado e as seções não puderam ser relidas."
   },
   "evidence": [
     {
@@ -217,6 +205,26 @@
         "checked_at": "2026-12-03",
         "method": "raw_text_match",
         "note": "JSON bruto"
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://docs.casadosdados.com.br/informa%C3%A7%C3%B5es-b%C3%A1sicas-1278846m0.md",
+      "title": "Informações Básicas da API Casa dos Dados",
+      "source_type": "api_docs",
+      "excerpt": "Garanta que seu saldo seja maior que zero para utilizar essas rotas.",
+      "locator": null,
+      "note": "A documentação da API v4 lista na consulta por CNPJ o quadro societário com nome, documento e faixa etária do sócio, e pesquisa por nome de sócio com chave e saldo pagos.",
+      "supports": [
+        "third_party_delivery",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
       }
     }
   ],
