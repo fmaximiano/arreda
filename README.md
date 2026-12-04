@@ -20,17 +20,21 @@ O arreda existe para facilitar esse trabalho.
 
 - Oferecer um catálogo público, compreensível e fundamentado em fontes, incluindo empresas cuja inclusão não signifique que sejam destinatárias adequadas.
 - Facilitar a comunicação individual com empresas escolhidas pela pessoa, em um só lugar quando viável. A pessoa decide quais informações fornecer e autoriza o envio; também poderá usar diretamente os canais disponíveis.
-- Reunir relatos voluntários e evidências para fundamentar uma possível atuação coletiva do próprio projeto junto às autoridades competentes. Isso não substitui nem condiciona a iniciativa individual.
+- Ajudar a preparar denúncias de possíveis infrações e petições de titular, organizando evidências, removendo identificadores desnecessários e orientando o protocolo individual pelo canal oficial.
+- Reunir relatos voluntários e evidências para fundamentar uma possível atuação coletiva do próprio projeto junto às autoridades competentes. A iniciativa individual é independente. O projeto pretende publicar protocolos divulgáveis, providências e resultados, com revisão de sigilo e risco de identificação.
 
 O projeto não pretende intermediar continuamente uma conversa entre a pessoa e a empresa. A forma de envio, o recebimento de respostas e o acompanhamento ainda dependem de definição técnica e de privacidade. Veja [fluxo do produto](docs/PRODUCT_FLOW.md) e [decisões e pendências](docs/DECISOES_2026-12-04.md).
+
+Veja a [visão de produto](docs/PRODUCT_VISION.md) e o [status das entregas](research/STATUS.md).
 
 ## Privacidade por princípio
 
 - Sem cadastro, assinatura, publicidade ou telemetria, conforme a proposta atual.
 - Os dados pessoais devem permanecer sob controle da pessoa. O projeto não deve reter dados pessoais ou histórico em uma base central; qualquer trânsito necessário deve ser minimizado, protegido e explicado.
-- O envio pode revelar dados a uma empresa que ainda não os possuía. A pessoa deve receber avisos claros, escolher os destinatários e os dados, e autorizar a ação.
+- O tratamento ocorre no dispositivo por padrão. Cada uso de backend exige necessidade demonstrada. Veja a [arquitetura](docs/ARCHITECTURE.md) e o [modelo de ameaças](docs/THREAT_MODEL.md).
+- Os destinatários são potencialmente não confiáveis, mesmo quando a pesquisa confirma o enquadramento ou encontra um canal oficial. O envio pode revelar dados a uma empresa que ainda não os possuía. A pessoa deve receber avisos claros, escolher os destinatários e os dados, e autorizar a ação.
 - A presença no catálogo não autoriza contato. Empresas que exigem selfie não serão recomendadas para contato pelo arreda, ainda que possam constar do catálogo. Outros canais com risco ou adequação não resolvidos permanecem bloqueados até revisão.
-- O arreda não coleta imagens de documentos de identidade ou selfies. Os detalhes de armazenamento local, envio e tratamento de relatos ainda dependem de definição e validação.
+- O arreda não solicita, recebe nem encaminha imagens de documentos de identidade ou selfies. Os detalhes de armazenamento local, envio e tratamento de relatos ainda dependem de definição e validação.
 
 ## Base legal
 
@@ -48,7 +52,7 @@ O projeto não pretende intermediar continuamente uma conversa entre a pessoa e 
 
 O prazo de 15 dias do art. 19 não se aplica indistintamente a todos os pedidos. O acompanhamento considerará os prazos legais e regulamentares aplicáveis a cada solicitação.
 
-Saiba mais sobre os [direitos dos titulares](https://www.gov.br/anpd/pt-br/assuntos/titular-de-dados-1/direito-dos-titulares) e o [procedimento de petição à ANPD](https://www.gov.br/anpd/pt-br/fluxo-da-peticao-do-titular).
+Saiba mais sobre os [direitos dos titulares](https://www.gov.br/anpd/pt-br/assuntos/titular-de-dados-1/direito-dos-titulares) e o [procedimento de petição à ANPD](https://www.gov.br/anpd/pt-br/canais_atendimento/cidadao-titular-de-dados/denuncia-peticao-de-titular-referente-lgpd).
 
 ## Limites
 

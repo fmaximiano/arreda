@@ -2,6 +2,8 @@
 
 > **Aplicação posterior da política de selfie (04/12/2026):** esta auditoria e seus totais são históricos. A avaliação `ready` não equivale à recomendação atual. A auditoria identificou selfie para **Think Data** e na Central de Ajuda da **Serasa Experian**; ambas ficam sem recomendação de contato pelo arreda sob a política conservadora. No caso Serasa, não se presume que o e-mail do encarregado seja exceção. As exigências dos demais casos `ready` devem ser verificadas antes de qualquer recomendação. Esta atualização documental não altera os registros, o schema ou os resultados históricos da auditoria. Ver [decisões](DECISOES_2026-12-04.md) e [fila de revisão](REVIEW_QUEUE.md).
 
+**Aplicação posterior dos critérios de escopo (04/12/2026).** A [metodologia](METHODOLOGY.md) formaliza a regra de operadores e a interpretação sobre publicidade. As conclusões e os totais de 03/12 permanecem históricos. A [fila](REVIEW_QUEUE.md) registra as verificações por produto que ainda precisam ser feitas.
+
 **Data:** 2026-12-03. **Escopo:** as 15 entidades da fila prioritária de [`REVIEW_QUEUE.md`](REVIEW_QUEUE.md). Os totais abaixo valem **somente para essas 15 entidades** e não se estendem ao catálogo inteiro.
 
 Esta auditoria responde a duas perguntas independentes para cada entidade: (A) se ela se enquadra na definição operacional de data broker do arreda, e (B) se é um destinatário adequado para requerimentos de titulares. O resultado operacional (`ready`, `review_required`, `do_not_contact`) **não é uma nova classificação de data broker** e **não existe no schema**. Ele fica registrado apenas neste documento, conforme a regra de [`METHODOLOGY.md`](METHODOLOGY.md).
@@ -23,7 +25,7 @@ A BrasilAPI recusou o acesso automatizado (robots). Quando foi preciso conferir 
 
 ### Interpretação adotada para entrega a terceiros em publicidade
 
-O dicionário define `third_party_delivery` como "dados, consultas, perfis, pontuações ou segmentos fornecidos a outras organizações". Nesta auditoria, um segmento foi considerado **fornecido** quando a outra organização recebe registros ou identificadores individuais, ou recebe o segmento de forma utilizável fora do controle do provedor (lista, envio a DSP ou DMP do cliente, licenciamento). **Ativação de audiência dentro da própria rede, com relatórios agregados ao anunciante, não foi considerada fornecimento.** Essa leitura é coerente com o tratamento anterior de `tim-ads`, `rd-ads`, `carrefour-brasil` (probable) e `teads` (excluded), e com os `confirmed` de publicidade que têm fonte de envio a DSP ou DMP (`epsilon`, `retargetly`, `criteo`). O critério do projeto não foi alterado; se o projeto preferir que a ativação conte como fornecimento, isso deve ser decidido e registrado na metodologia, porque afeta vários registros.
+O dicionário define `third_party_delivery` como "dados, consultas, perfis, pontuações ou segmentos fornecidos a outras organizações". Nesta auditoria, um segmento foi considerado **fornecido** quando a outra organização recebe registros ou identificadores individuais, ou recebe o segmento de forma utilizável fora do controle do provedor (lista, envio a DSP ou DMP do cliente, licenciamento). **Ativação de audiência dentro da própria rede, com relatórios agregados ao anunciante, não foi considerada fornecimento.** Essa leitura é coerente com o tratamento anterior de `tim-ads`, `rd-ads`, `carrefour-brasil` (probable) e `teads` (excluded), e com os `confirmed` de publicidade que têm fonte de envio a DSP ou DMP (`epsilon`, `retargetly`, `criteo`). A metodologia de 04/12 incorporou essa interpretação.
 
 ## Resultado por entidade
 
@@ -104,13 +106,13 @@ Efeito no catálogo: `confirmed` passou de 71 para 67 e `probable` de 48 para 52
 - Portais da Serasa `conheca-seus-direitos` e `gerenciar-preferencias` e portal `accessrequest` da Taboola (dependem de JavaScript).
 - Wayback Machine e `rdap.registro.br`.
 
-## Decisões que exigem revisão humana
+## Pendências após aplicação das decisões
 
 1. **Consulta de Placa:** confirmar em navegador qual pessoa jurídica responde pela página do produto e se a política nova trouxe encarregado e procedimento. Manter `do_not_contact` até lá.
-2. **Escopo de operadoras sem base própria** (`infosimples`): decidir se automação de consultas em tempo real a fontes públicas, em nome do cliente, entra no catálogo. A decisão afeta outros registros semelhantes.
-3. **Ativação de audiência como entrega a terceiros** (`vivo-ads`, `taboola`, e por coerência `tim-ads`, `rd-ads`, `carrefour-brasil`): confirmar ou rever a interpretação adotada nesta auditoria e registrá-la em `METHODOLOGY.md`.
+2. **Infosimples:** verificar oferta distinta das consultas por conta do cliente que satisfaça os demais critérios. Ausência de base própria, isoladamente, é insuficiente para excluir.
+3. **Publicidade:** aplicar a regra por produto em `vivo-ads`, `taboola`, `tim-ads`, `rd-ads` e `carrefour-brasil`. Verificar se alguma oferta entrega dados individualizáveis a terceiros.
 4. **Exigências de identificação** (`think-data` e `serasa-experian`): a política posterior já impede recomendação quando a empresa exige selfie. Verificar a abrangência da exigência e outras exigências sem presumir exceção para outro canal. A auditoria histórica não foi refeita.
-5. **Condição do `ready` da CPFHub:** o produto precisa exibir orientação de minimização (só CPF e e-mail; pedir que os dados do pedido não alimentem a base).
+5. **Condição do `ready` da CPFHub:** a sugestão de minimização da auditoria é histórica. Reconferir requisitos, finalidade, riscos e aptidão antes de oferecer qualquer orientação de envio.
 6. **Canais de empresas estrangeiras sem LGPD na política** (`start-io`, `liveramp`, `incode`, `sumsub`, `taboola`): esta auditoria tratou a ausência de menção à LGPD como ressalva de exequibilidade, não como impedimento. Exigir canal que reconheça a LGPD seria regra nova.
 7. **Sumsub:** decidir se o registro descreve a Sum and Substance Ltd. ou a Sumsub Brasil LTDA.
 8. **Reconferência literal:** rodar `scripts/fetch_text.py --find` sobre as evidências com `method = manual_review` desta data, em ambiente com rede, e repetir as consultas de CNPJ na BrasilAPI.

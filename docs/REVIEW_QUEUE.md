@@ -12,6 +12,10 @@ O catálogo informativo é distinto da recomendação de contato. A regra aceita
 
 Os outros quatro casos avaliados anteriormente como `ready` (CPFHub, Start.io, LiveRamp e Empresaqui) precisam ter requisitos e ressalvas revistos antes de recomendação. A avaliação e os totais da auditoria permanecem como registro histórico; esta atualização não altera automaticamente classificação, dados canônicos nem schema. Ver [decisões](DECISOES_2026-12-04.md).
 
+## Aplicação das regras de enquadramento
+
+As regras de operadores e publicidade estão definidas na [metodologia](METHODOLOGY.md). Para a Infosimples, consultas por conta do cliente são insuficientes para enquadramento. Verificar se há oferta distinta que intermedeie dados de fontes externas. Para Vivo Ads e Taboola, a ativação interna documentada é insuficiente. Para TIM Ads, RD Ads e Carrefour Brasil, verificar a entrega efetiva em cada oferta, inclusive eventual operação fora da rede. A revisão é documental por produto. Classificações e resultados abaixo preservam seu valor histórico.
+
 ## Duas perguntas independentes
 
 1. **Enquadramento na pesquisa:** a entidade satisfaz a definição operacional de data broker? É o que o campo `classification` procura representar.
@@ -25,7 +29,7 @@ Para o futuro MVP, recomenda-se uma avaliação operacional separada: **apto**, 
 |---|---|---|---|---|
 | `consulta-de-placa` | Crítica | Empresa de constituição muito recente, cuja oferta declarada inclui dados pessoais do proprietário obtidos por placa; o próprio registro relata fontes de contatos pouco detalhadas e canal ofuscado. Isso não é prova de fraude ou irregularidade. | Conferir independentemente identidade, responsável, produto real, origem documentada, política e canal; não apresentar como destino pronto para envio antes disso. | **Pendente, agravado.** Rebaixado a `probable`; `do_not_contact`. Identidade do responsável contraditória (duas PJs), origem dos dados de contato não declarada, canal é e-mail geral. Nova investigação em navegador necessária. |
 | `casa-dos-dados` | Alta | Canal `official` é um contato geral que menciona exclusão de dados de usuários cadastrados, sem prova de atendimento a sócios que apenas constam de bases republicadas. | Verificar canal específico para pessoa física não usuária; se a dúvida persistir, alterar `contact_status` para `pending` na fonte canônica após revisão. | **Parcialmente resolvido.** `contact_status` alterado para `pending` na fonte canônica, como previsto; `review_required`. Classificação mantida pela documentação da API. Pendente: reler termos (site recusou acesso automatizado). |
-| `infosimples` | Alta | Política indica atuação predominantemente como operadora em consultas feitas por clientes. | Identificar, por produto, quem é controlador e se o canal recebe requerimentos do titular consultado. | **Resolvido quanto ao papel; pendente quanto ao escopo.** Operadora nas consultas, cliente é controlador. Rebaixada a `probable` e canal a `pending`; `review_required`. Requer decisão humana de escopo. |
+| `infosimples` | Alta | Política indica atuação predominantemente como operadora em consultas feitas por clientes. | Identificar, por produto, quem é controlador e se o canal recebe requerimentos do titular consultado. | **Papel documentado; evidência por produto pendente.** Operadora nas consultas, cliente é controlador. Rebaixada a `probable` e canal a `pending`; `review_required`. O critério vigente exige evidência de oferta distinta da operação por conta do cliente. |
 | `serpro` | Alta | Há tratamentos e serviços distintos; o próprio registro alerta que controladores podem ser outros órgãos. | Diferenciar consulta e validação, identificar responsável pelo tratamento e canal aplicável. | **Resolvido.** Operador; controladoras das bases são Receita Federal e Senatran (Fala.BR). Classificação mantida, fundamentada no Consulta CPF; `do_not_contact` como destinatário do pedido padrão. |
 | `cpfhub` | Alta | O registro relata incerteza de papel e de canal para titulares consultados por clientes. | Verificar se há tratamento próprio como controladora e canal que aceite terceiros não clientes. | **Resolvido com condição.** Controladora da base de validação; canal atende expressamente quem foi consultado. `ready` condicionado a orientação de minimização. |
 | `think-data` | Alta | Formulário de direitos pede dados pessoais extensos e comprovação documental. | Documentar os requisitos e os canais, sem coletar documento ou selfie. | **Não recomendar contato pela política de 04/12.** A auditoria documentou exigência de selfie; `review_required` é seu resultado histórico. |
@@ -52,7 +56,7 @@ O registro sai desta fila apenas quando a dúvida recebe resolução documentada
 ## Novas investigações abertas pela auditoria
 
 - `consulta-de-placa`: identificar a pessoa jurídica responsável pela página do produto Placa Dados (rodapé com outra empresa) e reler a política atualizada em 2026-12-03.
-- Decisões de escopo para revisão humana: operadoras sem base própria (`infosimples`) e ativação de audiência como entrega a terceiros (`vivo-ads`, `taboola`, com reflexo em `tim-ads`, `rd-ads`, `carrefour-brasil`).
+- Aplicar a metodologia por produto e rever fontes primárias nos casos de operadores e ativação de audiência destacados acima.
 - `sumsub`: existência da Sumsub Brasil LTDA; decidir qual PJ o registro descreve.
 - Reconferência literal, com `scripts/fetch_text.py`, das evidências registradas em 2026-12-03 com `method = manual_review`, e das consultas de CNPJ na BrasilAPI.
 - Triagem dos demais `confirmed` não foi feita nesta rodada.

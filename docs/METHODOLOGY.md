@@ -14,7 +14,7 @@ A classificação `confirmed` informa que o registro atende aos critérios docum
 
 O campo `privacy.contact_status = official` descreve a publicação de um canal institucional indicado para direitos de titulares; **não é um teste de funcionamento nem uma autorização de envio**. O canal pode servir apenas aos próprios usuários da plataforma, enquanto pessoas consultadas por clientes precisam procurar outro controlador.
 
-Antes de disponibilizar um destinatário no produto, deve haver revisão operacional distinta, que responda: (i) qual pessoa jurídica é destinatária; (ii) se atua como controladora no tratamento relevante ou pode indicar o controlador; (iii) se o canal contempla pessoas sem contrato/cadastro; (iv) quais dados mínimos são necessários; (v) se há indícios de risco que recomendam não contatar. Não tratar lacunas como confirmação. A proposta está em [`REVIEW_QUEUE.md`](REVIEW_QUEUE.md).
+Antes de disponibilizar um destinatário no produto, deve haver revisão operacional distinta, que responda: (i) qual pessoa jurídica é destinatária; (ii) se atua como controladora no tratamento relevante ou pode indicar o controlador; (iii) se o canal contempla pessoas sem contrato/cadastro; (iv) quais dados mínimos são necessários; (v) se há indícios de risco que recomendam não contatar. Não tratar lacunas como confirmação. Tratar destinatários como potencialmente não confiáveis, mesmo quando documentados. A revisão está descrita em [`REVIEW_QUEUE.md`](REVIEW_QUEUE.md).
 
 A aptidão operacional (`ready`, `review_required`, `do_not_contact`) **não é um campo do JSON Schema**. A auditoria de 03/12 registrou avaliações documentais para 15 entidades em [`OPERATIONAL_REVIEW.md`](OPERATIONAL_REVIEW.md); elas não alteram por si os dados canônicos. Uma representação futura exige mudança coordenada de schema, validador, dicionário, montagem e registros. A política posterior de selfie prevalece sobre recomendações históricas.
 
@@ -33,6 +33,12 @@ A revisão automatizada de `excerpt` confirma a presença literal do texto na UR
 
 `confirmed` exige, com fonte e evidência marcada em `supports`: identidade, atuação no Brasil, pessoas físicas, fontes externas e entrega a terceiros (os dois últimos com fonte primária). Faltou algum: `probable`. Sem investigação suficiente: `unverified`. Fora do escopo com fundamento (só PJ, só processa base do cliente, estatística anônima, oferta encerrada): `excluded`. Falta de prova nunca justifica exclusão.
 
+### Operadores e publicidade
+
+- Executar consultas ou processar dados exclusivamente por conta de terceiros não qualifica a entidade por essa atividade. Avaliar papéis por produto. A ausência de base própria não exclui uma oferta que intermedeie dados individualizáveis de fontes externas para terceiros, inclusive sob consulta em tempo real.
+- Ativar audiências na própria rede sem disponibilizar dados individualizáveis a terceiros não caracteriza entrega. Relatórios agregados ao anunciante são compatíveis com esse cenário. Investigar separadamente ofertas que entreguem registros, identificadores ou segmentos individualizáveis utilizáveis pelo cliente fora do controle do provedor.
+- Aplicar a regra na revisão de evidências e manter pendências por produto quando faltar prova. Ver [fila de revisão](REVIEW_QUEUE.md).
+
 Regras de escopo aplicadas: CPF não é o único identificador (publicidade indexa por cookie, ID de dispositivo ou e-mail com hash); validação de formato de CPF não prova intermediação; operadoras e varejistas só entram com oferta a terceiros; sócios e decisores nominais são dados pessoais, dados só de PJ não; site ou tradução em português não provam atuação no Brasil. A Neoway consta sob a B3 S.A. (sucessora), explicitado em `notes`. Marcas absorvidas (ClearSale, AllowMe, BrScan, Konduto, DataFour) são aliases das controladoras.
 
 ## Decisões de escopo que merecem leitura crítica
@@ -44,7 +50,7 @@ A oferta de dados pessoais republicados de bases públicas também deve ser dist
 - Casa dos Dados e Empresaqui permanecem `confirmed`: expõem e vendem (planilha e API) o quadro societário por nome de sócio, que é dado pessoal, ainda que republicado da base pública da Receita. Se o projeto decidir que dados públicos republicados sem enriquecimento ficam fora do escopo, os dois devem ser reavaliados.
 - Consulta de Placa permanecia `confirmed` na primeira rodada: a recência do CNPJ não é critério de exclusão. Na auditoria de 2026-12-03 foi rebaixada para `probable` por outros motivos (identidade do responsável contraditória entre páginas e origem dos dados de contato não declarada), com resultado operacional `do_not_contact`.
 - Advice permanece `confirmed` sem CNPJ confirmado: o CNPJ não é critério de `confirmed`; a identidade vem da política de proteção de dados. A pendência fica em `pending_checks`.
-- Incode, Sumsub, Start.io, LiveRamp, Taboola e Vivo Ads eram `confirmed` com ressalvas em `pending_checks` (sem entidade brasileira ou CNPJ localizado, ou canal de titulares não lido). Na auditoria de 2026-12-03, Taboola e Vivo Ads foram rebaixadas para `probable` porque a oferta documentada é ativação de audiência na própria rede, sem entrega de dado individualizável demonstrada; a interpretação adotada está em [`OPERATIONAL_REVIEW.md`](OPERATIONAL_REVIEW.md) e aguarda confirmação humana.
+- Incode, Sumsub, Start.io, LiveRamp, Taboola e Vivo Ads eram `confirmed` com ressalvas em `pending_checks` (sem entidade brasileira ou CNPJ localizado, ou canal de titulares não lido). Na auditoria de 2026-12-03, Taboola e Vivo Ads foram rebaixadas para `probable` porque a oferta documentada é ativação de audiência na própria rede, sem entrega de dado individualizável demonstrada; a interpretação adotada está em [`OPERATIONAL_REVIEW.md`](OPERATIONAL_REVIEW.md) e foi incorporada aos critérios acima. A confirmação de entrega por produto continua pendente onde a fonte for insuficiente.
 - O aviso do validador sobre o domínio `epsilon.com` repetido em `epsilon` e `retargetly` é esperado: são entidades distintas, cada uma com CNPJ próprio.
 
 ## Reproduzir e manter

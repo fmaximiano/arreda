@@ -85,6 +85,8 @@ Para cada critério há ao menos uma evidência cujo `supports` o declara:
 | `external_sources` | Dados obtidos, agregados ou cruzados de fontes externas à relação com o titular |
 | `third_party_delivery` | Dados, consultas, perfis, pontuações ou segmentos fornecidos a outras organizações |
 
+Para interpretar `third_party_delivery` em ofertas de operadores e publicidade, aplicar os critérios da [metodologia](METHODOLOGY.md) por produto.
+
 `external_sources` e `third_party_delivery` precisam de ao menos uma fonte primária (`official_website`, `api_docs`, `privacy_policy`, `terms_of_use`, `government`, `court`, `registry`). Toda evidência de um registro `confirmed` precisa de `verification.status = passed`, registrado na verificação independente.
 
 ## Privacidade (`privacy`)
