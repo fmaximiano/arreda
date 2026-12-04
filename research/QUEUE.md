@@ -1,5 +1,7 @@
 # Fila de investigação (histórico da primeira rodada)
 
+> **Registro histórico da pesquisa original.** Não usar os critérios legados de inclusão para novas decisões informativas. Aplicar a [metodologia vigente](../docs/METHODOLOGY.md), a [política por canal](../docs/CONTACT_POLICY.md) e a [norma de privacidade](../docs/PRIVACY.md); migrar o contrato antes de alterar registros.
+
 Gerada a partir de `research/discovery.jsonl` (campo `candidate_id`). A investigação inicial dos lotes foi encerrada em 2026-12-03, com registros distribuídos entre confirmados, candidatos e excluídos. **Concluído** descreve o processamento do lote, não a comprovação de todas as entidades nem a disponibilidade de canais adequados para envio. As pendências atuais estão em `research/STATUS.md` e `docs/REVIEW_QUEUE.md`.
 
 | Lote | Grupo | Candidatas (ids) | Status |

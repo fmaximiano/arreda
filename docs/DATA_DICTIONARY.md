@@ -73,7 +73,7 @@ Qualquer `other` nessas listas exige explicação em `notes`.
 | `last_verified_at` | data ou `null` | Última releitura das fontes. Só avança quando as fontes são relidas. |
 | `notes` | texto ou `null` | Indícios (rotulados como tal, com fonte), explicações de `other`, instruções suspeitas encontradas em páginas. |
 
-### Critérios de `confirmed` verificados pelo validador
+### Critérios legados de `confirmed` verificados pelo validador atual
 
 Para cada critério há ao menos uma evidência cujo `supports` o declara:
 
@@ -85,7 +85,7 @@ Para cada critério há ao menos uma evidência cujo `supports` o declara:
 | `external_sources` | Dados obtidos, agregados ou cruzados de fontes externas à relação com o titular |
 | `third_party_delivery` | Dados, consultas, perfis, pontuações ou segmentos fornecidos a outras organizações |
 
-Para interpretar `third_party_delivery` em ofertas de operadores e publicidade, aplicar os critérios da [metodologia](METHODOLOGY.md) por produto.
+Para a futura dimensão de intermediação estrita, interpretar `third_party_delivery` por produto conforme a [metodologia](METHODOLOGY.md). Os critérios legados acima continuam no código, não definem a nova classificação informativa.
 
 `external_sources` e `third_party_delivery` precisam de ao menos uma fonte primária (`official_website`, `api_docs`, `privacy_policy`, `terms_of_use`, `government`, `court`, `registry`). Toda evidência de um registro `confirmed` precisa de `verification.status = passed`, registrado na verificação independente.
 
@@ -132,6 +132,8 @@ Um e-mail só é aceito se aparecer literalmente no `excerpt` da evidência indi
 
 Uma linha por `id`, ordenada por `id`. Listas unidas por `; `. `products` vira a lista de nomes; `privacy.channels` é achatado em `privacy_emails`, `privacy_forms`, `privacy_portals`, `privacy_other_channels` e `privacy_preferred_channel`; `evidence` vira `evidence_count` e `evidence_urls`. Células que começam com `=`, `+`, `-`, `@`, tabulação ou retorno de carro recebem um apóstrofo inicial, para não serem interpretadas como fórmula por planilhas.
 
-## Política de produto ainda não representada no modelo
+## Migração obrigatória do contrato (não implementada)
 
-A regra de não recomendar empresas que exigem selfie e a distinção entre catálogo informativo e destinatário apto ainda não estão codificadas no schema. `identity_verification_requirements` pode registrar o que a fonte declara, mas texto livre, ausência de informação ou `requires_identity_verification` não comprovam nem descartam exigência de selfie. A eventual representação estruturada, evidências e validações permanecem pendentes. Não interpretar os dados atuais como uma lista de contatos seguros.
+O modelo acima é o legado. A [metodologia](METHODOLOGY.md) define classificação informativa ampla, natureza/papel factual por produto e intermediação estrita separada. Proposta de representação: evidência de atividade relevante (novo supports), papel e natureza por produto com evidências, e dimensão independente de intermediação estrita (confirmada, não demonstrada ou fora do escopo estrito). Não promover registros sem revalidar fontes.
+
+A [política de contato](CONTACT_POLICY.md) especifica estados e campos por canal, finalidade, público e tratamento. `identity_verification_requirements` e `privacy.contact_status` legados não comprovam aptidão. Migrar schema, validador, registros, montagem, CSV e UI em conjunto; preservar histórico e IDs. Nenhum campo novo está implementado.

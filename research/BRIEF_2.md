@@ -1,5 +1,7 @@
 # arreda | Pesquisar e validar data brokers com atuação no Brasil
 
+> **Registro histórico da pesquisa original.** Não usar os critérios legados de inclusão para novas decisões informativas. Aplicar a [metodologia vigente](../docs/METHODOLOGY.md), a [política por canal](../docs/CONTACT_POLICY.md) e a [norma de privacidade](../docs/PRIVACY.md); migrar o contrato antes de alterar registros.
+
 Execute a pesquisa e grave os resultados no repositório. A entrega principal é um catálogo auditável. Limite o código ao necessário para validar e exportar os dados. Não desenvolva a aplicação, envie pedidos, publique alterações ou faça commit.
 
 ## Comece pelo repositório

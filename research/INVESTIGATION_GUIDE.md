@@ -1,5 +1,7 @@
 # Guia do pesquisador (etapa 3, investigação)
 
+> **Transição de contrato (04/12/2026):** instruções de classificação e montagem abaixo descrevem o formato legado. Para nova investigação, aplicar [metodologia](../docs/METHODOLOGY.md), teste factual por produto e [política por canal](../docs/CONTACT_POLICY.md); registrar achados sem promover registros até migração coordenada. Pesquisa passiva e [privacidade](../docs/PRIVACY.md) obrigatórias.
+
 Leia antes: `research/BRIEF.md`, `research/BRIEF_2.md`, `research/RECONCILIATION.md` (prevalece em conflitos) e `docs/DATA_DICTIONARY.md`. O formato está em `schemas/broker.schema.json`; um exemplo fictício completo está em `research/TEMPLATE_RECORD.json`.
 
 ## O que entregar
