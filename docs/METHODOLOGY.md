@@ -16,7 +16,7 @@ O campo `privacy.contact_status = official` descreve a publicação de um canal 
 
 Antes de disponibilizar um destinatário no produto, deve haver revisão operacional distinta, que responda: (i) qual pessoa jurídica é destinatária; (ii) se atua como controladora no tratamento relevante ou pode indicar o controlador; (iii) se o canal contempla pessoas sem contrato/cadastro; (iv) quais dados mínimos são necessários; (v) se há indícios de risco que recomendam não contatar. Não tratar lacunas como confirmação. A proposta está em [`REVIEW_QUEUE.md`](REVIEW_QUEUE.md).
 
-A aptidão operacional (`apto`, `revisão necessária`, `não disponibilizar para envio`) **ainda não é um campo do JSON Schema**. Sua inclusão futura exige mudança coordenada de schema, validador, dicionário, montagem e registros; até lá, a fila documental apenas sinaliza pendências, sem modificar `data/*.json`.
+A aptidão operacional (`ready`, `review_required`, `do_not_contact`) **não é um campo do JSON Schema**. A auditoria de 03/12 registrou avaliações documentais para 15 entidades em [`OPERATIONAL_REVIEW.md`](OPERATIONAL_REVIEW.md); elas não alteram por si os dados canônicos. Uma representação futura exige mudança coordenada de schema, validador, dicionário, montagem e registros. A política posterior de selfie prevalece sobre recomendações históricas.
 
 A revisão automatizada de `excerpt` confirma a presença literal do texto na URL, mas **não certifica a interpretação jurídica ou o enquadramento**. Para casos controvertidos, a fonte primária e o papel da entidade devem ser relidos por revisor independente.
 
@@ -42,9 +42,9 @@ As ressalvas deste bloco integram a pesquisa, não acusações de irregularidade
 A oferta de dados pessoais republicados de bases públicas também deve ser distinguida da capacidade efetiva de excluir dados que têm origem em obrigações legais ou registros oficiais.
 
 - Casa dos Dados e Empresaqui permanecem `confirmed`: expõem e vendem (planilha e API) o quadro societário por nome de sócio, que é dado pessoal, ainda que republicado da base pública da Receita. Se o projeto decidir que dados públicos republicados sem enriquecimento ficam fora do escopo, os dois devem ser reavaliados.
-- Consulta de Placa permanece `confirmed`: a recência do CNPJ não é critério de exclusão.
+- Consulta de Placa permanecia `confirmed` na primeira rodada: a recência do CNPJ não é critério de exclusão. Na auditoria de 2026-12-03 foi rebaixada para `probable` por outros motivos (identidade do responsável contraditória entre páginas e origem dos dados de contato não declarada), com resultado operacional `do_not_contact`.
 - Advice permanece `confirmed` sem CNPJ confirmado: o CNPJ não é critério de `confirmed`; a identidade vem da política de proteção de dados. A pendência fica em `pending_checks`.
-- Incode, Sumsub, Start.io, LiveRamp, Taboola e Vivo Ads são `confirmed` com ressalvas em `pending_checks` (sem entidade brasileira ou CNPJ localizado, ou canal de titulares não lido). Recomenda-se segunda leitura humana desses casos antes do lançamento.
+- Incode, Sumsub, Start.io, LiveRamp, Taboola e Vivo Ads eram `confirmed` com ressalvas em `pending_checks` (sem entidade brasileira ou CNPJ localizado, ou canal de titulares não lido). Na auditoria de 2026-12-03, Taboola e Vivo Ads foram rebaixadas para `probable` porque a oferta documentada é ativação de audiência na própria rede, sem entrega de dado individualizável demonstrada; a interpretação adotada está em [`OPERATIONAL_REVIEW.md`](OPERATIONAL_REVIEW.md) e aguarda confirmação humana.
 - O aviso do validador sobre o domínio `epsilon.com` repetido em `epsilon` e `retargetly` é esperado: são entidades distintas, cada uma com CNPJ próprio.
 
 ## Reproduzir e manter
@@ -63,6 +63,6 @@ Testes negativos feitos na primeira rodada, em cópia temporária de `data/`: um
 
 Para atualizar um registro: edite `research/records/<id>.json`, releia as fontes, atualize `last_verified_at` e reexecute a montagem. O `id` nunca muda.
 
-## Direção de produto registrada em 2026-12-04
+## Política de contato de 04/12/2026
 
-O catálogo público informativo e a seleção para contato são avaliações distintas. Uma empresa que exija selfie pode constar no catálogo, mas não será recomendada como destinatária. Exigência não verificada é pendência, não ausência comprovada. A triagem requer evidências e atualização coordenada dos registros e do contrato antes de qualquer uso; não foi implementada nesta revisão. Ver [decisões](DECISOES_2026-12-04.md) e [fila de revisão](REVIEW_QUEUE.md).
+O catálogo público informativo e a seleção para contato são avaliações distintas. O arreda não recomenda empresas que exijam selfie, mesmo que permaneçam no catálogo. Exigência desconhecida é pendência, não ausência comprovada. A auditoria identificou a exigência na Think Data e na Central de Ajuda da Serasa Experian; ambas ficam sem recomendação, sem reclassificação automática. Os demais resultados históricos `ready` também precisam de revisão antes de recomendação. Ver [decisões](DECISOES_2026-12-04.md).

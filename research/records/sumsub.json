@@ -60,9 +60,11 @@
   "classification": "confirmed",
   "rationale": "Identidade e entidade brasileira citada: política de dados do grupo (ev3). Brasil, pessoas físicas e fontes externas: documentação de validação por base de dados com CPF Brasil e fonte 'Government' (ev1, ev2). Entrega a clientes: relatórios de verificação (ev4). Brasil adicional: ev5.",
   "pending_checks": [
-    "CNPJ e razão social completa da Sumsub Brasil LTDA não confirmados em fonte da empresa nem em registro.",
     "A política de dados do grupo trata a Sumsub como operadora na maior parte dos casos; o canal para titulares cobre visitantes e clientes e remete usuários finais ao cliente. Canal para titulares verificados não confirmado.",
-    "A natureza das fontes 'bra_crd' (crédito) não é descrita na página."
+    "A natureza das fontes 'bra_crd' (crédito) não é descrita na página.",
+    "Existe a Sumsub Brasil LTDA (CNPJ 59.949.822/0001-66; ev6, ev7); decidir se o registro deve descrever a entidade brasileira ou a Sum and Substance Ltd.",
+    "Ler em navegador o e-mail desofuscado do aviso de controladora.",
+    "Verificar se a rede antifraude ou o Reusable KYC envolvem dados de pessoas no Brasil entregues a outros clientes."
   ],
   "evidence": [
     {
@@ -94,7 +96,7 @@
       "source_type": "api_docs",
       "excerpt": "Brazil CPF Verification (bra_crd_id)",
       "locator": null,
-      "note": "Retorna, entre outros, nome, nome da mãe, nascimento, situação do CPF, gênero, endereço, e-mail e telefone, mais correspondência de selfie.",
+      "note": "Retorna, entre outros, nome, nome da mãe, nascimento, situação do CPF, gênero, endereço, e-mail e telefone, mais correspondência de selfie. Correção de 2026-12-03: a linha bra_crd_id devolve dados de documento; nome da mãe, e-mail e telefone estão em bra_crd_cpf_prem.",
       "supports": [
         "external_sources",
         "personal_data_types",
@@ -154,7 +156,7 @@
       "source_type": "official_website",
       "excerpt": "Sumsub joins ABFintechs, Brazilian fintech association",
       "locator": null,
-      "note": "Comunicado da própria empresa.",
+      "note": "Comunicado da própria empresa. Comunicado de 2022; não comprova sozinho oferta atual.",
       "supports": [
         "brazil_operations"
       ],
@@ -163,6 +165,64 @@
         "status": "passed",
         "checked_at": "2026-12-03",
         "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev6",
+      "url": "https://sumsub.com/privacy-notice-service/",
+      "title": "Sumsub, Privacy Notice (Service Delivery)",
+      "source_type": "privacy_policy",
+      "excerpt": "Sumsub Brazil LTDA (CNPJ 59.949.822/0001-66)",
+      "locator": null,
+      "note": "Subsidiária brasileira listada entre as entidades do grupo. CNPJ não atribuído a este registro, que descreve a Sum and Substance Ltd.",
+      "supports": [
+        "brazil_operations",
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://minhareceita.org/59949822000166",
+      "title": "Minha Receita, CNPJ 59.949.822/0001-66",
+      "source_type": "registry",
+      "excerpt": "SUMSUB BRASIL LTDA",
+      "locator": null,
+      "note": "Espelho de terceiros dos dados da Receita: ativa, início 2025-03-18, CNAE 6311900, São Paulo. BrasilAPI bloqueada ao acesso automatizado.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://sumsub.com/privacy-notice-service/",
+      "title": "Sumsub, Privacy Notice (Service Delivery), remissão ao cliente",
+      "source_type": "privacy_policy",
+      "excerpt": "Sumsub can only redirect a User's request to the Client for whom the User was verified.",
+      "locator": null,
+      "note": "Para dados tratados na verificação, o titular é remetido ao cliente controlador.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
       }
     }
   ],
@@ -175,6 +235,6 @@
     "contact_status": "pending",
     "channels": [],
     "identity_verification_requirements": null,
-    "notes": "A política de dados do grupo (Sum and Substance Ltd.) indica e-mail ofuscado na página e formulário de suporte para direitos, mas pelo texto o papel principal é de operadora e o titular verificado deve pedir ao cliente; o escopo para o Brasil e para dados de bases não foi confirmado. Nenhum canal registrado."
+    "notes": "A política de dados do grupo (Sum and Substance Ltd.) indica e-mail ofuscado na página e formulário de suporte para direitos, mas pelo texto o papel principal é de operadora e o titular verificado deve pedir ao cliente; o escopo para o Brasil e para dados de bases não foi confirmado. Nenhum canal registrado. Auditoria de 2026-12-03: nos enriquecimentos do Brasil a Sumsub remete o titular ao cliente (ev8); o e-mail do aviso está ofuscado e o formulário é de suporte geral."
   }
 }

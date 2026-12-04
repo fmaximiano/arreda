@@ -1,6 +1,6 @@
 {
   "id": "serpro",
-  "name": "Serpro (Datavalid)",
+  "name": "Serpro",
   "legal_name": "SERVICO FEDERAL DE PROCESSAMENTO DE DADOS (SERPRO)",
   "cnpj": "33683111000107",
   "parent_company": null,
@@ -56,8 +56,11 @@
     "sdk"
   ],
   "classification": "confirmed",
-  "rationale": "Identidade e Brasil pelo site do Serpro e pelo registro público (ev1, ev8). Pessoas físicas e fontes externas: o Datavalid compara dados enviados por CPF com bases oficiais do governo federal (ev1, ev4, ev5). Entrega a terceiros: o Datavalid pode ser contratado por empresas de qualquer porte (ev3) e o Consulta CPF entrega dados da Receita Federal a instituições do setor financeiro (ev2). Registro neutro: o Datavalid devolve o resultado da comparação, não os dados da base (ev4).",
-  "pending_checks": [],
+  "rationale": "Identidade e Brasil pelo site do Serpro e pelo registro público (ev1, ev8). Pessoas físicas e fontes externas: bases oficiais da Receita Federal e da Senatran (ev1, ev4, ev5, ev10). Entrega a terceiros: o enquadramento repousa no Consulta CPF, que devolve dados cadastrais da Receita Federal a mais de mil clientes (ev2, ev10). O Datavalid é validação (ev4) e não sustenta isoladamente o critério. Papel: operador de bases cujos controladores são a Receita Federal (CPF) ou a Senatran (CNH) (ev11).",
+  "pending_checks": [
+    "Reler a documentação do Datavalid no apicenter (inacessível por robots em 2026-12-03; ev3, ev4, ev5 e ev9 não relidos).",
+    "Verificar se o portal Privacidade Digital do Cidadão mostra também os registros do Consulta CPF."
+  ],
   "next_action": null,
   "discovery_sources": [
     "market"
@@ -96,7 +99,7 @@
       "source_type": "official_website",
       "excerpt": "O Consulta CPF responde com dados obtidos diretamente das bases da Receita Federal, como nome, situação cadastral, data de nascimento e nome social.",
       "locator": null,
-      "note": "A notícia informa que o Consulta CPF tem mais de mil clientes e que a informação apoia a análise de crédito de instituições financeiras.",
+      "note": "A notícia informa que o Consulta CPF tem mais de mil clientes. Correção de 2026-12-03: a referência ao setor financeiro está no conjunto da notícia, não na descrição do Consulta CPF.",
       "supports": [
         "external_sources",
         "third_party_delivery",
@@ -117,7 +120,7 @@
       "source_type": "api_docs",
       "excerpt": "Datavalid can be used by companies of any size, associations and public institutions.",
       "locator": "How to Sign up and current version",
-      "note": "Para uso do Datavalid é exigido credenciamento prévio na Senatran e a contratação de uma GCC credenciada, segundo a mesma página.",
+      "note": "Para uso do Datavalid é exigido credenciamento prévio na Senatran e a contratação de uma GCC credenciada, segundo a mesma página. Auditoria 2026-12-03: o Datavalid devolve resultado de validação, não dados da base; este trecho prova contratação, não entrega de dados.",
       "supports": [
         "third_party_delivery",
         "brazil_operations"
@@ -246,6 +249,46 @@
         "checked_at": "2026-12-03",
         "method": "raw_text_match"
       }
+    },
+    {
+      "id": "ev10",
+      "url": "https://www.gov.br/pt-br/servicos/obter-solucao-de-consulta-de-dados-de-cadastro-de-pessoa-fisica-cpf",
+      "title": "gov.br, Consulta CPF (Serpro)",
+      "source_type": "government",
+      "excerpt": "se conecta diretamente nas bases da Secretaria da Receita Federal (RFB).",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "external_sources",
+        "products",
+        "third_party_delivery"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
+    },
+    {
+      "id": "ev11",
+      "url": "https://www.serpro.gov.br/privacidade-protecao-dados",
+      "title": "Serpro, Privacidade e proteção de dados",
+      "source_type": "privacy_policy",
+      "excerpt": "o titular deverá requerer seus direitos assegurados pela LGPD diretamente no canal de comunicação",
+      "locator": null,
+      "note": "Continua: disponibilizado pelo órgão público controlador; em geral o Fala.BR. A mesma página diz que o Serpro é, na maioria dos casos, Operador.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
     }
   ],
   "privacy": {
@@ -254,6 +297,6 @@
     "contact_status": "pending",
     "channels": [],
     "identity_verification_requirements": "Conta GOV.BR de nível prata ou ouro para acessar o canal (ev7).",
-    "notes": "Há canal publicado (portal Privacidade Digital do Cidadão com login GOV.BR prata/ouro, e e-mail do encarregado para dúvidas), mas fica pendente por dúvida sobre destinatário e abrangência: a página diz que o Serpro é, na maioria dos casos, Operador e que o titular deve pedir ao órgão controlador (em geral via Fala.BR); o Datavalid usa bases de órgãos como Receita Federal e Senatran, cujos controladores não foram identificados caso a caso; o aviso de privacidade específico do Datavalid exige login; o portal PDC não renderiza sem JavaScript e exige conta GOV.BR (não consultado). A consolidação deve decidir se registra o portal como canal oficial."
+    "notes": "Há canal publicado (portal Privacidade Digital do Cidadão com login GOV.BR prata/ouro, e e-mail do encarregado para dúvidas), mas fica pendente por dúvida sobre destinatário e abrangência: a página diz que o Serpro é, na maioria dos casos, Operador e que o titular deve pedir ao órgão controlador (em geral via Fala.BR); o Datavalid usa bases de órgãos como Receita Federal e Senatran, cujos controladores não foram identificados caso a caso; o aviso de privacidade específico do Datavalid exige login; o portal PDC não renderiza sem JavaScript e exige conta GOV.BR (não consultado). A consolidação deve decidir se registra o portal como canal oficial. Auditoria de 2026-12-03: no Consulta CPF e no Datavalid o Serpro é operador; controladoras das bases são a Receita Federal e a Senatran (Fala.BR); o controlador do uso é o cliente contratante. O PDC (conta GOV.BR prata ou ouro) serve para acesso a registros em que o Serpro é controlador. Não recomendado como destinatário do pedido padrão do arreda (do_not_contact)."
   }
 }

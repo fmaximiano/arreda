@@ -64,7 +64,8 @@
   "pending_checks": [
     "Confirmar se existe entidade brasileira (CNPJ) da LiveRamp; a política brasileira só cita a LiveRamp France SAS.",
     "Confirmar se o catálogo do Data Marketplace inclui segmentos de pessoas no Brasil (a página global não distingue países).",
-    "Confirmar o conteúdo do comunicado oficial de aquisição pelo Publicis Groupe (lido apenas o título no site)."
+    "Confirmar o conteúdo do comunicado oficial de aquisição pelo Publicis Groupe (lido apenas o título no site).",
+    "Divergência de papel no ATS Brasil (operadora x controladora conjunta)."
   ],
   "next_action": "Verificação independente da atuação como processadora no Brasil e do canal privacy.br.",
   "privacy": {
@@ -80,7 +81,7 @@
           "data_subject_rights",
           "dpo_contact"
         ],
-        "scope": "LiveRamp, listado como canal para o Brasil em 'Your Privacy Choices' da página global de privacidade (também consta na seção de contato da política global de produtos e serviços). A política brasileira cita a LGPD e remete ao encarregado da LiveRamp, sem repetir o e-mail.",
+        "scope": "LiveRamp, listado como canal para o Brasil em 'Your Privacy Choices' da página global de privacidade (também consta na seção de contato da política global de produtos e serviços). A política brasileira cita a LGPD e remete ao encarregado da LiveRamp, sem repetir o e-mail. O texto ATS recomendado a publishers no Brasil também indica este e-mail a usuários desses sites, que não são clientes da LiveRamp (ev10).",
         "requires_identity_verification": null,
         "requires_login": null,
         "preferred": false,
@@ -101,7 +102,7 @@
       }
     ],
     "identity_verification_requirements": null,
-    "notes": "A política brasileira afirma que a LiveRamp atua como processadora; segundo ela, os clientes são os controladores e os titulares são informados por eles. O pedido ao e-mail do Brasil pode ser respondido com remissão ao cliente controlador."
+    "notes": "A política brasileira afirma que a LiveRamp atua como processadora; segundo ela, os clientes são os controladores e os titulares são informados por eles. O pedido ao e-mail do Brasil pode ser respondido com remissão ao cliente controlador. Auditoria de 2026-12-03: o papel diverge entre fontes (processadora na política brasileira e nas cláusulas contratuais, ev11; controladora conjunta no texto ATS, ev10)."
   },
   "evidence": [
     {
@@ -279,6 +280,47 @@
         "checked_at": "2026-12-03",
         "method": "raw_text_match"
       }
+    },
+    {
+      "id": "ev10",
+      "url": "https://docs.liveramp.com/privacy-manager/en/latin-america-publisher-recommendations-for-liveramp-privacy-and-data-ethics-review.html",
+      "title": "LiveRamp, recomendações a publishers da América Latina",
+      "source_type": "official_website",
+      "excerpt": "Este código pode ser compartilhado com nossos parceiros publicitários e outras empresas terceiras",
+      "locator": null,
+      "note": "Texto recomendado aos publishers para o ATS no Brasil; descreve a LiveRamp como controladora conjunta, o que diverge da política brasileira (processadora).",
+      "supports": [
+        "third_party_delivery",
+        "brazil_operations",
+        "products"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
+    },
+    {
+      "id": "ev11",
+      "url": "https://s3.amazonaws.com/webflow-prod-assets/68daaf51555d6adf0c767571/692779ae53fe22af6735b1e7_LiveRamp-Online-SCCs-Content-for-Brazil-LSH-Activation-LRCR-excluding-ATS.pdf",
+      "title": "LiveRamp, Standard Contractual Clauses for Brazil",
+      "source_type": "terms_of_use",
+      "excerpt": "Company acts as an Exporter/Controller and LiveRamp France SAS and/or LiveRamp UK Limited acts as an Importer/Processor.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "identity",
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
     }
   ],
   "discovery_sources": [
@@ -289,5 +331,5 @@
   ],
   "first_verified_at": "2026-12-03",
   "last_verified_at": "2026-12-03",
-  "notes": "Fontes de descoberta: registro da Califórnia, f-ck_data_brokers e reportagem da Mercado&Consumo (2024) sobre varejo e RampID, não lida em profundidade. A reportagem não foi usada como evidência. A política global afirma vender dados pessoais a terceiros nos EUA (https://liveramp.com/service-privacy-policy), sem relação demonstrada com o Brasil. A política brasileira informa nome de encarregado, não registrado aqui."
+  "notes": "Fontes de descoberta: registro da Califórnia, f-ck_data_brokers e reportagem da Mercado&Consumo (2024) sobre varejo e RampID, não lida em profundidade. A reportagem não foi usada como evidência. A política global afirma vender dados pessoais a terceiros nos EUA (https://liveramp.com/service-privacy-policy), sem relação demonstrada com o Brasil. A política brasileira informa nome de encarregado, não registrado aqui. Um CNPJ encontrado em busca (LIVE SP LTDA.) não pertence à LiveRamp. A política brasileira é de maio de 2025, anterior à aquisição pelo Publicis Groupe."
 }

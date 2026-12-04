@@ -58,10 +58,14 @@
     "audience_segments",
     "integrations"
   ],
-  "classification": "confirmed",
-  "rationale": "Identidade: Taboola Brasil Internet Ltda. é a controladora indicada na seção para o Brasil da política (ev1) e a entidade dos termos para anunciantes no Brasil (ev9). Brasil: seção específica com a LGPD (ev1, ev6). Pessoas físicas: dados pseudonimizados vinculados a ID de cookie, ID de publicidade e IP, tratados como dados pessoais (ev2). Fontes externas: dados coletados nos sites e apps de clientes e segmentos de parceiros de dados (ev3, ev4). Entrega a terceiros: segmentos de dados próprios e de parceiros oferecidos a clientes e divulgação a parceiros de dados para que anunciantes direcionem segmentos de audiência (ev4, ev5). Os segmentos são aplicados a navegadores e dispositivos individualmente reconhecidos.",
-  "pending_checks": [],
-  "next_action": null,
+  "classification": "probable",
+  "rationale": "Identidade: Taboola Brasil Internet Ltda. é a controladora indicada na seção para o Brasil da política (ev1) e a entidade dos termos para anunciantes no Brasil (ev9). Brasil: seção específica com a LGPD (ev1, ev6). Pessoas físicas: dados pseudonimizados vinculados a ID de cookie, ID de publicidade e IP, tratados como dados pessoais (ev2). Fontes externas: dados coletados nos sites e apps de clientes e segmentos de parceiros de dados (ev3, ev4). Entrega a terceiros: segmentos de dados próprios e de parceiros oferecidos a clientes e divulgação a parceiros de dados para que anunciantes direcionem segmentos de audiência (ev4, ev5). Os segmentos são aplicados a navegadores e dispositivos individualmente reconhecidos. Auditoria de 2026-12-03: rebaixado de confirmed para probable porque o critério de entrega a terceiros não está demonstrado para o Brasil; a oferta documentada é ativação de audiências na própria rede e a venda de dados é declarada apenas para estados dos EUA.",
+  "pending_checks": [
+    "Demonstrar com fonte primária a disponibilização de dados individualizáveis de pessoas no Brasil a outras organizações; a oferta documentada é ativação na rede Taboola (ev4, ev10).",
+    "CNPJ da Taboola Brasil Internet Ltda. não localizado em documento da empresa.",
+    "Portal accessrequest não renderizou em leitura automatizada: campos exigidos desconhecidos."
+  ],
+  "next_action": "Ler os termos para parceiros de dados e a central de ajuda para verificar se há envio de segmentos ou identificadores a terceiros fora da rede.",
   "privacy": {
     "policy_url": "https://policies.taboola.com/privacy-policy/",
     "policy_evidence_id": "ev1",
@@ -112,7 +116,7 @@
       }
     ],
     "identity_verification_requirements": "Taboola afirma não processar nome nem e-mail; o titular precisará informar identificador de navegador ou dispositivo (não confirmado no portal).",
-    "notes": "Política global em inglês com seção 5.5 para o Brasil (controladora Taboola Brasil Internet Ltda., LGPD, ANPD). Pedido de titular identificado por cookie ou ID de dispositivo, não por CPF; a Taboola afirma não conhecer a identidade dos usuários."
+    "notes": "Política global em inglês com seção 5.5 para o Brasil (controladora Taboola Brasil Internet Ltda., LGPD, ANPD). Pedido de titular identificado por cookie ou ID de dispositivo, não por CPF; a Taboola afirma não conhecer a identidade dos usuários. A Taboola Brasil Internet Ltda. declara-se controladora independente (ev11); os canais se dirigem a visitantes de sites de terceiros."
   },
   "evidence": [
     {
@@ -183,7 +187,7 @@
       "source_type": "privacy_policy",
       "excerpt": "We offer a number of data segments, both proprietary and from our data partners, to our Customers so that they may better target Users who are more likely to be interested in their content and advertisements.",
       "locator": "How we use User Information",
-      "note": null,
+      "note": "Auditoria 2026-12-03: segmentos usados para direcionar campanhas na própria rede (ativação), sem entrega ao anunciante demonstrada.",
       "supports": [
         "third_party_delivery",
         "external_sources",
@@ -205,7 +209,7 @@
       "source_type": "privacy_policy",
       "excerpt": "Unaffiliated third parties. We may disclose User Information to other unaffiliated third parties, specifically with (i) our data partners, so that we can connect you with relevant content by allowing our advertisers to target specific audience segments",
       "locator": "To whom we disclose User Information",
-      "note": "O mesmo trecho cita também parceiros programáticos de demanda e oferta.",
+      "note": "O mesmo trecho cita também parceiros programáticos de demanda e oferta. Auditoria 2026-12-03: divulgação genérica a parceiros; não descreve produto de entrega de dados no Brasil.",
       "supports": [
         "third_party_delivery",
         "delivery_modes"
@@ -289,6 +293,45 @@
         "status": "passed",
         "checked_at": "2026-12-03",
         "method": "raw_text_match"
+      }
+    },
+    {
+      "id": "ev10",
+      "url": "https://realize.com/help/en/articles/10470736-targeting-marketplace-audiences",
+      "title": "Taboola Realize, Targeting Marketplace Audiences",
+      "source_type": "official_website",
+      "excerpt": "audience segments from our data marketplace",
+      "locator": null,
+      "note": "Marketplace de audiências de primeira e terceira parte para segmentação na rede; não indica entrega de dados a anunciantes nem disponibilidade no Brasil.",
+      "supports": [
+        "products",
+        "data_sources"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
+    },
+    {
+      "id": "ev11",
+      "url": "https://www.taboola.com/pdf/lgpd-overview-for-advertisers-portuguese",
+      "title": "Taboola, LGPD overview for advertisers (português)",
+      "source_type": "official_website",
+      "excerpt": "atuamos como um \"controlador\" independente (como definido pela LGPD).",
+      "locator": null,
+      "note": "Documento de 2020.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
       }
     }
   ],

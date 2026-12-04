@@ -57,23 +57,26 @@
     "own_platform_users"
   ],
   "delivery_modes": [
-    "audience_segments"
+    "audience_segments",
+    "reports"
   ],
-  "classification": "confirmed",
-  "rationale": "Identidade e atuação: produto da Telefônica Brasil S.A. (registro ev6), com plataforma e materiais comerciais ativos (ev1, ev2). Pessoas físicas: a segmentação e a ativação incidem sobre usuários de linhas móveis identificados pela operadora (ev1, ev2). Entrega a terceiros: a Vivo vende a anunciantes o acesso a audiências individualizadas por perfil e localização, ativadas linha a linha (geofencing, mensageria) e, no retail media, a audiências definidas por modelo de propensão sobre dados de consumo (ev2, ev3). Fontes externas, do ponto de vista do comprador: o anunciante não tem relação com esses usuários, e a audiência é construída com dados de rede e cadastro que ele não possui; a operadora trata os dados dos próprios clientes, o que isoladamente não bastaria, mas aqui eles são empacotados e ofertados a terceiros. Ressalva: a Vivo afirma que os dados não são repassados aos anunciantes (ev5), o que a coloca no limite do escopo (ativação de audiência, não entrega de dados); a classificação reflete a oferta de audiências individualizáveis, e a revisão deve ponderar essa ressalva.",
+  "classification": "probable",
+  "rationale": "Rebaixado de confirmed para probable na auditoria de 2026-12-03, com segunda avaliação independente concordante. A oferta atual documentada é ativação de audiências nos canais da Vivo e do Terra, com relatórios sem exportação de dados (ev7, ev8); pela leitura aplicada aos demais registros de publicidade, ativação na própria rede sem entrega de dado individualizável não demonstra o critério de entrega a terceiros. Restam dúvidas materiais (Vivo Ads Track, Terra Insights, chave do PDV) que impedem a exclusão. Fundamento anterior: Identidade e atuação: produto da Telefônica Brasil S.A. (registro ev6), com plataforma e materiais comerciais ativos (ev1, ev2). Pessoas físicas: a segmentação e a ativação incidem sobre usuários de linhas móveis identificados pela operadora (ev1, ev2). Entrega a terceiros: a Vivo vende a anunciantes o acesso a audiências individualizadas por perfil e localização, ativadas linha a linha (geofencing, mensageria) e, no retail media, a audiências definidas por modelo de propensão sobre dados de consumo (ev2, ev3). Fontes externas, do ponto de vista do comprador: o anunciante não tem relação com esses usuários, e a audiência é construída com dados de rede e cadastro que ele não possui; a operadora trata os dados dos próprios clientes, o que isoladamente não bastaria, mas aqui eles são empacotados e ofertados a terceiros. Ressalva: a Vivo afirma que os dados não são repassados aos anunciantes (ev5), o que a coloca no limite do escopo (ativação de audiência, não entrega de dados); a classificação reflete a oferta de audiências individualizáveis, e a revisão deve ponderar essa ressalva.",
   "pending_checks": [
-    "Ler a política de privacidade e a central de privacidade da Vivo (vivo.com.br bloqueou o acesso automatizado, resposta 403) para identificar o canal de titulares e a abrangência para não clientes.",
+    "Entrega a terceiros não demonstrada: materiais oficiais indicam cruzamento interno e relatórios sem exportação de dados (ev7, ev8, ev2). Confirmar se o Vivo Ads Track, descrito pela imprensa como veiculado além dos canais do grupo, envia segmentos ou identificadores a DSP, SSP ou outras plataformas de terceiros.",
+    "Esclarecer o pacote do Terra Insights (ev10) e o relatório de identificação do usuário até o PDV do retail media, inclusive a origem da chave do PDV (ev9).",
+    "Ler a Central de Privacidade da Vivo em navegador (vivo.com.br recusou acesso automatizado) para identificar canal de titulares, login e documentos exigidos.",
     "Confirmar qual pessoa jurídica opera o Vivo Ads (Telefônica Brasil S.A. ou controlada) e a relação com o Terra.",
-    "Verificar o desfecho da ação civil pública do MPDFT e a política atual de consentimento (opt-in) do Vivo Ads."
+    "Verificar se houve recurso da sentença de 1º grau de 04/11/2019 (TJDFT, 24ª Vara Cível, proc. 0721735-15.2019.8.07.0001), que julgou improcedente a ação do MPDFT sobre a Mídia Geolocalizada; a sentença trata da oferta de 2019, não da atual."
   ],
-  "next_action": null,
+  "next_action": "Localizar fonte primária sobre o mecanismo do Vivo Ads Track fora dos canais do grupo e ler a Central de Privacidade da Vivo em navegador.",
   "privacy": {
     "policy_url": null,
     "policy_evidence_id": null,
     "contact_status": "pending",
     "channels": [],
     "identity_verification_requirements": null,
-    "notes": "Nenhuma página de privacidade da Vivo (vivo.com.br, telefonica.com.br) pôde ser lida: todas devolveram HTTP 403 ao acesso automatizado, e não se contornou o bloqueio. Os materiais do Vivo Ads (vivoads.terra.com.br e PDFs de formatos) não trazem canal de titulares. A mensageria exige texto de opt-out em cada mensagem (PDF de formato de mensageria), mas isso é descadastro de publicidade, não canal de direitos de titular."
+    "notes": "Nenhuma página de privacidade da Vivo (vivo.com.br, telefonica.com.br) pôde ser lida: todas devolveram HTTP 403 ao acesso automatizado, e não se contornou o bloqueio. Os materiais do Vivo Ads (vivoads.terra.com.br e PDFs de formatos) não trazem canal de titulares. A mensageria exige texto de opt-out em cada mensagem (PDF de formato de mensageria), mas isso é descadastro de publicidade, não canal de direitos de titular. Auditoria de 2026-12-03: a política corporativa da Telefônica Brasil S.A. (PDF) abrange não clientes, mas não traz canal específico nem cita o Vivo Ads; a Central de Privacidade continuou inacessível. O e-mail de contato do Vivo Ads é suporte comercial a anunciantes, não canal de titular."
   },
   "evidence": [
     {
@@ -88,7 +91,6 @@
         "identity",
         "brazil_operations",
         "natural_persons",
-        "third_party_delivery",
         "products",
         "categories"
       ],
@@ -109,8 +111,6 @@
       "note": "PDF lido com pdftotext. O mesmo documento cita 5.092 cercas eletrônicas de raio mínimo de 100 m e, em outro slide, que o anunciante envia latitude e longitude e a Vivo faz o 'match' com a base Vivo Ads dos clientes que deram opt-in. Publicado no site do Terra e Vivo Ads, mas rotulado internamente como 'USO INTERNO'.",
       "supports": [
         "natural_persons",
-        "external_sources",
-        "third_party_delivery",
         "products",
         "personal_data_types"
       ],
@@ -132,7 +132,6 @@
       "note": "PDF lido com pdftotext. O mesmo documento diz usar 'o maior Data Lake da América Latina para entender hábitos de consumo, geolocalização e comportamento mobile' (texto em colunas, não copiável como trecho contínuo), cita 'coleta de dados anonimizados para traçar perfis de consumidores' e 'definição de audiências para campanhas personalizadas'.",
       "supports": [
         "external_sources",
-        "third_party_delivery",
         "products",
         "categories",
         "personal_data_types"
@@ -201,6 +200,83 @@
         "checked_at": "2026-12-03",
         "method": "raw_text_match",
         "note": "JSON bruto"
+      }
+    },
+    {
+      "id": "ev7",
+      "url": "https://www.terra.com.br/especial/anuncie/_especs/formato-vivoads-retail-media.pdf",
+      "title": "Vivo Ads, formato Retail Media",
+      "source_type": "official_website",
+      "excerpt": "Relatórios estratégicos sem exportação de dados proprietários",
+      "locator": null,
+      "note": "Contraevidência de entrega de dados individualizados ao anunciante.",
+      "supports": [
+        "notes",
+        "delivery_modes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
+    },
+    {
+      "id": "ev8",
+      "url": "https://vivoads.terra.com.br/",
+      "title": "Vivo Ads, gerenciador de anúncios",
+      "source_type": "official_website",
+      "excerpt": "Todas as informações de nossos clientes são anônimas, agrupadas em perfis e obtidas com a sua autorização.",
+      "locator": null,
+      "note": null,
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
+    },
+    {
+      "id": "ev9",
+      "url": "https://www.terra.com.br/especial/anuncie/_especs/formato-vivoads-retail-media.pdf",
+      "title": "Vivo Ads, formato Retail Media (chave do PDV)",
+      "source_type": "official_website",
+      "excerpt": "para vincular a transação ao comprador",
+      "locator": null,
+      "note": "A chave única do PDV, vinda de maquininha, programa de pontos ou cadastro do mercado, é usada para vincular a transação ao comprador: indício de cruzamento com fonte externa, origem e controlador não esclarecidos.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
+      }
+    },
+    {
+      "id": "ev10",
+      "url": "https://www.terra.com.br/especial/anuncie/_especs/formato-vivoads-terra-insights.pdf",
+      "title": "Vivo Ads, formato Terra Insights",
+      "source_type": "official_website",
+      "excerpt": "Compartilhamento dos dados com a marca.",
+      "locator": null,
+      "note": "Pacote de pesquisa com respondentes; natureza dos dados compartilhados não esclarecida.",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-03",
+      "verification": {
+        "status": "passed",
+        "checked_at": "2026-12-03",
+        "method": "manual_review",
+        "note": "Auditoria operacional 2026-12-03: página lida por WebFetch (texto renderizado); sem raw_text_match pelo script do projeto, indisponível por bloqueio de rede no ambiente. Reconferir com scripts/fetch_text.py --find."
       }
     }
   ],
