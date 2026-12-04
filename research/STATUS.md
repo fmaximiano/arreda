@@ -30,3 +30,7 @@
 - [`BRIEF.md`](BRIEF.md) e [`BRIEF_2.md`](BRIEF_2.md): escopo e regras solicitadas.
 - [`RECONCILIATION.md`](RECONCILIATION.md): decisões entre instruções divergentes.
 - [`docs/RESEARCH_REPORT.md`](../docs/RESEARCH_REPORT.md): números consolidados e lacunas.
+
+## Direção de produto posterior (2026-12-04)
+
+A pesquisa sustenta o catálogo público, acompanhado da proposta de comunicação individual facilitada e de atuação coletiva fundamentada. A nova política impede recomendar empresas que exijam selfie: a auditoria identificou exigência na Think Data e na Central de Ajuda da Serasa Experian; ambas ficam sem recomendação. Os demais resultados `ready` precisam de verificação antes de uso. Não houve alteração automática dos dados, schema ou contagens. O desenho de envio, relatos e eventual uso de servidores segue pendente em [decisões](../docs/DECISOES_2026-12-04.md).

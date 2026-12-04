@@ -129,3 +129,7 @@ Um e-mail só é aceito se aparecer literalmente no `excerpt` da evidência indi
 ## CSV (`data/brokers.csv`)
 
 Uma linha por `id`, ordenada por `id`. Listas unidas por `; `. `products` vira a lista de nomes; `privacy.channels` é achatado em `privacy_emails`, `privacy_forms`, `privacy_portals`, `privacy_other_channels` e `privacy_preferred_channel`; `evidence` vira `evidence_count` e `evidence_urls`. Células que começam com `=`, `+`, `-`, `@`, tabulação ou retorno de carro recebem um apóstrofo inicial, para não serem interpretadas como fórmula por planilhas.
+
+## Política de produto ainda não representada no modelo
+
+A regra de não recomendar empresas que exigem selfie e a distinção entre catálogo informativo e destinatário apto ainda não estão codificadas no schema. `identity_verification_requirements` pode registrar o que a fonte declara, mas texto livre, ausência de informação ou `requires_identity_verification` não comprovam nem descartam exigência de selfie. A eventual representação estruturada, evidências e validações permanecem pendentes. Não interpretar os dados atuais como uma lista de contatos seguros.

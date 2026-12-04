@@ -110,3 +110,7 @@ A revisão documental do projeto em 2026-12-03 identificou pendências adicionai
 Esses pontos são **achados duvidosos ou pendências de adequação operacional**, não acusações nem reclassificações efetivadas. A relação com prioridades e critérios de saída está em [`REVIEW_QUEUE.md`](REVIEW_QUEUE.md). As contagens deste relatório referem-se à primeira rodada. A auditoria substantiva de 2026-12-03 tratou esses pontos e rebaixou quatro registros; ver [`OPERATIONAL_REVIEW.md`](OPERATIONAL_REVIEW.md).
 
 A proposta de produto é um **pedido inicial único por destinatário**, reunindo acesso e providências de eliminação/oposição quando legalmente cabíveis, em vez de exigir dois envios sucessivos. Ver [`PRODUCT_FLOW.md`](PRODUCT_FLOW.md).
+
+## Atualização de direção do produto em 2026-12-04
+
+A pesquisa e a auditoria permanecem preservadas. Após a auditoria, o catálogo continha 67 `confirmed`, 52 `probable`, 35 `unverified` e 10 `excluded`. A presença no catálogo é independente da aptidão de contato. A política posterior impede recomendar empresas que exijam selfie; Think Data e Serasa Experian ficam sem recomendação pela evidência registrada na auditoria. Os cinco resultados `ready` da auditoria são históricos e devem ser revistos. Esta atualização não altera os dados ou as contagens. Ver [decisões](DECISOES_2026-12-04.md).

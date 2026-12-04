@@ -16,7 +16,7 @@ O campo `privacy.contact_status = official` descreve a publicação de um canal 
 
 Antes de disponibilizar um destinatário no produto, deve haver revisão operacional distinta, que responda: (i) qual pessoa jurídica é destinatária; (ii) se atua como controladora no tratamento relevante ou pode indicar o controlador; (iii) se o canal contempla pessoas sem contrato/cadastro; (iv) quais dados mínimos são necessários; (v) se há indícios de risco que recomendam não contatar. Não tratar lacunas como confirmação. A proposta está em [`REVIEW_QUEUE.md`](REVIEW_QUEUE.md).
 
-A aptidão operacional (`apto`, `revisão necessária`, `não disponibilizar para envio`) **ainda não é um campo do JSON Schema**. Sua inclusão futura exige mudança coordenada de schema, validador, dicionário, montagem e registros; até lá, a fila documental apenas sinaliza pendências, sem modificar `data/*.json`.
+A aptidão operacional (`ready`, `review_required`, `do_not_contact`) **não é um campo do JSON Schema**. A auditoria de 03/12 registrou avaliações documentais para 15 entidades em [`OPERATIONAL_REVIEW.md`](OPERATIONAL_REVIEW.md); elas não alteram por si os dados canônicos. Uma representação futura exige mudança coordenada de schema, validador, dicionário, montagem e registros. A política posterior de selfie prevalece sobre recomendações históricas.
 
 A revisão automatizada de `excerpt` confirma a presença literal do texto na URL, mas **não certifica a interpretação jurídica ou o enquadramento**. Para casos controvertidos, a fonte primária e o papel da entidade devem ser relidos por revisor independente.
 
@@ -62,3 +62,7 @@ python3 scripts/validate_catalog.py --check-urls   # lento, opcional
 Testes negativos feitos na primeira rodada, em cópia temporária de `data/`: um `confirmed` sem evidência e sem produtos, e um canal com e-mail que não consta no `excerpt`, são rejeitados pelo validador (além da divergência do CSV). Repita-os após qualquer mudança no schema ou no validador.
 
 Para atualizar um registro: edite `research/records/<id>.json`, releia as fontes, atualize `last_verified_at` e reexecute a montagem. O `id` nunca muda.
+
+## Política de contato de 04/12/2026
+
+O catálogo público informativo e a seleção para contato são avaliações distintas. O arreda não recomenda empresas que exijam selfie, mesmo que permaneçam no catálogo. Exigência desconhecida é pendência, não ausência comprovada. A auditoria identificou a exigência na Think Data e na Central de Ajuda da Serasa Experian; ambas ficam sem recomendação, sem reclassificação automática. Os demais resultados históricos `ready` também precisam de revisão antes de recomendação. Ver [decisões](DECISOES_2026-12-04.md).

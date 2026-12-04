@@ -1,10 +1,12 @@
 # Auditoria substantiva e revisão operacional dos destinatários
 
+> **Aplicação posterior da política de selfie (04/12/2026):** esta auditoria e seus totais são históricos. A avaliação `ready` não equivale à recomendação atual. A auditoria identificou selfie para **Think Data** e na Central de Ajuda da **Serasa Experian**; ambas ficam sem recomendação de contato pelo arreda sob a política conservadora. No caso Serasa, não se presume que o e-mail do encarregado seja exceção. As exigências dos demais casos `ready` devem ser verificadas antes de qualquer recomendação. Esta atualização documental não altera os registros, o schema ou os resultados históricos da auditoria. Ver [decisões](DECISOES_2026-12-04.md) e [fila de revisão](REVIEW_QUEUE.md).
+
 **Data:** 2026-12-03. **Escopo:** as 15 entidades da fila prioritária de [`REVIEW_QUEUE.md`](REVIEW_QUEUE.md). Os totais abaixo valem **somente para essas 15 entidades** e não se estendem ao catálogo inteiro.
 
 Esta auditoria responde a duas perguntas independentes para cada entidade: (A) se ela se enquadra na definição operacional de data broker do arreda, e (B) se é um destinatário adequado para requerimentos de titulares. O resultado operacional (`ready`, `review_required`, `do_not_contact`) **não é uma nova classificação de data broker** e **não existe no schema**. Ele fica registrado apenas neste documento, conforme a regra de [`METHODOLOGY.md`](METHODOLOGY.md).
 
-`ready` significa que há evidência suficiente para recomendar o canal ao titular, com as ressalvas indicadas. **Nenhum canal foi testado por envio.** `ready` não garante resposta, prazo, eliminação nem ausência de exigências adicionais no momento do pedido.
+Na auditoria, `ready` significava que havia evidência suficiente, segundo os critérios então aplicados, para recomendar o canal ao titular com as ressalvas indicadas. A política posterior de selfie prevalece sobre essa conclusão histórica. **Nenhum canal foi testado por envio.** `ready` não garante resposta, prazo, eliminação nem ausência de exigências adicionais no momento do pedido.
 
 ## Método
 
@@ -107,7 +109,7 @@ Efeito no catálogo: `confirmed` passou de 71 para 67 e `probable` de 48 para 52
 1. **Consulta de Placa:** confirmar em navegador qual pessoa jurídica responde pela página do produto e se a política nova trouxe encarregado e procedimento. Manter `do_not_contact` até lá.
 2. **Escopo de operadoras sem base própria** (`infosimples`): decidir se automação de consultas em tempo real a fontes públicas, em nome do cliente, entra no catálogo. A decisão afeta outros registros semelhantes.
 3. **Ativação de audiência como entrega a terceiros** (`vivo-ads`, `taboola`, e por coerência `tim-ads`, `rd-ads`, `carrefour-brasil`): confirmar ou rever a interpretação adotada nesta auditoria e registrá-la em `METHODOLOGY.md`.
-4. **Proporcionalidade de exigências de identificação** (`think-data`, e em menor grau `serasa-experian`): decidir se selfie e documento obrigatórios, sem alternativa, tornam o canal inadequado para recomendação pelo arreda.
+4. **Exigências de identificação** (`think-data` e `serasa-experian`): a política posterior já impede recomendação quando a empresa exige selfie. Verificar a abrangência da exigência e outras exigências sem presumir exceção para outro canal. A auditoria histórica não foi refeita.
 5. **Condição do `ready` da CPFHub:** o produto precisa exibir orientação de minimização (só CPF e e-mail; pedir que os dados do pedido não alimentem a base).
 6. **Canais de empresas estrangeiras sem LGPD na política** (`start-io`, `liveramp`, `incode`, `sumsub`, `taboola`): esta auditoria tratou a ausência de menção à LGPD como ressalva de exequibilidade, não como impedimento. Exigir canal que reconheça a LGPD seria regra nova.
 7. **Sumsub:** decidir se o registro descreve a Sum and Substance Ltd. ou a Sumsub Brasil LTDA.
