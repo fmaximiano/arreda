@@ -1,6 +1,6 @@
 # Status do catálogo v1
 
-**Atualizado em 2026-12-03.** Este arquivo descreve o estado atual. Detalhes e interrupções das sessões anteriores permanecem no histórico de commits, nos briefings e na fila de investigação.
+**Atualizado em 2026-12-04.** Este arquivo descreve o estado atual. Detalhes e interrupções das sessões anteriores permanecem no histórico de commits, nos briefings e na fila de investigação.
 
 ## Pesquisa concluída
 
@@ -14,11 +14,11 @@
 
 ## Pendências antes do uso por titulares
 
-1. Revisão humana dos **achados duvidosos e da aptidão dos canais**: [`docs/REVIEW_QUEUE.md`](../docs/REVIEW_QUEUE.md). A auditoria de 2026-12-03 tratou a fila prioritária e listou as decisões que dependem de revisão humana em [`docs/OPERATIONAL_REVIEW.md`](../docs/OPERATIONAL_REVIEW.md); `consulta-de-placa` ficou como `do_not_contact`. Falta a triagem dos demais `confirmed`.
-2. Definição de contrato de dados para a aptidão operacional, separada da classificação científica do catálogo. Qualquer mudança requer atualização coordenada de schema, validador, registros e exportação.
+1. Revisão humana dos **achados duvidosos e da aptidão dos canais**: [`docs/REVIEW_QUEUE.md`](../docs/REVIEW_QUEUE.md). A auditoria de 2026-12-03 tratou a fila prioritária e registrou os resultados históricos e as verificações ainda necessárias em [`docs/OPERATIONAL_REVIEW.md`](../docs/OPERATIONAL_REVIEW.md); `consulta-de-placa` ficou como `do_not_contact`. Falta a triagem dos demais `confirmed`.
+2. Definição de contrato de dados para a aptidão operacional, separada da classificação documental do catálogo. Qualquer mudança requer atualização coordenada de schema, validador, registros e exportação.
 3. Revisão jurídica do **pedido inicial único** e de seus prazos, conforme [`docs/PRODUCT_FLOW.md`](../docs/PRODUCT_FLOW.md).
 4. Piloto voluntário e supervisionado para validar funcionamento dos canais e exigências de identidade, **sem envios automáticos de teste**.
-5. Auditoria de segurança e privacidade do produto antes de disponibilizá-lo efetivamente.
+5. Validar as condições de segurança e privacidade de cada fluxo conforme o [modelo de ameaças](../docs/THREAT_MODEL.md). O catálogo informativo pode ser lançado independentemente dos fluxos de contato.
 
 ## Trabalho futuro
 
@@ -33,4 +33,6 @@
 
 ## Direção de produto posterior (2026-12-04)
 
-A pesquisa sustenta o catálogo público, acompanhado da proposta de comunicação individual facilitada e de atuação coletiva fundamentada. A nova política impede recomendar empresas que exijam selfie: a auditoria identificou exigência na Think Data e na Central de Ajuda da Serasa Experian; ambas ficam sem recomendação. Os demais resultados `ready` precisam de verificação antes de uso. Não houve alteração automática dos dados, schema ou contagens. O desenho de envio, relatos e eventual uso de servidores segue pendente em [decisões](../docs/DECISOES_2026-12-04.md).
+A pesquisa sustenta o catálogo público, acompanhado da proposta de comunicação individual facilitada e de atuação coletiva fundamentada. A nova política impede recomendar empresas que exijam selfie: a auditoria identificou exigência na Think Data e na Central de Ajuda da Serasa Experian; ambas ficam sem recomendação. Os demais resultados `ready` precisam de verificação antes de uso. Não houve alteração automática dos dados, schema ou contagens. A [metodologia](../docs/METHODOLOGY.md) formaliza as regras de operadores e publicidade. A [fila](../docs/REVIEW_QUEUE.md) registra as verificações por produto ainda pendentes.
+
+A próxima entrega de produto é o catálogo público em linguagem acessível. A [visão de produto](../docs/PRODUCT_VISION.md) prevê também assistência individual a denúncias e petições e acompanhamento público das manifestações coletivas. A preparação ocorre no dispositivo por padrão. Envio, tratamento de relatos e qualquer uso de backend dependem de validação conforme a [arquitetura](../docs/ARCHITECTURE.md) e as [decisões](../docs/DECISOES_2026-12-04.md).
