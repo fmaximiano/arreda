@@ -1,5 +1,7 @@
 # Notas para a consolidação (etapa 4)
 
+> **Registro histórico da pesquisa original.** Não usar os critérios legados de inclusão para novas decisões informativas. Aplicar a [metodologia vigente](../docs/METHODOLOGY.md), a [política por canal](../docs/CONTACT_POLICY.md) e a [norma de privacidade](../docs/PRIVACY.md); migrar o contrato antes de alterar registros.
+
 - clearsale: incorporada pela Serasa Experian (comunicado oficial da Serasa; CNPJ baixado por incorporação em 2026-04-01). Avaliar alias/produto no registro serasa-experian, com a evidência do comunicado.
 - konduto: produto Konduto Valida publicado em equifax.com.br, com rodapé da Boa Vista Serviços S.A. Avaliar como produto/alias de equifax-boa-vista, usando a evidência da página do produto (não transferir canal).
 - neoway: entidade responsável registrada como B3 S.A. (CNPJ antigo baixado por incorporação). Conferir colisão de CNPJ com outros registros.

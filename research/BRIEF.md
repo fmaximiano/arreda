@@ -1,5 +1,7 @@
 # Missão: primeira versão do catálogo de data brokers do arreda
 
+> **Registro histórico da pesquisa original.** Não usar os critérios legados de inclusão para novas decisões informativas. Aplicar a [metodologia vigente](../docs/METHODOLOGY.md), a [política por canal](../docs/CONTACT_POLICY.md) e a [norma de privacidade](../docs/PRIVACY.md); migrar o contrato antes de alterar registros.
+
 ## 1. Contexto
 
 O arreda (este repositório) é um projeto open source que ajuda pessoas a exercer os direitos do art. 18 da LGPD junto a empresas que coletam, agregam e comercializam dados pessoais. Leia o `README.md` antes de começar.

@@ -1,5 +1,7 @@
 # Conciliação entre os dois briefings
 
+> **Registro histórico da pesquisa original.** Não usar os critérios legados de inclusão para novas decisões informativas. Aplicar a [metodologia vigente](../docs/METHODOLOGY.md), a [política por canal](../docs/CONTACT_POLICY.md) e a [norma de privacidade](../docs/PRIVACY.md); migrar o contrato antes de alterar registros.
+
 Esta rodada segue dois documentos do mantenedor: `research/BRIEF.md` (doravante B1, "Missão: primeira versão do catálogo") e `research/BRIEF_2.md` (B2, "Pesquisar e validar data brokers"). Eles se complementam na maior parte. Onde divergem, a decisão adotada está abaixo. Leia este arquivo junto com os dois briefings; em caso de conflito, ele prevalece.
 
 ## Contradições e decisões

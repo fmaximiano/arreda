@@ -15,9 +15,9 @@
 ## Pendências antes do uso por titulares
 
 1. Revisão humana dos **achados duvidosos e da aptidão dos canais**: [`docs/REVIEW_QUEUE.md`](../docs/REVIEW_QUEUE.md). A auditoria de 2026-12-03 tratou a fila prioritária e registrou os resultados históricos e as verificações ainda necessárias em [`docs/OPERATIONAL_REVIEW.md`](../docs/OPERATIONAL_REVIEW.md); `consulta-de-placa` ficou como `do_not_contact`. Falta a triagem dos demais `confirmed`.
-2. Definição de contrato de dados para a aptidão operacional, separada da classificação documental do catálogo. Qualquer mudança requer atualização coordenada de schema, validador, registros e exportação.
+2. Migração do contrato de dados para classificação informativa, natureza por produto e aptidão operacional por canal. Qualquer mudança requer atualização coordenada de schema, validador, registros e exportação.
 3. Revisão jurídica do **pedido inicial único** e de seus prazos, conforme [`docs/PRODUCT_FLOW.md`](../docs/PRODUCT_FLOW.md).
-4. Piloto voluntário e supervisionado para validar funcionamento dos canais e exigências de identidade, **sem envios automáticos de teste**.
+4. Validar fluxos com dados fictícios e revisar documentalmente os canais; eventual piloto é exclusivamente local, sem recebimento de dados ou relatos pelo projeto, sem envios automáticos de teste.
 5. Validar as condições de segurança e privacidade de cada fluxo conforme o [modelo de ameaças](../docs/THREAT_MODEL.md). O catálogo informativo pode ser lançado independentemente dos fluxos de contato.
 
 ## Trabalho futuro
@@ -31,8 +31,8 @@
 - [`RECONCILIATION.md`](RECONCILIATION.md): decisões entre instruções divergentes.
 - [`docs/RESEARCH_REPORT.md`](../docs/RESEARCH_REPORT.md): números consolidados e lacunas.
 
-## Direção de produto posterior (2026-12-04)
+## Direção de produto (2026-12-04)
 
-A pesquisa sustenta o catálogo público, acompanhado da proposta de comunicação individual facilitada e de atuação coletiva fundamentada. A nova política impede recomendar empresas que exijam selfie: a auditoria identificou exigência na Think Data e na Central de Ajuda da Serasa Experian; ambas ficam sem recomendação. Os demais resultados `ready` precisam de verificação antes de uso. Não houve alteração automática dos dados, schema ou contagens. A [metodologia](../docs/METHODOLOGY.md) formaliza as regras de operadores e publicidade. A [fila](../docs/REVIEW_QUEUE.md) registra as verificações por produto ainda pendentes.
+Primeira entrega: catálogo público acessível. Os totais acima são do contrato legado. Migrar critérios de inclusão informativa e natureza por produto conforme a [metodologia](../docs/METHODOLOGY.md); reavaliar operadores, publicidade e exclusões antigas. Migrar aptidão conforme [política por canal](../docs/CONTACT_POLICY.md). [Fila](../docs/REVIEW_QUEUE.md).
 
-A próxima entrega de produto é o catálogo público em linguagem acessível. A [visão de produto](../docs/PRODUCT_VISION.md) prevê também assistência individual a denúncias e petições e acompanhamento público das manifestações coletivas. A preparação ocorre no dispositivo por padrão. Envio, tratamento de relatos e qualquer uso de backend dependem de validação conforme a [arquitetura](../docs/ARCHITECTURE.md) e as [decisões](../docs/DECISOES_2026-12-04.md).
+Preparação, evidências e histórico exclusivamente locais; transmissão direta ou saída manual. Não receber dados de cidadãos, nem em trânsito, nem relatos anônimos. A atuação coletiva é investigação pública e mobilização, não centralização. [Privacidade](../docs/PRIVACY.md), [arquitetura](../docs/ARCHITECTURE.md), [visão](../docs/PRODUCT_VISION.md) e [decisões](../docs/DECISOES_2026-12-04.md).

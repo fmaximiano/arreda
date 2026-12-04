@@ -8,19 +8,15 @@
 - Serviços ilegais de consulta (painéis, bases vazadas, bots) não foram acessados nem registrados. Só há contagem agregada em `RESEARCH_REPORT.md`.
 - "Oficial" descreve a publicação de um canal. Nenhum registro autoriza envio automático de requerimentos.
 
-## Enquadramento na pesquisa não é autorização de contato
+## Três dimensões independentes
 
-A classificação `confirmed` informa que o registro atende aos critérios documentais de inclusão no catálogo. **Não** comprova que a organização possua dados de determinada pessoa, que seja controladora de todo tratamento descrito, que deva eliminá-los ou que exista canal adequado para receber o pedido de qualquer titular.
+A classificação informativa mede evidência de atuação no mercado de dados; a natureza descreve atividades por produto; a aptidão mede cada canal, finalidade e público conforme [CONTACT_POLICY.md](CONTACT_POLICY.md). Inclusão não comprova ilegalidade, posse de dados de alguém ou adequação de destinatário.
 
-O campo `privacy.contact_status = official` descreve a publicação de um canal institucional indicado para direitos de titulares; **não é um teste de funcionamento nem uma autorização de envio**. O canal pode servir apenas aos próprios usuários da plataforma, enquanto pessoas consultadas por clientes precisam procurar outro controlador.
+O campo legado `privacy.contact_status = official` comprova publicação, não funcionamento nem aptidão. A auditoria de 03/12 registrou resultados históricos por entidade, sem teste de envio; não convertê-los automaticamente. A verificação automatizada de trechos confirma correspondência literal, não interpretação jurídica.
 
-Antes de disponibilizar um destinatário no produto, deve haver revisão operacional distinta, que responda: (i) qual pessoa jurídica é destinatária; (ii) se atua como controladora no tratamento relevante ou pode indicar o controlador; (iii) se o canal contempla pessoas sem contrato/cadastro; (iv) quais dados mínimos são necessários; (v) se há indícios de risco que recomendam não contatar. Não tratar lacunas como confirmação. Tratar destinatários como potencialmente não confiáveis, mesmo quando documentados. A revisão está descrita em [`REVIEW_QUEUE.md`](REVIEW_QUEUE.md).
+**Transição de contrato:** arquivos, schema e validador representam a régua estrita histórica. As regras abaixo são a nova norma informativa, a implementar em migração coordenada. Não promover registros nem divulgar novos totais sem revalidação.
 
-A aptidão operacional (`ready`, `review_required`, `do_not_contact`) **não é um campo do JSON Schema**. A auditoria de 03/12 registrou avaliações documentais para 15 entidades em [`OPERATIONAL_REVIEW.md`](OPERATIONAL_REVIEW.md); elas não alteram por si os dados canônicos. Uma representação futura exige mudança coordenada de schema, validador, dicionário, montagem e registros. A política posterior de selfie prevalece sobre recomendações históricas.
-
-A revisão automatizada de `excerpt` confirma a presença literal do texto na URL, mas **não certifica a interpretação jurídica ou o enquadramento**. Para casos controvertidos, a fonte primária e o papel da entidade devem ser relidos por revisor independente.
-
-## Etapas
+## Etapas da pesquisa original (histórico)
 
 1. Estrutura: schema JSON (`schemas/broker.schema.json`), dicionário (`docs/DATA_DICTIONARY.md`) e validador (`scripts/validate_catalog.py`).
 2. Descoberta (`research/discovery/*.jsonl`, consolidada em `research/discovery.jsonl`): lista inicial, projetos de referência (só nomes; licenças em `research/discovery/reference_licenses.md`), registros oficiais, imprensa e pesquisa, mercado e rastro em políticas de privacidade.
@@ -29,17 +25,20 @@ A revisão automatizada de `excerpt` confirma a presença literal do texto na UR
 5. Verificação independente (`research/verify_auto.py` e `research/apply_verification.py`): cada URL de evidência dos `confirmed` é reaberta por script e o trecho é comparado ao texto; PDFs passam por `pdftotext`. Falhas do script foram revistas à mão (ver `note` em cada `verification`). Rebaixamentos por escopo foram decididos na revisão.
 6. Montagem (`scripts/assemble.py`): só entra em `data/brokers.json` o `confirmed` cuja evidência inteira foi `passed`.
 
-## Critérios de classificação
+## Critérios informativos vigentes (contrato futuro)
 
-`confirmed` exige, com fonte e evidência marcada em `supports`: identidade, atuação no Brasil, pessoas físicas, fontes externas e entrega a terceiros (os dois últimos com fonte primária). Faltou algum: `probable`. Sem investigação suficiente: `unverified`. Fora do escopo com fundamento (só PJ, só processa base do cliente, estatística anônima, oferta encerrada): `excluded`. Falta de prova nunca justifica exclusão.
+- `confirmed`: identidade verificável, atuação atual relevante no Brasil, dados de pessoas físicas identificadas ou identificáveis e participação material no ecossistema de dados demonstrada por produto/serviço, com fonte primária para a atividade e verificação independente. Não exige simultaneamente fontes externas e entrega a terceiros.
+- `probable`: indícios relevantes, evidência insuficiente ou conflito material; explicar lacunas. `unverified`: investigação insuficiente. `excluded`: evidência de ausência de escopo (só PJ sem dados pessoais, estatísticas genuinamente anônimas, oferta encerrada, tratamento incidental comum sem atividade relevante). Falta de prova não justifica exclusão.
+- Participação material inclui intermediação, comercialização, consulta, agregação, enriquecimento, identidade, crédito, antifraude, processamento especializado por conta de terceiros, perfilamento e publicidade baseada em dados pessoais, inclusive ativação interna. Não incluir toda empresa que trata dados de empregados ou clientes incidentalmente.
+- Descrever por produto a natureza e o papel: broker/intermediário, operador especializado, controlador de base própria, plataforma/ativador de audiência ou outro papel fundamentado; podem coexistir. Intermediação estrita continua exigindo fontes externas e entrega de dados, consultas, perfis ou segmentos individualizáveis a terceiros. Ativação interna com relatórios agregados não prova essa entrega, mas pode comprovar participação informativa. Base própria não é requisito de intermediação.
 
-### Operadores e publicidade
+### Teste factual de papéis
 
-- Executar consultas ou processar dados exclusivamente por conta de terceiros não qualifica a entidade por essa atividade. Avaliar papéis por produto. A ausência de base própria não exclui uma oferta que intermedeie dados individualizáveis de fontes externas para terceiros, inclusive sob consulta em tempo real.
-- Ativar audiências na própria rede sem disponibilizar dados individualizáveis a terceiros não caracteriza entrega. Relatórios agregados ao anunciante são compatíveis com esse cenário. Investigar separadamente ofertas que entreguem registros, identificadores ou segmentos individualizáveis utilizáveis pelo cliente fora do controle do provedor.
-- Aplicar a regra na revisão de evidências e manter pendências por produto quando faltar prova. Ver [fila de revisão](REVIEW_QUEUE.md).
+Não aceitar autodeclaração de operador/controlador ou de que não vende dados como conclusão suficiente. Verificar por produto: quem define finalidade e meios essenciais; origem; quem consulta, cruza, reutiliza e compartilha; o que o cliente recebe; base própria, instruções contratuais, ativação externa, enriquecimento, retenção ou reutilização independente. Confrontar política, termos, documentação técnica e outras fontes primárias; registrar divergências e incertezas. Não inferir entrega individualizável de relatórios agregados. Aplicar a operadoras de telecomunicações e varejistas. Não testar consultas com dados reais.
 
-Regras de escopo aplicadas: CPF não é o único identificador (publicidade indexa por cookie, ID de dispositivo ou e-mail com hash); validação de formato de CPF não prova intermediação; operadoras e varejistas só entram com oferta a terceiros; sócios e decisores nominais são dados pessoais, dados só de PJ não; site ou tradução em português não provam atuação no Brasil. A Neoway consta sob a B3 S.A. (sucessora), explicitado em `notes`. Marcas absorvidas (ClearSale, AllowMe, BrScan, Konduto, DataFour) são aliases das controladoras.
+### Migração
+
+Adicionar critérios de evidência de atividade relevante, dimensão de papel/natureza por produto e indicador separado de intermediação estrita. Rever exclusões históricas; atualizar fontes, schema, dicionário, validador, montagem, exportação e registros conjuntamente. Nenhum dado histórico muda nesta revisão. Ver [dicionário](DATA_DICTIONARY.md) e [fila](REVIEW_QUEUE.md).
 
 ## Decisões de escopo que merecem leitura crítica
 
@@ -50,7 +49,7 @@ A oferta de dados pessoais republicados de bases públicas também deve ser dist
 - Casa dos Dados e Empresaqui permanecem `confirmed`: expõem e vendem (planilha e API) o quadro societário por nome de sócio, que é dado pessoal, ainda que republicado da base pública da Receita. Se o projeto decidir que dados públicos republicados sem enriquecimento ficam fora do escopo, os dois devem ser reavaliados.
 - Consulta de Placa permanecia `confirmed` na primeira rodada: a recência do CNPJ não é critério de exclusão. Na auditoria de 2026-12-03 foi rebaixada para `probable` por outros motivos (identidade do responsável contraditória entre páginas e origem dos dados de contato não declarada), com resultado operacional `do_not_contact`.
 - Advice permanece `confirmed` sem CNPJ confirmado: o CNPJ não é critério de `confirmed`; a identidade vem da política de proteção de dados. A pendência fica em `pending_checks`.
-- Incode, Sumsub, Start.io, LiveRamp, Taboola e Vivo Ads eram `confirmed` com ressalvas em `pending_checks` (sem entidade brasileira ou CNPJ localizado, ou canal de titulares não lido). Na auditoria de 2026-12-03, Taboola e Vivo Ads foram rebaixadas para `probable` porque a oferta documentada é ativação de audiência na própria rede, sem entrega de dado individualizável demonstrada; a interpretação adotada está em [`OPERATIONAL_REVIEW.md`](OPERATIONAL_REVIEW.md) e foi incorporada aos critérios acima. A confirmação de entrega por produto continua pendente onde a fonte for insuficiente.
+- Incode, Sumsub, Start.io, LiveRamp, Taboola e Vivo Ads eram `confirmed` com ressalvas em `pending_checks` (sem entidade brasileira ou CNPJ localizado, ou canal de titulares não lido). Na auditoria de 2026-12-03, Taboola e Vivo Ads foram rebaixadas para `probable` porque a oferta documentada é ativação de audiência na própria rede, sem entrega de dado individualizável demonstrada; a interpretação histórica está em [`OPERATIONAL_REVIEW.md`](OPERATIONAL_REVIEW.md). Reavaliar participação informativa pela nova régua; a confirmação de intermediação estrita continua pendente onde a fonte for insuficiente.
 - O aviso do validador sobre o domínio `epsilon.com` repetido em `epsilon` e `retargetly` é esperado: são entidades distintas, cada uma com CNPJ próprio.
 
 ## Reproduzir e manter
@@ -69,6 +68,6 @@ Testes negativos feitos na primeira rodada, em cópia temporária de `data/`: um
 
 Para atualizar um registro: edite `research/records/<id>.json`, releia as fontes, atualize `last_verified_at` e reexecute a montagem. O `id` nunca muda.
 
-## Política de contato de 04/12/2026
+## Política de contato
 
-O catálogo público informativo e a seleção para contato são avaliações distintas. O arreda não recomenda empresas que exijam selfie, mesmo que permaneçam no catálogo. Exigência desconhecida é pendência, não ausência comprovada. A auditoria identificou a exigência na Think Data e na Central de Ajuda da Serasa Experian; ambas ficam sem recomendação, sem reclassificação automática. Os demais resultados históricos `ready` também precisam de revisão antes de recomendação. Ver [decisões](DECISOES_2026-12-04.md).
+Aplicar [CONTACT_POLICY.md](CONTACT_POLICY.md); nenhuma classificação informativa autoriza contato.

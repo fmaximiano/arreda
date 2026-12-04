@@ -1,14 +1,14 @@
 # Auditoria substantiva e revisão operacional dos destinatários
 
-> **Aplicação posterior da política de selfie (04/12/2026):** esta auditoria e seus totais são históricos. A avaliação `ready` não equivale à recomendação atual. A auditoria identificou selfie para **Think Data** e na Central de Ajuda da **Serasa Experian**; ambas ficam sem recomendação de contato pelo arreda sob a política conservadora. No caso Serasa, não se presume que o e-mail do encarregado seja exceção. As exigências dos demais casos `ready` devem ser verificadas antes de qualquer recomendação. Esta atualização documental não altera os registros, o schema ou os resultados históricos da auditoria. Ver [decisões](DECISOES_2026-12-04.md) e [fila de revisão](REVIEW_QUEUE.md).
+> **Nota de 04/12/2026:** auditoria e totais históricos. A metodologia informativa e a política por canal foram revistas; não converter `ready` em recomendação atual. Ver [metodologia](METHODOLOGY.md), [contato](CONTACT_POLICY.md) e [fila](REVIEW_QUEUE.md). Nenhuma mudança automática nos dados.
 
-**Aplicação posterior dos critérios de escopo (04/12/2026).** A [metodologia](METHODOLOGY.md) formaliza a regra de operadores e a interpretação sobre publicidade. As conclusões e os totais de 03/12 permanecem históricos. A [fila](REVIEW_QUEUE.md) registra as verificações por produto que ainda precisam ser feitas.
+**Escopo histórico:** critérios usados na auditoria de 03/12; a régua informativa atual é mais ampla. Ver [metodologia](METHODOLOGY.md).
 
 **Data:** 2026-12-03. **Escopo:** as 15 entidades da fila prioritária de [`REVIEW_QUEUE.md`](REVIEW_QUEUE.md). Os totais abaixo valem **somente para essas 15 entidades** e não se estendem ao catálogo inteiro.
 
 Esta auditoria responde a duas perguntas independentes para cada entidade: (A) se ela se enquadra na definição operacional de data broker do arreda, e (B) se é um destinatário adequado para requerimentos de titulares. O resultado operacional (`ready`, `review_required`, `do_not_contact`) **não é uma nova classificação de data broker** e **não existe no schema**. Ele fica registrado apenas neste documento, conforme a regra de [`METHODOLOGY.md`](METHODOLOGY.md).
 
-Na auditoria, `ready` significava que havia evidência suficiente, segundo os critérios então aplicados, para recomendar o canal ao titular com as ressalvas indicadas. A política posterior de selfie prevalece sobre essa conclusão histórica. **Nenhum canal foi testado por envio.** `ready` não garante resposta, prazo, eliminação nem ausência de exigências adicionais no momento do pedido.
+Na auditoria, `ready` significava que havia evidência suficiente, segundo os critérios então aplicados, para recomendar o canal ao titular com as ressalvas indicadas. A [política por canal](CONTACT_POLICY.md) exige nova avaliação. **Nenhum canal foi testado por envio.** `ready` não garante resposta, prazo, eliminação nem ausência de exigências adicionais no momento do pedido.
 
 ## Método
 
@@ -25,7 +25,7 @@ A BrasilAPI recusou o acesso automatizado (robots). Quando foi preciso conferir 
 
 ### Interpretação adotada para entrega a terceiros em publicidade
 
-O dicionário define `third_party_delivery` como "dados, consultas, perfis, pontuações ou segmentos fornecidos a outras organizações". Nesta auditoria, um segmento foi considerado **fornecido** quando a outra organização recebe registros ou identificadores individuais, ou recebe o segmento de forma utilizável fora do controle do provedor (lista, envio a DSP ou DMP do cliente, licenciamento). **Ativação de audiência dentro da própria rede, com relatórios agregados ao anunciante, não foi considerada fornecimento.** Essa leitura é coerente com o tratamento anterior de `tim-ads`, `rd-ads`, `carrefour-brasil` (probable) e `teads` (excluded), e com os `confirmed` de publicidade que têm fonte de envio a DSP ou DMP (`epsilon`, `retargetly`, `criteo`). A metodologia de 04/12 incorporou essa interpretação.
+O dicionário define `third_party_delivery` como "dados, consultas, perfis, pontuações ou segmentos fornecidos a outras organizações". Nesta auditoria, um segmento foi considerado **fornecido** quando a outra organização recebe registros ou identificadores individuais, ou recebe o segmento de forma utilizável fora do controle do provedor (lista, envio a DSP ou DMP do cliente, licenciamento). **Ativação de audiência dentro da própria rede, com relatórios agregados ao anunciante, não foi considerada fornecimento.** Essa leitura é coerente com o tratamento anterior de `tim-ads`, `rd-ads`, `carrefour-brasil` (probable) e `teads` (excluded), e com os `confirmed` de publicidade que têm fonte de envio a DSP ou DMP (`epsilon`, `retargetly`, `criteo`). Essa interpretação permanece relevante para intermediação estrita, não para inclusão informativa.
 
 ## Resultado por entidade
 

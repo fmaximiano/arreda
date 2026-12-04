@@ -18,23 +18,20 @@ O arreda existe para facilitar esse trabalho.
 
 ## O que o arreda pretende fazer
 
-- Oferecer um catálogo público, compreensível e fundamentado em fontes, incluindo empresas cuja inclusão não signifique que sejam destinatárias adequadas.
-- Facilitar a comunicação individual com empresas escolhidas pela pessoa, em um só lugar quando viável. A pessoa decide quais informações fornecer e autoriza o envio; também poderá usar diretamente os canais disponíveis.
-- Ajudar a preparar denúncias de possíveis infrações e petições de titular, organizando evidências, removendo identificadores desnecessários e orientando o protocolo individual pelo canal oficial.
-- Reunir relatos voluntários e evidências para fundamentar uma possível atuação coletiva do próprio projeto junto às autoridades competentes. A iniciativa individual é independente. O projeto pretende publicar protocolos divulgáveis, providências e resultados, com revisão de sigilo e risco de identificação.
+- Oferecer um catálogo público sobre organizações que atuam no mercado de dados pessoais, distinguindo suas atividades e a aptidão dos canais.
+- Facilitar a preparação local de requerimentos, sua transmissão direta pelo cidadão ao destinatário e o acompanhamento local.
+- Ajudar a preparar denúncias e petições individuais para protocolo pelo próprio cidadão.
+- Investigar práticas com fontes públicas e promover mobilização coletiva, sem receber relatos ou representar titulares.
 
-O projeto não pretende intermediar continuamente uma conversa entre a pessoa e a empresa. A forma de envio, o recebimento de respostas e o acompanhamento ainda dependem de definição técnica e de privacidade. Veja [fluxo do produto](docs/PRODUCT_FLOW.md) e [decisões e pendências](docs/DECISOES_2026-12-04.md).
-
-Veja a [visão de produto](docs/PRODUCT_VISION.md) e o [status das entregas](research/STATUS.md).
+A primeira entrega será o catálogo informativo. Veja [visão](docs/PRODUCT_VISION.md), [fluxo](docs/PRODUCT_FLOW.md) e [status](research/STATUS.md).
 
 ## Privacidade por princípio
 
-- Sem cadastro, assinatura, publicidade ou telemetria, conforme a proposta atual.
-- Os dados pessoais devem permanecer sob controle da pessoa. O projeto não deve reter dados pessoais ou histórico em uma base central; qualquer trânsito necessário deve ser minimizado, protegido e explicado.
-- O tratamento ocorre no dispositivo por padrão. Cada uso de backend exige necessidade demonstrada. Veja a [arquitetura](docs/ARCHITECTURE.md) e o [modelo de ameaças](docs/THREAT_MODEL.md).
-- Os destinatários são potencialmente não confiáveis, mesmo quando a pesquisa confirma o enquadramento ou encontra um canal oficial. O envio pode revelar dados a uma empresa que ainda não os possuía. A pessoa deve receber avisos claros, escolher os destinatários e os dados, e autorizar a ação.
-- A presença no catálogo não autoriza contato. Empresas que exigem selfie não serão recomendadas para contato pelo arreda, ainda que possam constar do catálogo. Outros canais com risco ou adequação não resolvidos permanecem bloqueados até revisão.
-- O arreda não solicita, recebe nem encaminha imagens de documentos de identidade ou selfies. Os detalhes de armazenamento local, envio e tratamento de relatos ainda dependem de definição e validação.
+**O arreda não recebe os dados que ajuda você a proteger.** Dados preenchidos, evidências, requerimentos, respostas e histórico ficam no dispositivo; não passam por servidores, mantenedores ou serviços contratados pelo projeto, nem temporariamente. Sem cadastro, assinatura, publicidade, telemetria ou formulário de relatos. A pessoa escolhe o destino e autoriza a transmissão direta ou usa o canal oficial.
+
+Hospedagem de material público pode envolver metadados técnicos; isso não autoriza receber dados dos pedidos. Contatar uma empresa pode revelar informações que ela ainda não possuía. A aptidão é avaliada por canal, com alertas e bloqueios explícitos.
+
+Consulte [privacidade](docs/PRIVACY.md), [arquitetura](docs/ARCHITECTURE.md), [política de contato](docs/CONTACT_POLICY.md), [ameaças](docs/THREAT_MODEL.md), [atuação coletiva](docs/COLLECTIVE_ACTION.md) e [decisões](docs/DECISOES_2026-12-04.md).
 
 ## Base legal
 
@@ -56,7 +53,7 @@ Saiba mais sobre os [direitos dos titulares](https://www.gov.br/anpd/pt-br/assun
 
 ## Limites
 
-O arreda não presta assessoria jurídica nem garante a eliminação dos dados. A LGPD admite hipóteses de tratamento e conservação que independem do consentimento. Exigências de identificação e a segurança dos canais devem ser avaliadas caso a caso; o arreda não recomenda contato com empresas que exijam selfie.
+O arreda não presta assessoria jurídica nem garante a eliminação dos dados. A LGPD admite hipóteses de tratamento e conservação que independem do consentimento. Exigências de identificação e segurança são avaliadas conforme a [política de contato](docs/CONTACT_POLICY.md).
 
 A inclusão de uma empresa no catálogo não significa que ela tenha cometido qualquer irregularidade ou que possua seus dados. A existência de um canal publicado também não garante que seja adequado para todas as pessoas ou todos os tratamentos. Consulte os [achados que exigem revisão](docs/REVIEW_QUEUE.md).
 
@@ -64,9 +61,9 @@ A inclusão de uma empresa no catálogo não significa que ela tenha cometido qu
 
 O catálogo de empresas que atuam no Brasil é uma parte central do projeto. Conhece uma empresa que deveria estar na lista? Encontrou um canal de privacidade desatualizado? Abra uma issue com as respectivas fontes.
 
-Contribuições de código, revisão jurídica dos requerimentos e relatos sobre o atendimento das empresas também são bem-vindos.
+Contribuições de código, correções com fontes públicas e revisão jurídica dos modelos são bem-vindas.
 
-Não publique dados pessoais, documentos, requerimentos ou respostas identificáveis nas issues ou pull requests.
+Não envie relatos de atendimento, casos individuais, dados pessoais, documentos, requerimentos, protocolos ou respostas, mesmo anonimizados, às issues, pull requests ou mantenedores. Procure diretamente a autoridade competente.
 
 ## Inspiração
 
