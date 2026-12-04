@@ -108,3 +108,7 @@ A revisão documental do projeto em 2026-12-03 identificou pendências adicionai
 Esses pontos são **achados duvidosos ou pendências de adequação operacional**, não acusações nem reclassificações efetivadas. A relação com prioridades e critérios de saída está em [`REVIEW_QUEUE.md`](REVIEW_QUEUE.md). As contagens anteriores, referentes à primeira rodada, permanecem inalteradas.
 
 A proposta de produto é um **pedido inicial único por destinatário**, reunindo acesso e providências de eliminação/oposição quando legalmente cabíveis, em vez de exigir dois envios sucessivos. Ver [`PRODUCT_FLOW.md`](PRODUCT_FLOW.md).
+
+## Atualização de direção do produto em 2026-12-04
+
+Os resultados e contagens acima registram a primeira rodada e não mudaram. O catálogo poderá informar sobre empresas mesmo quando não forem recomendadas para contato. Uma exigência de selfie impede recomendação pelo arreda; a situação de cada registro ainda depende de verificação. Essa regra não altera automaticamente classificações ou dados canônicos. Ver [decisões e pendências](DECISOES_2026-12-04.md).

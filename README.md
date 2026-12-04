@@ -2,7 +2,7 @@
 
 **Uai, e quem deixou?**
 
-Envia pedidos de eliminação de dados pessoais a data brokers, com base na LGPD, e cobra quem não responde. Livre, gratuito e de código aberto.
+Ajuda pessoas a conhecer empresas que tratam dados pessoais, exercer seus direitos e contribuir para uma atuação coletiva fundamentada. Livre, gratuito e de código aberto.
 
 > **Status:** em desenvolvimento. Ainda não há uma versão utilizável. Este documento descreve a proposta do projeto.
 
@@ -16,24 +16,21 @@ Exercer esses direitos dá trabalho: descobrir quem são essas empresas, encontr
 
 O arreda existe para facilitar esse trabalho.
 
-## Como vai funcionar
+## O que o arreda pretende fazer
 
-1. Você consulta o catálogo e escolhe quais empresas deseja contatar. O arreda distingue empresas pesquisadas de **destinatários com canal adequado para o seu pedido**.
-2. O arreda prepara **um requerimento inicial por destinatário**, reunindo confirmação e acesso aos dados, informações sobre origem e compartilhamento e, quando cabível, eliminação ou oposição ao tratamento. Você não precisa esperar uma resposta para só então solicitar as providências legais aplicáveis.
-3. Você revisa os destinatários, o texto e as informações pessoais estritamente necessárias e autoriza cada envio ou utiliza o canal externo indicado.
-4. O arreda registra os pedidos, acompanha as respostas e prepara cobranças quando necessário, respeitando os prazos aplicáveis a cada direito.
-5. Se o pedido não for atendido adequadamente, o arreda organiza as evidências para uma eventual petição à ANPD.
+- Oferecer um catálogo público, compreensível e fundamentado em fontes, incluindo empresas cuja inclusão não signifique que sejam destinatárias adequadas.
+- Facilitar a comunicação individual com empresas escolhidas pela pessoa, em um só lugar quando viável. A pessoa decide quais informações fornecer e autoriza o envio; também poderá usar diretamente os canais disponíveis.
+- Reunir relatos voluntários e evidências para fundamentar uma possível atuação coletiva do próprio projeto junto às autoridades competentes. Isso não substitui nem condiciona a iniciativa individual.
 
-Se uma resposta revelar outros agentes de tratamento ou exigir uma decisão sua, o arreda poderá sugerir um novo passo, sempre mediante sua aprovação. O fluxo proposto está detalhado em [Fluxo de solicitação](docs/PRODUCT_FLOW.md).
+O projeto não pretende intermediar continuamente uma conversa entre a pessoa e a empresa. A forma de envio, o recebimento de respostas e o acompanhamento ainda dependem de definição técnica e de privacidade. Veja [fluxo do produto](docs/PRODUCT_FLOW.md) e [decisões e pendências](docs/DECISOES_2026-12-04.md).
 
 ## Privacidade por princípio
 
-- Sem cadastro, assinatura, publicidade ou telemetria.
-- Dados pessoais e histórico de solicitações armazenados localmente, sem uma base central de usuários.
-- Nenhum requerimento enviado sem sua autorização.
-- Nenhum documento de identidade ou selfie coletado ou armazenado pela ferramenta. Quando a empresa exigir comprovação, o titular tratará disso diretamente no canal oficial dela.
-
-Enviar um requerimento a uma empresa que ainda não possui seus dados pode acabar revelando informações a ela. Por isso, você escolhe os destinatários e quais informações fornecer.
+- Sem cadastro, assinatura, publicidade ou telemetria, conforme a proposta atual.
+- Os dados pessoais devem permanecer sob controle da pessoa. O projeto não deve reter dados pessoais ou histórico em uma base central; qualquer trânsito necessário deve ser minimizado, protegido e explicado.
+- O envio pode revelar dados a uma empresa que ainda não os possuía. A pessoa deve receber avisos claros, escolher os destinatários e os dados, e autorizar a ação.
+- A presença no catálogo não autoriza contato. Empresas que exigem selfie não serão recomendadas para contato pelo arreda, ainda que possam constar do catálogo. Outros canais com risco ou adequação não resolvidos permanecem bloqueados até revisão.
+- O arreda não coleta imagens de documentos de identidade ou selfies. Os detalhes de armazenamento local, envio e tratamento de relatos ainda dependem de definição e validação.
 
 ## Base legal
 
@@ -55,7 +52,7 @@ Saiba mais sobre os [direitos dos titulares](https://www.gov.br/anpd/pt-br/assun
 
 ## Limites
 
-O arreda não presta assessoria jurídica nem garante a eliminação dos dados. A LGPD admite hipóteses de tratamento e conservação que independem do consentimento. Quando houver necessidade legítima de comprovação de identidade, caberá ao titular avaliar como proceder por um canal oficial e seguro.
+O arreda não presta assessoria jurídica nem garante a eliminação dos dados. A LGPD admite hipóteses de tratamento e conservação que independem do consentimento. Exigências de identificação e a segurança dos canais devem ser avaliadas caso a caso; o arreda não recomenda contato com empresas que exijam selfie.
 
 A inclusão de uma empresa no catálogo não significa que ela tenha cometido qualquer irregularidade ou que possua seus dados. A existência de um canal publicado também não garante que seja adequado para todas as pessoas ou todos os tratamentos. Consulte os [achados que exigem revisão](docs/REVIEW_QUEUE.md).
 

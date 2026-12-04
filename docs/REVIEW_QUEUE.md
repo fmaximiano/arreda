@@ -20,13 +20,17 @@ Para o futuro MVP, recomenda-se uma avaliação operacional separada: **apto**, 
 | `infosimples` | Alta | Política indica atuação predominantemente como operadora em consultas feitas por clientes. | Identificar, por produto, quem é controlador e se o canal recebe requerimentos do titular consultado. |
 | `serpro` | Alta | Há tratamentos e serviços distintos; o próprio registro alerta que controladores podem ser outros órgãos. | Diferenciar consulta e validação, identificar responsável pelo tratamento e canal aplicável. |
 | `cpfhub` | Alta | O registro relata incerteza de papel e de canal para titulares consultados por clientes. | Verificar se há tratamento próprio como controladora e canal que aceite terceiros não clientes. |
-| `think-data` | Alta | Formulário de direitos pede dados pessoais extensos e comprovação documental. | Conferir canal e requisitos atuais; não coletar documentos ou selfie pelo arreda, avisando o titular de qualquer necessidade de acesso externo. |
+| `think-data` | Alta | Formulário de direitos pede dados pessoais extensos e comprovação documental. | Conferir canal e requisitos atuais; verificar se há exigência de selfie; se houver, não recomendar contato. Avaliar outras exigências sem coletar documentos no arreda. |
 | `vivo-ads` | Alta | Há divergência material entre ativação de audiência para anunciantes e entrega de dados individualizados; política e canal estavam inacessíveis à pesquisa automatizada. | Rever suficiência do enquadramento e papel do anunciante; validar canal em navegador. |
 | `start-io` | Alta | A presença no Brasil foi inferida de páginas de audiências por cidade; documentação não identifica entidade ou política brasileira. | Confirmar operação brasileira relevante, destinatário e canal aplicável ao titular. |
 | `incode`, `sumsub`, `liveramp`, `taboola` | Alta | Registros internacionais apresentam ressalvas de entidade responsável, atuação no Brasil ou abrangência do canal. | Conferir por produto, território e papel de controlador/operador; manter as pendências explícitas. |
 | `empresaqui` | Média | Oferta baseada em republicação de quadro societário de fonte pública; direitos de eliminação podem depender do tratamento e da base legal. | Confirmar escopo da oferta, papel da entidade e o que o canal admite para sócio não cliente. |
 | `serasa-experian` | Média | Há evidências consistentes do enquadramento; a navegação e as exigências de alguns portais de titulares não foram testadas. | Confirmar manualmente qual canal usar por produto e quais dados são exigidos. |
 | `tim-ads` | Média | Já classificada como `probable` pela pesquisa; não está claro se há entrega de dados individualizados ou apenas relatórios. | Não promover sem fonte primária adicional. |
+
+## Regra conservadora para selfie e consequências
+
+Quando a empresa exigir selfie, ela pode permanecer no catálogo informativo, mas o arreda não a recomenda nem a habilita como destinatária. Registrar a exigência e a fonte, indicar o bloqueio e seu motivo em linguagem simples; não presumir que a exigência seja ilegal. Se a exigência ou sua abrangência forem desconhecidas, não transformar desconhecimento em confirmação de segurança: manter revisão pendente conforme as regras operacionais. A política pode excluir contatos legítimos e essa limitação é aceita. Não se trata de reclassificação automática dos registros nem de funcionalidade já implementada.
 
 ## Regra de revisão e publicação
 

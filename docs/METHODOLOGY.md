@@ -62,3 +62,7 @@ python3 scripts/validate_catalog.py --check-urls   # lento, opcional
 Testes negativos feitos na primeira rodada, em cópia temporária de `data/`: um `confirmed` sem evidência e sem produtos, e um canal com e-mail que não consta no `excerpt`, são rejeitados pelo validador (além da divergência do CSV). Repita-os após qualquer mudança no schema ou no validador.
 
 Para atualizar um registro: edite `research/records/<id>.json`, releia as fontes, atualize `last_verified_at` e reexecute a montagem. O `id` nunca muda.
+
+## Direção de produto registrada em 2026-12-04
+
+O catálogo público informativo e a seleção para contato são avaliações distintas. Uma empresa que exija selfie pode constar no catálogo, mas não será recomendada como destinatária. Exigência não verificada é pendência, não ausência comprovada. A triagem requer evidências e atualização coordenada dos registros e do contrato antes de qualquer uso; não foi implementada nesta revisão. Ver [decisões](DECISOES_2026-12-04.md) e [fila de revisão](REVIEW_QUEUE.md).

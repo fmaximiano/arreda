@@ -29,3 +29,7 @@
 - [`BRIEF.md`](BRIEF.md) e [`BRIEF_2.md`](BRIEF_2.md): escopo e regras solicitadas.
 - [`RECONCILIATION.md`](RECONCILIATION.md): decisões entre instruções divergentes.
 - [`docs/RESEARCH_REPORT.md`](../docs/RESEARCH_REPORT.md): números consolidados e lacunas.
+
+## Direção de produto posterior (2026-12-04)
+
+A pesquisa continua sendo a base do catálogo público, agora acompanhado de comunicação individual facilitada e atuação coletiva fundamentada. Empresas com exigência de selfie não serão recomendadas para contato, embora possam aparecer no catálogo informativo. É necessário identificar e revisar as exigências por fonte; não houve alteração automática dos dados ou das contagens. O desenho de envio, relatos e eventual uso de servidores segue pendente em [decisões](../docs/DECISOES_2026-12-04.md).
